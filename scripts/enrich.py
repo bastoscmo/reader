@@ -62,6 +62,34 @@ def abstract(doi):
     return ""
 
 
+def tidy_bib(b):
+    """Remove MathML/HTML e põe um campo por linha."""
+    b = re.sub(r">\s+<", "><", b)
+    b = re.sub(r">\s+(?=[-–])", ">", b)
+    b = re.sub(r"<[^>]+>", "", b)
+    b = re.sub(r"\s+", " ", html.unescape(b)).strip()
+    b = b.replace("http://dx.doi.org/", "https://doi.org/")
+    m = re.match(r"@(\w+)\s*\{\s*([^,]+),(.*)\}\s*$", b, re.S)
+    if not m:
+        return b
+    kind, key, body = m.groups()
+    fields, depth, cur = [], 0, ""
+    for ch in body:
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+        if ch == "," and depth == 0:
+            fields.append(cur.strip())
+            cur = ""
+        else:
+            cur += ch
+    if cur.strip():
+        fields.append(cur.strip())
+    fields = [re.sub(r"\{\s+", "{", re.sub(r"\s+\}", "}", f)) for f in fields if f]
+    return f"@{kind}{{{key},\n  " + ",\n  ".join(fields) + "\n}"
+
+
 def bibtex(doi):
     urls = [
         ("https://api.crossref.org/works/" + urllib.parse.quote(doi) + "/transform/application/x-bibtex", "application/x-bibtex"),
@@ -71,7 +99,7 @@ def bibtex(doi):
         try:
             b = get(u, acc).strip()
             if b.startswith("@"):
-                return re.sub(r"\n\s*", "\n  ", b).replace("\n  }", "\n}")
+                return tidy_bib(b)
         except Exception as e:
             print(f"  bibtex {doi}: {e}", file=sys.stderr)
     return ""
@@ -90,6 +118,9 @@ def enrich(path, cache):
             if c["resumo"]:
                 p["resumo"] = c["resumo"]
                 changed = True
+        if p.get("bibtex") and tidy_bib(p["bibtex"]) != p["bibtex"]:
+            p["bibtex"] = tidy_bib(p["bibtex"])
+            changed = True
         if not p.get("bibtex"):
             c.setdefault("bibtex", bibtex(doi))
             if c["bibtex"]:
