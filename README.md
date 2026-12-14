@@ -1,0 +1,22 @@
+# reader
+
+Agregador de artigos científicos em materiais computacionais, com uma seleção comentada por semana.
+
+Página: https://bastoscmo.github.io/reader/
+
+## Como funciona
+
+- **Coleta diária.** O GitHub Actions (`.github/workflows/fetch.yml`) roda `scripts/fetch.py` todo dia às 05:17 (Brasília). O script baixa os feeds RSS de `feeds.yml`, filtra pelos temas e grava `data/articles.json`, mantendo as últimas 3 semanas.
+- **Seleção semanal.** Toda segunda, o Claude lê os artigos da semana e grava `data/selection.json` seguindo `SELECAO.md`. As seleções antigas ficam em `data/selecoes/`.
+- **Página.** `index.html` lê os dois arquivos e mostra a seleção no topo e o feed completo, com busca e filtro por tema. Funciona bem no celular.
+
+## Incluir uma revista
+
+Adicione um item em `feeds.yml`:
+
+```yaml
+  - nome: J. Phys. Chem. C
+    url: https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jpccck
+```
+
+Aceita RSS 1.0, RSS 2.0 e Atom. Para ajustar o filtro, edite os `temas` e o `minimo` no mesmo arquivo. Para rodar a coleta na hora: aba Actions → Coletar feeds → Run workflow.

@@ -1,0 +1,1290 @@
+{
+ "updated": "2026-12-14T02:13Z",
+ "feeds": [
+  {
+   "nome": "Phys. Rev. B",
+   "ok": true,
+   "itens": 100
+  },
+  {
+   "nome": "Phys. Rev. Lett.",
+   "ok": true,
+   "itens": 100
+  },
+  {
+   "nome": "Phys. Rev. Materials",
+   "ok": true,
+   "itens": 100
+  },
+  {
+   "nome": "Phys. Rev. Research",
+   "ok": true,
+   "itens": 100
+  },
+  {
+   "nome": "Phys. Rev. Applied",
+   "ok": true,
+   "itens": 100
+  }
+ ],
+ "articles": [
+  {
+   "id": "10.1103/7fht-8g24",
+   "doi": "10.1103/7fht-8g24",
+   "title": "Nonlinear optical absorption switching in bismuth nanostructures controlled by crystallinity: Role of topological edge states",
+   "authors": "Bingxue Li, Hao Yan, Yanyan Zhan, Xuan Fang, Fujun Liu, Dan Fang, Zhi Xu, Chundong Wang, Dengkui Wang, Junjie Pan, Haiyan Tao, Yong Wang, Xueying Chu, Jinhua Li, Xiaohua Wang, Hongbin Zhao, and Hailing Tu",
+   "abstract": "Tunable nonlinear optical materials exhibiting controllable saturable absorption (SA) and reverse saturable absorption (RSA) responses are highly sought after for next-generation photonics, including ultrafast mode-locked lasers, all-optical switches, and optical limiters. However, most materials ty…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/7fht-8g24",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/rr36-7xk4",
+   "doi": "10.1103/rr36-7xk4",
+   "title": "High-pressure quadruple perovskite (LaMn₃)Mn₄O₁₂ stabilized by heteroepitaxial film growth",
+   "authors": "Vinícius Pascotto Gastaldo, Otavio L. Canton, Tarcísio M. Perfecto, Fabio L. Zabotto, Edmondo Gilioli, Yunlin Zheng, Yannick Klein, Christophe Bellin, Alexandre J. Gualdi, Eduardo Granado, Adilson J. A. de Oliveira, Edson R. Leite, Andrea Gauzzi, and Pedro Schio",
+   "abstract": "We demonstrate the epitaxial growth of the high-pressure quadruple-perovskite (LaMn₃)Mn₄O₁₂ (LMO) phase in thin films deposited by pulsed laser deposition. X-ray diffraction and high-resolution transmission electron microscopy show a [100]-oriented heteroe…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/rr36-7xk4",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/vc5h-sqhr",
+   "doi": "10.1103/vc5h-sqhr",
+   "title": "Ground state and excitations of quasiperiodic one-dimensional narrow-band moiré systems: A mean-field approach",
+   "authors": "Nicolau Sobrosa, Miguel Gonçalves, Eduardo V. Castro, Pedro Ribeiro, and Bruno Amorim",
+   "abstract": "We show that a real-space mean-field approach provides a reliable description of interaction-induced ordered phases in one-dimensional quasiperiodic moiré systems. Focusing on a representative model hosting narrow bands and a regime of noninteracting multifractal critical states, we compute the mean…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/vc5h-sqhr",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/lgf9-prp5",
+   "doi": "10.1103/lgf9-prp5",
+   "title": "Momentum-dependent precessional and nutational spin pumping in a honeycomb antiferromagnet",
+   "authors": "Suman Mukherjee, Subhadip Ghosh, and Ritwik Mondal",
+   "abstract": "The ultrafast magnetic inertial dynamics on subpicosecond time scales generate an additional high-frequency terahertz nutational resonance. Here, we investigate momentum-dependent spin pumping in a two-dimensional honeycomb antiferromagnet by incorporating spin inertia into the Landau-Lifshitz-Gilbe…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/lgf9-prp5",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/wslx-y6jl",
+   "doi": "10.1103/wslx-y6jl",
+   "title": "Orbital and spin Nernst effects in monolayers of transition metal dichalcogenides",
+   "authors": "Saikat Saha, Arnab Bose, and Sayantika Bhowal",
+   "abstract": "In recent years, orbitronic effects have attracted growing attention as complementary counterparts to the well-established spintronic phenomena. In this work, we demonstrate that monolayers of transition-metal dichalcogenides provide an excellent platform for the observation of the orbital Nernst ef…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/wslx-y6jl",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/gqvc-ff4j",
+   "doi": "10.1103/gqvc-ff4j",
+   "title": "Validation of an ab initio -informed electronic stopping model for large-scale atomistic simulations",
+   "authors": "G. P. Kiely, R. Nuñez-Palacio, and A. E. Sand",
+   "abstract": "Accurately modeling nonadiabatic electronic energy dissipation in atomistic simulations of radiation damage remains a key challenge. Existing models often rely on arbitrary thresholds and neglect trajectory-dependent, band-structure, and nonlinear effects. A model developed by Tamm et al. [ Phys. Rev…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/gqvc-ff4j",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/vt75-qp7h",
+   "doi": "10.1103/vt75-qp7h",
+   "title": "Three-dimensional multipole states of the Bose-Einstein condensate of polar molecules in a shallow two-dimensional trapping potential",
+   "authors": "S. Sanjay, S. Saravana Veni, and Boris A. Malomed",
+   "abstract": "We investigate the formation, stability, and dynamics of three-dimensional elongated multipole quantum droplets (QDs), in a Bose-Einstein condensate (BEC) of polar molecules with long-range interactions between molecular electric dipoles. The condensate is confined by a two-dimensional trapping pote…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1103/vt75-qp7h",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/jppj-kdth",
+   "doi": "10.1103/jppj-kdth",
+   "title": "Broadband photoluminescence revealing polaronic excitations in CrCl₃: Implementation of Huang-Rhys theory",
+   "authors": "Soumik Das, Swapnil S. Deshpande, Sudip Chakraborty, and Subhadeep Datta",
+   "abstract": "Pronounced vibronic coupling dresses localized d–d excitations through lattice deformation, yet its role remains unexplored in van der Waals chromium trihalides, where the coupling strength is quantified by the Huang-Rhys factor S, which relates the lattice relaxation energy to the characteristi…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/jppj-kdth",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/7mh8-fyqv",
+   "doi": "10.1103/7mh8-fyqv",
+   "title": "Metalearning of Gibbs states for many-body Hamiltonians with applications to quantum Boltzmann machines",
+   "authors": "Ruchira V. Bhat, Rahul Bhowmick, Avinash Singh, and Krishna Kumar Sabapathy",
+   "abstract": "The preparation of quantum Gibbs states is a fundamental challenge in quantum computing, essential for applications ranging from modeling open quantum systems to quantum machine learning. Building on the metavariational quantum eigensolver framework proposed by Cervera-Lierta et al . [ PRX Quantum 2 , …",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/7mh8-fyqv",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/whfp-9qgm",
+   "doi": "10.1103/whfp-9qgm",
+   "title": "Bridging the molecular and crystalline limits of p-nitroaniline: Packing, thickness, and interfacial screening effects",
+   "authors": "Masoud Mansouri and Fernando Martín",
+   "abstract": "Donor-acceptor chromophores are central to molecular optoelectronics, with p-nitroaniline (PNA) serving as a prototypical push-pull system for studying charge-transfer excitations. Using a stepwise computational workflow that mimics experimental progression, we employ many-body perturbation theory…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/whfp-9qgm",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/4tdm-4dmm",
+   "doi": "10.1103/4tdm-4dmm",
+   "title": "Ab initio exploration of polymorphs and properties in Ti₃O₅",
+   "authors": "Heng Zhang, Qianyun Ma, Jiantao Wang, Mingfeng Liu, Hai-Le Yan, Bo Yang, Yan Sun, Liang Zuo, Xing-Qiu Chen, and Peitao Liu",
+   "abstract": "Trititanium pentoxide (Ti₃O₅) exhibits rich polymorphism and remarkable functional properties, yet the phase space beyond the five experimentally identified phases remains largely unexplored. Here, we perform a systematic structure search using the graph-theory-based me…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/4tdm-4dmm",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/xxn8-gbv6",
+   "doi": "10.1103/xxn8-gbv6",
+   "title": "Quasi-two-dimensional superconductivity in the bulk magnetic-superconducting superlattice Eu₀.₇₅ClTaS₂",
+   "authors": "Jiawei Li, Xiaoping Ma, Zekai Zhao, Jia-Xin Yin, Weiwei Xie, Huaixin Yang, and Shuang Jia",
+   "abstract": "We report the growth and comprehensive characterization of single crystals of Eu₀.₇₅ClTaS₂, a magnetic transition metal dichalcogenide superlattice with alternating H−TaS₂ conducting layers and Eu-Cl spacer layers. Superconductivity develops within a par…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/xxn8-gbv6",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/kx88-q224",
+   "doi": "10.1103/kx88-q224",
+   "title": "Thickness-dependent interfacial modulation of superconductivity and vortex dynamics in FeSe₀.₄Te₀.₆/Sb₂Te₃ heterostructures",
+   "authors": "Yalin Zhang, Yunrui Zhu, Bin Li, Jinxiang Liu, Yongsen Tang, Shengli Liu, and Zhongwen Xing",
+   "abstract": "We report the fabrication and superconducting transport properties of FeSe₀.₄Te₀.₆/Sb₂Te₃ heterostructures grown by pulsed laser deposition, where the superconducting FeSe₀.₄Te₀.₆ layer is deposited directly on t…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/kx88-q224",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/th22-7ycv",
+   "doi": "10.1103/th22-7ycv",
+   "title": "Skyrmion excitations in the ν=−1 quantum Hall state in monolayer graphene",
+   "authors": "Jincheng An, Ajit C. Balram, and Ganpathy Murthy",
+   "abstract": "We investigate the skyrmion excited states atop the SU(4) quantum Hall ferromagnetic ground state at filling factor ν=−1 in monolayer graphene. The competition among short-range anisotropic interactions, the Zeeman coupling, and sublattice symmetry-breaking potential gives rise to four …",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/th22-7ycv",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/c9dl-s57t",
+   "doi": "10.1103/c9dl-s57t",
+   "title": "Tunable topological narrow bands in twisted bilayer-trilayer graphene",
+   "authors": "Dong Wang, Federico Escudero, Zhen Zhan, and Shengjun Yuan",
+   "abstract": "Twisted bilayer–trilayer graphene offers a versatile platform for engineering topological flat bands. Here, the authors reveal how the stacking configuration and twist angle determine the topology of narrow bands, while a perpendicular electric field drives two distinct types of topological transitions. These transitions redistribute Chern numbers either between narrow bands or between narrow and remote bands. The resulting phase diagrams establish electric-field control as a powerful route toward tunable topological states in realistic multilayer graphene.",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/c9dl-s57t",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/gszs-ddx6",
+   "doi": "10.1103/gszs-ddx6",
+   "title": "Directional spin polarization and quasithermal spin-current response in ferromagnet/Pt superlattices",
+   "authors": "N. V. Bezvikonnyi, A. I. Kartsev, P. A. Zhilyaev, and A. M. Buryakov",
+   "abstract": "We compare first-principles electronic structure and quasithermal spin transport in periodic Co/Pt, Fe/Pt, Ni/Pt, and an ordered Co₄₀Fe₄₀B₂₀/Pt supercell model. With a common relaxation time, minority-spin-dominated total density of states coexist…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/gszs-ddx6",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/bwsj-lnm3",
+   "doi": "10.1103/bwsj-lnm3",
+   "title": "Nonlinear Hall effect in Floquet-driven monolayer 1T′−MoS₂",
+   "authors": "Muhammad Faisal, Muzamil Shah, Imtiaz Khan, and Reza Asgari",
+   "abstract": "The Berry-curvature dipole controls the nonlinear Hall response in time-reversal-symmetric materials with broken inversion symmetry, but its behavior across Floquet-induced topological transitions remains largely unexplored. In this paper, we show that the nonlinear Hall effect in Floquet-driven mon…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/bwsj-lnm3",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/2j2g-pr83",
+   "doi": "10.1103/2j2g-pr83",
+   "title": "Orbital and spin origin of the intrinsic planar Hall effect in nonmagnetic and magnetic two-dimensional materials",
+   "authors": "Yiwei Zhao, Jian Zhou, and Haowei Xu",
+   "abstract": "The planar Hall effect (PHE) is an emerging transport phenomenon in which an in-plane magnetic field and an electric field generate a transverse charge current. Unlike the conventional Hall effect that arises from the Lorentz force, the PHE is directly linked to the quantum geometric properties of e…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/2j2g-pr83",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/q39f-b32w",
+   "doi": "10.1103/q39f-b32w",
+   "title": "Stripe antiferromagnetism in the van der Waals metal HoTe₃ decoupled from charge density wave order",
+   "authors": "Weiyi Yun, Karin Kobayashi, Ryota Nakano, Ryo Misawa, Rinsuke Yamada, Shun Akatsuka, Yoshichika Ōnuki, Priya Ranjan Baral, Sebastian Esser, Hiraku Saito, Ryoji Kiyanagi, Takashi Ohhara, Taro Nakajima, Taka-hisa Arima, and Max Hirschberger",
+   "abstract": "The interplay of charge density waves (CDWs) and magnetism is a characteristic of layered van der Waals (vdW) metals. Here, the authors use neutron diffraction to identify two antiferromagnetic phases in vdW HoTe 3 . Both magnetic phases share a striped, up–up–down–down spin pattern within a single vdW layer. The stacking pattern of the stripes changes from vertical to tilted on cooling. Unlike in DyTe 3 and TbTe 3 , the authors find no evidence for CDW-coupled magnetism in HoTe 3 .",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/q39f-b32w",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/31c3-873d",
+   "doi": "10.1103/31c3-873d",
+   "title": "Growth of altermagnetic α−MnTe films: Substrate variation and surface modification",
+   "authors": "M. Dittmar, L. Hirnet, H. Haberkamm, F. Beisler, C.-W. Chuang, R. Ganser, P. Kagerer, M.-J. Huang, J. Buck, M. Hoesch, K. Rossnagel, M. Ünzelmann, and F. Reinert",
+   "abstract": "The growth of hexagonal MnTe – an altermagnet ‘workhorse’ material – is highly relevant for both fundamental research and potential device applications. Here, the authors investigate MnTe growth on various substrates, particularly van der Waals (vdW) materials with distinct properties, including topological surface states and ferromagnetism, opening pathways to interface-driven phenomena. It is demonstrated that vdW substrates enable the growth of α-MnTe on lattice-mismatched interfaces, potentially providing a general strategy applicable to other vdW materials. Furthermore, the authors identify surface superstructures and demonstrate their tunability through tellurium evaporation and thermal treatment, offering a potential handle to modify the surface electronic and magnetic structure.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/31c3-873d",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/ymtj-4clk",
+   "doi": "10.1103/ymtj-4clk",
+   "title": "Dichotomous electronic system in a bilayer Ni1+ nickelate",
+   "authors": "Young-Joon Song, Kwan-Woo Lee, and Warren E. Pickett",
+   "abstract": "This isosurface of an electron wave function in La 3 Ni 2 O 5 F indicates density in the interstitial region, avoiding atoms (the spheres) rather than hopping between atoms. These occupied electron states occupy 9% of the momentum states and provide an equal number of additional holes that may promote the superconducting state that is observed in several other nickelates.",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/ymtj-4clk",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/y1ns-h3ct",
+   "doi": "10.1103/y1ns-h3ct",
+   "title": "Enhanced Bethe-Salpeter calculations for two-dimensional materials: A unified description of excitons and plasmons using BSE+",
+   "authors": "Amalie H. Svaneborg and Kristian S. Thygesen",
+   "abstract": "The Bethe-Salpeter equation (BSE) accurately describes low-energy optical spectra in materials with strong excitonic effects, but its high computational cost limits the number of electron-hole transitions that can be included. Neglecting high-energy transitions leads to an underestimation of the rea…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/y1ns-h3ct",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/9fgl-n9b7",
+   "doi": "10.1103/9fgl-n9b7",
+   "title": "Unconventional Strong-to-Weak Coupling Transition of an Organic Exciton Mirror in a Microcavity",
+   "authors": "Christoph Bennenhei, Lukas Lackner, Moritz Gittinger, Falk Eilenberger, Marvin F. Schumacher, Arne Lützen, Ivan Shelykh, Christoph Lienau, Martin Esmann, and Christian Schneider",
+   "abstract": "Christoph Bennenhei, Lukas Lackner, Moritz Gittinger, Falk Eilenberger, Marvin F. Schumacher, Arne Lützen, Ivan Shelykh, Christoph Lienau, Martin Esmann, and Christian Schneider The coherent, periodic energy transfer between light- and matter excitations characterizes the strong coupling regime of cavity exciton polaritons, resulting, in the simplest case, in a Rabi doublet in the spectral domain. We demonstrate a peculiar transition from strong to weak light-matter couplin…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/9fgl-n9b7",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/bvgf-h18d",
+   "doi": "10.1103/bvgf-h18d",
+   "title": "Broken Ergodicity and the Violation of the Fluctuation-Dissipation Theorem Lead to Generalization beyond Overfitting in Machine Learning",
+   "authors": "Chan Li and Nigel Goldenfeld",
+   "abstract": "The remarkable ability of modern neural networks to generalize improves with increasing network capacity, even when the number of model parameters or effective degrees of freedom exceeds the number of training data points. This phenomenon is all the more surprising given that generalization error di…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/bvgf-h18d",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/wdr9-8pfy",
+   "doi": "10.1103/wdr9-8pfy",
+   "title": "Detection of competing antiferromagnetic interlayer coupling in bulk ferromagnetic CrSiTe₃ via ESR",
+   "authors": "Shibnath Mandal, Oleksii Laguta, Soumik Das, Ulkar Jabbarli, Zdeněk Sofer, Magdalena Birowska, Petr Neugebauer, and Subhadeep Datta",
+   "abstract": "Low-energy interlayer exchange coupling plays a crucial role in stabilizing long-range magnetic order in two-dimensional (2D) van der Waals magnets. Among this class of materials, bulk ferromagnetic CrSiTe₃ is particularly notable for its crossover from 2D short-range spin correlatio…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/wdr9-8pfy",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/bk31-ylng",
+   "doi": "10.1103/bk31-ylng",
+   "title": "Erratum: Circularly polarized zero-phonon transitions of vacancies in diamond at high magnetic fields [Phys. Rev. B 97 , 195448 (2018)]",
+   "authors": "D. Braukmann, E. R. Glaser, T. A. Kennedy, M. Bayer, and J. Debus",
+   "abstract": "",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/bk31-ylng",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/b6w8-hx9l",
+   "doi": "10.1103/b6w8-hx9l",
+   "title": "Static and ensemble-dependent thermodynamics of the strain-induced parity anomaly in gapped graphene",
+   "authors": "Ara Sedrakyan and Klaus Ziegler",
+   "abstract": "Static strain in sublattice-gapped graphene generates a pseudomagnetic field that couples with opposite signs to the two valleys. The opposite Dirac chiralities then make the zeroth pseudo-Landau level shift in the same direction in both valleys. At a fixed chemical potential, all higher levels canc…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/b6w8-hx9l",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/rn2y-pftp",
+   "doi": "10.1103/rn2y-pftp",
+   "title": "Ligand-hole-driven magnetism and switchable anomalous Hall effect in a two-dimensional polar antiferromagnetic metal",
+   "authors": "Ke Yang, Mengfan Liu, Feng-Ren Fan, Yuxuan Zhou, Yulin Chen, and Hua Wu",
+   "abstract": "It remains a challenge to combine switchable polarization, metallic conduction, and near-room-temperature magnetic order in a two-dimensional material. Here, first-principles calculations show that monolayer Cu(CrTe 2 ) 2 is such a polar antiferromagnetic metal. Te 5 p ligand holes mediate the intralayer ferromagnetic exchange and dominate the anomalous Hall conductivity. Reversing the polarization flips the sign of the Hall response while the spins stay almost fixed. Hole doping and rotation of the in-plane Néel vector provide two further controls.",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/rn2y-pftp",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/fnym-1ypn",
+   "doi": "10.1103/fnym-1ypn",
+   "title": "CrystalFormer-CSP: Thinking fast and slow for crystal structure prediction",
+   "authors": "Zhendong Cao, Shigang Ou, and Lei Wang",
+   "abstract": "Crystal structure prediction is a fundamental problem in materials science. We present CrystalFormer-CSP, an efficient framework that unifies data-driven heuristic and physics-driven optimization approaches to predict stable crystal structures for given chemical compositions. The approach combines p…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/fnym-1ypn",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/twmq-m3n7",
+   "doi": "10.1103/twmq-m3n7",
+   "title": "Metamagnetism driven magnetocaloric crossover with exchange bias in Eu₂CoRuO₆",
+   "authors": "Amitava Ghosh, Dipak Mazumdar, Rajashri R. Urkude, Shubham Patil, Aswin Kumar Burma, Biplab Ghosh, Koushik Pal, and Chanchal Sow",
+   "abstract": "The mutual dependence of lattice symmetries and magnetic exchange interactions helps in tuning the magnetic ground state in double perovskites. Here we report the nature of 3d−4d interaction and role of antisite disorder in governing the magnetic, magnetocaloric, and exchange bias propertie…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/twmq-m3n7",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/pmld-l9gm",
+   "doi": "10.1103/pmld-l9gm",
+   "title": "Bulk Photovoltaics for Multiparameter Sensing in a Single Micrometer-Scale Ferroelectric Semiconductor Detector",
+   "authors": "Jing Liu, Bin Liu, Zihan Liang, Yan Luo, Han Wang, Xinyu Wu, Chao Zhu, Changjian Li, Xiang-Long Yu, and Xiaolong Chen",
+   "abstract": "A single microscopic detector, combined with machine learning, can determine the brightness, color, and polarization of incoming light.",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/pmld-l9gm",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/cvl5-pyk4",
+   "doi": "10.1103/cvl5-pyk4",
+   "title": "Machine-learned interatomic potential for sputtering of tungsten-boron surfaces",
+   "authors": "A. Bergero, J. Byggmästar, and F. Granberg",
+   "abstract": "Boronization, where boron is deposited onto tungsten surfaces, is a key technique to reduce plasma contamination, such as oxygen in Tokamak fusion reactors. The exact interaction between the boron atoms and the tungsten surface, and the effect of the harsh environment on these surfaces are however n…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/cvl5-pyk4",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/3cg3-5lbb",
+   "doi": "10.1103/3cg3-5lbb",
+   "title": "Direct observation of polarized clusters in ferroelectric BaTiO₃",
+   "authors": "Naoto Takanashi, Kenji Tsuda, and Eiji Abe",
+   "abstract": "Barium titanate with a perovskite structure (BaTiO₃) is a typical ferroelectric material and undergoes the cubic-tetragonal structural transition accompanying paraelectric-ferroelectric transition, during which the titanium and oxygen atoms slightly displace to realize spont…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/3cg3-5lbb",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/f82s-f33z",
+   "doi": "10.1103/f82s-f33z",
+   "title": "Adaptive coherent interferometric oscillator based on an optoelectronic magnonic parametric oscillator",
+   "authors": "Shihao Zhou, Junming Wu, Jiazhen Li, Qing Gu, and Wei Zhang",
+   "abstract": "We study a Mach-Zehnder interferometer (MZI)-based optoelectronic magnonic parametric oscillator (OEMPO) incorporating a yttrium iron garnet (YIG)-loaded magnonic branch and a tunable phase-shifter branch, enabling systematic investigation of adaptive interferometric oscillator dynamics under distri…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/f82s-f33z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/592n-zmb6",
+   "doi": "10.1103/592n-zmb6",
+   "title": "Spin-resolved nodal line, spin-orbit-coupling-induced Weyl points, and associated intrinsic spin-Hall response in altermagnetic Mn₂(PO₄)O",
+   "authors": "Xiang-Feng Yang, Jun-Tao Ma, Kai-Yuan Zhang, and Hua-Hua Fu",
+   "abstract": "Altermagnets exhibit compensated collinear magnetic order with momentum-dependent spin splitting, attracting interest for spintronic applications. Here, using first-principles calculations and symmetry analysis, we identify Mn₂(PO₄)O with spin group F−1d1d…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/592n-zmb6",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/4bvh-n5mw",
+   "doi": "10.1103/4bvh-n5mw",
+   "title": "Combined magnetic and structural transition state in first-principles calculations",
+   "authors": "Samare Rostami and Xavier Gonze",
+   "abstract": "We present a generalized nudged elastic band (NEB) implementation within potential-based constrained density-functional theory (cDFT) for calculating transition pathways that simultaneously optimize atomic, lattice, and magnetic degrees of freedom. Unlike standard fixed-cell NEB calculations restric…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/4bvh-n5mw",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/833m-39fh",
+   "doi": "10.1103/833m-39fh",
+   "title": "Evolution of inhomogeneities in two-dimensional disordered superconductors in a magnetic field",
+   "authors": "Poulami Sarkar, Hae-Ryong Park, Anushree Datta, Jhinhwan Lee, and Amit Ghosal",
+   "abstract": "Emerging granularity in superconducting films by tuning disorder highlights subtle intricacies of superconductor-insulator transitions and is intriguing both theoretically and experimentally. In addition, the orbital magnetic field generates a periodic vortex lattice, which adds to inhomogeneities f…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/833m-39fh",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/bk55-xnj5",
+   "doi": "10.1103/bk55-xnj5",
+   "title": "Benchmarking the accuracy of superconducting pair-pair correlations within constrained-path quantum Monte Carlo",
+   "authors": "Jodie Roberts, Beau A. Thompson, and R. Torsten Clay",
+   "abstract": "Ground-state properties of the Hubbard model are of fundamental importance to understand the mechanism of unconventional superconductivity in the high-Tc cuprates and other materials. One of the most powerful numerical methods for strongly interacting models is quantum Monte Carlo, which howe…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/bk55-xnj5",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/x7xc-1m98",
+   "doi": "10.1103/x7xc-1m98",
+   "title": "Built-in electric field modulation of spontaneous magnetism and thermospin transport in boron-nitrogen–doped zigzag graphene nanoribbons",
+   "authors": "Ma Luo, Yiyi Xie, and Xinxiu Wu",
+   "abstract": "Zigzag-edged graphene nanoribbons (ZGNRs) host large magnetic moments at two zigzag edges due to spontaneous magnetism, whose ground state is an antiferromagnetically coupled spin-order edge state (AF state). In this paper, the spontaneous magnetism and thermoelectricity of ZGNRs with periodic subst…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/x7xc-1m98",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/3rll-6mqg",
+   "doi": "10.1103/3rll-6mqg",
+   "title": "Phase-space electronic structure theory beyond Born-Oppenheimer: Geometric forces and Moody-Shapere-Wilzcek theory revisited",
+   "authors": "Mansi Bhati, D. Vale Cofer-Shabica, Jonathan I. Rawlinson, Robert G. Littlejohn, Joseph Subotnik, and Nadine C. Bradbury",
+   "abstract": "We revisit the three-body problem in quantum mechanics in two and three dimensions, generating both exact eigenvalues and eigenvectors of the Hamiltonian and a series of approximate solutions as calculated with a variety of different schemes to separate heavy (“nuclear”) and light (“electronic”) par…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/3rll-6mqg",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/w4jq-ncsl",
+   "doi": "10.1103/w4jq-ncsl",
+   "title": "Valley-polarized quantum anomalous Hall effect in alkali metal–doped VI₃ monolayers",
+   "authors": "Wenlu Zhang, Xiaoxiao Man, Yajie Zheng, Yaling Zhang, Jie Xu, Liang Gu, Yongli Xie, Xiaoqing Gao, Xiaoyu Cheng, Junhua Hou, Meize Li, Huisheng Zhang, and Xiaohong Xu",
+   "abstract": "Valley-polarized quantum anomalous Hall effect (VP-QAHE), which combines dissipationless chiral edge states and valley polarization in one system, holds promising applications for the development of low-dissipation valleytronic devices. However, realizing such an intriguing quantum phenomenon in rea…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/w4jq-ncsl",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/ldw6-pr9r",
+   "doi": "10.1103/ldw6-pr9r",
+   "title": "Strain tuning of orbital-driven giant magnetoresistance in the van der Waals ferrimagnet Mn₃Si₂Te₆",
+   "authors": "Abdul Ahad, Miuko Tanaka, Shunta Aoki, Darius-Alexandru Deaconu, Varun Shah, Tenta Kitamura, Hao Ou, Mohammad Saeed Bahramy, Jiang Pu, and Toshiya Ideue",
+   "abstract": "Strain engineering of magnetotransport offers a powerful strategy for uncovering emergent electronic and domain phenomena in quantum magnetic materials, while providing a promising pathway toward next-generation mechanically programmable spintronic technologies. Van der Waals magnets are particularl…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/ldw6-pr9r",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/y942-mxtx",
+   "doi": "10.1103/y942-mxtx",
+   "title": "Inclusive P-Wave Quarkonium Decay Widths from Lattice QCD and Potential Nonrelativistic QCD",
+   "authors": "Nora Brambilla, Viljami Leino, Julian Mayer-Steudte, Panayiotis Panayiotou, Andrea Shindler, Antonio Vairo, and Xiang-Peng Wang",
+   "abstract": "Inclusive hadronic decay widths remain a long-standing challenge for first-principles QCD. We present a framework combining lattice QCD with strongly coupled potential nonrelativistic QCD to compute inclusive P-wave heavy quarkonium decays to light hadrons. At leading order in the velocity expansi…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/y942-mxtx",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/1rvt-4vgs",
+   "doi": "10.1103/1rvt-4vgs",
+   "title": "Twisted Kagome Bilayers: High-Order Van Hove Singularities, Sublattice Interference, Magic Angles, and Possible Topology",
+   "authors": "David T. S. Perkins and Joseph J. Betouras",
+   "abstract": "David T. S. Perkins and Joseph J. Betouras The Bistritzer-MacDonald method applied to the case of twisted kagome bilayers with small incommensurate twists reveals the existence of higher-order magic angles that enhance interaction effects, demonstrate topological tuning through twisting, and illustrate the suppression of sublattice interference.",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/1rvt-4vgs",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/rtmv-vky3",
+   "doi": "10.1103/rtmv-vky3",
+   "title": "Tuning anisotropic thermoelectric response through f-electron states in layered AnCo₄Al₈Si₂ (An = Th, U, Np) from first principles",
+   "authors": "Shuxiang Zhou, Himani Mishra, and Ashini Jayasinghe",
+   "abstract": "Actinide intermetallic compounds continue to attract considerable interest due to the coexistence of localized and itinerant 5f electronic behavior and the resulting rich electronic and magnetic phenomena. Here, we investigate the electronic structures, magnetic properties, and anisotropic thermoe…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/rtmv-vky3",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/d8tq-vyd7",
+   "doi": "10.1103/d8tq-vyd7",
+   "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
+   "authors": "Robert Garisto and Rafael M. Fernandes",
+   "abstract": "",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/d8tq-vyd7",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/2lf4-rp3s",
+   "doi": "10.1103/2lf4-rp3s",
+   "title": "Guided spin wave in monolayer CrSBr: Localization and spin-orbit coupling from dipolar field",
+   "authors": "D. Wang and J. K. Vejpravová",
+   "abstract": "Spin-wave spectrum of monolayer CrSBr waveguides was studied by numerically diagonalizing the Bogoliubov–de Gennes Hamiltonian derived from linearizing the Landau-Lifshitz-Gilbert equation. In contrast to its short-range counterparts, the long-range dipolar field acts statically as a confining poten…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/2lf4-rp3s",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/m1p8-p9bf",
+   "doi": "10.1103/m1p8-p9bf",
+   "title": "Mössbauer signature of vortex-driven spin dynamics in quasi-two-dimensional Ag₂FeO₂",
+   "authors": "Iana S. Soboleva, Alexei A. Belik, Nikolay S. Ovanesyan, Alexey V. Sobolev, and Igor A. Presniakov",
+   "abstract": "We report a new study using 57Fe Mössbauer spectroscopy, thermodynamics, and magnetism of quasi-two-dimensional layered oxides Ag₂FeO₂ and Ag₂Ga₀.₉₈0.16em0ex57Fe_0.…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/m1p8-p9bf",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/2nqs-p41k",
+   "doi": "10.1103/2nqs-p41k",
+   "title": "Correlated route to antiferromagnetic spintronics",
+   "authors": "Joel Bobadilla and Alberto Camjayi",
+   "abstract": "Antiferromagnets are attractive for spintronics owing to their vanishing net magnetization and ultrafast spin dynamics, yet their spin-compensated electronic structure has long confined them to passive roles. Here, we identify a symmetry selection rule that overcomes this limitation: In a collinear …",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/2nqs-p41k",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/g5mk-gv9x",
+   "doi": "10.1103/g5mk-gv9x",
+   "title": "Majorana bound states in chiral ferromagnet–superconductor heterostructures revisited",
+   "authors": "A. S. Slobodskoi, S. S. Apostoloff, and I. S. Burmistrov",
+   "abstract": "Majorana zero modes are central to the pursuit of fault-tolerant topological quantum computation. While they have traditionally been sought in one-dimensional hybrid nanowires, a robust alternative platform involves heterostructures combining superconductors with noncollinear magnets. This work focu…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/g5mk-gv9x",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/dyvk-lwc6",
+   "doi": "10.1103/dyvk-lwc6",
+   "title": "Qubit noise spectroscopy of superconducting dynamics in a magnetic field",
+   "authors": "Jiajie Cheng, Jaewon Kim, Oriana K. Diessel, Chong Zu, and Shubhayu Chatterjee",
+   "abstract": "Spin qubits, hosted by naturally occurring solid-state defects, can act as quantum sensors that probe superconducting dynamics without requiring electrical contacts. Here, the authors show theoretically how a single spin qubit detects magnetic noise from two mechanisms in a magnetic field: critical pairing fluctuations near the transition temperature and vortex motion below it. Their calculations demonstrate that measuring the sensor’s depolarization rate reveals fluctuation timescales, vortex mass, mobility, and vortex-lattice elastic moduli, providing a roadmap for nanoscale quantum spectroscopy of thin-film superconductors.",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/dyvk-lwc6",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/pvpy-fv2w",
+   "doi": "10.1103/pvpy-fv2w",
+   "title": "Half-integer quantum anomalous Hall effect in MnBi₂Te₄ via nonmagnetic extension",
+   "authors": "Igor P. Rusinov, Tatiana V. Menshchikova, and Evgueni V. Chulkov",
+   "abstract": "Within an ab initio approach, we study the electronic structure and Hall response of the antiferromagnetic topological insulator film of MnBi₂Te₄ in contact with nonmagnetic GeBi₂Te₄ (Bi₂Te₃) overlayer. The pro…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/pvpy-fv2w",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/c4dq-484l",
+   "doi": "10.1103/c4dq-484l",
+   "title": "Coverage-driven dealloying evolution of one-dimensional phosphorus nanoribbons on Ag(110)",
+   "authors": "Bo Zhang, Xu Cheng, Chongze Wang, Zhibo Yuan, Wenjia Zhang, Ye-Heng Song, Limei Wang, and Weifeng Zhang",
+   "abstract": "The recent successful epitaxial growth of one-dimensional phosphorus nanoribbons (PNRs) on Ag(110) offers a promising platform for low-dimensional physics. However, the underlying formation mechanism and atomic structure remain unclear. Here, combining scanning tunneling microscopy (STM) and density…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/c4dq-484l",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/trrv-6mhy",
+   "doi": "10.1103/trrv-6mhy",
+   "title": "Floquet superlattices and edge states in graphene nanoribbons",
+   "authors": "Siam Sarower, Jonathon Dvorscak, Nancy P. Sandler, and Mahmoud M. Asmar",
+   "abstract": "Structured light provides a route to imprint spatially patterned Floquet potentials onto quantum materials. As a particular example, we study a zigzag graphene nanoribbon driven by two coherent tilted beams, whose interference creates a periodic polarization pattern that gives rise to a photo-induce…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/trrv-6mhy",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/1wfw-kl32",
+   "doi": "10.1103/1wfw-kl32",
+   "title": "Correlation-driven bonding anisotropy in uniaxially strained graphene",
+   "authors": "S. Azadi, T. D. Kühne, A. Principi, and M. S. Bahramy",
+   "abstract": "Uniaxial strain deforms the honeycomb network of graphene into qualitatively different real-space bonding topologies depending on the loading direction. Stretching along one lattice direction isolates carbon dimers, while stretching along the other preserves extended zigzag chains. We show that the …",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/1wfw-kl32",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/yqq2-jgff",
+   "doi": "10.1103/yqq2-jgff",
+   "title": "Impact of Hubbard U on the structural, magnetic, and ferroelectric properties of Eu₂GeS₄ and Eu₂GeSe₄",
+   "authors": "Subhajit Sau, Charles Paillard, G. Vaitheeswaran, and V. Kanchana",
+   "abstract": "We employ first-principles calculations to systematically assess the influence of Hubbard-U corrections on the structural, electronic, magnetic and ferroelectric characteristics of two rare-earth (Eu) based chalcogenides with monoclinic structure. By combining generalized gradient approximation (G…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/yqq2-jgff",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/fykt-ypf6",
+   "doi": "10.1103/fykt-ypf6",
+   "title": "Charge-Tunable Cooper-Pair Diode",
+   "authors": "Jon Ortuzar, Stefano Trivini, Leonard Edens, F. Sebastian Bergeret, and Jose Ignacio Pascual",
+   "abstract": "A charge-tunable Cooper-pair diode whose rectification ratio and polarity are fully controlled electrostatically can be made using nanoscale lead islands coupled to proximitized graphene.",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/fykt-ypf6",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/wvdr-mgyr",
+   "doi": "10.1103/wvdr-mgyr",
+   "title": "Electric-field-induced Berry curvature dipole in quasi-one-dimensional Bi₄I₄",
+   "authors": "Amiya Mondal and Awadhesh Narayan",
+   "abstract": "The nonlinear Hall effect in time-reversal symmetric materials offers a powerful probe into quantum geometry. Here, we investigate the electric-field-tunable nonlinear Hall response in few-layer Bi₄I₄ using comprehensive first-principles calculations across both its α and…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1103/wvdr-mgyr",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/wn1p-v6jt",
+   "doi": "10.1103/wn1p-v6jt",
+   "title": "Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures",
+   "authors": "Yuanlong Guo, Yongkang Jian, Xiangzhi Hong, Yang Chen, Takashi Taniguchi, Kenji Watanabe, Baigeng Wang, and Erfu Liu",
+   "abstract": "Optical excitation can generate excitons or carriers that interact with existing charge configurations to form new correlated phases. These states often exhibit nonequilibrium behavior and manifest phenomena such as interlayer excitonic insulator, Fermi-Bose mixed phases, magnetism, and even superco…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1103/wn1p-v6jt",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/qtf9-lpgg",
+   "doi": "10.1103/qtf9-lpgg",
+   "title": "Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices",
+   "authors": "Junfa Lin, Ziqiao Wang, Hongyi Yan, Xiaoping Ma, Zihan Cui, Yu Zhang, Yuxuan Lei, Jie Liu, Rao Li, Chuanying Xi, Zengwei Zhu, Huakun Zuo, Gang Li, Yanzhao Liu, Huaixin Yang, Tian-Long Xia, Haiwen Liu, Yi Liu, and Jian Wang",
+   "abstract": "Engineering van der Waals superlattices with strong Ising spin-orbit coupling and weak interlayer Josephson coupling reveals the orbital-effect-induced finite-momentum pairing state in a bulk superconductor.",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1103/qtf9-lpgg",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/6mmg-k9yp",
+   "doi": "10.1103/6mmg-k9yp",
+   "title": "Optical Conductivity Signatures of Strong Correlations and Multiband Electronic Structure in Infinite-Layer Nickelates",
+   "authors": "Woo Jin Kim, Kyuho Lee, Eun Kyo Ko, Jaeseok Son, Yonghun Lee, Yijun Yu, Soon Jae Moon, Tae Won Noh, and Harold Y. Hwang",
+   "abstract": "Since the discovery of superconductivity in infinite-layer nickelates, there have been extensive efforts to unravel their electronic structure and pairing mechanism. In particular, understanding how the electronic structure evolves with doping is essential for clarifying theoretical models of superc…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1103/6mmg-k9yp",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/8hjk-cpl1",
+   "doi": "10.1103/8hjk-cpl1",
+   "title": "Quantifying the features of an amorphous solid's local yield surface",
+   "authors": "Spencer Fajardo, Paul Desmarchelier, Sylvain Patinet, and Michael L. Falk",
+   "abstract": "When a material is subjected to stress, there exists an elastic limit at which atomic-scale instabilities arise. This “yield surface” is a well-established concept for describing macroscopic plasticity. The authors establish the form of the local yield surface at the atomic scale in a two-dimensional amorphous solid. The resulting criterion combines Schmid-type orientation dependence with Mohr-Coulomb pressure sensitivity, but in a piecewise manner that arises from the effects of many distinct local shear transformation zones. This decomposition reveals a discrete population of elementary plastic defects, characterized by their orientation, strength, and pressure sensitivity.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1103/8hjk-cpl1",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/d3kk-45m8",
+   "doi": "10.1103/d3kk-45m8",
+   "title": "Magnetically coupled charge-transport crossover and giant negative magnetoresistance in iodine-incorporated Cr₂Se₃",
+   "authors": "Bikash Das, Shibnath Mandal, Kapildeb Dolui, Oleksi Laguta, Sambit Choudhury, Suvadip Masanta, Tanima Kundu, Jorge Andres Navarro Giraldo, Alexey Barinov, Shibabrata Nandi, Kai Rossnagel, Sanjoy Kr Mahatha, Rajib Mondal, Petr Neugebauer, and Subhadeep Datta",
+   "abstract": "We report the synthesis and comprehensive investigation of iodine-incorporated Cr₂Se₃, a non-van der Waals quasi-two-dimensional magnetic material, using structural, magnetic, transport, spectroscopic, and first-principles methods. Magnetization and electron spin resona…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1103/d3kk-45m8",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/2fwp-tq8h",
+   "doi": "10.1103/2fwp-tq8h",
+   "title": "Cryogenic electron microscopy of superconducting quantum device oxides: Validating electronic structures and mitigating beam damage",
+   "authors": "Jin-Su Oh, Haotian Wu, Anthony P. McFadden, Matthew J. Lynn, Matthew J. Kramer, Raymond Simmonds, Florent Lecocq, and Lin Zhou",
+   "abstract": "Superconducting quantum devices, typically operating at millikelvin temperatures, rely on materials whose nanoscale defects significantly impact coherence times. While transmission electron microscopy (TEM) is a powerful tool for characterizing these defects, such as surface oxides on Nb and Ta, mos…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1103/2fwp-tq8h",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/9qvf-vjr1",
+   "doi": "10.1103/9qvf-vjr1",
+   "title": "Fault-tolerant simulation of the electronic structure using projector augmented waves and Bloch orbitals",
+   "authors": "Rishabh Bhardwaj, Alexander Reed Muñoz, Travis E. Jones, and John Golden",
+   "abstract": "Strongly correlated materials are a natural target for fault-tolerant quantum computers, but they require tools beyond those developed for molecules. Electronic wave functions vary rapidly near nuclei yet remain delocalized across many unit cells, and bulk properties must be converged systematically…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1103/9qvf-vjr1",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/kbxl-ppgc",
+   "doi": "10.1103/kbxl-ppgc",
+   "title": "Learning the Generating Functional for Variance Reduction in Lattice QCD",
+   "authors": "Ryan Abbott, Yang Fu, Daniel C. Hackett, Gurtej Kanwar, Fernando Romero-López, and Phiala E. Shanahan",
+   "abstract": "The generating functional in quantum field theory provides the natural framework for constructing correlation functions as derivatives with respect to source operators. We present a methodology that leverages machine-learned normalizing flows to reduce the variance of arbitrary N-point correlation…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1103/kbxl-ppgc",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/qp9t-k4k5",
+   "doi": "10.1103/qp9t-k4k5",
+   "title": "Reservoir computing generalized: Exploiting complex dynamics via time-invariant transformation",
+   "authors": "Tomoyuki Kubota, Sumito Tsunegi, and Kohei Nakajima",
+   "abstract": "Physical neural networks exploit physical dynamics for information processing, offering potential advantages such as high speed and energy efficiency. Reservoir computing (RC) provides a powerful framework for physical implementation, but it requires reproducible responses to identical input sequenc…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1103/qp9t-k4k5",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/djwx-lqsx",
+   "doi": "10.1103/djwx-lqsx",
+   "title": "How Twist Angle Inhomogeneity Masks the Superconducting Order Parameter Symmetry",
+   "authors": "Ilaria Maccari, Louk Rademaker, and Giulia Venditti",
+   "abstract": "Two-dimensional superconductors, including twisted multilayer graphene, should exhibit a BKT transition, and the T dependence of the superfluid stiffness should distinguish between nodal or gapped order-parameter symmetries. This picture dramatically changes when spatially correlated disorder is t…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1103/djwx-lqsx",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/63ng-lf5t",
+   "doi": "10.1103/63ng-lf5t",
+   "title": "Fractional Chern Insulators and Competing States in a Twisted MoTe₂ Lattice Model",
+   "authors": "Yuchi He, S. H. Simon, and S. A. Parameswaran",
+   "abstract": "Yuchi He, S. H. Simon, and S. A. Parameswaran We construct an interacting lattice model for twisted MoTe₂ bilayers at a twist angle of approximately 3.7°. We use the infinite density matrix renormalization group (iDMRG) in a cylinder geometry to identify a variety of competing integer and fractional Chern insulators (CIs/FCIs) and…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1103/63ng-lf5t",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/b7tn-5zxw",
+   "doi": "10.1103/b7tn-5zxw",
+   "title": "Large-scale first-principle simulations of amorphous indium oxide",
+   "authors": "Matthew Bousquet, Francois Gygi, and Giulia Galli",
+   "abstract": "Amorphous indium oxide is a transparent conductor used in displays and thin-film electronics, and a promising photo-anode, yet its atomic-scale structure has been difficult to simulate reliably, and its structural motifs remain unresolved. Here, the authors develop a MACE-based machine-learned interatomic potential trained on first-principles molecular dynamics and generated samples of up to 5120 atoms. After validation against experimental X-ray structure factors, they identified extended chains of edge-sharing polyhedra, likely linked to the high electron mobility of the material, and the presence of O–O peroxide-like bonds with characteristic vibrational signatures. These bonds introduce localized in-gap states near the conduction band minimum, providing intrinsic n-type self-doping and enhanced sub-gap absorption.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/b7tn-5zxw",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/2shh-sstq",
+   "doi": "10.1103/2shh-sstq",
+   "title": "Exorcising Ghosts with Gravitational Waves",
+   "authors": "Gaetano Lambiase, Shinji Mukohyama, Tanmay Kumar Poddar, and Anna Chiara Rescigno",
+   "abstract": "Gravitational wave (GW) observations place stringent constraints on fourth-order gravity. In the vanishing mode-mass limit, energy loss cancellations among the massless graviton and extra massive spin-2 ghost and scalar modes prevent recovery of the general relativity quadrupole formula, in direct c…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/2shh-sstq",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/1z2t-r93d",
+   "doi": "10.1103/1z2t-r93d",
+   "title": "Beyond overcomplication: A linear model suffices to decode hidden structure-property relationships in disordered materials",
+   "authors": "Chenyan Wang, Mouyang Cheng, and Ji Chen",
+   "abstract": "Establishing reliable and interpretable structure-property relationships in disordered systems is a longstanding challenge in condensed matter physics. While modern data-driven machine learning techniques have proven highly effective in establishing structure-property correlations, many models are c…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/1z2t-r93d",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/qpzf-sc81",
+   "doi": "10.1103/qpzf-sc81",
+   "title": "Data-driven discovery of thermal illusions through latent-space geometry",
+   "authors": "Liyou Luo, Pengfei Zhao, and Jensen Li",
+   "abstract": "Illusion effects—where one object appears as another—arise from the nonuniqueness of physical systems, in which different material configurations yield identical external responses. Conventional approaches, such as coordinate transformation, map equivalent configurations but provide only specific so…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/qpzf-sc81",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/6lkb-18jb",
+   "doi": "10.1103/6lkb-18jb",
+   "title": "Axion Magnetohydrodynamics and Reconnection-Driven Axion Bursts",
+   "authors": "Hugo Terças",
+   "abstract": "We formulate axion magnetohydrodynamics beyond the ideal limit, retaining axion inertia and the essential physics of nonideal plasmas from first principles. In this framework, regions where magnetic flux freezing breaks down acquire a new physical role: whenever E·B≠0, magnetic d…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/6lkb-18jb",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/k3ng-gm5v",
+   "doi": "10.1103/k3ng-gm5v",
+   "title": "Watching Polarons Form in Real Time",
+   "authors": "Victor Garcia-Herrero, Christoph Emeis, Zhenbang Dai, Jon Lafuente-Bartolome, Feliciano Giustino, and Fabio Caruso",
+   "abstract": "Polaron formation in pump-probe experiments is an inherently nonequilibrium phenomenon, driven by the ultrafast coupled dynamics of electrons and phonons, and culminating in the emergence of a localized quasiparticle state. In this Letter, we present a first-principles quantum-kinetic theory of pola…",
+   "journal": "Phys. Rev. Lett.",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/k3ng-gm5v",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/pyrg-j1gz",
+   "doi": "10.1103/pyrg-j1gz",
+   "title": "Predicting the generation of tunable nonreciprocal spin waves mediated by interfacial Dzyaloshinskii-Moriya interaction in magnonic heterostructures",
+   "authors": "Cameron A. McEleney, Karen L. Livesey, Robert E. Camley, and Rair Macêdo",
+   "abstract": "Thin, metallic magnetic films can support nonreciprocal spin waves due to the interfacial Dzyaloshinskii-Moriya interaction (iDMI). However, these films typically have high damping, making spin-wave propagation distances short (less than 1 μm). In this work, we theoretica…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/pyrg-j1gz",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/bsq2-r7xp",
+   "doi": "10.1103/bsq2-r7xp",
+   "title": "Oxygen transport and oxide prenucleation in liquid aluminum from ab initio and machine-learned molecular dynamics",
+   "authors": "H. Jabraoui, L. Carreira, N. Richard, M. Djafari Rouhani, C. Rossi, and A. Esteve",
+   "abstract": "The transport of oxygen in liquid aluminum governs high-temperature metallurgy and aluminum combustion, yet its atomistic mechanism remains poorly characterized. Combining ab initio molecular dynamics (AIMD) with classical molecular dynamics, we quantify oxygen diffusion and evidence oxide prenuclea…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1103/bsq2-r7xp",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/r397-cxtl",
+   "doi": "10.1103/r397-cxtl",
+   "title": "Embedding stochastic dynamics in latent manifolds of recurrent neural networks",
+   "authors": "Ramón Nartallo-Kaluarachchi, Renaud Lambiotte, and Alain Goriely",
+   "abstract": "Recurrent neural networks (RNNs) provide a theoretical framework for understanding computation in biological neural circuits through their ability to support rich time-dependent behavior. While high dimensional by construction, they can be used to encode low-dimensional dynamical systems, for exampl…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1103/r397-cxtl",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/cnxy-sny4",
+   "doi": "10.1103/cnxy-sny4",
+   "title": "Two-dimensional stealthy hyperuniform polycrystalline disk packings",
+   "authors": "Carlo Vanoni, Paul J. Steinhardt, and Salvatore Torquato",
+   "abstract": "Polycrystals normally break hyperuniformity: randomly sized and oriented grains create long-wavelength density fluctuations. Here, the authors use collective-coordinate optimization to build two-dimensional disk packings that are polycrystalline yet ultradense, stealthy, and hyperuniform. Compared with dense, nonhyperuniform polycrystalline packings produced by standard compression algorithms, their packings show a distinctive grain-size distribution reflecting long-range grain correlations, perfect transparency to electromagnetic waves at small wave vectors, and enhanced diffusion spreadability. Although unlikely to form naturally, they could be realized through nanolithography or 3D printing as optical and transport metamaterials.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1103/cnxy-sny4",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/spjq-78dd",
+   "doi": "10.1103/spjq-78dd",
+   "title": "Membrane anisotropy reshapes scale-free correlations and directional mechanical susceptibility in transmembrane proteins",
+   "authors": "Jian Wang, Zizheng He, Xiaoyi Chen, Guannan Wang, and Qian-Yuan Tang",
+   "abstract": "Long-range correlated motions couple distant protein regions, supporting allosteric communication, cooperative conformational change, and the balance between structural stability and sensitivity. Yet, whether this scale-free coordination persists under the directional constraints of a lipid bilayer,…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1103/spjq-78dd",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/tf8y-nlsk",
+   "doi": "10.1103/tf8y-nlsk",
+   "title": "High-bandwidth heterodyne sensing with bulk N-V diamond",
+   "authors": "H. A. M. Taylor, J. P. Duff, L. B. Miller, A. Tritt, M. S. Oldfield, K. Helmerson, and M. S. J. Barson",
+   "abstract": "H. A. M. Taylor, J. P. Duff, L. B. Miller, A. Tritt, M. S. Oldfield, K. Helmerson, and M. S. J. Barson Developing high-performance portable sensors is of significant importance for both terrestrial and satellite communications, with quantum sensors offering potential advantages in sensitivity and bandwidth. The nitrogen vacancy center in diamond is a popular quantum sensing platform for its relative …",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1103/tf8y-nlsk",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/gbd1-ynn8",
+   "doi": "10.1103/gbd1-ynn8",
+   "title": "Stability and optoelectronic properties of oligothiophene molecules confined in boron-nitride nanotubes: A many-body theoretical approach",
+   "authors": "Xavier Blase, Mauricio Rodriguez-Mayorga, and Ivan Duchemin",
+   "abstract": "We investigate the structural and optoelectronic properties of oligothiophene (nT) molecules encapsulated in boron-nitride (BN) nanotubes using density functional theory, many-body GW and Bethe-Salpeter equation approaches. We show that the binding energy is maximized for tube diameters of approxi…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/gbd1-ynn8",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/hmk5-d2dj",
+   "doi": "10.1103/hmk5-d2dj",
+   "title": "Double-quantum-enhanced coherent control and magnetic sensing of spin defects in hexagonal boron nitride",
+   "authors": "Shihao Ru, Abdullah Rasmita, Jiakai Chen, Yuzhe Yang, Xiaodan Lyu, Robert Cernansky, Edwin Hang Tong Teo, Jesús Zúñiga-Pérez, Fedor Jelezko, and Weibo Gao",
+   "abstract": "The negatively charged boron vacancy (VB−) in hexagonal boron nitride (hBN) is a promising spin defect for quantum sensing in two-dimensional material systems. Previous hBN experiments have mainly exploited the two spin-triplet ground-state single-quantum transitions separately. H…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/hmk5-d2dj",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/pbg7-tfs6",
+   "doi": "10.1103/pbg7-tfs6",
+   "title": "Phosphorene on the Au(111) surface: An x-ray standing wave analysis",
+   "authors": "Niklas Humberg, Anna J. Kny, Morris Mühlpointner, Anja Haags, F. Stefan Tautz, Serguei Soubatch, David A. Duncan, Tien-Lin Lee, and Moritz Sokolowski",
+   "abstract": "The epitaxial growth of phosphorus on the Au(111) surface has been considered a candidate for the synthesis of a layer of P with a buckled graphenelike structure. The formation of a (5×5) superstructure was previously observed by low energy electron diffraction and scanning tunneling microscopy an…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/pbg7-tfs6",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/nfzg-phxj",
+   "doi": "10.1103/nfzg-phxj",
+   "title": "Tunneling across a trapped region and out of a black hole",
+   "authors": "Edward Wilson-Ewing",
+   "abstract": "The quantum field theory for a massless scalar field on a two-dimensional nonsingular black hole spacetime with an outer and an inner horizon predicts that there is a nonvanishing probability for a particle localized inside the inner horizon to tunnel out of the black hole. The tunneling probability…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/nfzg-phxj",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/lzmt-tyw7",
+   "doi": "10.1103/lzmt-tyw7",
+   "title": "Optical detection and manipulation of pseudospin orders in Wigner crystals",
+   "authors": "Yichen Dong, Eugene Demler, and Zhiyuan Sun",
+   "abstract": "In Wigner-crystal states of two-dimensional electrons, the spin ordering remains poorly understood. The small energy differences between candidate spin orders make theoretical studies less reliable, and probing magnetic order at a nonzero wave vector is experimentally challenging. In modern realizat…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/lzmt-tyw7",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/3qfx-vgww",
+   "doi": "10.1103/3qfx-vgww",
+   "title": "Cold-source field-effect transistor with type-III band-aligned HfS₂/WTe₂ heterostructure",
+   "authors": "Shujin Guo, Qing Shi, Deping Guo, Fei Liu, Xianghua Kong, Yonghong Zhao, and Hong Guo",
+   "abstract": "The cold-source field-effect transistor (CSFET) is promising for reducing power dissipation in integrated circuits by engineering the density of states at the injecting source. Existing CSFET designs utilizing Dirac-source metals or p-Metal-n stacks are challenged by Schottky barriers at the metal-s…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/3qfx-vgww",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/tn2t-dws6",
+   "doi": "10.1103/tn2t-dws6",
+   "title": "Point defect tolerance of carrier mobility in Janus MoSSe monolayer",
+   "authors": "Nguyen Tran Gia Bao, Ton Nu Quynh Trang, Thang Bach Phan, Nam Thoai, Vu Thi Hanh Thu, and Nguyen Tuan Hung",
+   "abstract": "Point defects, often formed during the growth of Janus MoSSe, act as built-in scatterers and reduce carrier transport in electronic devices based on Janus MoSSe. In this study, we employ first-principles calculations to investigate the impact of common neutral defects, such as sulfur vacancies, sele…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1103/tn2t-dws6",
+   "score": 10,
+   "tags": [
+    "2D",
+    "Alótropos de carbono",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/cvkc-xp3j",
+   "doi": "10.1103/cvkc-xp3j",
+   "title": "Dimensional crossover of mass anisotropy in Ta-doped WTe₂",
+   "authors": "P. Das, D. Das, P. Kumar, Monika, and S. Patnaik",
+   "abstract": "The observation of extremely large magnetoresistance in WTe₂ has attracted considerable attention towards understanding its underlying origin. With its layered van der Waals structure, the question that remains largely unexplored is whether the three-dimensional anisotropic …",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1103/cvkc-xp3j",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  }
+ ]
+}

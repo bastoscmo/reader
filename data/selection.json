@@ -1,0 +1,106 @@
+{
+ "semana": "2026-12-14",
+ "titulo": "14 a 18 de dezembro",
+ "gerado": "2026-12-14",
+ "picks": [
+  {
+   "id": "10.1103/y1ns-h3ct",
+   "doi": "10.1103/y1ns-h3ct",
+   "title": "Enhanced Bethe-Salpeter calculations for two-dimensional materials: A unified description of excitons and plasmons using BSE+",
+   "authors": "Amalie H. Svaneborg and Kristian S. Thygesen",
+   "abstract": "The Bethe-Salpeter equation (BSE) accurately describes low-energy optical spectra in materials with strong excitonic effects, but its high computational cost limits the number of electron-hole transitions that can be included. Neglecting high-energy transitions leads to an underestimation of the rea…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1103/y1ns-h3ct",
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ],
+   "tema": "Éxcitons em 2D",
+   "quando": "Sex 18",
+   "nota": "O BSE costuma cortar transições de alta energia e subestimar a blindagem. O BSE+ corrige isso e descreve éxcitons e plasmons juntos em materiais 2D. Leitura de método para quem calcula espectros ópticos de monolayers e perovskitas 2D."
+  },
+  {
+   "id": "10.1103/whfp-9qgm",
+   "doi": "10.1103/whfp-9qgm",
+   "title": "Bridging the molecular and crystalline limits of p-nitroaniline: Packing, thickness, and interfacial screening effects",
+   "authors": "Masoud Mansouri and Fernando Martín",
+   "abstract": "Donor-acceptor chromophores are central to molecular optoelectronics, with p-nitroaniline (PNA) serving as a prototypical push-pull system for studying charge-transfer excitations. Using a stepwise computational workflow that mimics experimental progression, we employ many-body perturbation theory…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1103/whfp-9qgm",
+   "tags": [
+    "Óptica e éxcitons"
+   ],
+   "tema": "Molécula sobre substrato",
+   "quando": "Sex 18",
+   "nota": "GW/BSE passo a passo, da molécula isolada ao cristal e à interface, separando empacotamento, espessura e blindagem interfacial. Bom roteiro para sistemas molécula orgânica sobre material 2D."
+  },
+  {
+   "id": "10.1103/fnym-1ypn",
+   "doi": "10.1103/fnym-1ypn",
+   "title": "CrystalFormer-CSP: Thinking fast and slow for crystal structure prediction",
+   "authors": "Zhendong Cao, Shigang Ou, and Lei Wang",
+   "abstract": "Crystal structure prediction is a fundamental problem in materials science. We present CrystalFormer-CSP, an efficient framework that unifies data-driven heuristic and physics-driven optimization approaches to predict stable crystal structures for given chemical compositions. The approach combines p…",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/fnym-1ypn",
+   "tags": [
+    "ML e IA"
+   ],
+   "tema": "Previsão de estruturas",
+   "quando": "Ter 15",
+   "nota": "Junta um modelo generativo com otimização física para prever estruturas cristalinas a partir da composição. Interessa para a busca de novos alótropos e monolayers."
+  },
+  {
+   "id": "10.1103/1z2t-r93d",
+   "doi": "10.1103/1z2t-r93d",
+   "title": "Beyond overcomplication: A linear model suffices to decode hidden structure-property relationships in disordered materials",
+   "authors": "Chenyan Wang, Mouyang Cheng, and Ji Chen",
+   "abstract": "Establishing reliable and interpretable structure-property relationships in disordered systems is a longstanding challenge in condensed matter physics. While modern data-driven machine learning techniques have proven highly effective in establishing structure-property correlations, many models are c…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/1z2t-r93d",
+   "tags": [
+    "ML e IA"
+   ],
+   "tema": "IA interpretável",
+   "quando": "Qua 16",
+   "nota": "Mostra que um modelo linear basta para relações estrutura–propriedade em materiais desordenados, no lugar de ML caixa-preta. Curto e útil para discutir quando ML simples é suficiente."
+  },
+  {
+   "id": "10.1103/b7tn-5zxw",
+   "doi": "10.1103/b7tn-5zxw",
+   "title": "Large-scale first-principle simulations of amorphous indium oxide",
+   "authors": "Matthew Bousquet, Francois Gygi, and Giulia Galli",
+   "abstract": "Amorphous indium oxide is a transparent conductor used in displays and thin-film electronics, and a promising photo-anode, yet its atomic-scale structure has been difficult to simulate reliably, and its structural motifs remain unresolved. Here, the authors develop a MACE-based machine-learned interatomic potential trained on first-principles molecular dynamics and generated samples of up to 5120 atoms. After validation against experimental X-ray structure factors, they identified extended chains of edge-sharing polyhedra, likely linked to the high electron mobility of the material, and the presence of O–O peroxide-like bonds with characteristic vibrational signatures. These bonds introduce localized in-gap states near the conduction band minimum, providing intrinsic n-type self-doping and enhanced sub-gap absorption.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/b7tn-5zxw",
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ],
+   "tema": "Potenciais de ML",
+   "quando": "Qui 17",
+   "nota": "Potencial MACE treinado em dinâmica ab initio, até 5120 átomos, validado contra raios X. Ligações O–O tipo peróxido geram estados no gap e dopagem n em um óxido condutor transparente. Bom exemplo de fluxo de trabalho completo com potencial de ML."
+  },
+  {
+   "id": "10.1103/rn2y-pftp",
+   "doi": "10.1103/rn2y-pftp",
+   "title": "Ligand-hole-driven magnetism and switchable anomalous Hall effect in a two-dimensional polar antiferromagnetic metal",
+   "authors": "Ke Yang, Mengfan Liu, Feng-Ren Fan, Yuxuan Zhou, Yulin Chen, and Hua Wu",
+   "abstract": "It remains a challenge to combine switchable polarization, metallic conduction, and near-room-temperature magnetic order in a two-dimensional material. Here, first-principles calculations show that monolayer Cu(CrTe 2 ) 2 is such a polar antiferromagnetic metal. Te 5 p ligand holes mediate the intralayer ferromagnetic exchange and dominate the anomalous Hall conductivity. Reversing the polarization flips the sign of the Hall response while the spins stay almost fixed. Hole doping and rotation of the in-plane Néel vector provide two further controls.",
+   "journal": "Phys. Rev. B",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1103/rn2y-pftp",
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ],
+   "tema": "Opcional · 2D polar",
+   "quando": "Opcional",
+   "nota": "Letter de DFT sobre uma monolayer polar e metálica em que inverter a polarização inverte o Hall anômalo. Interessante para quem estuda 2D com simetria de espelho quebrada."
+  }
+ ]
+}

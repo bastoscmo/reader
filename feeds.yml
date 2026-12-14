@@ -1,0 +1,40 @@
+# Revistas acompanhadas. Para incluir uma nova, adicione um item com nome e url do RSS.
+# A coleta roda todo dia pelo GitHub Actions (.github/workflows/fetch.yml).
+feeds:
+  - nome: Phys. Rev. B
+    url: https://feeds.aps.org/rss/recent/prb.xml
+  - nome: Phys. Rev. Lett.
+    url: https://feeds.aps.org/rss/recent/prl.xml
+  - nome: Phys. Rev. Materials
+    url: https://feeds.aps.org/rss/recent/prmaterials.xml
+  - nome: Phys. Rev. Research
+    url: https://feeds.aps.org/rss/recent/prresearch.xml
+  - nome: Phys. Rev. Applied
+    url: https://feeds.aps.org/rss/recent/prapplied.xml
+
+# Quantos dias de artigos manter na página.
+dias: 21
+
+# Temas usados para filtrar e pontuar. Cada tema tem um peso e uma lista de
+# expressões regulares (sem diferenciar maiúsculas). Artigos com pontuação
+# abaixo de "minimo" não entram na página.
+minimo: 2
+temas:
+  - nome: 2D
+    peso: 2
+    termos: ['monolayer', 'two-dimensional', '\b2D\b', 'bilayer', 'van der Waals', 'heterostructure', 'graphene', 'nanoribbon', 'h-BN', 'hexagonal boron nitride', 'dichalcogenide', 'MXene', 'moiré']
+  - nome: Alótropos de carbono
+    peso: 4
+    termos: ['graphyne', 'graphdiyne', 'diamondiyne', 'carbon allotrope', 'goldene', 'borophene', 'Janus']
+  - nome: Óptica e éxcitons
+    peso: 3
+    termos: ['exciton', 'Bethe-Salpeter', '\bGW\b', 'optical absorption', 'photoluminescence', 'Rashba', 'perovskite', 'halide', 'Ruddlesden', 'many-body perturbation', 'charge-transfer excit', 'optoelectronic']
+  - nome: ML e IA
+    peso: 3
+    termos: ['machine[- ]learn', 'neural network', 'interatomic potential', 'high-throughput', 'generative', 'crystal structure prediction', 'data-driven']
+  - nome: Métodos DFT
+    peso: 2
+    termos: ['first-principles', 'first principles', 'ab initio', 'density[- ]functional', '\bDFT\b', 'Hubbard', 'hybrid functional', 'electronic structure', 'nudged elastic band']
+  - nome: Superfícies e sensores
+    peso: 2
+    termos: ['adsorption', 'gas sens', 'sensor', 'catalys', 'hydrogen evolution', 'oxygen evolution', 'vacanc', 'adatom']
