@@ -18,6 +18,9 @@ dias: 30
 # Quantos dias guardar as seleções semanais em data/selecoes/.
 dias_selecoes: 180
 
+# Títulos que nunca entram (expressões regulares, sem diferenciar maiúsculas).
+excluir: ['^Erratum', '^Errata', '^Editorial', '^Publisher', '^Retraction', '^Correction', '^Comment on', '^Reply to']
+
 # Temas usados para filtrar e pontuar. Cada tema tem um peso e uma lista de
 # expressões regulares (sem diferenciar maiúsculas). Artigos com pontuação
 # abaixo de "minimo" não entram na página.

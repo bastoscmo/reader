@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:38Z",
+ "updated": "2026-12-14T02:48Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -406,21 +406,6 @@
    ]
   },
   {
-   "id": "10.1103/bk31-ylng",
-   "doi": "10.1103/bk31-ylng",
-   "title": "Erratum: Circularly polarized zero-phonon transitions of vacancies in diamond at high magnetic fields [Phys. Rev. B 97 , 195448 (2018)]",
-   "authors": "D. Braukmann, E. R. Glaser, T. A. Kennedy, M. Bayer, and J. Debus",
-   "abstract": "",
-   "journal": "Phys. Rev. B",
-   "date": "2026-12-09",
-   "url": "https://doi.org/10.1103/bk31-ylng",
-   "seen": "2026-12-09T08:00Z",
-   "score": 2,
-   "tags": [
-    "Superfícies e sensores"
-   ]
-  },
-  {
    "id": "10.1103/b6w8-hx9l",
    "doi": "10.1103/b6w8-hx9l",
    "title": "Static and ensemble-dependent thermodynamics of the strain-induced parity anomaly in gapped graphene",
@@ -704,21 +689,6 @@
    "score": 2,
    "tags": [
     "Métodos DFT"
-   ]
-  },
-  {
-   "id": "10.1103/d8tq-vyd7",
-   "doi": "10.1103/d8tq-vyd7",
-   "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
-   "authors": "Robert Garisto and Rafael M. Fernandes",
-   "abstract": "",
-   "journal": "Phys. Rev. Lett.",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.1103/d8tq-vyd7",
-   "seen": "2026-12-07T08:00Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
    ]
   },
   {

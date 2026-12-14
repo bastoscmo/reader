@@ -140,9 +140,10 @@ def main():
     for k, a in fresh.items():
         a["seen"] = old.get(k, {}).get("seen", now)  # quando o artigo entrou na página
     merged = {**old, **fresh}
+    excluir = cfg.get("excluir", [])
     keep = []
     for a in merged.values():
-        if a["date"] < cutoff:
+        if a["date"] < cutoff or any(re.search(p, a["title"], re.I) for p in excluir):
             continue
         a["score"], a["tags"] = score(a, cfg["temas"])
         if a["score"] >= minimo:

@@ -2,13 +2,13 @@
 
 Agregador de artigos científicos em materiais computacionais, com uma seleção comentada por semana.
 
-Página: https://bastoscmo.github.io/reader/
+Página: https://bastoscmo.github.io/journal-club/ (no site pessoal, repositório `bastoscmo.github.io`). Este repositório guarda os dados e a automação; o endereço antigo `/reader/` redireciona para lá.
 
 ## Como funciona
 
 - **Coleta diária.** O GitHub Actions (`.github/workflows/fetch.yml`) roda `scripts/fetch.py` todo dia às 05:17 (Brasília). O script baixa os feeds RSS de `feeds.yml`, filtra pelos temas e grava `data/articles.json`, mantendo os últimos 30 dias.
 - **Seleção semanal.** Toda segunda, o Claude lê os artigos da semana e grava `data/selection.json` seguindo `SELECAO.md`. As seleções dos últimos 180 dias ficam em `data/selecoes/` e aparecem no seletor de semanas da página. Depois de cada seleção, `scripts/enrich.py` completa os artigos escolhidos com o resumo inteiro e o BibTeX (Crossref, OpenAlex ou Semantic Scholar).
-- **Página.** `index.html` lê os dois arquivos e mostra a seleção no topo e o feed completo, com busca e filtro por tema. Funciona bem no celular e pode ser instalada na tela inicial (no iPhone: Compartilhar → Adicionar à Tela de Início; no Android: menu do Chrome → Instalar app). Artigos que entraram desde a última visita aparecem com o selo "novo".
+- **Página.** A página `/journal-club/` do site pessoal (`_pages/journal-club.html` no repositório do site) lê os arquivos de `data/` e mostra a seleção no topo e o feed completo, com busca e filtro por tema. Funciona bem no celular e pode ser instalada na tela inicial (no iPhone: Compartilhar → Adicionar à Tela de Início; no Android: menu do Chrome → Instalar app). Artigos que entraram desde a última visita aparecem com o selo "novo".
 
 ## Incluir uma revista
 
