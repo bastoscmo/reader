@@ -73,6 +73,9 @@ def doi_from(link, ident):
     m = re.search(r"10\.\d{4,9}/[^\s\"<>?#]+", link + " " + ident)
     if m:
         return m.group(0).rstrip(".")
+    m = re.search(r"arxiv\.org/abs/([\w.\-/]+?)(v\d+)?$", link)
+    if m:
+        return "10.48550/arXiv." + m.group(1)
     m = re.search(r"pubs\.rsc\.org/.*/ArticleLanding/\d{4}/\w+/(\w+)", link, re.I)
     if m:
         return "10.1039/" + m.group(1).upper()
@@ -87,6 +90,8 @@ def parse_feed(xml_bytes, nome, editora=""):
     items = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
     out = []
     for it in items:
+        if "replace" in child(it, "announce_type"):  # arXiv: versão revisada, não é novidade
+            continue
         title = tidy_tex(strip_html(child(it, "title")))
         link = child(it, "link", "id")
         doi = child(it, "doi")
@@ -103,6 +108,7 @@ def parse_feed(xml_bytes, nome, editora=""):
         desc = re.sub(r"Publication date:.*?(?=Source:|$)", "", desc)
         desc = re.sub(r"Source:\s*[^.]*?(?=\s{2,}|$)", "", desc).strip()
         desc = re.sub(r"^Author\(s\):\s*", "", desc)
+        desc = re.sub(r"^arXiv:\S+\s+Announce Type:\s*\S+\s+Abstract:\s*", "", desc)  # arXiv
         desc = re.sub(r"^.{0,80}?Published online: [^;]{0,40}; doi:\S+\s*", "", desc)  # Nature
         if authors and desc.startswith(authors):
             desc = desc[len(authors):]
@@ -122,7 +128,7 @@ def parse_feed(xml_bytes, nome, editora=""):
             "journal": nome,
             "editora": editora,
             "date": date.isoformat(),
-            "url": f"https://doi.org/{doi}" if doi else link,
+            "url": link if (not doi or doi.startswith("10.48550/")) else f"https://doi.org/{doi}",
         })
     return out
 
@@ -202,12 +208,13 @@ def main():
         a["seen"] = old.get(k, {}).get("seen", now)  # quando o artigo entrou na página
     merged = {**old, **fresh}
     excluir = cfg.get("excluir", [])
+    mins = {f["nome"]: f.get("minimo", minimo) for f in cfg["feeds"]}
     keep = []
     for a in merged.values():
         if a["date"] < cutoff or any(re.search(p, a["title"], re.I) for p in excluir):
             continue
         a["score"], a["tags"] = score(a, cfg["temas"])
-        if a["score"] >= minimo:
+        if a["score"] >= mins.get(a["journal"], minimo):
             keep.append(a)
     keep.sort(key=lambda a: (a["date"], a["score"]), reverse=True)
 

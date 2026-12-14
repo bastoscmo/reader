@@ -1,5 +1,6 @@
 # Revistas acompanhadas. Para incluir uma nova, adicione um item com nome e url do RSS,
 # ou nome e issn para buscar pelo Crossref (para editoras que bloqueiam o RSS).
+# "minimo" num item sobrepõe o filtro geral só para aquela fonte.
 # A coleta roda todo dia pelo GitHub Actions (.github/workflows/fetch.yml).
 feeds:
   # APS
@@ -55,6 +56,32 @@ feeds:
   - {nome: "Nat. Comput. Sci.", editora: Nature, url: "https://www.nature.com/natcomputsci.rss"}
   - {nome: "Commun. Mater.", editora: Nature, url: "https://www.nature.com/commsmat.rss"}
   - {nome: "Nat. Commun.", editora: Nature, url: "https://www.nature.com/ncomms.rss"}
+
+  # Wiley (RSS; Crossref de reserva)
+  - {nome: "Adv. Mater.", editora: Wiley, issn: 0935-9648, url: "https://onlinelibrary.wiley.com/feed/15214095/most-recent"}
+  - {nome: "Adv. Funct. Mater.", editora: Wiley, issn: 1616-301X, url: "https://onlinelibrary.wiley.com/feed/16163028/most-recent"}
+  - {nome: "Small", editora: Wiley, issn: 1613-6810, url: "https://onlinelibrary.wiley.com/feed/16136829/most-recent"}
+  - {nome: "Adv. Theory Simul.", editora: Wiley, issn: 2513-0390, url: "https://onlinelibrary.wiley.com/feed/25130390/most-recent"}
+  - {nome: "Adv. Electron. Mater.", editora: Wiley, issn: 2199-160X, url: "https://onlinelibrary.wiley.com/feed/2199160x/most-recent"}
+  # AIP (Crossref)
+  - {nome: "J. Chem. Phys.", editora: AIP, issn: 0021-9606}
+  - {nome: "Appl. Phys. Lett.", editora: AIP, issn: 0003-6951}
+  - {nome: "J. Appl. Phys.", editora: AIP, issn: 0021-8979}
+  - {nome: "APL Mater.", editora: AIP, issn: 2166-532X}
+  # Science / AAAS (RSS; Crossref de reserva)
+  - {nome: "Science", editora: AAAS, issn: 0036-8075, url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"}
+  - {nome: "Sci. Adv.", editora: AAAS, issn: 2375-2548, url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"}
+  # Cell Press (RSS da ScienceDirect; Crossref de reserva)
+  - {nome: "Matter", editora: Cell Press, issn: 2590-2385, url: "https://rss.sciencedirect.com/publication/science/25902385"}
+  - {nome: "Joule", editora: Cell Press, issn: 2542-4351, url: "https://rss.sciencedirect.com/publication/science/25424351"}
+  # Springer (RSS; Crossref de reserva)
+  - {nome: "J. Mater. Sci.", editora: Springer, issn: 0022-2461, url: "https://link.springer.com/search.rss?facet-journal-id=10853"}
+  - {nome: "J. Mol. Model.", editora: Springer, issn: 1610-2940, url: "https://link.springer.com/search.rss?facet-journal-id=894"}
+  - {nome: "Discover Materials", editora: Springer, issn: 2730-7727, url: "https://link.springer.com/search.rss?facet-journal-id=43939"}
+  # arXiv (pré-prints; só anúncios novos, com filtro mais exigente)
+  - {nome: "arXiv cond-mat.mtrl-sci", editora: arXiv, url: "https://rss.arxiv.org/rss/cond-mat.mtrl-sci", minimo: 5}
+  - {nome: "arXiv cond-mat.mes-hall", editora: arXiv, url: "https://rss.arxiv.org/rss/cond-mat.mes-hall", minimo: 5}
+  - {nome: "arXiv physics.comp-ph", editora: arXiv, url: "https://rss.arxiv.org/rss/physics.comp-ph", minimo: 5}
 
 # Quantos dias de artigos manter no feed geral (os mais antigos são apagados).
 dias: 30
