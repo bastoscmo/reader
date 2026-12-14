@@ -136,6 +136,9 @@ def main():
             status.append({"nome": f["nome"], "ok": False, "erro": str(e)[:200]})
             print(f"falhou: {f['nome']}: {e}", file=sys.stderr)
 
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    for k, a in fresh.items():
+        a["seen"] = old.get(k, {}).get("seen", now)  # quando o artigo entrou na página
     merged = {**old, **fresh}
     keep = []
     for a in merged.values():
@@ -148,7 +151,7 @@ def main():
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
-        "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "updated": now,
         "feeds": status,
         "articles": keep,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

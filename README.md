@@ -7,8 +7,8 @@ Página: https://bastoscmo.github.io/reader/
 ## Como funciona
 
 - **Coleta diária.** O GitHub Actions (`.github/workflows/fetch.yml`) roda `scripts/fetch.py` todo dia às 05:17 (Brasília). O script baixa os feeds RSS de `feeds.yml`, filtra pelos temas e grava `data/articles.json`, mantendo as últimas 3 semanas.
-- **Seleção semanal.** Toda segunda, o Claude lê os artigos da semana e grava `data/selection.json` seguindo `SELECAO.md`. As seleções antigas ficam em `data/selecoes/`.
-- **Página.** `index.html` lê os dois arquivos e mostra a seleção no topo e o feed completo, com busca e filtro por tema. Funciona bem no celular.
+- **Seleção semanal.** Toda segunda, o Claude lê os artigos da semana e grava `data/selection.json` seguindo `SELECAO.md`. As seleções antigas ficam em `data/selecoes/` e aparecem no seletor de semanas da página. Depois de cada seleção, `scripts/enrich.py` completa os artigos escolhidos com o resumo inteiro e o BibTeX (Crossref, OpenAlex ou Semantic Scholar).
+- **Página.** `index.html` lê os dois arquivos e mostra a seleção no topo e o feed completo, com busca e filtro por tema. Funciona bem no celular e pode ser instalada na tela inicial (no iPhone: Compartilhar → Adicionar à Tela de Início; no Android: menu do Chrome → Instalar app). Artigos que entraram desde a última visita aparecem com o selo "novo".
 
 ## Incluir uma revista
 

@@ -23,3 +23,5 @@ Instruções para o Claude (tarefa agendada toda segunda de manhã). Também ser
 ```
 
 7. Faça commit em `main` com a mensagem `Seleção da semana AAAA-MM-DD` e push.
+
+Não preencha `resumo` nem `bibtex`: depois do push, o GitHub Actions (`scripts/enrich.py`) busca o resumo completo e o BibTeX de cada artigo selecionado no Crossref/OpenAlex e atualiza o índice de semanas (`data/selecoes/index.json`).
