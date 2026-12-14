@@ -52,7 +52,12 @@
    "conexoes": [
     "10.1126/sciadv.aeh1594",
     "10.1088/2053-1583/aec571"
-   ]
+   ],
+   "arte": "espectro",
+   "destaque": {
+    "pt": "Os éxcitons mantêm a forma em baixa energia, e os plásmons voltam a aparecer onde devem.",
+    "en": "Excitons keep their shape at low energy, and plasmons show up where they should."
+   }
   },
   {
    "id": "10.1088/2053-1583/aec571",
@@ -95,7 +100,12 @@
    "conexoes": [
     "10.1103/y1ns-h3ct",
     "10.1126/sciadv.aeh1594"
-   ]
+   ],
+   "arte": "torcao",
+   "destaque": {
+    "pt": "A torção quebra simetrias e libera componentes da corrente que antes eram proibidas.",
+    "en": "Twisting breaks symmetries and unlocks current components that used to be forbidden."
+   }
   },
   {
    "id": "10.1063/5.0361467",
@@ -138,7 +148,12 @@
    "conexoes": [
     "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
     "10.1103/fnym-1ypn"
-   ]
+   ],
+   "arte": "rede",
+   "destaque": {
+    "pt": "Com poucos dados, a correção mais simples costuma ser a mais segura.",
+    "en": "With little data, the simplest correction is usually the safest."
+   }
   },
   {
    "id": "10.1126/sciadv.aeh1594",
@@ -181,7 +196,12 @@
    "conexoes": [
     "10.1103/y1ns-h3ct",
     "10.1088/2053-1583/aec571"
-   ]
+   ],
+   "arte": "luz",
+   "destaque": {
+    "pt": "Uma rede de pontos quânticos feita só de geometria, presa numa armadilha de luz.",
+    "en": "A lattice of quantum dots made of geometry alone, held in a light trap."
+   }
   },
   {
    "id": "10.1063/5.0359225",
@@ -223,7 +243,12 @@
    },
    "conexoes": [
     "10.1063/5.0361467"
-   ]
+   ],
+   "arte": "passeio",
+   "destaque": {
+    "pt": "A primeira vez que o erro cai abaixo da meta costuma ser sorte, não convergência.",
+    "en": "The first time the error drops below target is usually luck, not convergence."
+   }
   }
  ],
  "giro": [
@@ -232,69 +257,88 @@
     "pt": "2D e alótropos de carbono",
     "en": "2D & carbon allotropes"
    },
+   "arte": "favo",
+   "texto": {
+    "pt": [
+     "A família Janus ganha dois capítulos. Nas monocamadas MNSi2XY, trocar os metais (Ga, In) e os calcogênios (S, Se, Te) de cada lado cria um material que acumula funções: atividade fotocatalítica, alta mobilidade, resposta piezoelétrica e desdobramento Rashba. Já no VSSe o foco é o magnetismo: DFT e Monte Carlo mostram como a dopagem de portadores ajusta o ferromagnetismo, com vistas a spintrônica e valetrônica.",
+     "No carbono, os δ-grafinos propõem hexágonos ligados por cadeias duplas de carbono e analisam estrutura, bandas e magnetismo. E nas heteroestruturas de grafino torcidas, o ângulo controla o transporte dependente de spin, com uma filtragem que depende da paridade e inversão da polarização.",
+     "A tendência: cada nova monocamada já chega com uma aplicação em mente, e a assimetria (Janus) ou a torção são as ferramentas preferidas para criar propriedades."
+    ],
+    "en": [
+     "The Janus family gets two new chapters. In MNSi2XY monolayers, swapping the metals (Ga, In) and chalcogens (S, Se, Te) on each side yields a material that stacks functions: photocatalytic activity, high mobility, piezoelectric response and Rashba splitting. In VSSe the focus is magnetism: DFT and Monte Carlo show how carrier doping tunes ferromagnetism, with an eye on spintronics and valleytronics.",
+     "In carbon, δ-graphynes propose hexagons linked by double carbon chains and analyze structure, bands and magnetism. And in twisted graphyne heterostructures, the angle controls spin-dependent transport, with parity-dependent filtering and polarization reversal.",
+     "The trend: each new monolayer already arrives with an application in mind, and asymmetry (Janus) or twist are the favourite tools to create properties."
+    ]
+   },
    "itens": [
     {
      "id": "10.1039/d6ta05224j",
      "linha": {
-      "pt": "Janus MNSi2XY reúne fotocatálise, piezoeletricidade e Rashba numa só família.",
-      "en": "Janus MNSi2XY packs photocatalysis, piezoelectricity and Rashba into one family."
-     }
-    },
-    {
-     "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
-     "linha": {
-      "pt": "δ-grafinos: hexágonos ligados por cadeias duplas, com magnetismo.",
-      "en": "δ-graphynes: hexagons linked by double chains, with magnetism."
-     }
-    },
-    {
-     "id": "10.1039/d6tc03076a",
-     "linha": {
-      "pt": "Grafinos torcidos filtram spin conforme a paridade.",
-      "en": "Twisted graphynes filter spin by parity."
+      "pt": "Janus MNSi2XY",
+      "en": "Janus MNSi2XY"
      }
     },
     {
      "id": "10.1039/d6cp03747j",
      "linha": {
-      "pt": "Janus VSSe: ferromagnetismo ajustável por dopagem, DFT + Monte Carlo.",
-      "en": "Janus VSSe: doping-tunable ferromagnetism, DFT + Monte Carlo."
+      "pt": "Janus VSSe",
+      "en": "Janus VSSe"
      }
     },
     {
-     "id": "10.1039/d6dd00388e",
+     "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
      "linha": {
-      "pt": "Três rotas para achar materiais 2D, comparadas em 143 mil estruturas.",
-      "en": "Three routes to find 2D materials, compared on 143k structures."
+      "pt": "δ-grafinos",
+      "en": "δ-graphynes"
+     }
+    },
+    {
+     "id": "10.1039/d6tc03076a",
+     "linha": {
+      "pt": "Grafinos torcidos",
+      "en": "Twisted graphynes"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "Óptica e éxcitons",
-    "en": "Optics & excitons"
+    "pt": "Óptica, éxcitons e perovskitas",
+    "en": "Optics, excitons & perovskites"
+   },
+   "arte": "espectro",
+   "texto": {
+    "pt": [
+     "Em CrCl3, a fotoluminescência larga vem de um acoplamento elétron-fônon forte na transição localizada dos íons de cromo. O espectro dá um deslocamento de Stokes de cerca de 266 meV e um fator de Huang-Rhys perto de 4,5; cálculos de primeiros princípios e de fônons mostram quais modos participam, e um modelo de Holstein estima o pólaron. É um bom exemplo de como ligar espectro medido e cálculo.",
+     "Na perovskita 2D (4-FPEA)2PbI4, fluorar o espaçador orgânico acende os éxcitons escuros sem campo magnético. O sinal aparece 7,8 meV abaixo do éxciton brilhante e vem do volume do cristal, não da superfície: uma rota química simples para mexer na estrutura fina excitônica.",
+     "Do lado do método, um trabalho propõe escolher os parâmetros de corte do shell DFT-1/2 a partir da ligação química, em perovskitas mistas FA/Cs. A correção barata de gap fica menos dependente de ajuste manual."
+    ],
+    "en": [
+     "In CrCl3, the broadband photoluminescence comes from strong electron-phonon coupling in the localized transition of the chromium ions. The spectrum gives a Stokes shift of about 266 meV and a Huang-Rhys factor near 4.5; first-principles and phonon calculations show which modes take part, and a Holstein model estimates the polaron. A good example of linking a measured spectrum to calculation.",
+     "In the 2D perovskite (4-FPEA)2PbI4, fluorinating the organic spacer brightens dark excitons with no magnetic field. The signal sits 7.8 meV below the bright exciton and comes from the bulk of the crystal, not the surface: a simple chemical route to tune the excitonic fine structure.",
+     "On the method side, one paper proposes choosing the cutoff parameters of shell DFT-1/2 from chemical bonding, in mixed FA/Cs perovskites. The cheap gap correction becomes less dependent on manual tuning."
+    ]
    },
    "itens": [
     {
      "id": "10.1103/jppj-kdth",
      "linha": {
-      "pt": "CrCl3: fotoluminescência larga explicada por Huang-Rhys.",
-      "en": "CrCl3: broadband photoluminescence explained by Huang-Rhys."
+      "pt": "Pólarons em CrCl3",
+      "en": "Polarons in CrCl3"
      }
     },
     {
      "id": "10.1002/adma.75731",
      "linha": {
-      "pt": "Espaçador fluorado acende éxcitons escuros em perovskita 2D.",
-      "en": "A fluorinated spacer brightens dark excitons in a 2D perovskite."
+      "pt": "Éxcitons escuros acesos",
+      "en": "Dark excitons brightened"
      }
     },
     {
      "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
      "linha": {
-      "pt": "Um critério químico para os parâmetros do shell DFT-1/2.",
-      "en": "A chemical criterion for shell DFT-1/2 parameters."
+      "pt": "Shell DFT-1/2",
+      "en": "Shell DFT-1/2"
      }
     }
    ]
@@ -304,19 +348,32 @@
     "pt": "Superfícies e sensores",
     "en": "Surfaces & sensors"
    },
+   "arte": "sensor",
+   "texto": {
+    "pt": [
+     "Dois trabalhos seguem o roteiro clássico dos sensores 2D, mas com alvos diferentes. No SiS2, puro e dopado com metais, o estudo por primeiros princípios avalia a adsorção de gases tóxicos e como a dopagem muda a resposta.",
+     "No C3B, o alvo são as nucleobases do DNA. Combinando DFT com funções de Green fora do equilíbrio (NEGF), os autores comparam C3B, grafeno, C3N e C6BN e mostram qual superfície distingue melhor as bases pelo sinal de transporte.",
+     "A tendência aqui é ir além da energia de adsorção: cada vez mais, o critério de um bom sensor é o sinal elétrico calculado, não só a ligação."
+    ],
+    "en": [
+     "Two papers follow the classic 2D-sensor workflow, with different targets. For SiS2, pristine and metal-doped, the first-principles study evaluates toxic gas adsorption and how doping changes the response.",
+     "For C3B, the target is DNA nucleobases. Combining DFT with non-equilibrium Green's functions (NEGF), the authors compare C3B, graphene, C3N and C6BN and show which surface best tells the bases apart through the transport signal.",
+     "The trend here is to go beyond adsorption energy: more and more, the criterion for a good sensor is the computed electrical signal, not just binding."
+    ]
+   },
    "itens": [
     {
      "id": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
      "linha": {
-      "pt": "SiS2 2D puro e dopado contra gases tóxicos.",
-      "en": "Pristine and doped 2D SiS2 against toxic gases."
+      "pt": "Gases em SiS2",
+      "en": "Gases on SiS2"
      }
     },
     {
      "id": "10.1039/d6cp04261a",
      "linha": {
-      "pt": "C3B distingue nucleobases do DNA melhor que grafeno (DFT-NEGF).",
-      "en": "C3B tells DNA nucleobases apart better than graphene (DFT-NEGF)."
+      "pt": "DNA em C3B",
+      "en": "DNA on C3B"
      }
     }
    ]
@@ -326,51 +383,212 @@
     "pt": "Catálise e energia",
     "en": "Catalysis & energy"
    },
+   "arte": "ions",
+   "texto": {
+    "pt": [
+     "Na catálise, dois estudos procuram descritores. Aglomerados triatômicos de metais de transição ancorados em grafeno dopado com nitrogênio são avaliados para a redução eletroquímica de CO2, e redes 2D TM–N4 ligadas por pirazina são analisadas para várias reações ao mesmo tempo, com ML interpretável para explicar as tendências entre metais.",
+     "Nas baterias, o penta-octa-grafeno, um alótropo de carbono não hexagonal, é testado como ânodo de sódio, com capacidade e difusão de Na calculadas por primeiros princípios. E um trabalho na Nature Nanotechnology liga redes de poliedros haleto–poliânion à condução iônica e à mecânica de eletrólitos sólidos amorfos.",
+     "A tendência: a busca por catalisadores e eletrodos está saindo do caso a caso e indo para regras gerais, sejam descritores, ML interpretável ou motivos estruturais."
+    ],
+    "en": [
+     "In catalysis, two studies hunt for descriptors. Transition-metal triatomic clusters anchored on nitrogen-doped graphene are evaluated for CO2 electroreduction, and pyrazine-linked 2D TM–N4 frameworks are analyzed for several reactions at once, with interpretable ML to explain trends across metals.",
+     "In batteries, penta-octa-graphene, a non-hexagonal carbon allotrope, is tested as a sodium anode, with capacity and Na diffusion from first principles. And a Nature Nanotechnology paper links halide–polyanion polyhedral networks to ion conduction and mechanics in amorphous solid electrolytes.",
+     "The trend: the search for catalysts and electrodes is moving from case by case to general rules, whether descriptors, interpretable ML or structural motifs."
+    ]
+   },
    "itens": [
     {
      "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031251?dgcid=rss_sd_all",
      "linha": {
-      "pt": "Trímeros metálicos em grafeno-N para reduzir CO2.",
-      "en": "Metal trimers on N-graphene to reduce CO2."
-     }
-    },
-    {
-     "id": "10.1039/d6ta08242d",
-     "linha": {
-      "pt": "Penta-octa-grafeno como ânodo de sódio.",
-      "en": "Penta-octa-graphene as a sodium anode."
+      "pt": "Trímeros para CO2",
+      "en": "Trimers for CO2"
      }
     },
     {
      "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
      "linha": {
-      "pt": "Redes TM–N4 com pirazina: várias reações, DFT e ML interpretável.",
-      "en": "Pyrazine TM–N4 frameworks: many reactions, DFT and interpretable ML."
+      "pt": "Redes TM–N4",
+      "en": "TM–N4 frameworks"
+     }
+    },
+    {
+     "id": "10.1039/d6ta08242d",
+     "linha": {
+      "pt": "Ânodo de penta-octa-grafeno",
+      "en": "Penta-octa-graphene anode"
      }
     },
     {
      "id": "10.1038/s41565-026-02345-4",
      "linha": {
-      "pt": "Eletrólitos sólidos amorfos explicados por redes de poliedros.",
-      "en": "Amorphous solid electrolytes explained by polyhedral networks."
+      "pt": "Eletrólitos amorfos",
+      "en": "Amorphous electrolytes"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "ML e estrutura",
-    "en": "ML & structure"
+    "pt": "ML e descoberta de estruturas",
+    "en": "ML & structure discovery"
+   },
+   "arte": "cristal",
+   "texto": {
+    "pt": [
+     "O CrystalFormer-CSP junta dois modos de pensar: um modelo generativo pré-treinado propõe estruturas respeitando o grupo espacial (o pensamento rápido), e um campo de força universal de ML minimiza a energia (o pensamento lento). Um ajuste por reforço melhora a precisão, e há interface web e integração com modelos de linguagem.",
+     "Em paralelo, um fluxo de alto desempenho compara três rotas para achar materiais 2D (topológica, em camadas e híbrida) sobre 143 mil estruturas do Materials Project, com deduplicação, relaxação CHGNet e checagem de dimensionalidade em comum.",
+     "A tendência: os potenciais universais de ML viraram peça padrão dos fluxos de descoberta, e o diferencial agora está em como gerar e filtrar os candidatos."
+    ],
+    "en": [
+     "CrystalFormer-CSP joins two modes of thinking: a pretrained generative model proposes structures that respect the space group (fast thinking), and a universal ML force field minimizes the energy (slow thinking). Reinforcement fine-tuning improves accuracy, and there is a web interface and language-model integration.",
+     "In parallel, a high-throughput workflow compares three routes to find 2D materials (topological, layered and hybrid) over 143k Materials Project structures, with shared deduplication, CHGNet relaxation and dimensionality checks.",
+     "The trend: universal ML potentials have become a standard part of discovery workflows, and the edge now lies in how candidates are generated and filtered."
+    ]
    },
    "itens": [
     {
      "id": "10.1103/fnym-1ypn",
      "linha": {
-      "pt": "CrystalFormer-CSP: modelo generativo + otimização física.",
-      "en": "CrystalFormer-CSP: generative model + physical optimization."
+      "pt": "CrystalFormer-CSP",
+      "en": "CrystalFormer-CSP"
+     }
+    },
+    {
+     "id": "10.1039/d6dd00388e",
+     "linha": {
+      "pt": "Três rotas para 2D",
+      "en": "Three routes to 2D"
      }
     }
    ]
+  }
+ ],
+ "edicao": 1,
+ "capa": {
+  "arte": "moire"
+ },
+ "tendencias": {
+  "titulo": {
+   "pt": "Três fios que ligam a semana",
+   "en": "Three threads that tie the week together"
+  },
+  "texto": {
+   "pt": [
+    "Torção como botão de controle. Três trabalhos usam o ângulo entre camadas como parâmetro de projeto: éxcitons moiré presos numa armadilha de luz, a shift current em MoS2 torcido e a filtragem de spin em heteroestruturas de grafino. O ângulo deixou de ser curiosidade e virou variável de engenharia.",
+    "ML com mais cuidado do que pressa. Em vez de mais um modelo que prevê tudo, a semana traz trabalhos sobre quando confiar no modelo: adaptar potenciais prontos sem retreinar, unir geração e otimização física na previsão de estruturas e usar ML interpretável para explicar tendências de catálise. A regra de parada do Monte Carlo de difusão conta a mesma história do lado da estatística.",
+    "Janus e carbono continuam em alta. Duas famílias Janus (MNSi2XY e VSSe) e três alótropos de carbono (δ-grafinos, penta-octa-grafeno e grafinos torcidos) mostram que a busca por novas monocamadas segue forte, agora quase sempre ligada a uma aplicação: fotocatálise, spintrônica ou baterias."
+   ],
+   "en": [
+    "Twist as a control knob. Three papers use the angle between layers as a design parameter: moiré excitons held in a light trap, shift current in twisted MoS2 and spin filtering in graphyne heterostructures. The angle is no longer a curiosity but an engineering variable.",
+    "ML with more care than haste. Instead of yet another model that predicts everything, the week brings papers on when to trust the model: adapting off-the-shelf potentials without retraining, joining generation and physical optimization for structure prediction, and using interpretable ML to explain catalysis trends. The diffusion Monte Carlo stopping rule tells the same story from the statistics side.",
+    "Janus and carbon are still hot. Two Janus families (MNSi2XY and VSSe) and three carbon allotropes (δ-graphynes, penta-octa-graphene and twisted graphynes) show that the search for new monolayers is going strong, now almost always tied to an application: photocatalysis, spintronics or batteries."
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "id": "10.1103/y1ns-h3ct",
+   "pergunta": {
+    "pt": "O que o BSE+ corrige no espectro de perda de energia?",
+    "en": "What does BSE+ fix in the energy-loss spectrum?"
+   },
+   "opcoes": [
+    {
+     "pt": "Um plásmon falso",
+     "en": "A spurious plasmon"
+    },
+    {
+     "pt": "O gap fundamental",
+     "en": "The fundamental gap"
+    },
+    {
+     "pt": "O acoplamento spin-órbita",
+     "en": "Spin-orbit coupling"
+    }
+   ],
+   "certa": 0,
+   "explica": {
+    "pt": "Cortar as transições de alta energia cria um pico de plásmon que não existe; o BSE+ o suprime.",
+    "en": "Dropping high-energy transitions creates a plasmon peak that does not exist; BSE+ suppresses it."
+   }
+  },
+  {
+   "id": "10.1088/2053-1583/aec571",
+   "pergunta": {
+    "pt": "Por que o MoS2 torcido gera novas componentes da shift current?",
+    "en": "Why does twisted MoS2 produce new shift-current components?"
+   },
+   "opcoes": [
+    {
+     "pt": "Porque fica metálico",
+     "en": "Because it turns metallic"
+    },
+    {
+     "pt": "Porque a torção quebra simetrias",
+     "en": "Because twisting breaks symmetries"
+    },
+    {
+     "pt": "Porque perde o gap",
+     "en": "Because it loses its gap"
+    }
+   ],
+   "certa": 1,
+   "explica": {
+    "pt": "A torção quebra simetrias do cristal e ativa componentes do tensor que eram proibidas.",
+    "en": "Twisting breaks crystal symmetries and activates tensor components that were forbidden."
+   }
+  },
+  {
+   "id": "10.1063/5.0361467",
+   "pergunta": {
+    "pt": "Com poucos dados, que tipo de correção de MLIP costuma funcionar melhor?",
+    "en": "With little data, which kind of MLIP correction usually works best?"
+   },
+   "opcoes": [
+    {
+     "pt": "Ensembles muito flexíveis",
+     "en": "Very flexible ensembles"
+    },
+    {
+     "pt": "Retreinar do zero",
+     "en": "Retraining from scratch"
+    },
+    {
+     "pt": "Correções simples, pouco flexíveis",
+     "en": "Simple, low-flexibility corrections"
+    }
+   ],
+   "certa": 2,
+   "explica": {
+    "pt": "Com poucos rótulos, as correções menos flexíveis ganham; os ensembles expressivos só passam na frente com mais dados.",
+    "en": "With few labels, low-flexibility corrections win; expressive ensembles only take over with more data."
+   }
+  },
+  {
+   "id": "10.1002/adma.75731",
+   "pergunta": {
+    "pt": "O que acendeu os éxcitons escuros na perovskita 2D, sem campo magnético?",
+    "en": "What brightened the dark excitons in the 2D perovskite, with no magnetic field?"
+   },
+   "opcoes": [
+    {
+     "pt": "Fluorar o espaçador orgânico",
+     "en": "Fluorinating the organic spacer"
+    },
+    {
+     "pt": "Aplicar pressão",
+     "en": "Applying pressure"
+    },
+    {
+     "pt": "Trocar o chumbo por estanho",
+     "en": "Swapping lead for tin"
+    }
+   ],
+   "certa": 0,
+   "explica": {
+    "pt": "Trocar PEA por 4-FPEA mistura estados escuros e brilhantes, como um campo interno.",
+    "en": "Swapping PEA for 4-FPEA mixes dark and bright states, like an internal field."
+   }
   }
  ]
 }

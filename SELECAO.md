@@ -30,29 +30,23 @@ A página fica em https://bastoscmo.github.io/journal-club/ (no site pessoal) e 
 
 ## Revista da semana
 
-Depois da seleção, escreva a revista da semana, que aparece em https://bastoscmo.github.io/journal-club/revista/. Ela usa só artigos da seleção (referenciados pelo `id`), então título, autores, link, resumo e BibTeX vêm de `data/selection.json`.
+Depois da seleção, escreva a revista da semana, que aparece em https://bastoscmo.github.io/journal-club/revista/ como um livro de páginas viradas (capa, carta, sumário, tendências, números, cinco matérias em página dupla, giro rápido por tema, quiz e contracapa). Ela usa só artigos da seleção, referenciados pelo `id`; título, autores, link e BibTeX vêm de `data/selection.json`. Os números e o gráfico da semana são calculados pela página a partir de `data/articles.json`. Não repita as notas curtas da página principal: a revista explica com mais calma e liga os artigos entre si.
 
-1. Escolha o **top 5** entre os 20: os mais relevantes para o grupo e com resumo completo (prefira os que têm `abstract` longo ou `resumo`). Varie os temas.
-2. Para cada um, escreva uma matéria curta em português e em inglês:
-   - `chapeu`: tema em 2 ou 3 palavras (ex.: "Métodos · Éxcitons");
-   - `titulo`: título de revista, curto e atraente, sem exagerar o resultado;
-   - `linha_fina`: uma frase que explica a matéria;
-   - `materia`: 3 ou 4 parágrafos (pergunta do trabalho, método, resultado principal, por que importa);
-   - `ficha`: `metodo` e `sistema`, curtos;
-   - `conexoes`: 1 a 3 `id` de outros artigos da seleção que conversam com este.
-3. Escreva a `manchete` da capa (uma frase leve sobre a semana) e a `abertura` (2 ou 3 frases que resumem a edição).
-4. Distribua os outros 15 no `giro`, agrupados em 4 a 6 temas, com uma `linha` curta por artigo.
-5. Todos os textos são objetos `{"pt": ..., "en": ...}` (em `materia`, listas de parágrafos). A regra das notas públicas vale aqui também: só tema e método, e não invente números que não estejam no resumo.
-6. Grave em `data/revista.json` e em `data/revistas/AAAA-MM-DD.json`, no formato:
+Todos os textos são objetos `{"pt": ..., "en": ...}`; onde há vários parágrafos, cada idioma é uma lista. Vale a regra das notas públicas: só tema e método, e não invente números que não estejam no resumo.
 
-```json
-{"semana": "2026-12-14", "titulo": "14 a 18 de dezembro", "gerado": "2026-12-14",
- "manchete": {"pt": "...", "en": "..."}, "abertura": {"pt": "...", "en": "..."},
- "top": [{"id": "...", "chapeu": {}, "titulo": {}, "linha_fina": {}, "materia": {"pt": ["..."], "en": ["..."]},
-          "ficha": {"metodo": {}, "sistema": {}}, "conexoes": ["..."]}],
- "giro": [{"tema": {}, "itens": [{"id": "...", "linha": {}}]}]}
-```
+1. **Capa**: `manchete` (frase leve sobre a semana), `abertura` (2 ou 3 frases), `capa.arte` e `edicao` (número da edição, contando a partir de 1 em 2026-12-14).
+2. **Top 5**: escolha os 5 mais relevantes entre os 20, de preferência com resumo completo, e varie os temas. Para cada um:
+   - `chapeu` (2 ou 3 palavras), `titulo` (de revista, curto, sem exagerar o resultado), `linha_fina` (uma frase);
+   - `materia`: 4 parágrafos (pergunta, método, resultado, por que importa);
+   - `destaque`: uma frase curta para citação em destaque;
+   - `ficha`: `metodo` e `sistema`; `conexoes`: 1 a 3 `id` de outros artigos da seleção;
+   - `arte`: estilo da ilustração gerada (ver lista abaixo), que combine com o assunto.
+3. **Tendências**: `tendencias.titulo` e `tendencias.texto`, com 3 parágrafos. Cada parágrafo começa com uma frase curta terminada em ponto (vira o título do parágrafo) e explica um fio que liga vários artigos da semana.
+4. **Giro rápido (o resumão)**: os outros 15 artigos em 4 a 6 temas. Cada tema tem `tema`, `arte`, `texto` (2 ou 3 parágrafos que explicam o que cada artigo faz, citando os sistemas e métodos, e um último parágrafo começando com "A tendência:" / "The trend:") e `itens` (`id` + `linha`, um rótulo de 2 a 4 palavras).
+5. **Quiz**: `quiz` com 4 perguntas sobre os artigos da edição, cada uma com `id`, `pergunta`, 3 `opcoes`, `certa` (índice da correta) e `explica`. Varie a posição da resposta certa.
 
-Confira que os 20 `id` aparecem exatamente uma vez (5 no `top`, 15 no `giro`). O GitHub Actions gera `data/revistas/index.json` e apaga revistas com mais de `dias_selecoes` dias. Faça o commit da revista junto com a seleção.
+Estilos de `arte`: `moire` (rede moiré), `torcao` (camadas torcidas), `espectro` (picos espectrais), `rede` (rede neural), `luz` (cavidade e luz), `passeio` (passeio aleatório, estatística), `favo` (favo de mel, materiais 2D), `sensor` (moléculas sobre superfície), `ions` (íons em canais, baterias), `cristal` (cristais).
+
+Grave em `data/revista.json` e em `data/revistas/AAAA-MM-DD.json`. Confira que os 20 `id` aparecem exatamente uma vez (5 no `top`, 15 no `giro`). O GitHub Actions gera `data/revistas/index.json` e apaga revistas com mais de `dias_selecoes` dias. Use `data/revistas/2026-12-14.json` como modelo de formato. Faça o commit da revista junto com a seleção.
 
 Não preencha `resumo` nem `bibtex`: depois do push, o GitHub Actions (`scripts/enrich.py`) busca o resumo completo e o BibTeX de cada artigo selecionado no Crossref/OpenAlex e atualiza o índice de semanas (`data/selecoes/index.json`).
