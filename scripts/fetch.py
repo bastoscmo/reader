@@ -188,7 +188,10 @@ def main():
                 try:
                     req = urllib.request.Request(f["url"], headers={"User-Agent": UA})
                     with urllib.request.urlopen(req, timeout=60) as r:
-                        arts = parse_feed(r.read(), f["nome"], f.get("editora", ""))
+                        raw = r.read()
+                    arts = parse_feed(raw, f["nome"], f.get("editora", ""))
+                    if not arts:
+                        print(f"vazio: {f['nome']}: {len(raw)} bytes: {raw[:600]!r}", file=sys.stderr)
                 except Exception as e:
                     err = e
             if arts is None and f.get("issn"):
