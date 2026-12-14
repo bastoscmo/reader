@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:07Z",
+ "updated": "2026-12-14T03:15Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -269,6 +269,120 @@
    "nome": "Nat. Commun.",
    "ok": true,
    "itens": 8,
+   "via": "rss"
+  },
+  {
+   "nome": "Adv. Mater.",
+   "ok": true,
+   "itens": 263,
+   "via": "rss"
+  },
+  {
+   "nome": "Adv. Funct. Mater.",
+   "ok": true,
+   "itens": 223,
+   "via": "rss"
+  },
+  {
+   "nome": "Small",
+   "ok": true,
+   "itens": 324,
+   "via": "rss"
+  },
+  {
+   "nome": "Adv. Theory Simul.",
+   "ok": true,
+   "itens": 11,
+   "via": "rss"
+  },
+  {
+   "nome": "Adv. Electron. Mater.",
+   "ok": true,
+   "itens": 97,
+   "via": "rss"
+  },
+  {
+   "nome": "J. Chem. Phys.",
+   "ok": true,
+   "itens": 51,
+   "via": "crossref"
+  },
+  {
+   "nome": "Appl. Phys. Lett.",
+   "ok": true,
+   "itens": 59,
+   "via": "crossref"
+  },
+  {
+   "nome": "J. Appl. Phys.",
+   "ok": true,
+   "itens": 40,
+   "via": "crossref"
+  },
+  {
+   "nome": "APL Mater.",
+   "ok": true,
+   "itens": 0,
+   "via": "crossref"
+  },
+  {
+   "nome": "Science",
+   "ok": true,
+   "itens": 42,
+   "via": "rss"
+  },
+  {
+   "nome": "Sci. Adv.",
+   "ok": true,
+   "itens": 76,
+   "via": "rss"
+  },
+  {
+   "nome": "Matter",
+   "ok": true,
+   "itens": 71,
+   "via": "rss"
+  },
+  {
+   "nome": "Joule",
+   "ok": true,
+   "itens": 66,
+   "via": "rss"
+  },
+  {
+   "nome": "J. Mater. Sci.",
+   "ok": true,
+   "itens": 20,
+   "via": "rss"
+  },
+  {
+   "nome": "J. Mol. Model.",
+   "ok": true,
+   "itens": 20,
+   "via": "rss"
+  },
+  {
+   "nome": "Discover Materials",
+   "ok": true,
+   "itens": 20,
+   "via": "rss"
+  },
+  {
+   "nome": "arXiv cond-mat.mtrl-sci",
+   "ok": true,
+   "itens": 0,
+   "via": "rss"
+  },
+  {
+   "nome": "arXiv cond-mat.mes-hall",
+   "ok": true,
+   "itens": 0,
+   "via": "rss"
+  },
+  {
+   "nome": "arXiv physics.comp-ph",
+   "ok": true,
+   "itens": 0,
    "via": "rss"
   }
  ],
@@ -706,6 +820,40 @@
    "date": "2026-12-14",
    "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002420?dgcid=rss_sd_all",
    "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Reconciling the surface and bulk oxygen vacancies in ITO for efficient inverted perovskite solar cells",
+   "authors": "Dongbo Zhang, Keonwoo Park, Seung-Gu Choi, Dong-Jun Lee, Jiaming Miao, Peide Zhu, Peiyan Zhang, Yuanming Peng, Xinyi Fan, Yuqi Bao, Wenting Zheng, Jae-Hwan Kim, Seo-Ryoung Lee, Carolin M. Sutter-Fella, Ying Zhou, Yong Zhang, Jin-Wook Lee",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "2D perovskite as three-in-one interface modifier for efficient Pb-Sn perovskite solar cells and all-perovskite tandems",
+   "authors": "Zelin Wang, Jin Liu, Xiaojia Zhao, Weiyin Gao, Yuexin Lin, Yang Lan, Chen Zhang, Wangyue Li, Rui Huang, Fan Yang, Changshun Chen, Jia Guo, He Dong, Lingfeng Chao, Guichuan Xing, Yonghua Chen, Chao Liang, Chenxin Ran, Wei Huang",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
    "score": 5,
    "tags": [
     "2D",
@@ -1219,6 +1367,23 @@
    ]
   },
   {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Conformal growth of hexagonal boron nitride on three-dimensional nanoporous metals for electronic modulation in electrocatalysis",
+   "authors": "Guoan Wang, Christopher Florencio Aleman, Longfei Guo, Linshan Zhu, Yahao Wang, Ang Xiao, Qinhao Liu, Ping Guo, Hua-Jun Qiu, Mingwei Chen",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
    "doi": "",
    "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
@@ -1475,6 +1640,390 @@
    ]
   },
   {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Tailoring metal–oxygen covalency of 3 d -based perovskite oxides for ultrawide-potential-window and ampere-level hydrogen peroxide electrosynthesis",
+   "authors": "Beibei Wang, Zheng Tang, Bin Chen, Huanhuan Tao, Lingjie Yuan, Chien-Te Chen, Chang-Yang Kuo, Shaochun Tang, Zhiwei Hu, Yinlong Zhu",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Exciton-phonon interaction suppression enables efficient near-infrared perovskite quantum dot LEDs",
+   "authors": "Ying-Ying Pan, Jia-Lin Pan, Hua-Hui Li, Wan-Shan Shen, Shuai-Hao Xu, Meng-Jiao Li, Xin Gu, Kejun Liu, Ya-Kun Wang, Liang-Sheng Liao",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ultraviolet exciton-polaritons in silver phenylthiolate",
+   "authors": "Bongjun Choi, Bonnie Chen, Thuc T. Mai, Rahul Rao, Adam D. Alfieri, Du Chen, Peijun Guo, Ha-Reem Kim, Michael A. Altvater, Nicholas A. Glavin, Deep Jariwala",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "High-throughput screen printing of solution-processable cholesteric liquid crystal materials enables full-color stereoscopic 3D displays",
+   "authors": "Yue Wu, Ran Bi, Yufan Feng, Yuan Liu, Yanzhao Yang, Wei Feng, Ling Wang",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Control of spin-to-charge conversion by chirality switching of spin texture in a three-dimensional hybrid perovskite",
+   "authors": "Chunmei Wang, Zhengqing Wei, Jingying Wang, Tongpeng Zhao, Kang Du, Xiaobin Chen, Chuanxiang Sheng, Lingling Tao, Tao Liu, Zhaoguo Qiu, Zhao-Hua Cheng, Qinghai Song, Haoliang Liu",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Target-oriented generative inverse design of thermoelectric generators",
+   "authors": "Airan Li, Longquan Wang, Xinzhi Wu, Gang Wu, Jayachandran Babu, Tianqi Deng, Tiejun Zhu, Takao Mori",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Benchmarking wafer-scale perovskite/silicon tandems",
+   "authors": "Tao Song, David Hinken, Sebastian Denke, Karsten Bothe, Nikos Kopidakis",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells",
+   "authors": "Ziwei Li, Zhujie Wu, Xijie Li, Xueyun Mai, Wei Xiong, Lei Liu, Fengjin Yang, Weizi Cai, Guizhi Zhang, Huashang Rao, Xinhua Zhong, Zhenxiao Pan",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells",
+   "authors": "Chenli Zhao, Tianyi Zhu, Weijie Chen, Denghui Ma, Gaoyin Wang, Jialei Zheng, Zhao Qi, Pengpeng Dong, Ziyue Wang, Haiyang Chen, Yunxiu Shen, Jianlin Yao, Yaowen Li",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial redox mediation enables efficient, stable wide-bandgap perovskites for perovskite-organic tandem solar cells",
+   "authors": "Fanbo Feng, Lingchen Kong, Yiming Yang, Xiaofeng Huang, Kai-Kai Liu, Mingqian Chen, Alex K.-Y. Jen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Accelerated aging replicates spatially non-uniform degradation modes observed in outdoor-aged perovskite solar cells",
+   "authors": "Ulas Erdil, Lars Bergenholtz, Mark Khenkin, Marko Remec, Florian Ruske, René Schwiddessen, Guillermo Farias-Basulto, Philippe Holzhey, Erik Wutke, Quiterie Emery, Wander Max Bernardes de Araujo, Lorenzo Angiolini, Roland Mainz, Bernd Stannowski, Steve Albrecht, Eugene A. Katz, Rutger Schlatmann, Antonio Abate, Carolin Ulbrich, Andreas Bartelt",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Efficient organic photovoltaics with thermalization-controlled exciton management",
+   "authors": "Yuan Li, Zhaoyun Jin, Chuanlin Gao, Zhengfei Wang, Yongxi Li, Shaokuan Gong, Chengcheng Wu, Xin Hong, Jiazhi Meng, Tonghui Wang, Zhenghao Liu, Yihui Chen, Xihan Chen, Hongbin Wu, Jiangyu Li, Bin Liu, Xugang Guo, Feiyu Kang, Guangye Zhang, Guodan Wei",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thermal effects in perovskite solar cells",
+   "authors": "Mingzhe Zhu, Sirui Han, Zhongmin Zhou",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells",
+   "authors": "Xiaofeng Huang, Geping Qu, Qifan Feng, Ze-Fan Yao, Shulin Chen, Chaowei Zhao, Deng Wang, Baobing Fan, Wenlin Jiang, Yuanjia Ding, Martin Stolterfoht, Alex K.-Y. Jen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "High efficiency through light management in semitransparent perovskite-organic tandem modules for window-integrated photovoltaics",
+   "authors": "Jessica Barichello, Michael Wagner, Eswaran Jayaraman, Francesco Viero, Karen Forberich, Robin Basu, Mehrad Ahmadpour, Irina Vyalih, Sambathkumar Balasubramanian, Vida Turkovic, Jani Lamminaho, Hans-Joachim Egelhaaf, Andreas Distler, Søren Peder Madsen, Jacek Fiutowski, Chun Yuen Ho, David Tanenbaum, Markus Babin, Sune Thorsteinsson, Peter Behrensdorff Poulsen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Regulating carrier transport and oxychloride interphase formation by increasing configurational complexity in solid-state halide electrolytes",
+   "authors": "Zhuo Yu, Yubo Wang, Ning Chen, Linda F. Nazar",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002734?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Stress-relieving interface enabled by interlocking ionic polycarbolong for efficient and stable inverted perovskite solar cells",
+   "authors": "Yang Yang, Shiyan Chen, Ruihao Chen, Zhiyuan Dai, Zhiyu Fang, Haiping Xia, Hongqiang Wang",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002734?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001819?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "AI-assisted multi-objective hole-selective contact design for perovskite photovoltaics",
+   "authors": "Yuejia Sun, Wei Fan, Qiqi Liu, Jiahui Shen, Pingdong Wei, Yuexin Liu, Qingqing Liu, Shaochen Zhang, Jingjing Zhou, Xiaonan Wang, Xin Wu, Mengqi Han, Jingjing Xue, Bowen Zhu, Yaochu Jin, Hanqing Jiang, Rui Wang",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001819?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001856?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interface-mediated crystallization enables PEDOT:PSS-free all-perovskite tandems with 29.1% efficiency and enhanced durability",
+   "authors": "Fengzhu Li, Deng Wang, Jiamin Xu, Yunfan Wang, Wenlin Jiang, Jie Zeng, Mingqian Chen, Manuel Kober-Czerny, Xia Lei, Fion Sze Yan Yeung, Sai-Wing Tsang, Francis R. Lin, Hin-Lap Yip, Henry J. Snaith, Yen-Hung Lin, Baomin Xu, Alex K.-Y. Jen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001856?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001790?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Octahedral distortion-induced defect formation leads to Sn(II) oxidation in perovskite tandem solar cells",
+   "authors": "Yang Jiang, Mingyu Hu, Zhi-Wen Yin, Yue-Yu Xu, Yusong Xiao, Zhangwang Guo, Ji-Hong Zheng, Chen-Quan Yang, Ye Yuan, Shihe Yang, Yuanyuan Zhou, Yi-Bing Cheng, Mathias Uller Rothmann, Wei Li",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001790?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001765?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Homogeneously distributed self-assembled molecules for efficient and scalable perovskite/silicon tandem solar cells",
+   "authors": "Lu Zhao, Zijing Chu, Shuncheng Yang, Henan Feng, Bo Wang, Xuntian Zheng, Xinrui Han, Jiajia Hong, Runnan Liu, Enzuo Wang, Jie Wen, Dandan Yan, Cong Chen, Jian Xu, Renxing Lin, Wenchi Kong, Hairen Tan",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001765?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001728?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Disentangling ion migration from artifacts in high-fidelity ToF-SIMS depth profiling of perovskite solar cells",
+   "authors": "Nico Fransaert, Jean V. Manca, Shabnam Ahadzadeh, Bart Ruttens, Jan D’Haen, Dirk Valkenborg, Bart Cleuren, Bart Vermang, Aslihan H. Babayigit",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001728?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126001686?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Molecular coordination stabilizes built-in electric fields for efficient perovskite solar cells",
+   "authors": "Ying Chen, Dejian Yu, Xiaosong Qiu, Hao Gu, Jia Guo, Yuexin Lin, Bingzhe Wang, Junmin Xia, Tao Sheng, Shengwen Li, Shi Chen, Chao Liang, Ying Li, Tae-Woo Lee, Guichuan Xing",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001686?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Singlet fission and triplet transfer to a metal halide perovskite absorber",
+   "authors": "Yutong Ren, Manting Gui, Maayan Persky Poss, Elyasaf D. Newman, Hui Taou Kok, Quinn C. Burlingame, Yueh-Lin Loo, Igal Levine, Dan Oron, Barry P. Rand, Antoine Kahn",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1039/d6tc02802k",
    "doi": "10.1039/d6tc02802k",
    "title": "Isolated [BiI 6 ] 3-octahedra in a zero-dimensional hybrid bismuth iodide perovskite enable ultralow-voltage switching and high-gain ultraviolet photodetection",
@@ -1559,6 +2108,24 @@
    ]
   },
   {
+   "id": "10.1007/s00894-026-07109-4",
+   "doi": "10.1007/s00894-026-07109-4",
+   "title": "Corrosion protection performance of gentisic acid–intercalated NiFeCe-LDH/C3N6-modified epoxy coatings for sports steel: molecular simulation",
+   "authors": "",
+   "abstract": "Context The corrosion protection mechanisms of epoxy coatings reinforced with gentisic acid (GA)–intercalated NiFeCe-LDH/C3N6 heterostructures were systematically investigated using density functional theory (DFT) calculations and molecular dynamics (MD) simulations. The results demonstrated that the NiFeCe-LDH/C3N6 heterostructure exhibited favorable interfacial stability, with a binding energy of −2.653 eV and an electron transfer of approximately 0.23 |e| from NiFeCe-LDH to C3N6. GA exhibited strong adsorption on the Fe surface, with an adsorption energy of −1.983 eV. Furthermore, the adsorption energies of GA and Cl− on the heterostructure were −5.465 and −6.398 eV, respectively, providing a thermodynamic basis for competitive anion exchange and potential Cl−-triggered GA release. MD simulations revealed that the NiFeCe-LDH/C3N6-modified epoxy coating exhibited lower mean square disp",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1007/s00894-026-07109-4",
+   "seen": "2026-12-14T03:15Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "10.1038/s41699-026-00760-8",
    "doi": "10.1038/s41699-026-00760-8",
    "title": "Wafer-scale waveguide-integrated graphene optoelectronic mixers",
@@ -1586,6 +2153,40 @@
    "date": "2026-12-11",
    "url": "https://doi.org/10.1039/d6tc03257e",
    "seen": "2026-12-14T03:05Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0354732",
+   "doi": "10.1063/5.0354732",
+   "title": "Laser-induced microbubble-mediated self-diffraction from optically trapped MoS2 particles",
+   "authors": "Muhammad Khalid, Muhammad Javed Qasim, Jeeban Bastola and Shaohua Tao",
+   "abstract": "Spatial self-phase modulation and self-diffraction phenomena in two-dimensional (2D) materials have attracted considerable attention for investigating nonlinear optical responses and wavefront manipulation. Previous studies have mainly attributed diffraction ring formation in 2D material systems to intrinsic nonlinear refractive index modulation. In this Letter, we demonstrate controllable microbubble-mediated self-diffraction generated from optically trapped molybdenum disulfide (MoS2) particles under continuous-wave laser excitation. The strong optical absorption of MoS2 enables localized photothermal conversion, resulting in the formation of a stable vapor microbubble at the particle–water interface. By axially tuning the laser focus, the microbubble-induced phase modulation produces tunable concentric diffraction rings. A theoretical model based on bubble-induced phase modulation and",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1063/5.0354732",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0355706",
+   "doi": "10.1063/5.0355706",
+   "title": "Gate adjustable MoTe2/Bi2Te3 heterojunction photodetectors",
+   "authors": "Wenyu Lei, Baolin Zhao, Jin Xie, Jie Yang, Minyan Liu, Xiaokun Wen and Wenfeng Zhang",
+   "abstract": "van der Waals heterojunctions based on two-dimensional (2D) materials have attracted tremendous attention for their potential applications in optoelectronic devices. Herein, we demonstrated a self-driven photodetector device based on MoTe2/Bi2Te3 van der Waals heterojunction. Through electrostatic gating, the MoTe2/Bi2Te3 heterojunction can be dynamically tuned from a P–n to N–n junction, and under zero bias with 900 nm light illumination, the photocurrent transition changes from negative to positive with the corresponding responsivity (R) and specific detectivity (D*) varying from 0.018 to 0.41 A W−1 and from 2.24 × 1011 to 1.08 × 1012 Jones, respectively. Furthermore, the MoTe2/Bi2Te3 heterojunction photodetector exhibits an ultrafast response speed of 24 ns and a high dynamic response bandwidth over 2 MHz. Our investigation enhances the understanding of 2D heterojunctions for designin",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1063/5.0355706",
+   "seen": "2026-12-14T03:15Z",
    "score": 5,
    "tags": [
     "2D",
@@ -1624,6 +2225,39 @@
    "tags": [
     "2D",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0366205",
+   "doi": "10.1063/5.0366205",
+   "title": "Synchronous half-Se slip substantially lowers the generalized stacking fault energy barrier of Bi2O2Se",
+   "authors": "Jiangnan Xie and Wenbin Li",
+   "abstract": "The two-dimensional layered semiconductor Bi2O2Se has attracted significant attention due to its excellent carrier transport properties and air stability, making it a promising candidate for next-generation nanoelectronic devices. However, its plastic deformation behavior remains largely unexplored. In this work, based on first-principles calculations, we identify a lower-energy generalized stacking fault energy branch in Bi2O2Se associated with synchronous displacement of half of the slip-plane Se atoms with the upper [Bi2O2]2+ layer. The energy barrier associated with this “half-Se following” mechanism is reduced by approximately 40% relative to the conventional slip scheme, in which the Se atoms in the slip plane remain near their original lattice sites. These results provide atomic-scale insight into the homogeneous sliding-energy landscape of Bi2O2Se and identify cooperative Se rear",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1063/5.0366205",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aed7152",
+   "doi": "10.1126/sciadv.aed7152",
+   "title": "Neo-interaction of mutant KRAS with Janus kinase 1",
+   "authors": "Cong Tang, Dacheng Fan, Xiulei Mo, Qiankun Niu, Andrey A. Ivanov, Jun Yang, Jun Qin, Ruiyang Bai, Xuan Yang, Yuhong Du, Fadlo R. Khuri, Suresh Ramalingam, Haian Fu",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1126/sciadv.aed7152",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
    ]
   },
   {
@@ -1701,6 +2335,86 @@
    "date": "2026-12-11",
    "url": "https://doi.org/10.1039/d6dd00858e",
    "seen": "2026-12-14T03:05Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0332607",
+   "doi": "10.1063/5.0332607",
+   "title": "Exciton–plasmon coupling in BNQDs–AgNP hybrids for efficient photoelectrochemical water splitting and photodetector response",
+   "authors": "Swapnasagar Sahu and Laxmi Narayan Tripathi",
+   "abstract": "We demonstrate exciton–plasmon interaction in a boron nitride quantum dots (BNQDs)–silver nanoparticle (Ag NP) hybrid for photoresponse and charge-transfer enhancement in photoelectrochemical water-splitting applications. The hybrid shows strong optical absorption, strong quenching, and photoluminescence redshift compared to pristine BNQDs. The near-field effect due to the role of silver as an optical antenna enhances light–matter interactions, and Schottky barriers at the interface of AgNPs and BNQDs promote efficient electron–hole separation. Furthermore, fluorescence lifetime measurements confirmed faster carrier extraction in the hybrid sample S5 (BN:Ag::4:1, particle ratio) with a decay time of 1.03 ns compared with 1.86 ns in bare BNQDs. A higher photocurrent value of 0.0205 μA was observed in the hybrid S1, containing a BN: Ag::41:1 number of particles, and the Rct value of 515 Ω ",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1063/5.0332607",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0360471",
+   "doi": "10.1063/5.0360471",
+   "title": "Recent advances in atomistic simulations of hydrogen embrittlement in carbon steels: From Fe–H and Fe–C to Fe–C–H systems",
+   "authors": "Xiongwei He, Fan-Shun Meng, Yanjing Su, Lijie Qiao, Shigenobu Ogata and Lei Gao",
+   "abstract": "Hydrogen embrittlement remains a critical challenge for the reliable application of carbon steels in hydrogen-energy infrastructure. Atomistic simulations, particularly molecular dynamics, provide direct access to hydrogen transport, H–defect interactions, plastic deformation, and fracture at length and time scales that are difficult to resolve experimentally. This review examines recent progress in atomistic models, interatomic potentials, and simulation applications for Fe–H, Fe–C, and Fe–C–H systems. Fe–H simulations establish the fundamental effects of hydrogen on diffusion, trapping, defect interactions, grain boundary deformation, and crack propagation, whereas Fe–C simulations provide the hydrogen-free basis for carbon transport, dislocation interactions, phase transformations, cementite deformation, and ferrite–cementite interfaces. Empirical interatomic potentials remain valuabl",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1063/5.0360471",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aeg8389",
+   "doi": "10.1126/sciadv.aeg8389",
+   "title": "A data-driven framework for rethinking global biodiversity hotspots",
+   "authors": "Xin Liu, David Lindenmayer, Colin A. Chapman, Paul A. Garber, Rong Li, Cyril C. Grueter, Ruidong Wu, Yin Yang",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1126/sciadv.aeg8389",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aeh3739",
+   "doi": "10.1126/sciadv.aeh3739",
+   "title": "Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion",
+   "authors": "Yanning Dai, Chenyu Tang, Ruizhi Zhang, Wenyu Yang, Yilan Zhang, Yuhui Wang, Junliang Chen, Xuhang Chen, Ruimou Xie, Yangyue Cao, Qiaoying Li, Jin Cao, Tao Li, Hubin Zhao, Yu Pan, Arokia Nathan, Xin Gao, Peter Smielewski, Shuo Gao",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1126/sciadv.aeh3739",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aee0404",
+   "doi": "10.1126/sciadv.aee0404",
+   "title": "Delta-Marches: Generative AI–based image synthesis to decode disease-driving morphologic transformations",
+   "authors": "Thuong Nguyen, Vandana Panwar, Vipul Jarmale, Averi Perny, Cecilia Dusek, Qi Cai, Payal Kapur, Gaudenz Danuser, Satwik Rajaram",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1126/sciadv.aee0404",
+   "seen": "2026-12-14T03:15Z",
    "score": 3,
    "tags": [
     "ML e IA"
@@ -1831,6 +2545,40 @@
    ]
   },
   {
+   "id": "10.1063/5.0359280",
+   "doi": "10.1063/5.0359280",
+   "title": "Machine learning-based fast and noise-resilient analysis of optically detected magnetic resonance spectra for nitrogen-vacancy center quantum sensing",
+   "authors": "Yaoting Cai, Yiting Yang, Die Fang, Zhaohua Pan, Ye Wang, Yurui Guo, Tianxiang Hu, Ming Guan, Guoqiang Zhang, Shansi Dong, Wuhui Chen, Jing-Wei Fan and Bing Chen",
+   "abstract": "Nitrogen-vacancy (NV) centers in diamond enable high-sensitivity quantum sensing via optically detected magnetic resonance (ODMR); however, practical ODMR analysis is often limited by low signal-to-noise ratios and the poor robustness of conventional Lorentzian least squares (LS) fitting, especially for closely spaced resonance peaks. In this work, we propose a lightweight one-dimensional convolutional neural network for fast and noise-resilient extraction of ODMR resonance peak positions. A large synthetic dataset is generated using Lorentzian parameters derived from experimental measurements and augmented with controlled Gaussian noise to emulate realistic conditions. The trained network directly predicts peak locations without explicit curve fitting. Compared with LS fitting, the proposed method achieves higher accuracy and robustness under strong noise and small peak separations whil",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1063/5.0359280",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0364285",
+   "doi": "10.1063/5.0364285",
+   "title": "Composition-controlled interfacial bonding of hexagonal boron nitride in a high-entropy alloy",
+   "authors": "S. V. Erohin, D. V. Shtansky and P. B. Sorokin",
+   "abstract": "Using graph neural network interatomic potential simulations, we demonstrate composition-controlled interfacial bonding of hexagonal boron nitride (h-BN) in an AlCoCrCuFeNi high-entropy alloy (HEA) matrix. In the equiatomic alloy, Al and Cu are depleted at short h-BN–metal contacts, whereas Co, Cr, Fe, and Ni preferentially stabilize chemically bonded B–metal and N–metal environments. Guided by this interfacial order, the alloy composition was varied from the equiatomic state toward CoCrFeNi-rich, AlCu-poor compositions. For (AlCu)0.5(CoCrFeNi)1.25, the fully bonded h-BN/HEA interface becomes energetically preferred over weakly or partially bonded states. The short-contact interface exhibits an ideal sliding stress of approximately 13 GPa, several orders of magnitude above those of pristine h-BN interfaces with Al. The bonded h-BN sheets also provide tunable anisotropic elastic reinforce",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1063/5.0364285",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1088/1361-6528/aec607",
    "doi": "10.1088/1361-6528/aec607",
    "title": "Interband and free-carrier optical response of metallenes",
@@ -1862,6 +2610,57 @@
    "tags": [
     "2D",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/adts.70614",
+   "doi": "10.1002/adts.70614",
+   "title": "Effects of External Electric Field on Lithium Adsorption and Diffusion Properties on Cu(111) Single Crystal and BeN3 Monolayer",
+   "authors": "Xiaoli Cheng, \nShu Li, \nMinghua Chen",
+   "abstract": "Advanced Theory and Simulations, Volume 9, Issue 12, December 2026.",
+   "journal": "Adv. Theory Simul.",
+   "editora": "Wiley",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1002/adts.70614",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0349541",
+   "doi": "10.1063/5.0349541",
+   "title": "Tunable electronic structure and transport properties of unpassivated blue phosphorene nanoribbons via size and strain modulation",
+   "authors": "Kexin Lv, Na Liu, Bingjie Wang, Xunguang Luo and Kailun Yao",
+   "abstract": "We investigate the electronic structure and transport properties of unpassivated armchair and zigzag blue phosphorene nanoribbons (ABPNRs and ZBPNRs) via density functional theory (DFT) combined with the non-equilibrium Green's function (NEGF) method. ABPNRs are direct bandgap semiconductors with a bandgap gradually widening as the ribbon width increases, while ZBPNRs exhibit metallic behavior within the non-spin-polarized approximation. Two-terminal devices based on ABPNRs show width-dependent threshold biases, and ZBPNR devices present prominent negative differential resistance (NDR). Both devices show length-independent transmission characteristics within the coherent DFT-NEGF model, which corresponds to the ballistic limit. Applied strain induces a direct-to-indirect bandgap transition and bandgap rearrangement in ABPNRs, thereby raising the threshold bias and reducing the current. F",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1063/5.0349541",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0351026",
+   "doi": "10.1063/5.0351026",
+   "title": "Valley-dependent spin polarization and anisotropic spin transport in two-dimensional altermagnetic Lieb-lattice semiconductor Fe2MoS4",
+   "authors": "Kangqi Sha, Hui Zeng and Jun Zhao",
+   "abstract": "Using first-principles calculations combined with Wannier-based tight-binding and semiclassical Boltzmann transport theory, we study the electronic, optical, and spin transport properties of the two-dimensional Lieb-lattice altermagnetic semiconductor Fe2MoS4. The monolayer is a stable altermagnetic semiconductor with a magnetic anisotropy energy of 0.356 meV and an out-of-plane easy axis. The opposite spin polarization and Berry curvature at the X and Y valleys lead to strong circular dichroism and anisotropic optical responses. We further show that uniaxial strain provides effective ways to tune the spin-valley properties and valley splitting. It is anticipated that an almost completely spin-polarized transport is obtained at a hole concentration of 0.05 holes per formula unit without the spin–orbit coupling, and the spin-dependent conductivity exhibits strong in-plane anisotropy impos",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1063/5.0351026",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
    ]
   },
   {
@@ -1961,6 +2760,54 @@
    ]
   },
   {
+   "id": "10.1002/adfm.80222",
+   "doi": "10.1002/adfm.80222",
+   "title": "Cation‐Oxygen Coupled‐Engineering of Zirconium‐Based Halides for Long‐Cycle all‐Solid‐State Lithium Batteries",
+   "authors": "Jingrong Wang, \nMeng Wu, \nYang Huang, \nXiang Qi, \nPeng Lei, \nLi‐Zhen Fan",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1002/adfm.80222",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80094",
+   "doi": "10.1002/adfm.80094",
+   "title": "Aluminum‐Microarray‐Engineered Optoelectronic Synaptic Transistors with Excitatory‐Inhibitory Coupling for Retina‐Inspired Machine Vision",
+   "authors": "Hangfei Li, \nSunyingyue Geng, \nMing Liang Jin, \nShuangqing Fan, \nJie Su",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1002/adfm.80094",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1126/science.aee1827",
+   "doi": "10.1126/science.aee1827",
+   "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+   "authors": "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff",
+   "abstract": "Science, Volume 394, Issue 6829 , December 2026.",
+   "journal": "Science",
+   "editora": "AAAS",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1126/science.aee1827",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1039/d6ta07862a",
    "doi": "10.1039/d6ta07862a",
    "title": "Machine-Learning-Guided Design of Transition-Metal-Doped TMD Interfaces for Transformer Fault-Gas Sensing",
@@ -1976,6 +2823,60 @@
     "2D",
     "ML e IA",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76403",
+   "doi": "10.1002/smll.76403",
+   "title": "Emerging Strategies for Halide Double Perovskite CO2 Photocatalysis: From Intrinsic Defect Control to Advanced Heterostructure Engineering",
+   "authors": "Adeniyi S. Ogunlaja, \nDundappa Mumbaraddi, \nVincent O Nyamori, \nAbdessadek Lachgar",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76403",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76058",
+   "doi": "10.1002/smll.76058",
+   "title": "Selenium Vacancy‐Enabled 2D Bi2O2Se Optoelectronic Synapses for Neuromorphic Vision Processing",
+   "authors": "Fang Yang, \nXin Ju, \nZhaofu Cheng, \nJiayi Li, \nWeifan Cai, \nWeiwei Zhao, \nHong Kuan Ng, \nMingxi Chen, \nXian Yi Tan, \nWenhui Wang, \nShisheng Li, \nYue Luo, \nGuoqiang Xu, \nZhenhua Ni, \nJunpeng Lu, \nDongzhi Chi, \nHongwei Liu, \nDiing Shenp Ang, \nJing Wu",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76058",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0360981",
+   "doi": "10.1063/5.0360981",
+   "title": "QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules",
+   "authors": "Bin Zhang, Weiliang Ma, Zhengzhong Kang, Huawei Luo and Zhongjie Li",
+   "abstract": "Screening energetic molecules often prioritizes detonation performance and overlooks chemical-stability risks indicated by local weak bonds. Here, we combine the quantum theory of atoms in molecules with an equivariant graph neural network to develop a quantum-topological hybrid equivariant graph neural network. The model takes two-dimensional topology, xTB descriptors, and a three-dimensional spatial graph as inputs. It predicts a molecular-volume-based density calibrated against experimental crystal densities (ρ), gas-phase enthalpy of formation (ΔHf,g), and the HOMO–LUMO gap (ΔEHL). It also predicts bond dissociation energy and electron density at the bond critical point of the selected bond (ρBCP). These outputs support a joint assessment of performance-related properties and local electronic structure. We then designed and screened a set of energetic-molecule candidates with strong ",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0360981",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT"
    ]
   },
   {
@@ -2010,6 +2911,24 @@
    "tags": [
     "Óptica e éxcitons",
     "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07063-1",
+   "doi": "10.1007/s00894-026-07063-1",
+   "title": "Unveiling porous BX (X=S, Se, Te) monolayers for the efficient capture and monitoring of toxic NO and H_2S gases",
+   "authors": "",
+   "abstract": "Context We present a first-principles investigation of porous hexagonal BX monolayers (X = S, Se, and Te) and their interactions with H_2S and NO. The proposed sheets exhibit strong cohesive bonding, dynamically stable phonon spectra within the present computational description, mechanically stable elastic responses, and structural persistence during 10 ps ab initio molecular dynamics simulations at 300 K. These results support local dynamical, mechanical, and short-time room-temperature stability, although thermodynamic stability against elemental and competing phases is not established by the present calculations. The pristine monolayers exhibit semiconducting behavior within the PBE/HSE06 description, with the band gap decreasing from BS to BTe. Adsorption becomes progressively stronger from BS to BTe: the most favorable H_2S adsorption energies are -0.28, -0.73, and -1.13 eV, whereas",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00894-026-07063-1",
+   "seen": "2026-12-14T03:15Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -2081,6 +3000,176 @@
    ]
   },
   {
+   "id": "10.1002/adfm.80163",
+   "doi": "10.1002/adfm.80163",
+   "title": "Synergistic Solvent Strategy for Buried Self‐Assembled Monolayer in Blade‐Coated Scalable Perovskite Solar Cells",
+   "authors": "Bochun Kang, \nJiaxu Zhang, \nWenhao Zhao, \nJianjun Mei, \nJiajun Song, \nLaigang Hu, \nXiaomin Xu, \nHaotian Guo, \nMingjie Li, \nQi Wei, \nZhiqiang Guan, \nFeng Yan",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adfm.80163",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76063",
+   "doi": "10.1002/smll.76063",
+   "title": "Seawater‐Operable Photoelectrochemical Solar‐Blind UV Detectors Enabled by Epitaxial Perovskite Oxide Heterostructures",
+   "authors": "Wentian Zhang, \nShen Zhang, \nQian Yang, \nYuheng Gu, \nAhrong Jeong, \nLong Zhang, \nShun Li, \nJianming Zhang, \nYuqiao Zhang",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76063",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77105",
+   "doi": "10.1002/smll.77105",
+   "title": "Ferroelectric Orientation Dependent Photoluminescence in MoS2/NbOCl2 Heterostructures",
+   "authors": "Wei Chen, \nMeng Ge, \nYing Zhang, \nSiwei Luo, \nZongyu Huang, \nYiwei Hu, \nGang Ouyang, \nXiang Qi",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.77105",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77097",
+   "doi": "10.1002/smll.77097",
+   "title": "Ultrathin Perovskite Nanoplatelets Create Chemically Reactive Interfaces Where Quantum Confinement and Vacancy‐Rich Surfaces Cooperate to Enable Effective C─Cl Bond Activation",
+   "authors": "Sandip Mondal, \nShivangi Pandey, \nSoumyadeep De, \nGyanita Zon Kushwaha, \nVishal Govind Rao",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.77097",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0364236",
+   "doi": "10.1063/5.0364236",
+   "title": "Thermal transport in altermagnetic RuO2: The role of spin–orbit coupling",
+   "authors": "Likun Li, Longwei Han, Jin Li, Chaoyu He, Chao Tang and Tao Ouyang",
+   "abstract": "The ability of spin–orbit coupling (SOC) to modify the electronic and lattice properties of altermagnetic materials makes it an important factor in their lattice thermal transport, even though it is not essential for their characteristic spin splitting. In this work, we systematically investigate the lattice thermal transport in the altermagnetic material RuO2 by combining first-principles calculations, machine-learning interatomic potentials, and the Boltzmann transport equation. Our calculations show that compared with the system without SOC, the lattice thermal conductivity of RuO2 is reduced from 44.5 to 5.1 W/m K after inclusion of SOC, highlighting the critical role of SOC in regulating phonon-mediated thermal transport in this altermagnetic material. Despite the relatively large magnetic anisotropy energy of RuO2, its phonon dispersions remain nearly unchanged upon rotating the ma",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0364236",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0355355",
+   "doi": "10.1063/5.0355355",
+   "title": "Large and tunable spin–orbit coupling in highly strained N-polar AlN/GaN two-dimensional electron gases",
+   "authors": "Yoann Robin, Simon Hurand and Markus Pristovsek",
+   "abstract": "We report the magneto-transport properties of N-polar AlN-based GaN two-dimensional electron gases (2DEGs). The GaN channel in these HEMT structures is highly strained, leading to a large piezoelectric field and strong spin–orbit coupling (SOC). The spin-splitting energy is highly tunable by varying the GaN channel thickness and reaches values as high as 5 meV, far exceeding those observed in standard AlGaN/GaN HEMTs. The linear-in-k SOC parameter is found to be nearly constant (α = 5.5 meV Å) across all samples in this study, as well as in a comprehensive literature review. Using k ⋅ p calculations, this behavior is interpreted as arising from variations in the Rashba and Dresselhaus contributions that approximately cancel each other in such structures. The very high sheet carrier density of the 2DEGs in our N-polar samples provides access to unusually high Fermi wavevectors kF. By taki",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0355355",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0351889",
+   "doi": "10.1063/5.0351889",
+   "title": "Photonic dressing of interband Landau-level transitions enables control of the chiral optical response in silicon-grating-integrated graphene",
+   "authors": "M. Amanollahi, M. Zamani, G. P. Zouros, K. L. Tsakmakidis, N. Papanikolaou and E. Almpanis",
+   "abstract": "We investigate the chiral response of a composite system consisting of magnetized graphene monolayer ribbons integrated with a dielectric grating that supports guided-mode resonances. In the quantum Hall regime, graphene exhibits sharp interband Landau-level transitions that are intrinsically circularly dichroic and dominantly contribute to the Hall conductivity. We show that when a guided photonic mode of a dielectric grating, in contact with the magnetized graphene, is spectrally tuned to an interband Landau-level transition, the resulting photonic dressing of the transition leads to a pronounced enhancement of optical absorption and Faraday response. While the microscopic Landau-level selection rules remain unchanged, the resonant photonic environment strongly reshapes the local optical field at the graphene plane, which enables a redistribution of the chiral response between Faraday ",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0351889",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aeh1594",
+   "doi": "10.1126/sciadv.aeh1594",
+   "title": "Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum",
+   "authors": "Jiaxin Zhao, Qiuyu Shang, Simone Zanotti, Zhe Wang, Xiaodan Lyu, Kevin Dini, Liheng An, Nathan Wei En Seet, Cheng-Wei Qiu, Jesús Zúñiga-Pérez, Weibo Gao, Timothy C. H. Liew",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1126/sciadv.aeh1594",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07042-6",
+   "doi": "10.1007/s00894-026-07042-6",
+   "title": "Pseudo-cubic, tetragonal, and orthorhombic MAPbI_3 perovskite phases as promising optoelectronic materials for next-generation photovoltaic applications: density functional theory calculations",
+   "authors": "",
+   "abstract": "Context In this work, we systematically investigated the structural, electronic, and optical properties of MAPbI_3 in the pseudo-cubic, tetragonal, and orthorhombic phases. Band structure calculations reveal semiconducting behavior in all three phases. Analysis of the total density of states (TDOS) and projected density of states (PDOS) shows that the valence band maximum (VBM) is primarily composed of I-5p states, while the conduction band minimum (CBM) is dominated by Pb-6p states. The CH_3NH_3+ cation plays a negligible role in the electronic states near the band edges. The optical properties, investigated through the complex dielectric function, reveal a strong dielectric response, high absorption coefficients, and enhanced optical conductivity in all three phases. The tetragonal phase exhibits a strong dielectric response and high absorption. These results provide new insights into ",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00894-026-07042-6",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07043-5",
+   "doi": "10.1007/s00894-026-07043-5",
+   "title": "Tunable moiré confinement of trions in MoTe_2 via twisted hBN",
+   "authors": "",
+   "abstract": "Context: Neutral excitons and charged excitons (trions) dominate the optical fingerprints of transition-metal dichalcogenide (TMD) heterostructures and provide key degrees of freedom for engineering optoelectronic devices. In this work, we employ a moiré substrate formed by a twisted bilayer of hexagonal boron nitride (hBN) to externally induce a superlattice potential in a monolayer of MoTe_2. The periodic arrangement of ferroelectric domains in twisted hBN generates a predominantly electrostatic potential that acts on the charge carriers in the MoTe_2 layer. In the limit of weak carrier injection 1011cm-2, an exciton in the MoTe_2 monolayer can capture an excess electron, thereby forming a negatively charged moiré trion. Using a continuum model that incorporates the second-order moiré potential—which originates from the saddle point effect (SP)—and valley-exchange interaction, we inves",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00894-026-07043-5",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1039/d6tc03042d",
    "doi": "10.1039/d6tc03042d",
    "title": "Coupled piezovalley, piezomagnetic, and valley Hall effects in the A 2 Ti 2 Te 2 O (A=Li, Na, K) monolayers: insights from first-principles",
@@ -2095,6 +3184,40 @@
    "tags": [
     "2D",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77020",
+   "doi": "10.1002/smll.77020",
+   "title": "Fast‐Response Wearable Triboelectric Tactile Sensor Based on Surface‐Modified CaCu3Ti4O12/Graphene/Ecoflex Composites for Human–Machine Interaction and Object Attribute Perception",
+   "authors": "Xiaohui Guo, \nXiangjin Kong, \nJi Li, \nRui Chen, \nXinran He, \nChuanwen Li, \nJinghui Zhang, \nJunhao Li, \nHonglin Chen, \nQi Hong, \nYunong Zhao, \nYingsong Li, \nZhixiang Huang",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.77020",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07096-6",
+   "doi": "10.1007/s00894-026-07096-6",
+   "title": "First-principles study of hydrogen storage enhancement on MgH2 (001) via multi-RE synergistic doping",
+   "authors": "",
+   "abstract": "Context Rare earth (RE) element doping has emerged as an effective strategy to enhance the hydrogen storage performance of magnesium-based alloys. In this study, first-principles calculations were employed to systematically investigate the effects of single RE (RE: Ce, Y, Nd, La)-doped and double RE co-doped systems on the thermal stability, electronic properties and hydrogen adsorption–desorption behaviors of the MgH2 (001) surface. The results demonstrate that the doping of rare earth elements on the MgH2 (001) surface is thermodynamically feasible. The substitution of Mg atoms with single Y atoms reduces the hydrogen diffusion energy barrier by 1.68 eV (pure MgH2 (001) of 2.34 eV), while the synergistic substitution of Mg atoms with 2Y pairs lowers the hydrogen desorption energy barrier by 1.30 eV (pure MgH2 (001) of 2.91 eV). The electronic structure results reveal that Y doping weak",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00894-026-07096-6",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -2242,6 +3365,438 @@
    ]
   },
   {
+   "id": "10.1002/adma.75992",
+   "doi": "10.1002/adma.75992",
+   "title": "Reaction‐Mediated Buried Interface Reconstruction Enables Simultaneous Robust SAM Anchoring and Residual‐Solvent Mitigation for UV‐Durable Perovskite Solar Cells",
+   "authors": "Xianglong Sun, \nJunru Chen, \nQi Pan, \nQiqi Wang, \nJian Cheng, \nXiaolan Lu, \nRuiqing He, \nXing Gao, \nZeji Zhu, \nHong Lu, \nHainam Do, \nShiheng Wang, \nGang Li, \nYanlin Song, \nYiqiang Zhang",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75992",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75914",
+   "doi": "10.1002/adma.75914",
+   "title": "Efficient in‐Plane Exciton Transport in a Discontinuous Layered Lead‐Bromide Perovskite (Adv. Mater. 69/2026)",
+   "authors": "Raquel Utrera‐Melero, \nAntonella Cutrupi, \nIvan Rivilla, \nDavide Spirito, \nE. Carolina Sañudo, \nJuan Cabanillas‐González, \nAntonio I. Fernández‐Domínguez, \nBeatriz Martín‐García, \nJose Sánchez Costa, \nFerry Prins",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75914",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75282",
+   "doi": "10.1002/adma.75282",
+   "title": "Efficient in‐Plane Exciton Transport in a Discontinuous Layered Lead‐Bromide Perovskite",
+   "authors": "Raquel Utrera‐Melero, \nAntonella Cutrupi, \nIvan Rivilla, \nDavide Spirito, \nE. Carolina Sañudo, \nJuan Cabanillas‐González, \nAntonio I. Fernández‐Domínguez, \nBeatriz Martín‐García, \nJose Sánchez Costa, \nFerry Prins",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75282",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75731",
+   "doi": "10.1002/adma.75731",
+   "title": "Field‐Free Brightening of Dark Excitons in a Two‐Dimensional Perovskite by Organic Spacer Fluorination",
+   "authors": "Sihyung Kang, \nDonggyu Lee, \nJinseong Kim, \nSeung Han Shin, \nJeong Bin Cho, \nDonggyu Kim, \nEunji Lee, \nJi‐Sang Park, \nJeongyong Kim, \nYeonjin Yi, \nJoon I. Jang",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75731",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75774",
+   "doi": "10.1002/adma.75774",
+   "title": "Halide Perovskite Heterojunction Crossbar Arrays for Selector‐Free Analog In‐Memory Computing",
+   "authors": "Hyeon Ji Lee, \nSeung Ju Kim, \nJi Hyun Baek, \nYoungmin Kim, \nHee Ryeong Kwon, \nJeewon Bu, \nSung Jin Seo, \nSung Hyuk Park, \nSohyeon Park, \nHyo Min Cho, \nSungwoo Park, \nHee A Kim, \nYuan Li, \nJ. Joshua Yang, \nHo Won Jang",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75774",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75703",
+   "doi": "10.1002/adma.75703",
+   "title": "Reconstructing Colloidal NiOx Contacts for Efficient and Lamination‐Resilient Perovskite Photovoltaics",
+   "authors": "Yulu Sun, \nRuoyao Xu, \nXiaohe Yu, \nHebing Tang, \nWeilun Cai, \nJungang Wang, \nKaige Chen, \nBo Jiao, \nShuya Pan, \nPeizhou Li, \nFang Yuan, \nJie Xu, \nBo Jiao, \nWen Deng, \nYingguo Yang, \nZhaoxin Wu, \nHua Dong",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75703",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75709",
+   "doi": "10.1002/adma.75709",
+   "title": "Semiconductor‐Plasmon‐Enabled Efficient Neodymium Electroluminescence in Lead‐Free Perovskite Near‐Infrared Light‐Emitting Diodes",
+   "authors": "Siqi Cheng, \nTianyuan Wang, \nHanqi Xu, \nHong Shen, \nLuying Wang, \nHaowei Guan, \nHao Liang, \nXinyu Wang, \nFan Wu, \nFei Xu, \nDonglei Zhou, \nHongwei Song",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75709",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75734",
+   "doi": "10.1002/adma.75734",
+   "title": "Synergistic Bimolecular Reconstruction of the Perovskite‐Carbon Interface Enables 23.6%‐Efficiency Fully Printable Mesoscopic Perovskite Solar Cells",
+   "authors": "Yongming Ma, \nJiale Liu, \nXiayan Chen, \nJianhang Qi, \nSiqi Jiang, \nChuanzhou Han, \nShuang Liu, \nBin She, \nYang Zhou, \nZhongan Li, \nYinhua Zhou, \nAnyi Mei, \nHongwei Han",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75734",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75735",
+   "doi": "10.1002/adma.75735",
+   "title": "High‐Efficiency Perovskite‐Organic Tandem Solar Cells Enabled by Perovskite Crystallization Optimization and Metal‐Free Interconnecting Layer",
+   "authors": "Longfei Liu, \nChuizheng Feng, \nSongtao Liu, \nYao Xu, \nZihao Wang, \nJianing Li, \nYi Zhang, \nKai Zhang, \nFei Huang",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75735",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75741",
+   "doi": "10.1002/adma.75741",
+   "title": "π‑Conjugated Helical Polymer for Circularly Polarized Photodetection and Secure Optoelectronic Encoding",
+   "authors": "Zhenping Li, \nChao Zhang, \nJiajun Fu, \nShijin Jian, \nChun‐Lin Sun, \nKe Gao, \nLin Han, \nHaoze Li, \nHaitao Cheng, \nWenhan Wu, \nXingshuo Chu, \nPei Zhou, \nHanfei Gao, \nGuankui Long, \nWei Ma, \nXiaobo Shang",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75741",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75665",
+   "doi": "10.1002/adma.75665",
+   "title": "A Perspective on Continuous Superlattices and Device‐by‐Design Pathways Toward Electrically Driven Perovskite Lasers and Cooperative Emission",
+   "authors": "Wei Yuan, \nTakashi Fujihara, \nAnastasia Soultati, \nGeorgios Chatzigiannakis, \nZoi Georgiopoulou, \nTowhid H. Chowdhury, \nYouichi Tsuchiya, \nAbd. Rashid Bin Mohd Yusoff, \nPeng Gao, \nMohammad Khaja Nazeeruddin, \nEmmanuel Kymakis, \nChihaya Adachi, \nChuanjiang Qin, \nMaria Vasilopoulou",
+   "abstract": "Advanced Materials, Volume 38, Issue 69, 9 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75665",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.202523694",
+   "doi": "10.1002/adma.202523694",
+   "title": "From Imaging to Phase and Property Engineering: Liquid‐Phase Electron Microscopy and Machine Learning of Nanoparticle Superlattices",
+   "authors": "Zuochen Wang, \nJiahui Li, \nXingzhi Wang, \nErik Luijten, \nQian Chen",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.202523694",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75959",
+   "doi": "10.1002/adma.75959",
+   "title": "Hydrogen‐Bonding‐Assisted Molecular Engineering for Efficient Perovskite Light‐Emitting Diodes With External Quantum Efficiency Exceeding 33%",
+   "authors": "Yan‐Lin Xu, \nWei He, \nShangpu Liu, \nXuan Yi, \nWei Luo, \nWeng‐Chon Cheong, \nQi Sun, \nMeng Li, \nWan‐Ting Wang, \nCheng Liu, \nYue‐Min Xie, \nShuang‐Qiao Sun, \nMan‐Keung Fung",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adma.75959",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80171",
+   "doi": "10.1002/adfm.80171",
+   "title": "Mesoporous Electron Transport Layer with Light‐Trapping Microstructures Enables Efficient n‐i‐p Perovskite Solar Cells",
+   "authors": "Xinsheng Tang, \nYangyang Liu, \nTianxiao Liu, \nLingyuan Wang, \nXiaodong Hu, \nYu Zhao, \nZilong Wang, \nZonglong Zhu, \nShangshang Chen",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adfm.80171",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75956",
+   "doi": "10.1002/smll.75956",
+   "title": "Coordination‐Driven Neutralization of SnO2 Colloids for Suppressing Buried Interfacial Deprotonation in Perovskite Solar Cells",
+   "authors": "Wei Cheng, \nYu Wang, \nJia Kou, \nWenlei Lv, \nZhijie Gao, \nPeng Huang, \nZuowan Zhou",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.75956",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76079",
+   "doi": "10.1002/smll.76079",
+   "title": "Buried‐Interface Regulation of Crystallization and Charge Extraction in Perovskite Solar Cells",
+   "authors": "Haixia Lu, \nPengyu Dong, \nGuilin Ling, \nYilin Peng, \nJialin Zhou, \nZhen Wang, \nZhi Xing, \nXinbo Shi, \nZhengchi Yang, \nGuofu Zhou, \nJun‐Ming Liu, \nJinwei Gao, \nYue Jiang",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76079",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75963",
+   "doi": "10.1002/smll.75963",
+   "title": "Doping Stabilizing Isolated Active Sites in Perovskite Lattice for Stable H2O2 Electroproduction",
+   "authors": "Jianqi Zhang, \nYanzong Huang, \nYajing Di, \nGuocheng Hu, \nTongtong Liu, \nZhengping Zhang, \nFeng Wang",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.75963",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76017",
+   "doi": "10.1002/smll.76017",
+   "title": "Accelerated Crystallization via Phase‐Formation Promoters for Rapid‐Annealed High‐Efficiency Perovskite Solar Cells",
+   "authors": "Rongshen Yang, \nShengli Yue, \nYaochang Yue, \nChuanyun Li, \nYongqing Wang, \nGang Wang, \nChuanxiu Jiang, \nHong Zhang, \nGuanghan Zhao, \nYali Chen, \nZe Wang, \nXin Bian, \nChengfeng Xu, \nSisi Quan, \nYu Han, \nWeichao Zhang, \nYu Chen, \nJiebin Zhang, \nGuichuan Xing, \nHuiqiong Zhou, \nYuan Zhang",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76017",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76034",
+   "doi": "10.1002/smll.76034",
+   "title": "Furan‐Bridged SAMs: Anchoring Position Regulation for High‐Performance Inverted Perovskite Solar Cells",
+   "authors": "Wanjia Yao, \nMingxin Wang, \nHuilin Xie, \nMiaoxin Li, \nPeng Wang, \nYong Hua, \nWei Gao, \nWenjun Zhang, \nCheng Zhong, \nFei Wu, \nLinna Zhu",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76034",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76057",
+   "doi": "10.1002/smll.76057",
+   "title": "Unveiling the Role of Solvent‐Hole Transport Layer Interactions in the Performance of Perovskite Solar Cells",
+   "authors": "Hui Zhang, \nJianing Duan, \nMeng Tian, \nJun Xi, \nShuyan Shao, \nZhen Li",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76057",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76016",
+   "doi": "10.1002/smll.76016",
+   "title": "Coordination Nanosheets‐Mediated Crystallization and Light Management for Efficient and Operationally Durable Methylammonium/Bromide‐Free Perovskite Solar Cells",
+   "authors": "Dhruba B. Khadka, \nYi Zhen Li, \nZhanglin Guo, \nChun‐Jen Su, \nU‐Ser Jeng, \nYan‐Chen Kuo, \nCheng‐Hsiang Chen, \nChun‐Ta Wang, \nWei‐Hsien Wu, \nMasatoshi Yanagida, \nYasuhiro Shirai, \nMitch Ming‐Chi Chou, \nHiroshi Nishihara, \nKazuhito Tsukagoshi, \nYing‐Chiao Wang",
+   "abstract": "Small, Volume 22, Issue 69, 9 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.76016",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77092",
+   "doi": "10.1002/smll.77092",
+   "title": "Lead‐Free Halide Materials Embedded in Glass for Photonic Applications",
+   "authors": "Erdinç Erol, \nFatih Sargin, \nOrhan Kıbrıslı",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/smll.77092",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0359225",
+   "doi": "10.1063/5.0359225",
+   "title": "Automatic stopping with calibrated statistical uncertainties in diffusion Monte Carlo",
+   "authors": "M. D. Towler",
+   "abstract": "Automatic stopping at a target statistical error is attractive for unattended, high-throughput diffusion Monte Carlo (DMC) calculations, but stopping when a running error estimate first falls below the target selects downward fluctuations in that estimate. We quantify this effect using ensembles of independent DMC calculations. For a representative all-electron O2 test, 30.5% of naïve stops occur before the correlation-corrected error estimate has matured, in extreme cases underestimating the uncertainty by three orders of magnitude. We introduce a guarded stopping rule that requires the on-the-fly reblocking analysis to pass a validity gate, a safety margin on the target, and persistence of the target condition while the accumulated sample increases by 30%. Matched fixed-length controls show no statistically resolved additional loss of uncertainty calibration due to the stopping decisio",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0359225",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0346593",
+   "doi": "10.1063/5.0346593",
+   "title": "1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization",
+   "authors": "Enrico Brusaterra, Martin Damian Cuallo, Frank Brunner, Kornelius Tetzner, Andreas Renkewitz and Oliver Hilt",
+   "abstract": "In this work, we report on vertical gallium nitride (GaN) trench MOSFETs processed on 2 in. Halide vapour-phase epitaxy-GaN wafers with a V-Groove trench architecture that provides up to 1265 V breakdown voltage and down to 5.58 mΩ cm2 ON-state resistance, resulting in a power figure of merit of 286 MW/cm2. The transistors have been fabricated with and without the gate trench bottom insulation layer and with different Mg concentrations in the channel layer. Dynamic switching transients were measured up to 1000 V OFF-state drain bias. The transistors with the insulated trench show a 20% dynamic ON-state drain–source resistance increase due to high-voltage switching, 3× less than that of the uninsulated transistors. Transient Id–Vg characteristics have been measured under fixed gate bias stress at different temperatures, and the transistors with reduced Mg concentration show a reduced gate",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1063/5.0346593",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aef5465",
+   "doi": "10.1126/sciadv.aef5465",
+   "title": "Engineered amphiregulin promotes tissue healing via dual regenerative and immunomodulatory actions in tissue-resident nonimmune cells",
+   "authors": "Julien M.D. Legrand, Celeste Piotto, Yen-Zhen Lu, Bhavana Nayer, Sin Nee Lau, Yuxuan Luo, Surojeet Das, Jacqueline A. Larouche, Trevor Wilson, Ziad Julier, Mikaël M. Martino",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1126/sciadv.aef5465",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aej4230",
+   "doi": "10.1126/sciadv.aej4230",
+   "title": "Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks",
+   "authors": "Leonard E. van Dyck and Katharina Dobs",
+   "abstract": "Science Advances, Volume 12, Issue 50 , December 2026.",
+   "journal": "Sci. Adv.",
+   "editora": "AAAS",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1126/sciadv.aej4230",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07100-z",
+   "doi": "10.1007/s00894-026-07100-z",
+   "title": "Mechanistic and kinetic insights into secondary phenol formation from cresol and toluene: a combined quantum chemical and machine learning study",
+   "authors": "",
+   "abstract": "Context In this study, the reaction mechanisms and kinetics of four pathways leading to phenol + CH3 formation were systematically investigated, including the reactions of o-, m-, and p-cresol with H atoms and the reaction of toluene with OH radicals. The results show that the addition of H atoms to the three cresol isomers requires activation energies of 7.6, 8.4, and 8.6 kcal/mol, respectively, leading to the formation of the corresponding intermediates IS1, IS2, and IS3. In the toluene + OH reaction, a pre-reactive complex is formed before the system proceeds via a submerged transition state to generate IS4. All four intermediates subsequently undergo CH3 elimination to yield the same bimolecular product, phenol + CH3. The transition-state energies predicted by the machine learning (ML) model are in good agreement with the corresponding quantum chemical results, with deviations of les",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00894-026-07100-z",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1039/d6ta08242d",
    "doi": "10.1039/d6ta08242d",
    "title": "Penta-octa-graphene monolayers as advanced anodes for sodium-ion batteries: first-principles insights into high-capacity storage and rapid Na-ion transport",
@@ -2257,6 +3812,24 @@
     "2D",
     "Alótropos de carbono",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0355092",
+   "doi": "10.1063/5.0355092",
+   "title": "Gate-programmable WSe2 homojunction with bidirectional photovoltaic states for in-sensor visual preprocessing",
+   "authors": "Fei Liu, Xiaohui Song, Zinan Ma, Xianzeng Bie, Kejing Li, Shirui Guo, Yueling Shen, Xinyi Li, Suicai Zhang, Leiming Yu, Yurong Jiang, Xueping Li and Congxin Xia",
+   "abstract": "Two-dimensional optoelectronic neuromorphic devices offer a promising route toward in-sensor computing, but existing reconfigurable homojunction devices typically rely on ferroelectric gating, floating-gate stacks, or charge-trapping layers, which complicates scalability and integration. Here, we present a gate-programmable, reconfigurable WSe2 homojunction device that integrates sensing, memory, and computation within a single device. By engineering an asymmetric dielectric environment, we modulate the built-in electric field within the WSe2 channel via gate-voltage pulses with opposite polarity, enabling the formation of reconfigurable lateral p+–p or p−–p homojunctions. The device exhibits bidirectional self-powered photoresponses (375–808 nm), with tunable responsivity from −141.6 to 14.2 mA W−1, an on/off ratio exceeding 106, and fast response (∼50 μs). More importantly, 16 distinct",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0355092",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -2291,6 +3864,142 @@
    "tags": [
     "2D",
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77067",
+   "doi": "10.1002/smll.77067",
+   "title": "From Empirical Tuning Toward Predictive Design: AI‐Assisted Interface Engineering of 2D Heterojunctions for Optoelectronic Devices",
+   "authors": "Chuqiao Hu, \nQicheng Duan, \nGuangli Zhang, \nYumeng Bai, \nYao Lu, \nPeilun Qiu, \nDi Wu, \nCe Fu, \nJianqiao Liu, \nGuozhen Shen",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/smll.77067",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76989",
+   "doi": "10.1002/smll.76989",
+   "title": "Synthesis‐and Phase‐Dependent Mn2+ Doping Mechanisms in Structurally Distorted 2D Perovskites: From Surface Segregation to Lattice Incorporation",
+   "authors": "Wen‐Cheng Qiao, \nXiao Jin, \nWenqing Li, \nJiyuan Chen, \nYe‐Feng Yao, \nHongchang Gao",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/smll.76989",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77078",
+   "doi": "10.1002/smll.77078",
+   "title": "Spacer Electrostatics Controls Polar Distortion and Self‐Trapped Exciton Emission in 2D Hybrid Lead Bromide Perovskites",
+   "authors": "Adelino Carlos Handa, \nValeria Quintana, \nCássio César S. Soares, \nLucas Axel R. Santana, \nCarlos Mera Acosta, \nJose Antonio Souza",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/smll.77078",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0361467",
+   "doi": "10.1063/5.0361467",
+   "title": "Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning",
+   "authors": "Avery F. Hill and Matthew M. Montemore",
+   "abstract": "Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task. We present a workflow that allows off-the-shelf adaptation across datasets of varying types and sizes by filtering unreliable model outputs and switching among ensemble strategies as new labels become available. Ten MLIPs spanning multiple architectures are evaluated on eight adsorption benchmark datasets covering metallic, oxide, and large-adsorbate regimes. Accounting for anomalies in zero-shot prediction improves accuracy in some cases, reaching RMSE reductions of up to 31.8% relative to the zero-shot all-MLIP baseline evaluated on the same retained structures. To adapt to a target dataset, we compare mean-residual correction, linear and regularized linear en",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0361467",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0343369",
+   "doi": "10.1063/5.0343369",
+   "title": "Interface engineering with a 2D capping layer for FACsPbI3 photodetectors",
+   "authors": "Xinyu Yao, Haoyun Dou, Zhou Yang, Taili Liu, Rongjun Zhao, Hongqing Ma and Hong-En Wang",
+   "abstract": "Formamidinium–cesium mixed-cation perovskite (FACsPbI3) shows great potential in visible-to-near-infrared photodetection; however, performance is often limited by defect states arising from solution processing. In this work, we use phenethylammonium iodide (PEAI) as an interfacial modifier between the FACsPbI3 layer and the electron-transport layer. The modification enhances film morphology and crystallinity while promoting the in situ formation of a quasi-two-dimensional (2D) perovskite phase, thereby forming a 2D/3D heterojunction at the interface. X-ray photoelectron spectroscopy reveals a synchronous shift in Pb 4f and I 3d peaks, consistent with interfacial chemical interaction and electronic modulation. This modification effectively passivates defects and suppresses ion migration, extending carrier lifetime from 79.84 to 115.98 ns. The resulting photodetector exhibits a lower dark ",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0343369",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0357936",
+   "doi": "10.1063/5.0357936",
+   "title": "Collision-cascade-driven defect evolution and controlled color-center formation in Ga+ focused ion beam implanted 4H-SiC",
+   "authors": "Jie Fu, Zhi-He Hao, Jiandong Ye, Jianhong Zhang, Xinghua Liu, Xiufang Chen, Xiangang Xu, Weizong Xu, Dong Zhou, Feng Zhou, Yiwang Wang, Fang-Fang Ren, Jin-Shi Xu, Chuan-Feng Li, Hai Lu, Guang-Can Guo and Rong Zhang",
+   "abstract": "Focused ion beam (FIB) implantation enables precise positioning of color centers in wide-bandgap semiconductors, yet the microscopic pathway linking collision cascades to stable optically active color centers in SiC remains unresolved. Here, we establish a physically consistent defect-evolution framework for maskless Ga+ FIB-implanted 4H-SiC by correlating collision-cascade statistics, vacancy migration kinetics, and thermally activated defect conversion. Molecular dynamics simulations calibrated by stopping and range of ions in matter reveal that near-surface collision cascades preferentially generate silicon vacancies (VSi) as kinetically trapped metastable species. Room-temperature photoluminescence measurements confirm dominant emission near 910 nm after implantation. Following 800 °C annealing, thermally activated vacancy migration drives conversion into carbon antisite-vacancy comp",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0357936",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0362244",
+   "doi": "10.1063/5.0362244",
+   "title": "Hydrogenation-enhanced green luminescence and 3d0 diluted magnetism in 3D defective single-crystal ZnO microarchitectures",
+   "authors": "Jian-Min Li",
+   "abstract": "Via hydrogenation treatment, we realize a simultaneous ∼2100% enhancement in green luminescence and a fourfold improvement in 3d0 magnetism within grain-boundary-free three-dimensional (3D) defective single-crystal pristine ZnO microarchitectures, with the saturation magnetization increasing from 12.59 to 52.18 memu/g at 10 K. Temperature-dependent photoluminescence measurements reveal dual thermal activation behaviors with activation energies of EA1 = 5.77 meV and EA2 = 24.86 meV. We propose a dual-channel oxygen-vacancy recombination mechanism, wherein hydrogen annealing drives the conversion of doubly charged oxygen vacancies (VO2+) to singly ionized oxygen vacancies (VO+, F-centers). An effective magnetic moment of 0.076 μB per oxygen atom is determined at 10 K. This work demonstrates hydrogenation-induced defect engineering as a reliable strategy for the synchronous optimization of ",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0362244",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0352363",
+   "doi": "10.1063/5.0352363",
+   "title": "Ultrafast non-thermal amorphization in CdS and CdTe driven by electronic excitation: A first-principles study",
+   "authors": "Qi-Yun Ma, Ming Jiang and Xi Tang",
+   "abstract": "Cadmium-based chalcogenides [cadmium sulfide (CdS) and cadmium telluride (CdTe)] are critical for space optoelectronics and nuclear radiation detectors, yet their structural stability under extreme radiation-induced electronic excitation remains poorly understood at the atomistic level. To bridge this gap, we employed ab initio molecular dynamics simulations to track the ultrafast non-equilibrium structural evolution of cubic CdS and CdTe. Our results reveal that intense electronic excitation triggers a purely non-thermal solid-to-solid crystalline-to-amorphous phase transition, distinct from conventional thermal melting. The critical excitation threshold for amorphization is determined to be 1.00% for CdS and 0.50% for CdTe, demonstrating the better radiation resilience of CdS than CdTe. Kinetic analyses indicate that this structural collapse is primarily driven by the preferential disp",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0352363",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
    ]
   },
   {
@@ -2393,6 +4102,23 @@
    "tags": [
     "2D",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0364570",
+   "doi": "10.1063/5.0364570",
+   "title": "Reconstructing the outer Helmholtz layer: An oxygen-terminated diamane interface enables non-coordinating Zn2+ desolvation for ultra-stable zinc anodes",
+   "authors": "Menghua Wu, Hui Wang, Zia Ullah, Jingjing Liu, Tingting Xu, Dezhi Kong, Zhuangfei Zhang and Ye Wang",
+   "abstract": "The widespread adoption of aqueous zinc-ion batteries (AZIBs) is significantly impeded by sluggish desolvation of hydrated Zn2+ and uncontrolled dendrite growth on the Zn anodes. Herein, an oxygen-terminated two-dimensional nanodiamond (diamane) artificial interphase is demonstrated to accelerate Zn2+ desolvation by reconstructing the outer Helmholtz layer (OHL) of the Zn anodes. Specifically, abundant oxygen-containing functional groups generate a localized polarization field that destabilizes the hydration structure of [Zn(H2O)6]2+ via a non-coordinating desolvation pathway, thereby lowering the energy barrier. The negative desolvation energy indicates that Zn2+ can undergo thermodynamically favorable pre-desolvation before interfacial adsorption. Meanwhile, the negatively charged diamane surface suppresses the accumulation of SO42− and OH− through electrostatic repulsion, creating an ",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0364570",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -2556,6 +4282,230 @@
    ]
   },
   {
+   "id": "10.1002/adfm.79409",
+   "doi": "10.1002/adfm.79409",
+   "title": "Ion Migration in Metal Halide X‐Ray Detectors: Mechanism, Impact, and Suppression",
+   "authors": "Haoran Deng, \nYoukui Xu, \nZhiwen Jin",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79409",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79383",
+   "doi": "10.1002/adfm.79383",
+   "title": "Interfacial Hydrophilization‐Assisted Buried‐Interface Reconstruction for Efficient Inverted Perovskite Solar Cells",
+   "authors": "Zerui Wu, \nShiji Zhang, \nYuhua Gao, \nXueming Hong, \nHongbing Li, \nJia Yang, \nBairu Liu, \nKai Huang, \nPiao Zhang, \nYonghua Tang, \nHongxing Li, \nGang Liu, \nYanling Wang, \nFei Guo, \nLili Ke",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79383",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79336",
+   "doi": "10.1002/adfm.79336",
+   "title": "Orbital Engineering through Strain‐Induced Spin–Orbit–Lattice Coupling in Sr2FeReO6 Double Perovskites",
+   "authors": "Gahee Noh, \nSeong‐Sik Kim, \nHansol Lee, \nYong‐Jin Kim, \nYeongrok Jin, \nDonghwa Lee, \nHo Nyung Lee, \nJaekwang Lee, \nChan‐Ho Yang, \nChanghee Sohn, \nSi‐Young Choi",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79336",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79427",
+   "doi": "10.1002/adfm.79427",
+   "title": "Dopant‐Enhanced Inhibitory Negative Photoconductance and Hetero‐interfacial Switchable Synaptic Response in CsPbI3 Perovskite",
+   "authors": "Shaona Bose, \nBaidyanath Roy, \nSantu Kumar Ghosh, \nSubham Saha, \nSaranya Das, \nSanjeev Kumar Srivastava, \nSamit K. Ray",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79427",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.78999",
+   "doi": "10.1002/adfm.78999",
+   "title": "Record Enhancement of Curie Temperature in an Efficient Luminescent Hybrid Metal Halide Ferroelastic",
+   "authors": "Peng‐Cheng Zhuge, \nNian‐Yang Li, \nCha‐Hui Du, \nDe‐Gao Zhang, \nZeng‐Jie Xiao, \nLei Pan, \nYi Zhang, \nDa‐Wei Fu, \nZhi‐Xu Zhang",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.78999",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79406",
+   "doi": "10.1002/adfm.79406",
+   "title": "Interfacial Locking Strategy by Porous Low‐Dimensional Structure for High‐Efficiency and Stable Inverted Perovskite Solar Cells",
+   "authors": "Mengyao Guo, \nZiyu Wang, \nJinling Zhang, \nQihang Sun, \nXiyue Wang, \nXinyu Yuan, \nMinghao Wu, \nShen Li, \nYidan Ren, \nYanlin Song, \nZiqiu Ren",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79406",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79407",
+   "doi": "10.1002/adfm.79407",
+   "title": "Dichloro‐Functionalized Urea Additive for Crystal Regulation in Stable Perovskite Photovoltaics",
+   "authors": "Songyu Du, \nSimeng Gao, \nYihao Mo, \nJiahan Xie, \nXinyu Tong, \nXingzheng Yan, \nYanyang Zhou, \nJinfeng Ge, \nYuan Luan, \nJun Li, \nMengjin Yang, \nJiaqiang Zhang, \nLisha Xie, \nZiyi Ge",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79407",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79416",
+   "doi": "10.1002/adfm.79416",
+   "title": "Water‐Resistant Tin Halide Perovskite Quantum Dots in Transparent Glass Matrix",
+   "authors": "Caisong Yan, \nFengxian Zhou, \nZixiao Xue, \nYingguo Yang, \nKai Feng, \nHongzhi Zhou, \nXinyi Kuang, \nJin He, \nZhengzheng Liu, \nHao Qu, \nZeyu Zhang, \nZhiping Hu, \nJuan Du",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79416",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79421",
+   "doi": "10.1002/adfm.79421",
+   "title": "Laminar Boundary Layer Mass Transport‐Guided Machine Learning for Precision Density Regulation of Horizontal Carbon Nanotube Arrays",
+   "authors": "Jin Gao, \nYuming Wang, \nShanbin Zhang, \nJiacheng Song, \nXiaoling Tong, \nRan Du, \nYing Wang, \nYue Hu, \nDewu Lin",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79421",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79438",
+   "doi": "10.1002/adfm.79438",
+   "title": "Synergistic Modulation of Interfacial Energetics and Crystallization Kinetics for Efficient Perovskite Solar Cells",
+   "authors": "Qiushuang Tian, \nZhuang Zhang, \nChen Chen, \nYifei Wang, \nSiyu Liu, \nHang Li, \nJingshan Luo",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 98, 7 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/adfm.79438",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77046",
+   "doi": "10.1002/smll.77046",
+   "title": "Bidentate Chelation Engineering Enables Intermediate Phase Regulation and Defect Passivation for Perovskite Solar Cells",
+   "authors": "Qingquan He, \nYaxuan Yang, \nTao Zhang, \nZehang Liu, \nJingzhi Zhu, \nXinquan Wang, \nYu Bao, \nJing Li, \nHanlin Hu, \nJun Pan",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1002/smll.77046",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0355483",
+   "doi": "10.1063/5.0355483",
+   "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation",
+   "authors": "Sangni Xun, Fangning Ren, Pinyuan Li, Xu Chen, Lechen Dong, Bushra Alam and Fang Liu",
+   "abstract": "Advanced quantum mechanics/molecular mechanics (QM/MM), machine-learned interatomic potentials (MLIPs), and hybrid methods provide powerful engines for modeling solution-phase chemistry. Yet, before production begins, chemically diverse explicit-solvent systems must be parameterized, assembled at the desired composition, relaxed, equilibrated, and sampled. This preparatory “first mile” remains labor-intensive, requiring multiple software packages and manual customization, in particular for transition-metal complexes, solvent mixtures, and multicomponent electrolytes. Here, we present AutoSolvate 2.0, a modular, open-source framework that converts molecular structures and solution compositions into equilibrated, simulation-ready explicit-solvent ensembles. The new AutoMCPB module automates Metal Center Parameter Builder (MCPB.py)-based parameterization of transition-metal complexes, while",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0355483",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0355278",
+   "doi": "10.1063/5.0355278",
+   "title": "Reciprocity-based detailed-balance limits for perovskite tandem solar cells",
+   "authors": "Seungwoo Lee and Do Kyung Hwang",
+   "abstract": "Classical tandem detailed-balance calculations assume step-function absorption, unit carrier collection, and radiative recombination under specified illumination and electrical connections. The resulting ideal limit differs from the radiative efficiency attainable with a specified optical response. Here, photovoltaic–electroluminescent reciprocity is formulated for multiple electrically distinct subcells and external optical channels. Partial external quantum efficiencies determine solar generation and reciprocal emission, while a symmetric exchange matrix describes luminescent coupling (LC) without duplicating external or parasitic losses. The formulation conserves intercell exchange current and accepts thickness-dependent optical inputs. It reproduces ideal perovskite/silicon and all-perovskite efficiencies of 45.05% and 43.74%. Illustrative finite-response models with explicitly bound",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1063/5.0355278",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01118-z",
+   "doi": "10.1007/s43939-026-01118-z",
+   "title": "Degradation mechanisms and stability strategies for indoor photovoltaics in IoT applications",
+   "authors": "",
+   "abstract": "Indoor photovoltaics (IPVs) enable self-powered electronics and Internet of Things (IoT) devices but face unique stability challenges under low-intensity, narrow-spectrum illumination. Conventional outdoor PV degradation paradigms fail to capture trap-assisted recombination, ionic migration, and metastable behavior that dominate indoor operation. Here, we present a mechanistic framework for understanding indoor PV stability across dye-sensitized, organic, and perovskite solar cells. We examine how low-flux illumination reshapes charge-carrier dynamics, enhances defect-mediated losses, and influences the long-term evolution of device performance in ways fundamentally distinct from one-sun operation. By linking these mechanisms to materials and device design strategies, we outline pathways to mitigate degradation, including defect passivation, ionic stabilization, morphology optimization, ",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1007/s43939-026-01118-z",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1039/d6cp03747j",
    "doi": "10.1039/d6cp03747j",
    "title": "Magnetic properties of Janus VSSe monolayer from first-principles and Monte Carlo simulations",
@@ -2609,6 +4559,23 @@
    ]
   },
   {
+   "id": "10.1063/5.0353923",
+   "doi": "10.1063/5.0353923",
+   "title": "Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions",
+   "authors": "Xuyang Ge, Bingjie Ye, Xinyi Shan, Huazhen Sun, Irina Nikolaevna Parkhomenko, Fadei Fadeevich Komarov, Jin Wang, Junjun Xue, Jun-Ge Liang and Guofeng Yang",
+   "abstract": "Conventional ultraviolet photodetectors typically generate linear square-wave photoresponses under illumination, creating a bottleneck for compact hardware-level optical encryption and waveform-based signal encoding. Developing optoelectronic architectures with customizable, nonlinear transient carrier dynamics is therefore essential for next-generation secure communications. Van der Waals (vdW) heterostructures assembled from distinct materials offer a rational design to meet these requirements. In this work, a mechanical exfoliation technique was employed to fabricate SnBi2Te4/p-GaN vdW heterojunction photodetectors to overcome traditional lattice mismatch constraints. From a physical mechanism perspective, the device exhibits an anomalous double positive transient current pulse under 355 nm illumination and a +6 V bias. This behavior originates from the energy band alignment and disti",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0353923",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1088/2053-1583/aec3b7",
    "doi": "10.1088/2053-1583/aec3b7",
    "title": "Mechanisms of pressure-enhanced thermal boundary conductance at van der Waals 2D-substrate interfaces: roles of bond compression and surface roughness",
@@ -2640,6 +4607,23 @@
    "tags": [
     "2D",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0350609",
+   "doi": "10.1063/5.0350609",
+   "title": "Phase-dependent photocatalytic properties and carrier transport in the AgBiP2S6 monolayer",
+   "authors": "Wenxuan Wang, Mu-Lan Yang, Dong-Hui Chen, Pan Zhao and Yu Liu",
+   "abstract": "Two-dimensional ferroelectric photocatalysts have attracted increasing attention owing to tunable polarization and potential for solar-driven water splitting. Herein, we theoretically investigate the ferroelectric–paraelectric (FE–PE) phase transition of the AgBiP2S6 monolayer and its influence on photocatalytic redox activity and carrier transport. The FE phase enhances the hole oxidation ability and promotes spatial electron–hole separation through the polarization electric field, whereas the PE phase strengthens the electron reduction ability and enables higher electron mobility. Meanwhile, the FE phase exhibits a pronounced disparity between electron and hole transport, with the electron mobility remaining high while the hole mobility is substantially reduced compared with the PE phase. Tensile strain further reduces the FE–PE transition barrier while maintaining favorable photocatal",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0350609",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -2739,6 +4723,349 @@
    ]
   },
   {
+   "id": "10.1002/adma.76026",
+   "doi": "10.1002/adma.76026",
+   "title": "Oriented and Self‐Passivated Perovskite Thick Films via Dynamic Heterotemplated Growth for Monolithic Low‐Dose X‐Ray Detectors",
+   "authors": "Hui Liu, \nJing Wang, \nMing Liu, \nDeren Yang, \nYanjun Fang",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1002/adma.76026",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.76004",
+   "doi": "10.1002/adma.76004",
+   "title": "Amorphous Complex Grain‐Boundary Sealing Strategy for Multi‐Junction All‐Perovskite Tandem Solar Cells",
+   "authors": "Zhuojia Lin, \nJianwei Chen, \nXianyuan Jiang, \nKezhou Fan, \nGengling Liu, \nShibing Zou, \nNing Liu, \nHonggang Chen, \nMian Zhang, \nLi Wang, \nGaige Zhang, \nShumin Liu, \nJianhang Qiu, \nKam Sing Wong, \nKeyou Yan",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1002/adma.76004",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0353566",
+   "doi": "10.1063/5.0353566",
+   "title": "Writhe-based polymer link classification using machine learning",
+   "authors": "Jack Beda, Djordje Mihajlovic, Kasturi Barkataki and Davide Michieletto",
+   "abstract": "Unique and rapid classification of knots and links is an open mathematical problem that is relevant to a range of (bio)physical systems, including polymer melts, DNA, and proteins. In this paper, we explore a data-driven approach to the classification problem of link topology. Extending the framework introduced in Sleiman et al. [Soft Matter 20(1), 71–78 (2024)], we show that a feedforward neural network trained on the writhe density matrix classifies thermally equilibrated configurations of the first six prime links with 97% accuracy. We demonstrate that this accuracy remains high across a range of temperatures and lengths of link components, while rapidly deteriorating with the addition of topology-altering Gaussian noise, a result consistent with either the writhe density matrix containing features sensitive to topology or to the particular physically realizable geometric configuratio",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0353566",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0356066",
+   "doi": "10.1063/5.0356066",
+   "title": "PSF-CGDN mitigates spatially variant blur in magnetic focusing pulse-dilation framing camera",
+   "authors": "Yanli Bai, Dayao Liang, Songchun Li, Guilong Liu, Yawen Luo, Hanyi Huang, Jianbo Yang and Wangchun Zhu",
+   "abstract": "Magnetic focusing pulse-dilation framing cameras suffer from pronounced spatially variant blurring during large-field imaging, which originates from differential off-axis electron dispersion under non-uniform magnetic fields. To address this issue, we propose a physics-prior-guided conjugate gradient deconvolution network (CGDN), which uses the physical mechanism of electron-optical degradation to guide data-driven restoration. Specifically, by formulating a spatially variant point spread function and a magnetic focusing degradation model, the physical forward degradation operator is embedded into the gradient update of the data fidelity term explicitly via the residual confidence modulator of the CGDN. Consequently, the purely data-driven implicit mapping is transformed into a physics-constrained inverse problem. Compared to traditional algorithms and purely data-driven models, the prop",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0356066",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0362776",
+   "doi": "10.1063/5.0362776",
+   "title": "Rate-dependent second-order ferroelectric synapse for unsupervised learning",
+   "authors": "Sen Liu, Xu Guo, Xiaopeng Luo, Lei Liu, Jiang Zhao, Shuo Dai, Xingyu Ji, Nan Li and Qingjiang Li",
+   "abstract": "Spike rate-dependent plasticity (SRDP) is a compelling learning rule for unsupervised spiking neural networks (SNNs). Second-order memristors are a leading route to SRDP but suffer from immutable synaptic kinetics and poor state retention. This work introduces a second-order ferroelectric synapse realized by combining a thin-film transistor with a ferroelectric capacitor for SRDP and unsupervised learning. The proposed device exploits the competition between ferroelectric polarization and interfacial charge trapping, which modulates the channel conductance in opposite directions under the same voltage polarity but on distinct timescales. Owing to their tunability and stability, the device shows good SRDP characteristics together with long-term retention (103 s). In the following SNN simulation, the device attains 85.8% accuracy on Modified National Institute of Standards and Technology c",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0362776",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0356752",
+   "doi": "10.1063/5.0356752",
+   "title": "Tamm-plasmon polaritons for neuromorphic photonic computing",
+   "authors": "Meng-Cheng Yen, Yung-Chi Yao, Gong-Ru Lin and Ya-Ju Lee",
+   "abstract": "Neuromorphic photonic computing requires a physical source of optical nonlinearity that can be efficiently controlled and electrically addressed. Conventional photonic nonlinearities are often weak at the device level and require additional resonant or interferometric structures to produce a useful activation response. Exciton–polaritons, hybrid quasiparticles formed through strong light–matter coupling, offer an alternative through the pronounced threshold-like nonlinearity associated with polariton condensation. Among various polariton platforms, Tamm-plasmon polaritons (TPPs) are particularly attractive for electrical integration, as the metallic layer that confines the optical mode can also be incorporated into the device electrode architecture. In this perspective, we review the evolution of TPP exciton–polaritons from early cryogenic demonstrations in III–V quantum wells to room-te",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0356752",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0336671",
+   "doi": "10.1063/5.0336671",
+   "title": "Interface dipole engineering improves the performance of wide-bandgap perovskite solar cells",
+   "authors": "Rui Liu, Qingchuan You, Yali Bai, Xin Wang, Kai Wu, Chenyu Zhao, Tiantian Li and Fuhua Hou",
+   "abstract": "Energy level misalignment at the indium tin oxide (ITO)/electron transport layer interface limits power conversion efficiency (PCE) and open-circuit voltage (VOC) in n–i–p structured wide-bandgap perovskite solar cells. We address this by depositing an ultrathin Al2O3 interlayer via atomic layer deposition (ALD). This modification (i) induces surface dipole moments on ITO, lowering its work function (WF) and interfacial energy losses; (ii) enhances built-in electric fields for carrier separation; and (iii) passivates interfacial defects to suppress non-radiative recombination. The optimized device achieves a PCE of 20.84% with a high VOC of 1.262 V. In addition, the Al2O3 layer further improves stability by inhibiting ITO-induced corrosion. The ALD-enabled atomic-scale interface control unlocks the full potential of wide-bandgap perovskite systems for next-generation tandem solar cells.",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0336671",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0349229",
+   "doi": "10.1063/5.0349229",
+   "title": "Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swift heavy ion irradiation",
+   "authors": "Jiayu Liang, Shaowei He, Wenlong Liao, Tan Shi, Hang Zang, Yonghong Li, Xiaojun Fu, Chuanjian Yao, Huan He, Jianan Wei and Chaohui He",
+   "abstract": "The radiation tolerance of gallium nitride under extreme conditions is critical for its deployment in next-generation electronic and optoelectronic devices, yet the microscopic mechanisms governing swift-heavy-ion-induced damage at elevated temperatures remain poorly understood. Therefore, this study employs a coupled multiscale approach to resolve the entire processes of ion track generation induced by swift heavy ion irradiation across a wide temperature range. A temperature-driven morphological transition of ion tracks, evolving from discontinuous segments to continuous tracks composed of discrete nanobubbles, and ultimately to fully continuous channels, is observed. Under lower electronic stopping loss of 430 MeV Kr irradiation, increasing temperature expands the retained amorphous core radius and promotes nanobubble formation. For higher electronic stopping conditions of 1171 MeV Ta",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0349229",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0361245",
+   "doi": "10.1063/5.0361245",
+   "title": "Radiative thermal neural network with visualized logic-vector decoding for dynamic trajectory prediction",
+   "authors": "Hexiang Zhang, Xuguang Zhang, Hanqing Liu and Yi Zheng",
+   "abstract": "Existing thermal prediction approaches either rely on complex deep architectures with limited interpretability or require heavy supervision and parameter tuning. This work presents an interpretable trajectory prediction framework that forecasts the next-frame thermal information location directly from thermal image sequences by combining hotspot localization with a lightweight motion model and direction-probability logic-vector decoding, implemented as a fixed-weight softmax readout built on basic neural-network principles. Given a sequence of frames, the thermal information in each frame is automatically extracted via peak-intensity localization, forming an observed trajectory in pixel space. A sliding-window regression model then integrates the recent motion history to predict the thermal information's one-step-ahead position, enabling practical use cases such as predicting frame t+1 f",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0361245",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0357928",
+   "doi": "10.1063/5.0357928",
+   "title": "Non-contact electroluminescence inspection for micro-LEDs: Modeling and simulation",
+   "authors": "Zhiwei Long, Hao Su, Shuqian Zhang, Wei Huang, Long Cheng, Xiongtu Zhou, Yongai Zhang and Chaoxing Wu",
+   "abstract": "Micro-LED displays offer high brightness, high contrast, low power consumption, and high reliability, but high throughput and low-damage optoelectronic inspection of numerous chips before mass transfer remains a bottleneck to commercialization. In this work, finite-element multiphysics simulation is used to investigate a non-contact electroluminescence (NC-EL) inspection method for wafer-level GaN-based micro-LED arrays, with conventional contact electroluminescence (C-EL) inspection used as a reference. The results show that the NC-EL response mainly appears as a transient emission pulse during the positive half-cycle. Increasing the voltage amplitude and frequency enhances the peak response, whereas increasing the air-gap or sapphire-substrate thickness weakens it. For the five representative defect models considered in this work, comparison between NC-EL and C-EL shows that the sponta",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1063/5.0357928",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01112-5",
+   "doi": "10.1007/s43939-026-01112-5",
+   "title": "Critical evaluation of data quality and validation in artificial intelligence and machine learning for natural fiber reinforced polymer composites",
+   "authors": "",
+   "abstract": "Natural fiber reinforced polymer composites (NFRPCs) have great potential as light weight materials; however, variations in natural fiber characteristics, the interaction between the fibers and matrix, and the processing conditions make it difficult to accurately predict properties of these materials and to optimize them. In this paper, we review artificial intelligence (AI), machine learning (ML), and deep learning (DL) applications in NFRPCs, such as predicting mechanical properties, using characterization to assist with modeling, integrating finite element analysis with ML, optimizing processes, assessing fatigue and fracture behavior, applying explainable AI, and developing sustainable materials. We synthesize the findings from 41 studies based on material systems, data sources, model performance, validation quality, and experimental verification. Conventional machine learning, ensem",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1007/s43939-026-01112-5",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79324",
+   "doi": "10.1002/adfm.79324",
+   "title": "Breaking the Gain–Speed Trade‐Off in Phototransistors With Sub‐10 nm Single‐Crystalline Organic–Inorganic van der Waals Heterojunctions at the Exciton‐Diffusion Limit",
+   "authors": "Beibei Fu, \nCong Zhang, \nGuangxin Sun, \nShan Zhou, \nLingjie Sun, \nShuangqing Fan, \nXigui Yang, \nZheng Wen, \nFangxu Yang, \nWenping Hu",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.79324",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79346",
+   "doi": "10.1002/adfm.79346",
+   "title": "Bioinspired Helical Hydrogel Scaffold with Janus Wettability for Magnetically and Thermally Responsive Tricuspid Valve Repair",
+   "authors": "Wenbin Lu, \nQing He, \nGuanhong Zhu, \nYue Wang, \nTingting Xiao, \nSongchao Fu, \nJinqiang Zhuang, \nCihui Liu",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.79346",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79277",
+   "doi": "10.1002/adfm.79277",
+   "title": "Bifurcation‐Driven Additive Redistribution from Bulk Doping Enables In‐Situ Modulation of Interfaces Toward >26% Efficient Perovskite Solar Cells",
+   "authors": "Himangshu Baishya, \nRamkrishna Das Adhikari, \nSwastik Laha, \nMayur Jagdishbhai Patel, \nDeepak Yadav, \nDiganta Bhattacharyya, \nKalishankar Bhattacharyya, \nParameswar Krishnan Iyer",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.79277",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.78930",
+   "doi": "10.1002/adfm.78930",
+   "title": "Bidentate Pb2+ Chelation Enables Unified PbI2 Crystallization Control for Process‐Agnostic Perovskite Fabrication and High‐Performance Tandem Solar Cells",
+   "authors": "Wenhao Chen, \nShengxing Zhou, \nHao Zhang, \nJiale Cao, \nChuankun Ma, \nYihua Chen, \nLigang Yuan, \nJunhong Duan, \nWeiqin Liu",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.78930",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79278",
+   "doi": "10.1002/adfm.79278",
+   "title": "Multifunctional Borate Additive Enables Defect Passivation and Crystallization Control Toward High‐Performance n‐i‐p Perovskite Solar Cells",
+   "authors": "Yujie Liu, \nJiacheng Pi, \nJiafan Zhang, \nYang Cao, \nHaoyi Zhang, \nKai Wang, \nDanyang Qi, \nJiarong Wu, \nNan Li, \nJianzhong Liu, \nJinjun Wu, \nXingyu Gao, \nYucheng Liu, \nShengzhong (Frank) Liu, \nJiangshan Feng",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.79278",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.79371",
+   "doi": "10.1002/adfm.79371",
+   "title": "Synergistic Passivation of Deep and Shallow Defects Enables High‐Efficiency and Stable Low‐Bromine 1.68 eV Bandgap Perovskite Solar Cells",
+   "authors": "Siyi Ji, \nXiaoni Zhao, \nJunjie Yang, \nZiyang Wu, \nRongyao Lv, \nDehan Li, \nTao Chen, \nShuang Chen, \nShangfeng Yang, \nJiangshan Feng, \nShengzhong (Frank) Liu, \nZhimin Fang",
+   "abstract": "Advanced Functional Materials, Volume 36, Issue 97, 3 December 2026.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1002/adfm.79371",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75664",
+   "doi": "10.1002/adma.75664",
+   "title": "Pd Single‐Atom Engineered Janus BiOCl/MXene Heterostructure for Printed Self‐Decoupled Temperature‐Humidity Dual‐Mode Sensors",
+   "authors": "Hao‐Wen Zhang, \nYan Chen, \nXiang Xu, \nLin‐Xue Zhang, \nWei Liu, \nCheng‐Rong Liao, \nLin‐Ze Wu, \nZhe‐Sheng Feng, \nZong‐Kai Yan, \nYan Wang",
+   "abstract": "Advanced Materials, Volume 38, Issue 68, 4 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/adma.75664",
+   "seen": "2026-12-14T03:15Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Alótropos de carbono",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0345295",
+   "doi": "10.1063/5.0345295",
+   "title": "Strain-engineered multiferroic and valley properties in bilayer Janus CrSCl",
+   "authors": "Pengyang Wang, Lu Zhang, Yong Wang, Yu Zhang, Jing Liu, Dingyi Yang, Xian Zhang and Rusen Yang",
+   "abstract": "Strain engineering provides an effective route for controlling coupled degrees of freedom in two-dimensional Janus multiferroics. Yet, the microscopic origin of strain-tunable coupling among magnetism, ferroelectricity, and valley polarization remains unclear. Here, using first-principles calculations, we investigate bilayer Janus 3R-CrSCl under in-plane biaxial strain. We find that the system remains structurally stable over −2% to +4% strain, within which strain reconstructs the lattice and electronic structure, thereby tuning exchange competition, the energetics of interlayer sliding, and valley-resolved electronic states. As a result, compressive strain drives an antiferromagnetic-to-ferromagnetic transition in the S–S stacking, while the sliding-ferroelectric polarization, switching barrier, valley splitting, and Berry curvature remain continuously tunable. These results identify st",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1063/5.0345295",
+   "seen": "2026-12-14T03:15Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Alótropos de carbono",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75690",
+   "doi": "10.1002/adma.75690",
+   "title": "A Janus Bilayer Portland Cement‐Based Moisture‐Electricity Generator via Hydrogen‐Bonding Network Regulation",
+   "authors": "Yulin Wang, \nWeihuan Li, \nPeng Wang, \nJiarui Xing, \nYang Zhou, \nChangwen Miao",
+   "abstract": "Advanced Materials, Volume 38, Issue 68, 4 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/adma.75690",
+   "seen": "2026-12-14T03:15Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75879",
+   "doi": "10.1002/smll.75879",
+   "title": "In Situ Derived Fe/FexOy Janus Electrocatalyst for Efficient Nitrate‐to‐Ammonia Conversion via Intensifying Nitrate Affinity and Active Hydrogen Supply",
+   "authors": "Sourav Chaule, \nRohit Anand, \nHyun‐Woo Kim, \nKwangyeol Baek, \nKwang S. Kim, \nKwiyong Kim",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75879",
+   "seen": "2026-12-14T03:15Z",
+   "score": 6,
+   "tags": [
+    "Alótropos de carbono",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "10.1103/wn1p-v6jt",
    "doi": "10.1103/wn1p-v6jt",
    "title": "Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures",
@@ -2790,6 +5117,57 @@
    ]
   },
   {
+   "id": "10.1002/smll.76002",
+   "doi": "10.1002/smll.76002",
+   "title": "Multifunctional Organic‐Perovskite Bilayer Phototransistor for R/G/B/NIR Broadband Detection and Photo‐Memory",
+   "authors": "Dong Hyun Nam, \nYeon‐Woo Choi, \nJae Won Park, \nYongju Lee, \nSwarup Biswas, \nHyunbin Kim, \nNam‐Gyu Park, \nHyeok Kim",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.76002",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75946",
+   "doi": "10.1002/smll.75946",
+   "title": "Chiral Quasi‐2D Hybrid Perovskite p–n Junction Arrays for High‐Performance Self‐Powered Visible‐Band Circularly Polarized Light Detection",
+   "authors": "Jiachen Wang, \nYiman Zhao, \nJinxin Sun, \nYifan Zhou, \nLin Xiong, \nFengqin Hu, \nYong Sheng Zhao",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75946",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01105-4",
+   "doi": "10.1007/s43939-026-01105-4",
+   "title": "Magnetic and electronic structure engineering of Fe-doped Cs2AgBiBr6 double perovskite for enhanced photoelectrochemical response",
+   "authors": "",
+   "abstract": "Lead-free halide double perovskites are promising alternatives to conventional Pb-based perovskites for photoelectrochemical energy conversion, combining reduced toxicity with improved structural stability. However, their relatively wide indirect bandgap and inefficient interfacial charge transfer still limit their photoactivity. Here, we investigate the structural, optical, magnetic, and photoelectrochemical properties of Fe-substituted Cs2AgBi1−xFexBr6 (0 ≤ x ≤ 0.75) double perovskites. High-resolution synchrotron X-ray diffraction confirms the preservation of the cubic Fm–3 m double-perovskite framework accompanied by a systematic lattice contraction consistent withFe incorporation into the perovskite lattice. Optical measurements reveal a progressive enhancement of sub-band-gap absorption, extending the spectral response toward the near-infrared region up to ~ 1100 nm. Density functi",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1007/s43939-026-01105-4",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
    "id": "10.1088/2053-1583/aec3b5",
    "doi": "10.1088/2053-1583/aec3b5",
    "title": "Towards Non-van der Waals 2D topological insulators",
@@ -2838,6 +5216,39 @@
    "tags": [
     "Métodos DFT",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75896",
+   "doi": "10.1002/smll.75896",
+   "title": "Molybdenum‐Enhanced Conductivity and Nickel Electron Density Synergizing With Phosphorus‐Induced Oxygen Vacancies in NiMo‐Based Heterostructures for Efficient Electrooxidation of 5‐Hydroxymethylfurfural",
+   "authors": "Zengji Yao, \nMengchu Yuan, \nYapeng Jia, \nYing Han, \nXing Wang, \nWudeng Wang, \nZihao Ma",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75896",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75899",
+   "doi": "10.1002/smll.75899",
+   "title": "Janus Gel Polymer Electrolyte: Asymmetric Structure Design for Anti‐CO2 in Flexible Zinc‐Air Batteries",
+   "authors": "Yan Lu, \nJiamei Xiang, \nHuizi Li, \nRenjie Zhang",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75899",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
    ]
   },
   {
@@ -2905,6 +5316,183 @@
    ]
   },
   {
+   "id": "10.1002/adma.75660",
+   "doi": "10.1002/adma.75660",
+   "title": "Ionization‐State‐Directed Sulfonate‐Rich Buried Interfaces Enable Durable High‐Efficiency Perovskite Solar Cells and Modules",
+   "authors": "Yihao Mo, \nYe Lan, \nHengyu Zhou, \nXiaowei Xu, \nSimeng Gao, \nShikang Zhu, \nJie Yu, \nLeixi He, \nSongyu Du, \nQuan Liu, \nWei Song, \nLihong Zhou, \nMengjin Yang, \nZiyi Ge",
+   "abstract": "Advanced Materials, Volume 38, Issue 68, 4 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/adma.75660",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75679",
+   "doi": "10.1002/adma.75679",
+   "title": "Intranasal Pathogenesis‐Adaptive Nanotherapeutics Reinstate Regenerative Competence for Post‐Stroke Neural Repair",
+   "authors": "Yue Yin, \nZihan Wang, \nMingyang Xue, \nQiaoqiao Zhao, \nZixuan Li, \nWeijie Shu, \nZixuan Wang, \nHening Liu, \nBei Lv, \nHao Qin, \nYi Zhang, \nCong Fu, \nYuanbo Zhu, \nQiang Wei, \nLu Tang, \nWei Wang",
+   "abstract": "Advanced Materials, Volume 38, Issue 68, 4 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/adma.75679",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75437",
+   "doi": "10.1002/smll.75437",
+   "title": "Interface Engineered Perovskite‐Oxide Heterojunction All‐Photonic Synapses for Multibit Memory, Optical Logic, and Wearable Neuromorphic Vision",
+   "authors": "Subham Saha, \nShreyasi Das, \nBaidyanath Roy, \nSantu Kumar Ghosh, \nRohit Satpathy, \nJames Bullock, \nRanjith R. Unnithan, \nSamit K. Ray",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75437",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75921",
+   "doi": "10.1002/smll.75921",
+   "title": "Safeguarding the Photoluminescence of Silver Sulfide Nanocrystals in Biological Environments via Silica Shielding",
+   "authors": "Alejandro Hernández Medel, \nMarina París Ogáyar, \nLivia Didonè, \nPeijiang Wang, \nRamón Manzorro, \nAna B. Hungría, \nMiriam Granado, \nBeatriz H. Juárez, \nDaniel Jaque, \nEmma Martín Rodríguez, \nRiccardo Marin, \nCélia T. Sousa",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75921",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75944",
+   "doi": "10.1002/smll.75944",
+   "title": "Transparent Optoelectronic Synaptic Transistors for Solar‐Blind Neuromorphic Perception and Autonomous Monitoring",
+   "authors": "Hansen Zeng, \nNianzi Sui, \nShuangshuang Shao, \nChengyong Xu, \nSongwei Wang, \nManman Luo, \nWeibing Gu, \nTao Li, \nLei Jiao, \nJianwen Zhao",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75944",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75952",
+   "doi": "10.1002/smll.75952",
+   "title": "High‐Current‐Density and Photo‐Enhanced Direct‐Current Triboelectric Nanogenerator Based on Lead‐Free Air‐Stable Sb3+ doped CsBi3I10 Perovskite",
+   "authors": "Xue‐Ju Huang, \nZhan Wei, \nShunyu Yu, \nLing Ding, \nYanhong Zhou, \nGui‐Gen Wang",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75952",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75967",
+   "doi": "10.1002/smll.75967",
+   "title": "Energy‐Level Engineering with Co‐Sensitization of Organic Molecules on NiOx for Sn‐Based Perovskite Solar Cells",
+   "authors": "Ezhumalai Yamuna, \nParameswaran Rajamanickam, \nKai‐Wei Yu, \nYun‐Sheng Shih, \nYu Qi Li, \nWen‐Yu Chen, \nShaohuan Hong, \nCheng‐Liang Liu, \nXianyuan Jiang, \nMing‐Chou Chen, \nEric Wei‐Guang Diau",
+   "abstract": "Small, Volume 22, Issue 68, 4 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1002/smll.75967",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0335867",
+   "doi": "10.1063/5.0335867",
+   "title": "Metal–organic framework with a virtual myelin plasticity for optoelectronic neuromorphic computing",
+   "authors": "Semyon V. Bachinin, Vladimir Shirobokov, Xiaolin Yu and Valentin A. Milichko",
+   "abstract": "Synaptic and structural neuronal plasticity have inspired the development of artificial neuromorphic architectures and in-memory computing. However, biological neurons exhibit a broader range of plasticity that supports both information processing and storage. Here, we show that the electronic response of a single metal–organic framework (MOF) microcrystal, which acts as a light-absorbing, porous, solid-state semiconductor electrolyte, to simultaneous electrical and light pulses can be described by virtual myelin plasticity, a mechanism that enables temporal modulation of two signals propagating through the MOF. The resulting MOF-based neuron exhibits a 1.3 ms excitatory postsynaptic potential event, comparable to the characteristic speed of biological signal processing, and achieves 90% classification accuracy on the MNIST benchmark after five training epochs (92% after ten epochs), wit",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1063/5.0335867",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07077-9",
+   "doi": "10.1007/s00894-026-07077-9",
+   "title": "A theoretical investigation of excited state kinematics and optoelectronic properties of gold-centered carbene metal amides for thermally activated delayed fluorescence",
+   "authors": "",
+   "abstract": "Context In recent years, studies have been conducted to explore the mechanism of thermally activated delayed fluorescence (TADF) to develop efficient organic light-emitting diodes. This research aims to systematically explore the role of spin-orbit coupling in electronic, optical, and kinetic properties of five gold-centered carbene metal amides of varying carbazole ligands while also evaluating their potential of turning out to be effective thermally activated delayed fluorescence emitters. In this study, the highest rate of reverse intersystem crossing 108 s−1 has been obtained for the most fundamental molecule of gold-centered carbene metal amide (CMA1), making it a promising candidate to be a TADF emitter. However, its low absorption and emission intensity is a concern. By adding side chains to the donor ligands, we have achieved higher emission intensity at the cost of lower rate of",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1007/s00894-026-07077-9",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07047-1",
+   "doi": "10.1007/s00894-026-07047-1",
+   "title": "PAS-CCSD(T): a new efficient CCSD(T) approach accelerated by the partitioning of active space on treating external excitation",
+   "authors": "",
+   "abstract": "Context The present work develops a novel acceleration strategy named PAS-CCSD(T), which reduces the formidable computational scaling of canonical CCSD(T) via energy-ordered partitioning of virtual orbital spaces to separate high-order external excitation contributions from low-cost second-order perturbation corrections. The core methodological innovation lies in restricting the expensive perturbative triple excitation evaluation exclusively to a low-energy active virtual subspace, while approximating correlation energy originating from high-energy inactive virtual orbitals through full-space minus active-space MP2 decomposition. Systematic benchmarking molecules include main-group molecules covering homonuclear diatomics and poly-atomics, hydrogen-bonded water clusters and f-block halide complexes with different representative basis sets. The mean absolute deviation relative to full can",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1007/s00894-026-07047-1",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70658",
+   "doi": "10.1002/aelm.70658",
+   "title": "Hardware‐Aware Optimization of Neural Networks Based on Perovskite Memristor Crossbar Arrays",
+   "authors": "Zhaohui Xing, \nBufan Yu, \nDylan Jones, \nLih Y. Lin",
+   "abstract": "Advanced Electronic Materials, EarlyView.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1002/aelm.70658",
+   "seen": "2026-12-14T03:15Z",
+   "score": 6,
+   "tags": [
+    "Óptica e éxcitons",
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1088/2632-2153/aebde5",
    "doi": "10.1088/2632-2153/aebde5",
    "title": "Deep learning enhanced estimation of local three-phase microstructural characteristics from ideal 2D or low-resolution 3D data",
@@ -2936,6 +5524,22 @@
    "tags": [
     "2D",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01058-8",
+   "doi": "10.1007/s43939-026-01058-8",
+   "title": "MOWCA optimised explainable machine learning for compressive strength prediction of concrete blended with supplementary cementitious materials",
+   "authors": "",
+   "abstract": "The use of supplementary cementitious materials (SCMs) supports reduced Portland cement consumption, but nonlinear relationships among binders, water, aggregates, and admixtures complicate compressive-strength prediction. This study developed an interpretable machine-learning framework for strength-oriented mixture screening. The original database contained 1,456 mixtures compiled from 136 studies across 27 countries. Following Z-score-based outlier screening, 1,347 observations were retained for model development and evaluation. Support Vector Machine, Random Forest, AdaBoost, XGBoost, and CatBoost models were tuned using the Multi-Metric Optimised Water Cycle Algorithm (MOWCA), which combined RMSE, MAE, and 1 − R² within a scalar fitness function. Among the five MOWCA-tuned models, CatBoost-MOWCA achieved the strongest held-out mixture-level testing performance, with R² = 0.8540, RMSE ",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1007/s43939-026-01058-8",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
@@ -3091,6 +5695,57 @@
    ]
   },
   {
+   "id": "10.1002/adma.75844",
+   "doi": "10.1002/adma.75844",
+   "title": "Heterostructure Design in Two‐Dimensional Perovskites by Sequential Recrystallization (Adv. Mater. 67/2026)",
+   "authors": "Mehrdad Faraji, \nAlexander Schleusener, \nSirous Khabbaz Abkenar, \nAndrea Griesi, \nMattia Lizzano, \nSudhir Kumar Saini, \nAswin Asaithambi, \nLiberato Manna, \nMatteo Lorenzoni, \nMirko Prato, \nGiorgio Divitini, \nRoman Krahne",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75844",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75593",
+   "doi": "10.1002/adma.75593",
+   "title": "Heterostructure Design in Two‐Dimensional Perovskites by Sequential Recrystallization",
+   "authors": "Mehrdad Faraji, \nAlexander Schleusener, \nSirous Khabbaz Abkenar, \nAndrea Griesi, \nMattia Lizzano, \nSudhir Kumar Saini, \nAswin Asaithambi, \nLiberato Manna, \nMatteo Lorenzoni, \nMirko Prato, \nGiorgio Divitini, \nRoman Krahne",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75593",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75884",
+   "doi": "10.1002/smll.75884",
+   "title": "Eliminating Texture‐Induced Retention of Self‐Assembled Monolayer Residues for High‐Performance Perovskite Solar Cells",
+   "authors": "Dongmin Lee, \nDong Gyu Lee, \nJung Geon Son, \nMinseong Kim, \nChang Hyeon Yoon, \nJaehwi Lee, \nHyungsu Jang, \nJongdeuk Seo, \nDongshin Kim, \nYoung‐Ki Kim, \nHeunjeong Lee, \nSeongwon Lee, \nJina Roe, \nYu Jin Shin, \nMin Jung Sung, \nShinuk Cho, \nTae Joo Shin, \nJin Young Kim, \nYun Seop Shin, \nTae Kyung Lee, \nDong Suk Kim",
+   "abstract": "Small, Volume 22, Issue 67, 1 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/smll.75884",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1038/s41699-026-00754-6",
    "doi": "10.1038/s41699-026-00754-6",
    "title": "MXenes functionalised with iron and cobalt single atoms as catalysts for cinnamaldehyde hydrogenation",
@@ -3122,6 +5777,89 @@
    "tags": [
     "Métodos DFT",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75488",
+   "doi": "10.1002/adma.75488",
+   "title": "A Sustainable, Robust, Soft‐Gated Janus Bio‐Membrane for High‐Flux Aromatic Recovery From Saline Industrial Wastewaters",
+   "authors": "Lu Chen, \nTingting Bi, \nChang Chen, \nMingming Hu, \nLuhe Qi, \nJing Huang, \nZiyang Lu, \nSijun Wang, \nJunqing Chen, \nLe Yu, \nZhen Wang, \nZhiquan Chen, \nHongbing Deng, \nChaoji Chen",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75488",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75625",
+   "doi": "10.1002/adma.75625",
+   "title": "Sub‐10 nm Confined Channels in Edge‐Closed MXene Nanoribbons Boost Proton Transport for Efficient Single‐Atom Electrocatalysts",
+   "authors": "Qi Zhao, \nXinping Wu, \nZiming Wang, \nYiran Wang, \nZhiguo Du, \nShubin Yang",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75625",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76564",
+   "doi": "10.1002/smll.76564",
+   "title": "A Retinomorphic Graphene Transistor Implementing Direction‐ and Velocity‐Selective Computation for In‐Sensor Image Stabilization (Small 67/2026)",
+   "authors": "Jun Ha Park, \nHoYeon Kim, \nJinkyung Kim, \nHyun Jae Jang, \nJae Wook Kim, \nJongkil Park, \nSeongsik Park, \nInho Kim, \nSuyoun Lee, \nGyu Weon Hwang, \nByeong‐Kwon Ju, \nKyeong‐Seok Lee",
+   "abstract": "Small, Volume 22, Issue 67, 1 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/smll.76564",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75262",
+   "doi": "10.1002/smll.75262",
+   "title": "A Retinomorphic Graphene Transistor Implementing Direction‐ and Velocity‐Selective Computation for In‐Sensor Image Stabilization",
+   "authors": "Jun Ha Park, \nHoYeon Kim, \nJinkyung Kim, \nHyun Jae Jang, \nJae Wook Kim, \nJongkil Park, \nSeongsik Park, \nInho Kim, \nSuyoun Lee, \nGyu Weon Hwang, \nByeong‐Kwon Ju, \nKyeong‐Seok Lee",
+   "abstract": "Small, Volume 22, Issue 67, 1 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/smll.75262",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76022",
+   "doi": "10.1002/smll.76022",
+   "title": "In Situ‐Grown Graphdiyne Interfaces on Cu‐Retained CoCuFe Phosphide‐Like Octahedra for Overall Water Splitting",
+   "authors": "Nahyun Lee, \nSangwoo Kim, \nJinhyun Park, \nPei‐Chen Su, \nJooheon Kim",
+   "abstract": "Small, Volume 22, Issue 67, 1 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/smll.76022",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
    ]
   },
   {
@@ -3186,6 +5924,118 @@
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75331",
+   "doi": "10.1002/adma.75331",
+   "title": "High‐Entropy Perovskites for Solid Oxide Cells: Mechanistic Insights to Practical Applications",
+   "authors": "Junmeng Jing, \nHaoran Wang, \nZiwei Zheng, \nLinfeng He, \nJiaheng Li, \nLin Chen, \nYunfei Bu, \nYantao Zhao, \nZhibin Yang",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75331",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75558",
+   "doi": "10.1002/adma.75558",
+   "title": "Supramolecular Stabilization of Wide‐Bandgap Perovskites Enables Durable Perovskite‐Organic Tandem Solar Cells",
+   "authors": "Jiarong Wang, \nXian‐Yin Dai, \nMing Liu, \nLeyu Bi, \nKai‐Kai Liu, \nJie Zeng, \nLu Liu, \nQiang Fu, \nAlex K.‐Y. Jen",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75558",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75585",
+   "doi": "10.1002/adma.75585",
+   "title": "Dynamic Molecular Scaffold Enables Thermomechanical Stress Regulation and Adaptive Defect Healing for Stable Perovskite Solar Cells",
+   "authors": "Gang Wang, \nZhengyan He, \nFenghua Zhang, \nQilin Wei, \nXiong Li, \nKe Jing, \nDan Huang, \nLiang Wang, \nZhenhu Zhang, \nWilliam W. Yu",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75585",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.75609",
+   "doi": "10.1002/adma.75609",
+   "title": "Attribution Fingerprinting by Interpretable Machine Learning Reveals Category‐Specific Additive Design Rules for Zinc Anodes",
+   "authors": "Guolang Zhou, \nMinmeng Tang, \nXinwang Xu, \nXin Tang, \nTianshi Wang, \nChong Zhao, \nChao Tang, \nCheng Liu, \nTengfei Miao, \nLe Xu, \nYubo Yan, \nZhendong Yu, \nZhipeng Cheng, \nLili Zhang, \nWenshuai Zhu, \nJunwu Zhu",
+   "abstract": "Advanced Materials, Volume 38, Issue 67, 1 December 2026.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75609",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76260",
+   "doi": "10.1002/smll.76260",
+   "title": "Integrated Closed‐Cycle Strategy for Recovery‐Regeneration‐Reuse of Spent Melamine Sponge‐Supported Perovskites Toward Sustainable CO2 Photoreduction",
+   "authors": "Jingyi Hou, \nQiao Chen, \nLinxing Shi, \nYuanyuan Zhang",
+   "abstract": "Small, Volume 22, Issue 67, 1 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/smll.76260",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70666",
+   "doi": "10.1002/aelm.70666",
+   "title": "Systematic Optimization of Lead‑Free KSnCl3 Perovskite Solar Cells: CuSbS2 as the Optimal HTL and ZnO, SnO2, TiO2, IGZO as Superior ETLs",
+   "authors": "Yeasir Ahmed, \nParisha Akther Mona, \nSamiun Khatun, \nMost. Nafisha Naznin, \nSyed Habibul Basher, \nMd. Mukter Hossain, \nMd Anwar Hossain, \nMd Rasadujjaman",
+   "abstract": "Advanced Electronic Materials, EarlyView.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/aelm.70666",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01049-9",
+   "doi": "10.1007/s43939-026-01049-9",
+   "title": "Artificial intelligence methods, databases, and future research directions for materials discovery in renewable energy applications",
+   "authors": "",
+   "abstract": "Artificial intelligence and machine learning are reshaping materials discovery for renewable energy by accelerating the identification and optimization of functional materials beyond conventional trial and error approaches. This review examines recent advances across solar photovoltaics, electrocatalytic water splitting, solid-state energy storage, and thermoelectric materials, covering the progression from property prediction and high throughput screening to generative design and autonomous experimentation. We assess the materials databases and computational frameworks that underpin these approaches, with particular attention to data quality, bias, model reliability, and reproducibility. Representative studies demonstrate the growing role of graph neural networks, Bayesian optimization, generative models, and machine-learning interatomic potentials in identifying promising materials and",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1007/s43939-026-01049-9",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
@@ -3275,6 +6125,22 @@
    ]
   },
   {
+   "id": "10.1002/adts.70609",
+   "doi": "10.1002/adts.70609",
+   "title": "Quantum Capacitance of Fe‐Decorated Graphdiyne for Energy Storage",
+   "authors": "Vahdat Rafee, \nKhadijeh Didehban, \nSaeedeh Kamalinahad, \nMasoud Haratian",
+   "abstract": "Advanced Theory and Simulations, Volume 9, Issue 12, December 2026.",
+   "journal": "Adv. Theory Simul.",
+   "editora": "Wiley",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1002/adts.70609",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
    "id": "10.1088/2632-2153/aec2a2",
    "doi": "10.1088/2632-2153/aec2a2",
    "title": "Generative pseudo-force fields for molecular generation",
@@ -3319,6 +6185,23 @@
    "date": "2026-11-28",
    "url": "https://doi.org/10.1021/acsami.6c17641",
    "seen": "2026-12-14T03:05Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70522",
+   "doi": "10.1002/aelm.70522",
+   "title": "Eco‐Friendly Laser‐Induced Graphene/Perovskite Hybrids for Eco‐Friendly Photodetectors",
+   "authors": "Ya‐Yun Huang, \nWei‐Hua Hsu, \nBo‐Hua Chiou, \nWei‐Chen Tu",
+   "abstract": "Advanced Electronic Materials, Volume 12, Issue 22, 23 November 2026.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1002/aelm.70522",
+   "seen": "2026-12-14T03:15Z",
    "score": 5,
    "tags": [
     "2D",
@@ -3614,6 +6497,23 @@
    ]
   },
   {
+   "id": "10.1002/aelm.70652",
+   "doi": "10.1002/aelm.70652",
+   "title": "Visible and Mid‐Infrared Graphene Photogated Diode Image Sensors Using Three‐Dimensional Integration Technologies",
+   "authors": "Masaaki Shimatani, \nShoichiro Fukushima, \nManabu Iwakawa, \nShinpei Ogawa",
+   "abstract": "Advanced Electronic Materials, EarlyView.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1002/aelm.70652",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "10.1021/acs.jpcc.6c06549",
    "doi": "10.1021/acs.jpcc.6c06549",
    "title": "High-Performance Near-Infrared Photodetectors Based on Solution-Processed Mesoporous-TiO 2 /SnS Photodiodes",
@@ -3672,6 +6572,38 @@
    "date": "2026-11-26",
    "url": "https://doi.org/10.1021/acsaelm.6c01754",
    "seen": "2026-12-14T03:05Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adts.70605",
+   "doi": "10.1002/adts.70605",
+   "title": "Study on the Effects of Temperature on the Thermal Stability and Mechanical Properties of Inorganic Perovskite Materials",
+   "authors": "Cang Liang, \nYuan Dong, \nZhu'An Zheng, \nTianyu Yu",
+   "abstract": "Advanced Theory and Simulations, Volume 9, Issue 12, December 2026.",
+   "journal": "Adv. Theory Simul.",
+   "editora": "Wiley",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1002/adts.70605",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70663",
+   "doi": "10.1002/aelm.70663",
+   "title": "Optoelectronic Memristive Structures Based on Copper Oxide Nanocrystalline Thin Films for Retinomorphic Vision Systems",
+   "authors": "A. V. Saenko, \nR. V. Tominov, \nZ. E. Vakulov, \nI. L. Jityaev, \nD. A. Dzyuba, \nD. A. Khakhulin, \nChander Prakash, \nV. A. Smirnov",
+   "abstract": "Advanced Electronic Materials, EarlyView.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1002/aelm.70663",
+   "seen": "2026-12-14T03:15Z",
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
@@ -5985,6 +8917,39 @@
    "score": 5,
    "tags": [
     "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70619",
+   "doi": "10.1002/aelm.70619",
+   "title": "Dual‐Mode Optoelectronic Synapse Based on Ultrathin InxTiyO Films for In‐Sensor Neuromorphic Computing and Physical Image Encoding",
+   "authors": "Chaerin Yu, \nJung Wook Lim",
+   "abstract": "Advanced Electronic Materials, Volume 12, Issue 21, 9 November 2026.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-11-14",
+   "url": "https://doi.org/10.1002/aelm.70619",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/aelm.70630",
+   "doi": "10.1002/aelm.70630",
+   "title": "Negative Feedback in Hf0.5Zr0.5O2 Resistive Memory: Feigenbaum Route Toward Two‐Terminal Pseudo‐Random Number Generation and Neural Network Instabilities",
+   "authors": "Sebastian Obernberger, \nYoandris Gonzalez, \nAndranik Sarkissian, \nChristina Schindler, \nAndreas Ruediger",
+   "abstract": "Advanced Electronic Materials, Volume 12, Issue 21, 9 November 2026.",
+   "journal": "Adv. Electron. Mater.",
+   "editora": "Wiley",
+   "date": "2026-11-14",
+   "url": "https://doi.org/10.1002/aelm.70630",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
     "ML e IA"
    ]
   }
