@@ -84,10 +84,10 @@ feeds:
   - {nome: "arXiv physics.comp-ph", editora: arXiv, url: "https://rss.arxiv.org/rss/physics.comp-ph", minimo: 5}
 
 # Quantos dias de artigos manter no feed geral (os mais antigos são apagados).
-dias: 30
+dias: 90
 
 # Quantos dias guardar as seleções semanais em data/selecoes/.
-dias_selecoes: 180
+dias_selecoes: 730
 
 # Títulos que nunca entram (expressões regulares, sem diferenciar maiúsculas).
 excluir: ['^Erratum', '^Errata', '^Editorial', '^Publisher', '^Retraction', '^Correction', '^Comment on', '^Reply to']

@@ -49,4 +49,16 @@ Estilos de `arte`: `moire` (rede moiré), `torcao` (camadas torcidas), `espectro
 
 Grave em `data/revista.json` e em `data/revistas/AAAA-MM-DD.json`. Confira que os 20 `id` aparecem exatamente uma vez (5 no `top`, 15 no `giro`). O GitHub Actions gera `data/revistas/index.json` e apaga revistas com mais de `dias_selecoes` dias. Use `data/revistas/2026-12-14.json` como modelo de formato. Faça o commit da revista junto com a seleção.
 
+## Tendências da semana
+
+Por último, atualize `data/tendencias.json`, que alimenta a página https://bastoscmo.github.io/journal-club/tendencias/. Os gráficos (termômetro, corrida dos temas, rede de temas, palavras, editoras e o filtro do grupo) são calculados sozinhos a partir de `data/historico.json`, que o GitHub Actions atualiza todo dia com `scripts/stats.py`. O texto é seu:
+
+1. Rode `python scripts/stats.py` e leia `data/historico.json`: compare a fatia de cada tema nos últimos 7 dias com as semanas anteriores, veja os pares de temas mais frequentes e as palavras que mais aparecem nos títulos. Semanas anteriores a `coleta_inicio` são incompletas: compare fatias, não contagens.
+2. Escreva, em português e inglês:
+   - `titulo`: uma frase curta sobre a semana;
+   - `resumo`: 2 frases;
+   - `leituras`: 3 itens (`titulo`, `texto`), cada um uma leitura dos dados (o que subiu, o que anda junto, a diferença entre o feed e a seleção);
+   - `rumo`: 3 itens (`sinal`: `forte`, `medio` ou `fraco`; `titulo`; `texto`; opcional `arte`, com os mesmos estilos da revista), sobre para onde as coisas parecem ir. São leituras qualitativas, não previsões: diga em que se baseiam e não invente números.
+3. Grave com `semana` e `gerado` (data desta segunda). Use a versão atual como modelo de formato e faça o commit junto com a seleção.
+
 Não preencha `resumo` nem `bibtex`: depois do push, o GitHub Actions (`scripts/enrich.py`) busca o resumo completo e o BibTeX de cada artigo selecionado no Crossref/OpenAlex e atualiza o índice de semanas (`data/selecoes/index.json`).

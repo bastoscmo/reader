@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/selection.json", "data/selecoes/**","data/revista.json","data/revistas/**", "scripts/**", "feeds.yml"]
+    paths: ["data/selection.json", "data/selecoes/**","data/revista.json","data/revistas/**","data/tendencias.json", "scripts/**", "feeds.yml"]
 
 permissions:
   contents: write
@@ -26,6 +26,7 @@ jobs:
       - run: pip install pyyaml
       - run: python scripts/fetch.py
       - run: python scripts/enrich.py
+      - run: python scripts/stats.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
