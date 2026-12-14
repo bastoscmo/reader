@@ -118,7 +118,7 @@ def parse_feed(xml_bytes, nome, editora=""):
             "doi": doi,
             "title": title,
             "authors": authors,
-            "abstract": desc[:1500],
+            "abstract": desc[:900],
             "journal": nome,
             "editora": editora,
             "date": date.isoformat(),
@@ -149,7 +149,7 @@ def from_crossref(issn, nome, editora, days=10):
         except Exception:
             date = dt.date.today()
         doi = it["DOI"]
-        out.append({"id": doi, "doi": doi, "title": title, "authors": authors, "abstract": abstract[:1500],
+        out.append({"id": doi, "doi": doi, "title": title, "authors": authors, "abstract": abstract[:900],
                     "journal": nome, "editora": editora, "date": date.isoformat(), "url": f"https://doi.org/{doi}"})
     return out
 

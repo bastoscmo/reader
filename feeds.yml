@@ -68,7 +68,7 @@ excluir: ['^Erratum', '^Errata', '^Editorial', '^Publisher', '^Retraction', '^Co
 # Temas usados para filtrar e pontuar. Cada tema tem um peso e uma lista de
 # expressões regulares (sem diferenciar maiúsculas). Artigos com pontuação
 # abaixo de "minimo" não entram na página.
-minimo: 2
+minimo: 3
 temas:
   - nome: 2D
     peso: 2
