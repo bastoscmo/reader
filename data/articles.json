@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:27Z",
+ "updated": "2026-12-14T04:06Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -148,7 +148,7 @@
   {
    "nome": "Nanoscale Horizons",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "via": "crossref"
   },
   {

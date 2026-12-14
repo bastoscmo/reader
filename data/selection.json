@@ -24,7 +24,8 @@
    "tema_en": "2D · Janus",
    "nota": "Monocamadas Janus MNSi2XY: fotocatálise, piezoeletricidade e desdobramento Rashba calculados por primeiros princípios.",
    "nota_en": "Janus MNSi2XY monolayers: photocatalysis, piezoelectricity and Rashba splitting from first principles.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Yang_2027,\n  title={Janus MNSi 2 XY (M/N = Ga, In; X/Y = S, Se, Te) monolayers: multifunctional properties for photocatalysis, piezoelectricity, and Rashba effect},\n  ISSN={2050-7496},\n  url={https://doi.org/10.1039/d6ta05224j},\n  DOI={10.1039/d6ta05224j},\n  journal={Journal of Materials Chemistry A},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Yang, Qiu and Guo, Hua-Zhong and Zhang, Chun and Li, Zhi-Guo and Chen, Xiang-Rong},\n  year={2027}\n}"
   },
   {
    "id": "10.1007/s00894-026-07043-5",
@@ -45,7 +46,8 @@
    "tema_en": "Optics & excitons",
    "nota": "Tríons em MoTe2 confinados pelo potencial moiré de hBN torcido; modelo para o efeito do substrato ferroelétrico.",
    "nota_en": "Trions in MoTe2 confined by the moiré potential of twisted hBN; a model of the ferroelectric substrate effect.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Arfaoui_2026,\n  title={Tunable moiré confinement of trions in $$MoTe_2$$ via twisted hBN},\n  volume={33},\n  ISSN={0948-5023},\n  url={https://doi.org/10.1007/s00894-026-07043-5},\n  DOI={10.1007/s00894-026-07043-5},\n  number={1},\n  journal={Journal of Molecular Modeling},\n  publisher={Springer Science and Business Media LLC},\n  author={Arfaoui, Saber and Jaziri, Sihem},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1039/d6ta07862a",
@@ -67,18 +69,20 @@
    "tema_en": "ML · Sensors",
    "nota": "Aprendizado de máquina guiando o desenho de interfaces de TMDs dopados com metais de transição para adsorção de gases.",
    "nota_en": "Machine learning guiding the design of transition-metal-doped TMD interfaces for gas adsorption.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "resumo": "Gas-solid interfacial adsorption plays a critical role in determining the sensing performance of two-dimensional materials toward transformer fault gases. However, the rational design of high-performance sensing interfaces remains challenging because...",
+   "bibtex": "@article{Wang_2027,\n  title={Machine-Learning-Guided Design of Transition-Metal-Doped TMD Interfaces for Transformer Fault-Gas Sensing},\n  ISSN={2050-7496},\n  url={https://doi.org/10.1039/d6ta07862a},\n  DOI={10.1039/d6ta07862a},\n  journal={Journal of Materials Chemistry A},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Wang, Yong and Wei, Xiao and Zhang, Yiyi and Jia, Pengfei and Pang, Zhiyi},\n  year={2027}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007573?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.commatsci.2026.115238",
    "title": "Atomic-scale understanding of hydrogen evolution on copperene monolayer",
    "authors": "Dhanjit Talukdar, Shilpi Stuti Bora, Biswajit Choudhury",
    "abstract": "",
    "journal": "Comput. Mater. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007573?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.commatsci.2026.115238",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -88,7 +92,8 @@
    "tema_en": "Catalysis & energy",
    "nota": "Evolução de hidrogênio (HER) em copperene, monocamada de cobre, vista em escala atômica.",
    "nota_en": "Hydrogen evolution (HER) on copperene, a copper monolayer, at the atomic scale.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Talukdar_2027,\n  title={Atomic-scale understanding of hydrogen evolution on copperene monolayer},\n  volume={277},\n  ISSN={0927-0256},\n  url={https://doi.org/10.1016/j.commatsci.2026.115238},\n  DOI={10.1016/j.commatsci.2026.115238},\n  journal={Computational Materials Science},\n  publisher={Elsevier BV},\n  author={Talukdar, Dhanjit and Bora, Shilpi Stuti and Choudhury, Biswajit},\n  year={2027},\n  month=Jan,\n  pages={115238}\n}"
   },
   {
    "id": "10.1039/d6ta08242d",
@@ -111,18 +116,19 @@
    "tema_en": "Carbon allotropes · Energy",
    "nota": "Penta-octa-grafeno como ânodo de bateria de sódio: capacidade e barreiras de difusão de Na via DFT.",
    "nota_en": "Penta-octa-graphene as a sodium-battery anode: capacity and Na diffusion barriers via DFT.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "bibtex": "@article{Lamhani_2027,\n  title={Penta-octa-graphene monolayers as advanced anodes for sodium-ion batteries: first-principles insights into high-capacity storage and rapid Na-ion transport},\n  ISSN={2050-7496},\n  url={https://doi.org/10.1039/d6ta08242d},\n  DOI={10.1039/d6ta08242d},\n  journal={Journal of Materials Chemistry A},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Lamhani, Mohammed and Basraoui, Youssef and Chchiyai, Zakaria and Chakir, Mohamed and Faik, Abdessamad},\n  year={2027}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.commatsci.2026.115290",
    "title": "Bonding-based selection of shell DFT-1/2 strip parameters for FA 1-x Cs x PbI 3 mixed perovskites",
    "authors": "D.A. Toshmamatov, N.R. Ashurov, D. Matrasulov",
    "abstract": "",
    "journal": "Comput. Mater. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.commatsci.2026.115290",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "Óptica e éxcitons",
@@ -132,7 +138,8 @@
    "tema_en": "DFT methods",
    "nota": "Critério baseado em ligação para escolher os parâmetros de corte do shell DFT-1/2 em perovskitas mistas FA/Cs.",
    "nota_en": "A bonding-based criterion for the cutoff parameters of shell DFT-1/2 in mixed FA/Cs perovskites.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "bibtex": "@article{Toshmamatov_2027,\n  title={Bonding-based selection of shell DFT-1/2 strip parameters for FA1-xCsxPbI3 mixed perovskites},\n  volume={277},\n  ISSN={0927-0256},\n  url={https://doi.org/10.1016/j.commatsci.2026.115290},\n  DOI={10.1016/j.commatsci.2026.115290},\n  journal={Computational Materials Science},\n  publisher={Elsevier BV},\n  author={Toshmamatov, D.A. and Ashurov, N.R. and Matrasulov, D.},\n  year={2027},\n  month=Jan,\n  pages={115290}\n}"
   },
   {
    "id": "10.1039/d6cp04261a",
@@ -154,7 +161,9 @@
    "tema_en": "Sensors · Transport",
    "nota": "C3B como plataforma para detectar nucleobases do DNA, comparado com grafeno, C3N e C6BN via DFT-NEGF.",
    "nota_en": "C3B as a platform for DNA nucleobase sensing, compared with graphene, C3N and C6BN via DFT-NEGF.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "resumo": "Developing high-sensitivity, two-dimensional biosensors for DNA sequencing remains a critical frontier in bio-nanoelectronics. Using density functional theory (DFT) coupled with non-equilibrium Green's function (NEGF) formalisms, we systematically investigate the sensing...",
+   "bibtex": "@article{Sharma_2026,\n  title={C 3 B monolayer as a high-resolution platform for DNA nucleobase sensing: A comparative DFT-NEGF study with graphene, C 3 N, and C 6 BN},\n  ISSN={1463-9084},\n  url={https://doi.org/10.1039/d6cp04261a},\n  DOI={10.1039/d6cp04261a},\n  journal={Physical Chemistry Chemical Physics},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Sharma, Sitansh and Babar, Vasudeo and Shaikh, Abdul Rajjak and Jabbari, Hosna and Oliva, Romina and Chawla, Mohit and Cavallo, Luigi},\n  year={2026}\n}"
   },
   {
    "id": "10.1039/d6dd00388e",
@@ -175,18 +184,20 @@
    "tema_en": "2D · High-throughput",
    "nota": "Três rotas de geração de candidatos 2D comparadas em 143 mil estruturas do Materials Project, com relaxação CHGNet.",
    "nota_en": "Three 2D candidate-generation routes compared on 143k Materials Project structures, with CHGNet relaxation.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "resumo": "We compare three established candidate-generation routes, topological, layered, and hybrid, on a common library of 143,259 Materials Project bulk structures. Shared deduplication, CHGNet relaxation, and dimensionality checks enable a consistent...",
+   "bibtex": "@article{Hu_2027,\n  title={A multi-route high-throughput workflow for 2D materials discovery},\n  ISSN={2635-098X},\n  url={https://doi.org/10.1039/d6dd00388e},\n  DOI={10.1039/d6dd00388e},\n  journal={Digital Discovery},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Hu, Shunbo and Su, Tianhao and Li, Zihang and Zhong, Jianxin and Zhang, Tong-Yi},\n  year={2027}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.flatc.2026.101144",
    "title": "δ -graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors",
    "authors": "Alexander S. Sinitsa, Irina V. Lebedeva, Sergey A. Vyrko, Andrey M. Popov, Andrey A. Knizhnik, Nikolai A. Poklonski",
    "abstract": "",
    "journal": "FlatChem",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.flatc.2026.101144",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "Alótropos de carbono"
@@ -195,7 +206,8 @@
    "tema_en": "Carbon allotropes",
    "nota": "δ-grafinos com hexágonos ligados por cadeias duplas de carbono: estrutura, bandas e magnetismo.",
    "nota_en": "δ-graphynes with hexagons linked by double carbon chains: structure, bands and magnetism.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "bibtex": "@article{Sinitsa_2026,\n  title={δ-graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors},\n  volume={60},\n  ISSN={2452-2627},\n  url={https://doi.org/10.1016/j.flatc.2026.101144},\n  DOI={10.1016/j.flatc.2026.101144},\n  journal={FlatChem},\n  publisher={Elsevier BV},\n  author={Sinitsa, Alexander S. and Lebedeva, Irina V. and Vyrko, Sergey A. and Popov, Andrey M. and Knizhnik, Andrey A. and Poklonski, Nikolai A.},\n  year={2026},\n  month=Nov,\n  pages={101144}\n}"
   },
   {
    "id": "10.1103/jppj-kdth",
@@ -216,18 +228,20 @@
    "tema_en": "Optics · Polarons",
    "nota": "Fotoluminescência larga em CrCl3 explicada pela teoria de Huang-Rhys e acoplamento vibrônico.",
    "nota_en": "Broadband photoluminescence in CrCl3 explained by Huang-Rhys theory and vibronic coupling.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "resumo": "Pronounced vibronic coupling dresses localized d-d excitations through lattice deformation, yet its role remains unexplored in van der Waals chromium trihalides, where the coupling strength is quantified by the Huang-Rhys factor S, which relates the lattice relaxation energy to the characteristic phonon energy inferred from the structure of phonon-sideband. Here, we demonstrate strong electron-phonon coupling in the localized 4T2 → 4A2 transition of CrCl3 using temperature-dependent broadband photoluminescence. A ∼ 266 meV Stokes shift indicates substantial lattice deformation in the photoexcited state, and the Gaussian envelope of vibronic broadening in the emission spectrum yields S ≈ 4.5 and an effective phonon energy ℏΩph ≈ 29 meV. Combined first-principles calculations and phonon simulations reveal mode-resolved coupling and substantial lattice relaxation, while a Holstein model gives a polaron binding energy of ∼ 0.13 eV, establishing CrCl3 as a strongly coupled exciton-polaron system.",
+   "bibtex": "@article{Das_2026,\n  title={Broadband photoluminescence revealing polaronic excitations in CrCl3 : Implementation of Huang-Rhys theory},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/jppj-kdth},\n  DOI={10.1103/jppj-kdth},\n  number={31},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Das, Soumik and Deshpande, Swapnil S. and Chakraborty, Sudip and Datta, Subhadeep},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.apsusc.2026.169188",
    "title": "Decoding multireaction electrocatalysis in two-dimensional pyrazine-linked TM–N 4 frameworks through first-principles calculations and interpretable machine learning",
    "authors": "Guodong Zhao, Yikang Yang, Chanon Pornrungroj, Tianwei He, Wei Ren, Cheng Tang",
    "abstract": "",
    "journal": "Appl. Surf. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.apsusc.2026.169188",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -239,7 +253,8 @@
    "tema_en": "Catalysis & energy · ML",
    "nota": "Eletrocatálise multirreação em redes 2D TM–N4 ligadas por pirazina, com DFT e ML interpretável.",
    "nota_en": "Multireaction electrocatalysis in 2D pyrazine-linked TM–N4 frameworks, with DFT and interpretable ML.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "bibtex": "@article{Zhao_2027,\n  title={Decoding multireaction electrocatalysis in two-dimensional pyrazine-linked TM–N4 frameworks through first-principles calculations and interpretable machine learning},\n  volume={758},\n  ISSN={0169-4332},\n  url={https://doi.org/10.1016/j.apsusc.2026.169188},\n  DOI={10.1016/j.apsusc.2026.169188},\n  journal={Applied Surface Science},\n  publisher={Elsevier BV},\n  author={Zhao, Guodong and Yang, Yikang and Pornrungroj, Chanon and He, Tianwei and Ren, Wei and Tang, Cheng},\n  year={2027},\n  month=Mar,\n  pages={169188}\n}"
   },
   {
    "id": "10.1088/1361-648X/aec07d",
@@ -262,18 +277,20 @@
    "tema_en": "ML · Thermal transport",
    "nota": "Potencial Deep Potential treinado em DFT para a condutância térmica de interfaces laterais MoSe2/MoS2.",
    "nota_en": "A DFT-trained Deep Potential for interfacial thermal conductance in lateral MoSe2/MoS2.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "resumo": "Managing heat flow across interfaces in lateral 2D transition-metal dichalcogenide (TMD) heterostructures is a key challenge for next-generation nanoelectronic and optoelectronic devices. To tackle this, we trained a deep learning interatomic potential using DeePMD-kit on density functional theory (DFT) data, then paired it with non-equilibrium molecular dynamics simulations to study interfacial thermal conductance (ITC) in lateral MoSe 2 /MoS 2 heterostructures, considering both armchair and zigzag interface orientations. The potential we trained closely matches DFT energies, forces, and phonon dispersion relations, which confirms its reliability for thermal transport simulations. Examining cell lengths from 10 to 40 nm and extrapolating to infinite length, the armchair interface shows a higher ITC (473 MW (m 2 ·K) −1 ) than the zigzag interface (387 MW (m 2 ·K) −1 ), and the armchair interface remains higher at every length considered. Both increase further as temperature rises. At 300 K, the vibrational density of states shows greater phonon spectral overlap at the armchair interface than at the zigzag interface. Together, these results offer a solid machine-learning framework for studying heat transport in lateral TMD heterostructures, and identify interface orientation as an effective means of controlling heat dissipation at these junctions.",
+   "bibtex": "@article{Sabokdast_2026,\n  title={Orientation-tunable interfacial thermal conductance in lateral MoSe 2 /MoS 2 heterostructures: a deep potential molecular dynamics study},\n  volume={38},\n  ISSN={1361-648X},\n  url={https://doi.org/10.1088/1361-648X/aec07d},\n  DOI={10.1088/1361-648x/aec07d},\n  number={49},\n  journal={Journal of Physics: Condensed Matter},\n  publisher={IOP Publishing},\n  author={Sabokdast, Shirin and Mirchi, Pedram and Rajabpour, Ali},\n  year={2026},\n  month=Dec,\n  pages={495002}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.commatsci.2026.115261",
    "title": "Facing-chalcogen chemistry predicts band alignment and identifies S-scheme-like candidates in Janus M 2 XY van der Waals heterostructures",
    "authors": "Congsheng Xu, Xiong Liu, Gencai Guo, Gang Guo",
    "abstract": "",
    "journal": "Comput. Mater. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.commatsci.2026.115261",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -283,18 +300,19 @@
    "tema_en": "2D · Heterostructures",
    "nota": "Química dos calcogênios em contato prevê o alinhamento de bandas em heteroestruturas Janus M2XY.",
    "nota_en": "Facing-chalcogen chemistry predicts band alignment in Janus M2XY heterostructures.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "bibtex": "@article{Xu_2027,\n  title={Facing-chalcogen chemistry predicts band alignment and identifies S-scheme-like candidates in Janus M2XY van der Waals heterostructures},\n  volume={277},\n  ISSN={0927-0256},\n  url={https://doi.org/10.1016/j.commatsci.2026.115261},\n  DOI={10.1016/j.commatsci.2026.115261},\n  journal={Computational Materials Science},\n  publisher={Elsevier BV},\n  author={Xu, Congsheng and Liu, Xiong and Guo, Gencai and Guo, Gang},\n  year={2027},\n  month=Jan,\n  pages={115261}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S2468023026030373?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.surfin.2026.111464",
    "title": "High-throughput first-principles screening of unexplored β -MPnX monolayers for photocatalysis and carrier transport",
    "authors": "Md. Tanvir Ahmed, Saleh Hasan Naqib, Md. Shahajan Ali",
    "abstract": "",
    "journal": "Surf. Interfaces",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026030373?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.surfin.2026.111464",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -306,7 +324,9 @@
    "tema_en": "2D · Photocatalysis",
    "nota": "Triagem de monocamadas β-MPnX para fotocatálise e mobilidade de portadores.",
    "nota_en": "Screening of β-MPnX monolayers for photocatalysis and carrier mobility.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "resumo": "The $\\beta$-MPnX transition-metal pnictide halides remain a largely unexplored family of two-dimensional materials. Here, high-throughput first-principles calculations are employed to investigate 48 $\\beta$-MPnX monolayers (M = Ti, Zr, Hf; Pn = P, As, Sb, Bi; X = F, Cl, Br, I), systematically assessing their stability, electronic properties, photocatalytic potential, and carrier-transport characteristics. All 48 compounds exhibit negative formation energies and positive cohesive energies. Combined energetic, mechanical, and dynamical stability assessments identify 12 monolayers for further investigation, of which 10 retain their structural integrity during 5 ps ab initio molecular dynamics simulations at 300 K. Hybrid-functional band-structure calculations predict semiconducting behaviour for 11 of the 12 compounds, with band gaps ranging from 0.895 to 1.887 eV, while ZrBiBr remains metallic. Band-edge alignment identifies TiPI, ZrPBr, ZrAsBr, and HfPBr as candidates satisfying the calculated thermodynamic requirements for overall water splitting and the four investigated CO$_2$-reduction pathways. Carrier-transport calculations reveal pronounced compositional and directional dependence, with ZrPCl exhibiting an acoustic-phonon-limited electron mobility of 907.25 cm$^2$ V$^{-1}$ s$^{-1}$ along the $x$-direction and TiAsI showing comparatively high hole mobilities along both in-plane directions. These findings establish composition-property relationships across the $\\beta$-MPnX family and identify candidates for further investigation of photocatalytic and charge-transport properties.",
+   "bibtex": "@article{Ahmed_2027,\n  title={High-throughput first-principles screening of unexplored β-MPnX monolayers for photocatalysis and carrier transport},\n  volume={105},\n  ISSN={2468-0230},\n  url={https://doi.org/10.1016/j.surfin.2026.111464},\n  DOI={10.1016/j.surfin.2026.111464},\n  journal={Surfaces and Interfaces},\n  publisher={Elsevier BV},\n  author={Ahmed, Md. Tanvir and Naqib, Saleh Hasan and Ali, Md. Shahajan},\n  year={2027},\n  month=Jan,\n  pages={111464}\n}"
   },
   {
    "id": "10.1038/s41565-026-02345-4",
@@ -327,7 +347,8 @@
    "tema_en": "Catalysis & energy",
    "nota": "Redes de poliedros haleto–poliânion ligando estrutura, transporte iônico e mecânica em eletrólitos sólidos amorfos.",
    "nota_en": "Halide–polyanion polyhedral networks linking structure, ion transport and mechanics in amorphous solid electrolytes.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "bibtex": "@article{Yue_2026,\n  title={Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries},\n  ISSN={1748-3395},\n  url={https://doi.org/10.1038/s41565-026-02345-4},\n  DOI={10.1038/s41565-026-02345-4},\n  journal={Nature Nanotechnology},\n  publisher={Springer Science and Business Media LLC},\n  author={Yue, Junyi and Wang, Xingyu and Zhang, Simeng and Fu, Jiamin and Lin, Xiaoting and Zhang, Wanli and Wu, Han and Zhang, Nian and Xu, Yang and Liang, Yan and Zhao, Changtai and Zhu, Ye and Gu, Chunmeng and Zhang, Mingying and Han, Songbai and Xia, Yuanguang and Liang, Jianwen and Sun, Xueliang and Li, Xiaona},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1088/1361-648X/aec74f",
@@ -348,7 +369,9 @@
    "tema_en": "2D · Nuclear quantum effects",
    "nota": "Dinâmica por integrais de trajetória mostra o efeito do ponto zero na rede e mecânica do silicano.",
    "nota_en": "Path-integral dynamics shows zero-point effects on the lattice and mechanics of silicane.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "resumo": "We investigate the finite-temperature structural and mechanical properties of silicane, a fully hydrogenated silicene monolayer with a 1:1 Si:H stoichiometry, focusing on the role of nuclear quantum effects (NQEs). Using path-integral molecular dynamics (MD), we incorporate quantum fluctuations of the nuclei and compare them systematically with classical MD simulations based on the same tight-binding potential, parameterized against density-functional theory calculations. Over the temperature range 50–1200 K, NQEs produce significant changes in the structure of silicane, including an expansion of the in-plane lattice area driven by zero-point motion. The resulting lattice expansion relative to classical predictions shows that quantum nuclear fluctuations remain relevant even in this relatively heavy-element two-dimensional material. Hydrogenation also modifies the mechanical response: the in-plane compressibility of silicane is approximately twice that of pristine silicene. At low temperatures, NQEs further increase the compressibility by about 11% compared with the classical result. These findings establish that hydrogenation and nuclear quantum motion act together to determine the finite-temperature properties of silicane, and show that an explicit treatment of NQEs is important for their quantitative description.",
+   "bibtex": "@article{Herrero_2026,\n  title={Nuclear quantum effects on the finite-temperature structural and mechanical properties of silicane},\n  volume={38},\n  ISSN={1361-648X},\n  url={https://doi.org/10.1088/1361-648X/aec74f},\n  DOI={10.1088/1361-648x/aec74f},\n  number={49},\n  journal={Journal of Physics: Condensed Matter},\n  publisher={IOP Publishing},\n  author={Herrero, Carlos P},\n  year={2026},\n  month=Dec,\n  pages={495001}\n}"
   },
   {
    "id": "10.1103/y1ns-h3ct",
@@ -369,7 +392,9 @@
    "tema_en": "Optics & excitons · Methods",
    "nota": "BSE+: inclui transições de alta energia no Bethe-Salpeter e descreve éxcitons e plásmons em 2D juntos.",
    "nota_en": "BSE+: adds high-energy transitions to Bethe-Salpeter and describes excitons and plasmons in 2D together.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "The Bethe-Salpeter equation (BSE) accurately describes low-energy optical spectra in materials with strong excitonic effects, but its high computational cost limits the number of electron-hole transitions that can be included. Neglecting high-energy transitions leads to an underestimation of the real part of the dielectric function, often producing a spurious plasmon peak in the BSE electron energy loss spectrum (EELS). The recently introduced BSE+ method addresses this by embedding a correlated low-energy electron-hole subspace into the full transition space of the Random Phase Approximation (RPA). The screened electron-hole attraction is retained within this subspace, while all transitions are coupled through the bare Coulomb interaction in a two-point Dyson equation. Here, we present a detailed account of the method, extend it to two-dimensional materials, and apply it to a set of transition metal dichalcogenide monolayers. BSE+ preserves the excitonic features of the BSE at low energies, reproduces the plasmonic structure of the RPA at higher energies, and strongly suppresses the spurious plasmon. The result is markedly better agreement with experimental EELS data across the full energy range than either BSE or RPA alone. BSE+ converges much faster than BSE with respect to the electron-hole basis size, at a comparable computational cost, and is implemented in the GPAW code.",
+   "bibtex": "@article{Svaneborg_2026,\n  title={Enhanced Bethe-Salpeter calculations for two-dimensional materials: A unified description of excitons and plasmons using BSE+},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/y1ns-h3ct},\n  DOI={10.1103/y1ns-h3ct},\n  number={35},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Svaneborg, Amalie H. and Thygesen, Kristian S.},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1103/fnym-1ypn",
@@ -389,7 +414,9 @@
    "tema_en": "ML · Crystal structure",
    "nota": "CrystalFormer-CSP combina modelo generativo e otimização física para prever estruturas cristalinas.",
    "nota_en": "CrystalFormer-CSP combines a generative model and physical optimization for crystal structure prediction.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Crystal structure prediction is a fundamental problem in materials science. We present CrystalFormer-CSP, an efficient framework that unifies data-driven heuristic and physics-driven optimization approaches to predict stable crystal structures for given chemical compositions. The approach combines pretrained generative models for space-group-informed structure generation and a universal machine learning force field for energy minimization. Reinforcement fine-tuning can be employed to further boost the accuracy of the framework. We demonstrate the effectiveness of CrystalFormer-CSP on benchmark problems and showcase its usage via web interface and language model integration.",
+   "bibtex": "@article{Cao_2026,\n  title={CrystalFormer-CSP: Thinking fast and slow for crystal structure prediction},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/fnym-1ypn},\n  DOI={10.1103/fnym-1ypn},\n  number={31},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Cao, Zhendong and Ou, Shigang and Wang, Lei},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1063/5.0361467",
@@ -411,7 +438,9 @@
    "tema_en": "ML · Catalysis",
    "nota": "Potenciais interatômicos de ML adaptados para adsorção em catálise sem retreinamento, usando ensembles e filtros.",
    "nota_en": "ML interatomic potentials adapted to adsorption in catalysis without retraining, using ensembles and filters.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task. We present a workflow that allows off-the-shelf adaptation across datasets of varying types and sizes by filtering unreliable model outputs and switching among ensemble strategies as new labels become available. Ten MLIPs spanning multiple architectures are evaluated on eight adsorption benchmark datasets covering metallic, oxide, and large-adsorbate regimes. Accounting for anomalies in zero-shot prediction improves accuracy in some cases, reaching RMSE reductions of up to 31.8% relative to the zero-shot all-MLIP baseline evaluated on the same retained structures. To adapt to a target dataset, we compare mean-residual correction, linear and regularized linear ensembles, and kernel ridge regression. With sparse labels, low-flexibility corrections are often most effective, whereas more expressive ensembles become preferable as data increase; no single method is uniformly best across budgets or datasets. We also test whether the most accurate method can be selected from only a small training set on the target task. Cross-validation usually identifies ensembles within ≈0.2 eV of the retrospectively best choice in the low-data regime and within 0.05 eV at 94.6% of evaluated points at larger budgets. Some methods give uncertainty estimates with good empirical coverage, but the most accurate method for a given task does not necessarily do so. Together, these results show that effective MLIP adaptation requires both inference-time reliability signals and effective selection of the method based on the available data.",
+   "bibtex": "@article{Hill_2026,\n  title={Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning},\n  volume={165},\n  ISSN={1089-7690},\n  url={https://doi.org/10.1063/5.0361467},\n  DOI={10.1063/5.0361467},\n  number={22},\n  journal={The Journal of Chemical Physics},\n  publisher={AIP Publishing},\n  author={Hill, Avery F. and Montemore, Matthew M.},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1063/5.0354160",
@@ -432,7 +461,9 @@
    "tema_en": "DFT methods",
    "nota": "Comparação de funcionais para energias de dissociação e de estados de spin em complexos de ferro-porfirina.",
    "nota_en": "A comparison of functionals for bond dissociation and spin-state energies in iron-porphyrin complexes.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Cytochrome P450s are a family of mono-oxygenases containing iron-porphyrin complexes that can catalyze the hydroxylation of non-activated C–H bonds. The nature of the catalytic mechanism has been studied for nearly 50 years. Most of the computational studies have used the B3LYP density functional, but this functional routinely underestimates barrier heights and O–O bond dissociation enthalpies (BDEs). The M06-2X functional has been used lately, as it provides better BDEs, especially for organic peroxide bonds. However, M06-2X can have difficulties with high spin states, particularly for transition metals. We have chosen representative functionals that have been shown to perform well for metal-porphyrin complexes to examine key structures relevant to the cytochrome P450 oxidation mechanism. In particular, we have compared the ωB97XD, APFD, B3PW91-D3, O3LYP-D3, PBE1PBE-D3, and r2SCAN functionals with B3LYP and M06-2X. The best functionals appear to be ωB97XD, B3PW91-D3, and PBE1PBE-D3.",
+   "bibtex": "@article{Schlegel_2026,\n  title={Comparison of selected density functionals for bond dissociation and spin-state energies in some iron-porphyrin complexes},\n  volume={165},\n  ISSN={1089-7690},\n  url={https://doi.org/10.1063/5.0354160},\n  DOI={10.1063/5.0354160},\n  number={22},\n  journal={The Journal of Chemical Physics},\n  publisher={AIP Publishing},\n  author={Schlegel, H. Bernhard and Bach, Robert D.},\n  year={2026},\n  month=Dec\n}"
   }
  ]
 }
