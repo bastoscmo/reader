@@ -159,6 +159,29 @@ def load_cfg():
         return {}
 
 
+def revistas(cutoff):
+    """Apaga revistas antigas e gera data/revistas/index.json."""
+    rd = ROOT / "data" / "revistas"
+    if not rd.exists():
+        return
+    ed = []
+    for f in sorted(rd.glob("*.json")):
+        if f.name == "index.json":
+            continue
+        if f.stem < cutoff:
+            f.unlink()
+            print(f"revista antiga apagada: {f.name}")
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        ed.append({"semana": d.get("semana", f.stem), "titulo": d.get("titulo", f.stem),
+                   "manchete": d.get("manchete", {}), "arquivo": f"data/revistas/{f.name}"})
+    ed.sort(key=lambda w: w["semana"], reverse=True)
+    (rd / "index.json").write_text(json.dumps(ed, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
     cache = {}
     weeks = []
@@ -177,6 +200,7 @@ def main():
     if SEL.exists():
         enrich(SEL, cache)
     weeks.sort(key=lambda w: w["semana"], reverse=True)
+    revistas(cutoff)
     (ARQ / "index.json").write_text(json.dumps(weeks, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = sum(1 for c in cache.values() if c.get("resumo"))
     bb = sum(1 for c in cache.values() if c.get("bibtex"))

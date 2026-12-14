@@ -1,0 +1,376 @@
+{
+ "semana": "2026-12-14",
+ "titulo": "14 a 18 de dezembro",
+ "gerado": "2026-12-14",
+ "manchete": {
+  "pt": "A semana em que éxcitons e plásmons fizeram as pazes",
+  "en": "The week excitons and plasmons made peace"
+ },
+ "abertura": {
+  "pt": "Um método novo une éxcitons e plásmons no mesmo espectro, a torção de bicamadas vira botão de controle para corrente óptica e os potenciais de ML ganham um manual de uso em catálise. No giro rápido, grafinos, Janus, sensores 2D e baterias.",
+  "en": "A new method brings excitons and plasmons into one spectrum, bilayer twist becomes a control knob for optical current and ML potentials get a user manual for catalysis. In the quick tour: graphynes, Janus layers, 2D sensors and batteries."
+ },
+ "top": [
+  {
+   "id": "10.1103/y1ns-h3ct",
+   "chapeu": {
+    "pt": "Métodos · Éxcitons",
+    "en": "Methods · Excitons"
+   },
+   "titulo": {
+    "pt": "Éxcitons e plásmons, enfim no mesmo cálculo",
+    "en": "Excitons and plasmons, finally in one calculation"
+   },
+   "linha_fina": {
+    "pt": "O BSE+ conserta o pico de plásmon falso que aparece quando a equação de Bethe-Salpeter corta as transições de alta energia.",
+    "en": "BSE+ fixes the spurious plasmon peak that appears when the Bethe-Salpeter equation drops high-energy transitions."
+   },
+   "materia": {
+    "pt": [
+     "Quem já calculou espectros com a equação de Bethe-Salpeter conhece o dilema: os éxcitons saem bem, mas o custo obriga a incluir só as transições elétron-buraco de baixa energia. O preço aparece na parte real da função dielétrica, que fica subestimada, e no espectro de perda de energia (EELS), que ganha um plásmon que não existe.",
+     "O BSE+ resolve isso com uma ideia simples. Um subespaço de baixa energia, onde a atração elétron-buraco blindada é mantida, fica embutido no espaço completo de transições do RPA. Todas as transições se acoplam pela interação de Coulomb nua, numa equação de Dyson de dois pontos.",
+     "Neste trabalho o método é detalhado, estendido para materiais 2D e testado em monocamadas de dicalcogenetos de metais de transição. O resultado guarda os éxcitons do BSE em baixa energia, reproduz os plásmons do RPA em alta energia e suprime o pico falso, com concordância bem melhor com EELS experimental.",
+     "O detalhe prático: o BSE+ converge mais rápido que o BSE em relação ao tamanho da base elétron-buraco, a custo parecido, e já está no GPAW."
+    ],
+    "en": [
+     "Anyone who has computed spectra with the Bethe-Salpeter equation knows the dilemma: excitons come out well, but the cost forces you to keep only low-energy electron-hole transitions. The price shows up in the real part of the dielectric function, which is underestimated, and in the energy-loss spectrum (EELS), which gains a plasmon that does not exist.",
+     "BSE+ solves this with a simple idea. A low-energy subspace, where the screened electron-hole attraction is kept, is embedded in the full RPA transition space. All transitions couple through the bare Coulomb interaction in a two-point Dyson equation.",
+     "This paper details the method, extends it to 2D materials and tests it on transition-metal dichalcogenide monolayers. It keeps the BSE excitons at low energy, reproduces the RPA plasmons at high energy and suppresses the spurious peak, with much better agreement with experimental EELS.",
+     "The practical part: BSE+ converges faster than BSE with respect to the electron-hole basis, at similar cost, and is already in GPAW."
+    ]
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "BSE + RPA (BSE+), GPAW",
+     "en": "BSE + RPA (BSE+), GPAW"
+    },
+    "sistema": {
+     "pt": "Monocamadas de TMDs",
+     "en": "TMD monolayers"
+    }
+   },
+   "conexoes": [
+    "10.1126/sciadv.aeh1594",
+    "10.1088/2053-1583/aec571"
+   ]
+  },
+  {
+   "id": "10.1088/2053-1583/aec571",
+   "chapeu": {
+    "pt": "2D · Óptica não linear",
+    "en": "2D · Nonlinear optics"
+   },
+   "titulo": {
+    "pt": "Girar a bicamada para ganhar corrente",
+    "en": "Twist the bilayer, get more current"
+   },
+   "linha_fina": {
+    "pt": "Em MoS2 torcido, o ângulo libera componentes da shift current proibidas no material alinhado.",
+    "en": "In twisted MoS2, the angle unlocks shift-current components that are forbidden in the aligned material."
+   },
+   "materia": {
+    "pt": [
+     "A shift current é a parte do efeito fotovoltaico de volume que nasce da geometria das funções de onda: não precisa de junção p–n e pode ser grande em materiais de baixa dimensão. O problema é calcular isso em supercélulas moiré, grandes demais para DFT.",
+     "Os autores constroem um modelo tight-binding de Slater–Koster parametrizado por primeiros princípios e comparam com DFT e interpolação de Wannier em MoS2 de uma, duas e três camadas. O modelo reproduz as bandas perto das bordas e as principais feições espectrais da condutividade.",
+     "Com isso, eles vão para bicamadas e tricamadas torcidas. A torção quebra simetrias e ativa componentes do tensor de condutividade que eram proibidas, criando novas fotocorrentes no plano. A análise da distância de deslocamento liga diretamente a mudança nas funções de onda ao aumento da resposta não linear.",
+     "Vale tanto pelo resultado quanto pela receita: um TB bem parametrizado como ponte para óptica não linear em sistemas moiré."
+    ],
+    "en": [
+     "Shift current is the part of the bulk photovoltaic effect that comes from the geometry of wavefunctions: it needs no p–n junction and can be large in low-dimensional materials. The problem is computing it in moiré supercells, which are too large for DFT.",
+     "The authors build a Slater–Koster tight-binding model parametrized from first principles and compare it with DFT and Wannier interpolation for mono-, bi- and trilayer MoS2. The model reproduces the bands near the edges and the main spectral features of the conductivity.",
+     "With that, they move on to twisted bilayers and trilayers. Twisting breaks symmetries and activates conductivity tensor components that were forbidden, creating new in-plane photocurrents. The shift-distance analysis links the change in wavefunctions directly to the larger nonlinear response.",
+     "Worth reading for the result and the recipe: a well-parametrized TB as a bridge to nonlinear optics in moiré systems."
+    ]
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "TB Slater–Koster a partir de DFT, Wannier",
+     "en": "Slater–Koster TB from DFT, Wannier"
+    },
+    "sistema": {
+     "pt": "MoS2 em camadas e moiré torcido",
+     "en": "Layered and twisted moiré MoS2"
+    }
+   },
+   "conexoes": [
+    "10.1103/y1ns-h3ct",
+    "10.1126/sciadv.aeh1594"
+   ]
+  },
+  {
+   "id": "10.1063/5.0361467",
+   "chapeu": {
+    "pt": "ML · Catálise",
+    "en": "ML · Catalysis"
+   },
+   "titulo": {
+    "pt": "Potenciais de ML prontos para usar, com bula",
+    "en": "Off-the-shelf ML potentials, with instructions"
+   },
+   "linha_fina": {
+    "pt": "Dez MLIPs, oito bancos de adsorção e uma regra prática: com poucos dados, correções simples vencem.",
+    "en": "Ten MLIPs, eight adsorption benchmarks and one rule of thumb: with little data, simple corrections win."
+   },
+   "materia": {
+    "pt": [
+     "Potenciais interatômicos de ML prometem acelerar a busca por catalisadores, mas na prática esbarram em erros de transferência, relaxações anômalas e incerteza sobre o quanto confiar no modelo para um problema novo.",
+     "O trabalho testa dez MLIPs de arquiteturas diferentes em oito bancos de energias de adsorção, de metais e óxidos a adsorbatos grandes. Só filtrar as previsões anômalas já reduz o erro em até cerca de 32% em alguns casos.",
+     "Para adaptar a um conjunto novo sem retreinar, eles comparam correção pelo resíduo médio, ensembles lineares e regularizados e regressão kernel ridge. Com poucos rótulos, as correções menos flexíveis costumam ganhar; com mais dados, os ensembles expressivos passam na frente. Nenhum método vence sempre.",
+     "A mensagem final é útil para quem usa MLIPs no dia a dia: adaptar bem exige sinais de confiabilidade no momento da inferência e escolher o método de acordo com quantos dados se tem."
+    ],
+    "en": [
+     "ML interatomic potentials promise to speed up the search for catalysts, but in practice they run into transfer errors, anomalous relaxations and uncertainty about how far to trust a model on a new problem.",
+     "The paper tests ten MLIPs of different architectures on eight adsorption-energy benchmarks, from metals and oxides to large adsorbates. Simply filtering anomalous predictions cuts the error by up to about 32% in some cases.",
+     "To adapt to a new dataset without retraining, they compare mean-residual correction, linear and regularized ensembles and kernel ridge regression. With few labels, low-flexibility corrections usually win; with more data, expressive ensembles take over. No method always wins.",
+     "The take-home is useful for everyday MLIP users: good adaptation needs reliability signals at inference time and a method chosen for how much data you have."
+    ]
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "10 MLIPs, ensembles, kernel ridge",
+     "en": "10 MLIPs, ensembles, kernel ridge"
+    },
+    "sistema": {
+     "pt": "Energias de adsorção (8 bancos)",
+     "en": "Adsorption energies (8 benchmarks)"
+    }
+   },
+   "conexoes": [
+    "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
+    "10.1103/fnym-1ypn"
+   ]
+  },
+  {
+   "id": "10.1126/sciadv.aeh1594",
+   "chapeu": {
+    "pt": "Óptica · Moiré",
+    "en": "Optics · Moiré"
+   },
+   "titulo": {
+    "pt": "Pontos quânticos de moiré dentro de uma armadilha de luz",
+    "en": "Moiré quantum dots inside a light trap"
+   },
+   "linha_fina": {
+    "pt": "Éxcitons moiré acoplados a um modo BIC atingem acoplamento forte e não linearidades maiores que em monocamada.",
+    "en": "Moiré excitons coupled to a BIC mode reach strong coupling and larger nonlinearities than a monolayer."
+   },
+   "materia": {
+    "pt": [
+     "Nas heteroestruturas de van der Waals, a torção ou o descasamento de rede transforma a banda dos éxcitons numa rede equivalente de pontos quânticos. Isso torna os éxcitons moiré candidatos naturais a interações ópticas fortes com poucos fótons.",
+     "Do lado da fotônica, os estados ligados no contínuo (BIC) oferecem modos com fator de qualidade altíssimo. Os autores juntam as duas coisas numa arquitetura litográfica compacta e observam o regime de acoplamento forte luz-matéria.",
+     "Sob excitação ressonante, aparecem deslocamentos de energia dependentes da densidade, reversíveis e maiores que numa monocamada, sinal claro de não linearidade mais forte.",
+     "É um trabalho experimental, mas conversa direto com cálculos de éxcitons em 2D: mostra para onde vão as aplicações (chaves e moduladores de baixa potência) e por que a física do confinamento moiré importa."
+    ],
+    "en": [
+     "In van der Waals heterostructures, twist or lattice mismatch turns the exciton band into an equivalent lattice of quantum dots. That makes moiré excitons natural candidates for strong optical interactions with few photons.",
+     "On the photonics side, bound states in the continuum (BIC) offer modes with very high quality factors. The authors combine the two in a compact lithographic architecture and observe the strong light-matter coupling regime.",
+     "Under resonant excitation, they see density-dependent energy shifts that are reversible and larger than in a monolayer, a clear sign of stronger nonlinearity.",
+     "It is an experimental paper, but it speaks directly to 2D exciton calculations: it shows where applications are heading (low-power switches and modulators) and why moiré confinement physics matters."
+    ]
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "Experimento: polaritons com modos BIC",
+     "en": "Experiment: polaritons with BIC modes"
+    },
+    "sistema": {
+     "pt": "Heteroestruturas moiré de TMDs",
+     "en": "TMD moiré heterostructures"
+    }
+   },
+   "conexoes": [
+    "10.1103/y1ns-h3ct",
+    "10.1088/2053-1583/aec571"
+   ]
+  },
+  {
+   "id": "10.1063/5.0359225",
+   "chapeu": {
+    "pt": "Métodos · Estatística",
+    "en": "Methods · Statistics"
+   },
+   "titulo": {
+    "pt": "Quando parar a simulação sem se enganar",
+    "en": "When to stop a simulation without fooling yourself"
+   },
+   "linha_fina": {
+    "pt": "Parar o Monte Carlo de difusão assim que o erro cai abaixo da meta escolhe flutuações para baixo. Há um jeito seguro.",
+    "en": "Stopping diffusion Monte Carlo as soon as the error drops below target picks downward fluctuations. There is a safe way."
+   },
+   "materia": {
+    "pt": [
+     "Parar um cálculo automaticamente quando o erro estatístico atinge a meta parece óbvio, sobretudo em fluxos de alto desempenho. O problema é que o primeiro momento em que a estimativa cai abaixo da meta tende a ser uma flutuação para baixo.",
+     "Usando conjuntos de cálculos DMC independentes, os autores medem o tamanho do problema: num teste com O2, cerca de 30% das paradas ingênuas acontecem antes da estimativa corrigida por correlação amadurecer, e em casos extremos a incerteza sai subestimada em três ordens de grandeza.",
+     "A solução é uma regra de parada protegida: a análise de reblocking precisa passar num teste de validade, há uma margem de segurança sobre a meta e a condição tem que se manter enquanto a amostra cresce mais 30%. O custo extra é moderado, cerca de 1,5 vez o comprimento ideal.",
+     "Está implementado no CASINO, mas a lição vale para qualquer cálculo estocástico com critério de parada, inclusive dinâmica molecular e amostragens com ML."
+    ],
+    "en": [
+     "Automatically stopping a calculation when the statistical error reaches the target sounds obvious, especially in high-throughput workflows. The problem is that the first moment the estimate drops below target tends to be a downward fluctuation.",
+     "Using ensembles of independent DMC runs, the authors measure the size of the problem: in an O2 test, about 30% of naive stops happen before the correlation-corrected estimate has matured, and in extreme cases the uncertainty is underestimated by three orders of magnitude.",
+     "The fix is a guarded stopping rule: the reblocking analysis must pass a validity check, there is a safety margin on the target, and the condition must hold while the sample grows by another 30%. The extra cost is moderate, about 1.5 times the ideal length.",
+     "It is implemented in CASINO, but the lesson applies to any stochastic calculation with a stopping rule, including molecular dynamics and ML-driven sampling."
+    ]
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "DMC, reblocking, regra de parada",
+     "en": "DMC, reblocking, stopping rule"
+    },
+    "sistema": {
+     "pt": "O2 e átomos de teste",
+     "en": "O2 and test atoms"
+    }
+   },
+   "conexoes": [
+    "10.1063/5.0361467"
+   ]
+  }
+ ],
+ "giro": [
+  {
+   "tema": {
+    "pt": "2D e alótropos de carbono",
+    "en": "2D & carbon allotropes"
+   },
+   "itens": [
+    {
+     "id": "10.1039/d6ta05224j",
+     "linha": {
+      "pt": "Janus MNSi2XY reúne fotocatálise, piezoeletricidade e Rashba numa só família.",
+      "en": "Janus MNSi2XY packs photocatalysis, piezoelectricity and Rashba into one family."
+     }
+    },
+    {
+     "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+     "linha": {
+      "pt": "δ-grafinos: hexágonos ligados por cadeias duplas, com magnetismo.",
+      "en": "δ-graphynes: hexagons linked by double chains, with magnetism."
+     }
+    },
+    {
+     "id": "10.1039/d6tc03076a",
+     "linha": {
+      "pt": "Grafinos torcidos filtram spin conforme a paridade.",
+      "en": "Twisted graphynes filter spin by parity."
+     }
+    },
+    {
+     "id": "10.1039/d6cp03747j",
+     "linha": {
+      "pt": "Janus VSSe: ferromagnetismo ajustável por dopagem, DFT + Monte Carlo.",
+      "en": "Janus VSSe: doping-tunable ferromagnetism, DFT + Monte Carlo."
+     }
+    },
+    {
+     "id": "10.1039/d6dd00388e",
+     "linha": {
+      "pt": "Três rotas para achar materiais 2D, comparadas em 143 mil estruturas.",
+      "en": "Three routes to find 2D materials, compared on 143k structures."
+     }
+    }
+   ]
+  },
+  {
+   "tema": {
+    "pt": "Óptica e éxcitons",
+    "en": "Optics & excitons"
+   },
+   "itens": [
+    {
+     "id": "10.1103/jppj-kdth",
+     "linha": {
+      "pt": "CrCl3: fotoluminescência larga explicada por Huang-Rhys.",
+      "en": "CrCl3: broadband photoluminescence explained by Huang-Rhys."
+     }
+    },
+    {
+     "id": "10.1002/adma.75731",
+     "linha": {
+      "pt": "Espaçador fluorado acende éxcitons escuros em perovskita 2D.",
+      "en": "A fluorinated spacer brightens dark excitons in a 2D perovskite."
+     }
+    },
+    {
+     "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+     "linha": {
+      "pt": "Um critério químico para os parâmetros do shell DFT-1/2.",
+      "en": "A chemical criterion for shell DFT-1/2 parameters."
+     }
+    }
+   ]
+  },
+  {
+   "tema": {
+    "pt": "Superfícies e sensores",
+    "en": "Surfaces & sensors"
+   },
+   "itens": [
+    {
+     "id": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
+     "linha": {
+      "pt": "SiS2 2D puro e dopado contra gases tóxicos.",
+      "en": "Pristine and doped 2D SiS2 against toxic gases."
+     }
+    },
+    {
+     "id": "10.1039/d6cp04261a",
+     "linha": {
+      "pt": "C3B distingue nucleobases do DNA melhor que grafeno (DFT-NEGF).",
+      "en": "C3B tells DNA nucleobases apart better than graphene (DFT-NEGF)."
+     }
+    }
+   ]
+  },
+  {
+   "tema": {
+    "pt": "Catálise e energia",
+    "en": "Catalysis & energy"
+   },
+   "itens": [
+    {
+     "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031251?dgcid=rss_sd_all",
+     "linha": {
+      "pt": "Trímeros metálicos em grafeno-N para reduzir CO2.",
+      "en": "Metal trimers on N-graphene to reduce CO2."
+     }
+    },
+    {
+     "id": "10.1039/d6ta08242d",
+     "linha": {
+      "pt": "Penta-octa-grafeno como ânodo de sódio.",
+      "en": "Penta-octa-graphene as a sodium anode."
+     }
+    },
+    {
+     "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
+     "linha": {
+      "pt": "Redes TM–N4 com pirazina: várias reações, DFT e ML interpretável.",
+      "en": "Pyrazine TM–N4 frameworks: many reactions, DFT and interpretable ML."
+     }
+    },
+    {
+     "id": "10.1038/s41565-026-02345-4",
+     "linha": {
+      "pt": "Eletrólitos sólidos amorfos explicados por redes de poliedros.",
+      "en": "Amorphous solid electrolytes explained by polyhedral networks."
+     }
+    }
+   ]
+  },
+  {
+   "tema": {
+    "pt": "ML e estrutura",
+    "en": "ML & structure"
+   },
+   "itens": [
+    {
+     "id": "10.1103/fnym-1ypn",
+     "linha": {
+      "pt": "CrystalFormer-CSP: modelo generativo + otimização física.",
+      "en": "CrystalFormer-CSP: generative model + physical optimization."
+     }
+    }
+   ]
+  }
+ ]
+}
