@@ -12,8 +12,11 @@ feeds:
   - nome: Phys. Rev. Applied
     url: https://feeds.aps.org/rss/recent/prapplied.xml
 
-# Quantos dias de artigos manter na página.
-dias: 21
+# Quantos dias de artigos manter no feed geral (os mais antigos são apagados).
+dias: 30
+
+# Quantos dias guardar as seleções semanais em data/selecoes/.
+dias_selecoes: 180
 
 # Temas usados para filtrar e pontuar. Cada tema tem um peso e uma lista de
 # expressões regulares (sem diferenciar maiúsculas). Artigos com pontuação

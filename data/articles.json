@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:34Z",
+ "updated": "2026-12-14T02:38Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -1373,6 +1373,297 @@
    "score": 2,
    "tags": [
     "2D"
+   ]
+  },
+  {
+   "id": "10.1103/h992-whrs",
+   "doi": "10.1103/h992-whrs",
+   "title": "Encirclement of an exceptional point on lithium niobate toward high-efficiency electro-optic modulation",
+   "authors": "Jin Li, Xuecheng Yan, Kexun Wu, Tao Zhang, Yan Chen, Shuhan Chen, Yu Zhang, Ke Xu, and Jiawei Wang",
+   "abstract": "Non-Hermitian degeneracies, specifically exceptional points (EPs), have expanded the landscape of light-matter interactions. Yet, the utility of an EP in an integrated optoelectronic system for enhancing electro-optic modulation remains elusive. Here, we demonstrate a parametric EP-encirclement modu…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1103/h992-whrs",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/mykx-7nlh",
+   "doi": "10.1103/mykx-7nlh",
+   "title": "Ab initio complex Langevin computation of the roton gap for a dipolar Bose condensate",
+   "authors": "Philipp Heinen, Wyatt Kirkby, Lauriane Chomaz, and Thomas Gasenzer",
+   "abstract": "The roton gap in the dispersion of a dipolar Bose gas is extracted from a b i n i t i o complex Langevin simulations, and the results are compared with different approximate mean-field calculations as well as with experiment. Thereby, light is shed on the deviations between theory and experiment that were observed in previous work.",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1103/mykx-7nlh",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/dn2q-6714",
+   "doi": "10.1103/dn2q-6714",
+   "title": "Ab initio study of structural and electrical properties of SrTiO₃ dislocations",
+   "authors": "Daniel Gueckelhorn, Marivi Fernández-Serra, Cyrus E. Dreyer, and Andreas Ruediger",
+   "abstract": "SrTiO₃ is a prototypical perovskite oxide with unique properties that have enabled its use in a wide range of applications, ranging from substrates to photovoltaics. Defects play a key role in the functional properties of SrTiO₃. In particular, dislocations, i.e., one…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1103/dn2q-6714",
+   "seen": "2026-12-14T02:38Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/z5nv-w92y",
+   "doi": "10.1103/z5nv-w92y",
+   "title": "Learning quantum data distributions via a chaotic quantum diffusion model",
+   "authors": "Quoc Hoan Tran, Koki Chinzei, Yasuhiro Endo, and Hirotaka Oshima",
+   "abstract": "At the intersection of machine learning and quantum information, quantum diffusion models learn a distribution of quantum states by gradually scrambling it and then learning to reverse the process, offering a fresh route to generating quantum data for chemical and materials research. Familiar implementations scramble the data with random unitary circuits that are demanding to realize, especially on analog quantum simulators. This work instead uses a single, fixed chaotic Hamiltonian for scrambling: Measuring part of the evolving system leaves the rest in an effectively random collection of states, and analog quantum simulators realize this kind of evolution natively.",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1103/z5nv-w92y",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/cj61-hrvq",
+   "doi": "10.1103/cj61-hrvq",
+   "title": "Simultaneous multidirectional topological hinge transport in a cladding-free sonic crystal",
+   "authors": "Suhao Wang, Yating Yang, Yifan Li, Yuanyan Lin, Yimeng Zhang, Yuzhen Yang, and Han Jia",
+   "abstract": "Multidirectional topological hinge transport offers promising routes toward multichannel wave manipulation for integrated acoustic devices. Schemes so far have relied on heterogeneous domain junctions that increase fabrication complexity and hinder on‑chip miniaturization. This work, however, realizes cladding‑free topological hinge states in a single‑domain, three-dimensional bilayer sonic crystal, exploiting sound‑hard boundaries as virtual domain walls without composite interfaces. Here simultaneous, multidirectional topological hinge modes exist only under specific real‑space terminations. These findings provide a simpler, monolithic strategy for topological acoustic routing.",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1103/cj61-hrvq",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/my4c-rwpw",
+   "doi": "10.1103/my4c-rwpw",
+   "title": "Decoding optoelectronic behavior in X₃BI₃ (X = Ca, Sr; B = P, As, Sb, Bi) antiperovskite derivatives through many-body perturbation theory",
+   "authors": "Ayan Chakravorty, Surajit Adhikari, and Priya Johari",
+   "abstract": "Halide antiperovskite derivatives represent an emerging class of materials for optoelectronic applications. Here, we examine excitonic and polaronic properties relevant to optoelectronic performance in X₃BI₃ (X=Ca, Sr; B=P, As, Sb, Bi) antiperovskite derivative…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1103/my4c-rwpw",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/kyf4-hs4b",
+   "doi": "10.1103/kyf4-hs4b",
+   "title": "Transient volatile Ge doping mechanism for vacancy healing and crystallization in indium oxide",
+   "authors": "Jiayi Wang, Jiawei Wang, Nannan You, Yang Xu, Shengkai Wang, Ling Li, and Ming Liu",
+   "abstract": "Oxygen vacancies (VO) critically govern the electrical properties and operational stability of functional oxides. Conventional vacancy-healing strategies employ strong-bond dopants to statically suppress vacancy formation by strengthening metal-oxygen (M-O) bonds, but the …",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1103/kyf4-hs4b",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/cxv4-r2bs",
+   "doi": "10.1103/cxv4-r2bs",
+   "title": "Efficient time-dependent dynamics of matrix product states using average Hamiltonians",
+   "authors": "Belal Abouraya, Jirawat Saiphet, Fedor Jelezko, and Ressa S. Said",
+   "abstract": "An efficient method to enhance matrix product state algorithms for simulating time-dependent Hamiltonians with improved accuracy and faster convergence rates is proposed. Applied to a chain of nitrogen-vacancy center spins, the approach reduces the average error for few-spin systems by approximately 3 orders of magnitude for moderate step sizes",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1103/cxv4-r2bs",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/7zdm-4hb2",
+   "doi": "10.1103/7zdm-4hb2",
+   "title": "Tunable electronic and transport properties of biphenylene via fluorination and disorder",
+   "authors": "Lucas Soares Sousa, Felipe Crasto de Lima, and Roberto Hiroki Miwa",
+   "abstract": "Biphenylene (BPN) network is a newly synthesized 2D carbon allotrope hosting anisotropic Dirac electronic states. Here, we investigate how fluorination and correlated chemical disorder modify the electronic structure and charge transport of fluorinated biphenylene (F/BPN) using density functional th…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1103/7zdm-4hb2",
+   "seen": "2026-12-14T02:38Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Alótropos de carbono",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/q8r2-6jyv",
+   "doi": "10.1103/q8r2-6jyv",
+   "title": "Shear ferroelectrics: A unified view of HfO₂ and Bi₂WO₆",
+   "authors": "Heng Yu, Kan-Hao Xue, Zijian Zhou, Jiangzhen Shi, Shanzhong Xie, and Xiangshui Miao",
+   "abstract": "Hafnia-based ferroelectrics exhibit polarization-switching mechanisms markedly different from those of perovskite and wurtzite ferroelectrics. Traditionally, no other inorganic ferroelectrics have been regarded as belonging to the same class as hafnia-based systems. Here, we investigate the polariza…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1103/q8r2-6jyv",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/jj1t-mtwd",
+   "doi": "10.1103/jj1t-mtwd",
+   "title": "Sliding ferroelectricity and altermagnetic spin splitting in multilayer VPSe₃",
+   "authors": "Yuchen Li, Xumin Chen, Shuisheng Yi, Peng Han, Jie Wang, Dexuan Huo, and Rui Xiong",
+   "abstract": "Two-dimensional MPX₃ (M=Mn, V; X=S, Se) monolayers are van der Waals (vdW) antiferromagnets protected by inversion E symmetry. In multilayer MPX₃, interlayer sliding breaks inversion E…",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1103/jj1t-mtwd",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/bmzv-99jq",
+   "doi": "10.1103/bmzv-99jq",
+   "title": "Quantitative photoemission predictions of semiconducting photocathodes from many-body ab initio theory",
+   "authors": "Richard Schier, Chen Wang, Jonas Dube, Julius Kühn, Alice Galdi, Thorsten Kamps, and Caterina Cocchi",
+   "abstract": "The development of high-performance electron sources requires theoretical frameworks that accurately link the microscopic electronic properties of cathode materials to their macroscopic photoemission observables. Here, we present a many-body extension of the three-step photoemission model for semico…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1103/bmzv-99jq",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/qcvb-y84n",
+   "doi": "10.1103/qcvb-y84n",
+   "title": "Bridging surface dynamics and phase transitions in CsPbI₃ perovskite with machine-learning force fields and dispersion interactions",
+   "authors": "Iryna Knysh, Anton Charkin-Gorbulin, Claudio Quarti, David Beljonne, Igor Poltavsky, and Alexandre Tkatchenko",
+   "abstract": "Can a machine learning model trained on surface slabs accurately describe bulk phase transitions? The authors demonstrate this with a model trained on cubic CsPbI 3 slab configurations that reproduces the temperature-driven orthorhombic-tetragonal-cubic phase transitions in bulk CsPbI 3 . The authors show that the choice between pairwise and beyond-pairwise dispersion treatments significantly affects the predicted phase transitions. The authors attribute these differences to the strong sensitivity of Cs and I atomic forces to the treatment of van der Waals dispersion. Their findings highlight the potential of surface-trained machine learning models for transferable atomistic simulations and the crucial role of dispersion interactions in perovskite dynamics.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/qcvb-y84n",
+   "seen": "2026-12-14T02:38Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/3sgj-pdxr",
+   "doi": "10.1103/3sgj-pdxr",
+   "title": "Magnetic proximity beyond the interface: Layer-sequence-dependent exchange in WSe₂/CrI₃ heterostructures",
+   "authors": "Natalie Kuhn, Marc Schütte, Joachim Emming, Felix Hellenkamp, Leo Dreyer, Frank Volmer, Kenji Watanabe, Takashi Taniguchi, Lutz Waldecker, Christoph Stampfer, and Bernd Beschoten",
+   "abstract": "Magnetic proximity effects offer a powerful route to tailor the electronic properties of two-dimensional materials by coupling them to 2D magnets. So far, these effects have been understood to be governed primarily by the interfacial magnetization. In this work, the authors go beyond this picture by demonstrating that magnetic order deeper within a multilayer CrI₃ magnet can also influence an adjacent WSe₂ semiconductor. While the neutral exciton valley splitting in WSe₂ tracks the interfacial CrI₃ magnetization, the optical response of positively charged trions is additionally sensitive to the magnetic alignment of more distant CrI₃ layers. These findings open new perspectives for engineering spin and valley properties in van der Waals heterostructures.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/3sgj-pdxr",
+   "seen": "2026-12-14T02:38Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/z126-g8bl",
+   "doi": "10.1103/z126-g8bl",
+   "title": "Assessing the classicality of photon echo from excitons in lead halide perovskite nanocrystals",
+   "authors": "George Alkhalil, Hendrik Rose, Artur V. Trifonov, Polina R. Sharapova, Jan Sperling, Dmitri R. Yakovlev, Elena V. Kolobkova, Maria S. Kuznetsova, Marc Aßmann, Manfred Bayer, Torsten Meier, and Ilya A. Akimov",
+   "abstract": "Photon echo (PE) spectroscopy is a powerful technique for probing decoherence mechanisms and charge carrier dynamics in semiconductor systems. Beyond traditional coherence measurements, characterizing the photon statistics of the echo signal is important for assessing its potential in quantum inform…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/z126-g8bl",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/kprd-ld5d",
+   "doi": "10.1103/kprd-ld5d",
+   "title": "Multichannel feature extraction for data-reuploading quantum neural networks",
+   "authors": "Seungcheol Oh, Chaemoon Im, Soohyun Park, and Joongheon Kim",
+   "abstract": "This paper presents a rigorous, quantum-native framework for multichannel image feature extraction utilizing data-reuploading parameterized quantum circuits (PQCs). While PQCs offer significant potential for machine learning tasks in the noisy intermediate-scale quantum era, current architectures ar…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/kprd-ld5d",
+   "seen": "2026-12-14T02:38Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/j8kg-kqzh",
+   "doi": "10.1103/j8kg-kqzh",
+   "title": "Evolution of the saddle point in antimony telluride homologous superlattices",
+   "authors": "Yi-Hsin Shen, Shane Smolenski, Ming Wen, Yimo Hou, Nishkarsh Agarwal, Eoghan Downey, Jakob Hammond-Renfro, Katharine Moncrieffe, Chun Lin, Makoto Hashimoto, Donghui Lu, Robert Hovden, Kai Sun, Dominika Zgid, Emanuel Gull, Pierre Ferdinand P. Poudeu, Na Hyun Jo, and Rachel S. Goldman",
+   "abstract": "Engineering the density of states near the Fermi level is a central strategy for accessing correlated quantum matter, with broad implications for emerging electronic and quantum technologies. One particularly powerful route involves saddle points in the electronic band structure, which give rise to van Hove singularities (VHSs) with divergent density of states. To date, approaches for bringing the Fermi level into alignment with a VHS have relied mainly upon gating, chemical doping, or heterostructure engineering. Here, the authors demonstrate an alternative pathway - combining topological insulators (antimony telluride) with topological semimetals (antimonene) in the form of antimony telluride homologous superlattices. Using scanning tunneling spectroscopy (STS) and angle-resolved photoemission spectroscopy (ARPES), in conjunction with scGW calculations, they provide evidence for a saddle point and associated van Hove singularity near the M-point. They identify the key role of Sb and Te pz orbital hybridization in generating the saddle point and shifting it toward the Fermi level as the number of antimonene layers increases. These findings establish a pathway for tuning van Hove singularities through atomic-layer engineering, offering new opportunities for realizing correlated quantum phases.",
+   "journal": "Phys. Rev. Materials",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/j8kg-kqzh",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "2D"
+   ]
+  },
+  {
+   "id": "10.1103/9533-wm2s",
+   "doi": "10.1103/9533-wm2s",
+   "title": "Decay cascade of the 3d−1 vacancy in krypton clusters",
+   "authors": "Lutz Marder, Catmarna Küstner-Wetekam, Nils Kiefer, Johannes Viehmann, Niklas Golchert, Emilia Heikura, Florian Trinter, Denis Cubaynes, Jérôme Palaudoux, Francis Penent, Arno Ehresmann, and Andreas Hans",
+   "abstract": "We report a comprehensive study of the decay cascade of 3d−1 vacancies of Kr atoms in clusters using coincident detection of up to four electrons and one ultraviolet photon. We find that the intra-atomic Auger decays predominantly proceed similarly to the atomic case, with a cluster counterpa…",
+   "journal": "Phys. Rev. Research",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/9533-wm2s",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/8nkv-46hc",
+   "doi": "10.1103/8nkv-46hc",
+   "title": "Optimized permanent-magnet loops and arcs for improved field uniformity",
+   "authors": "Chris Morley, Peter J. Hobson, Noah Hardwicke, Harriet O’Brien, Niall Holmes, and Mark Fromhold",
+   "abstract": "Simple, low-cost, permanent magnet geometries are frequently used for field generation in cases where a constant high-strength magnetic field is required. This is the situation across many emerging quantum platforms, primarily for bias fields in quantum computing or nitrogen-vacancy centers. Finding…",
+   "journal": "Phys. Rev. Applied",
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1103/8nkv-46hc",
+   "seen": "2026-12-14T02:38Z",
+   "score": 2,
+   "tags": [
+    "Superfícies e sensores"
    ]
   }
  ]

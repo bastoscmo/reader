@@ -5,8 +5,10 @@ Roda no GitHub Actions. Para cada artigo de data/selection.json e de
 data/selecoes/*.json sem `resumo` ou sem `bibtex`, tenta:
   resumo: Crossref -> OpenAlex -> Semantic Scholar
   bibtex: Crossref (transform) -> doi.org (negociação de conteúdo)
-Também gera data/selecoes/index.json com a lista de semanas.
+Também apaga seleções com mais de `dias_selecoes` dias (feeds.yml) e gera
+data/selecoes/index.json com a lista de semanas.
 """
+import datetime as dt
 import html
 import json
 import pathlib
@@ -131,11 +133,25 @@ def enrich(path, cache):
     return data
 
 
+def load_cfg():
+    try:
+        import yaml
+        return yaml.safe_load((ROOT / "feeds.yml").read_text(encoding="utf-8")) or {}
+    except Exception:
+        return {}
+
+
 def main():
     cache = {}
     weeks = []
+    keep_days = load_cfg().get("dias_selecoes", 180)
+    cutoff = (dt.date.today() - dt.timedelta(days=keep_days)).isoformat()
     for f in sorted(ARQ.glob("*.json")):
         if f.name == "index.json":
+            continue
+        if f.stem < cutoff:
+            f.unlink()
+            print(f"seleção antiga apagada: {f.name}")
             continue
         d = enrich(f, cache)
         weeks.append({"semana": d.get("semana", f.stem), "titulo": d.get("titulo", f.stem),
