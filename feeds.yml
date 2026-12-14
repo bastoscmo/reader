@@ -115,6 +115,7 @@ temas:
   - nome: Superfícies e sensores
     peso: 2
     termos: ['adsorption', 'gas sens', 'sensor', 'vacanc', 'adatom', 'surface reactivity']
+  # peso 2: o tema sozinho não basta; precisa vir junto com outro (DFT, 2D, ML, éxcitons...)
   - nome: Catálise e energia
-    peso: 3
+    peso: 2
     termos: ['catalys', 'catalyt', 'electrocatal', 'photocatal', 'hydrogen evolution', 'oxygen evolution', 'oxygen reduction', '(?-i:\bHER\b)', '(?-i:\bOER\b)', '(?-i:\bORR\b)', 'CO2 reduction', 'CO₂ reduction', 'nitrogen reduction', 'nitrate reduction', 'water splitting', 'single-atom', 'battery', 'batteries', 'anode', 'cathode', 'Li-ion', 'lithium-ion', 'sodium-ion', 'Na-ion', 'potassium-ion', 'solid electrolyte', 'supercapacitor', 'hydrogen storage', 'fuel cell', 'solar cell', 'photovoltaic', 'thermoelectric', 'energy storage', 'energy conversion']
