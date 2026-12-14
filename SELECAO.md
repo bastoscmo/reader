@@ -12,7 +12,7 @@ A página fica em https://bastoscmo.github.io/journal-club/ (no site pessoal) e 
    - moléculas e gases sobre superfícies 2D (adsorção, sensores, catálise);
    - potenciais de ML, previsão de estruturas, IA para materiais;
    - avanços de método em DFT e primeiros princípios.
-   Prefira trabalhos com cálculo de primeiros princípios ou que tragam método reutilizável. Evite repetir artigos de seleções anteriores (`data/selecoes/`).
+   Prefira trabalhos com cálculo de primeiros princípios ou que tragam método reutilizável. Pré-prints do arXiv podem entrar (no máximo 2 por semana); nesse caso comece o `tema` com "Pré-print ·" e `tema_en` com "Preprint ·". Evite repetir artigos de seleções anteriores (`data/selecoes/`).
 4. Para cada artigo, copie o registro de `data/articles.json` (sem `score`) e acrescente:
    - `tema`: rótulo curto (2 a 4 palavras);
    - `quando`: dia sugerido, começando por `Seg`, `Ter`, `Qua`, `Qui` ou `Sex` (ou `Opcional`). Distribua: os mais longos na sexta, no máximo 2 por dia;

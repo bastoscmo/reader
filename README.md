@@ -21,4 +21,4 @@ Adicione um item em `feeds.yml`:
 
 Aceita RSS 1.0, RSS 2.0 e Atom. Para editoras que bloqueiam o RSS, use `issn` no lugar de `url` (busca no Crossref); com os dois, tenta o RSS e usa o Crossref se falhar.
 
-Hoje: APS, ACS, RSC, IOP, Elsevier e Nature (45 revistas). Para ajustar o filtro, edite os `temas` e o `minimo` no mesmo arquivo. Para rodar a coleta na hora: aba Actions → Coletar feeds → Run workflow.
+Hoje são 64 fontes: APS, ACS, RSC, IOP, Elsevier, Nature, Wiley, AIP, Science, Cell Press, Springer e o arXiv (cond-mat.mtrl-sci, cond-mat.mes-hall, physics.comp-ph; o feed do arXiv só tem itens nos dias de anúncio, de segunda a sexta). Para ajustar o filtro, edite os `temas` e o `minimo` no mesmo arquivo. Para rodar a coleta na hora: aba Actions → Coletar feeds → Run workflow.
