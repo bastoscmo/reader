@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:14Z",
+ "updated": "2026-12-14T10:41Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -124,7 +124,7 @@
   {
    "nome": "Phys. Chem. Chem. Phys.",
    "ok": true,
-   "itens": 54,
+   "itens": 55,
    "via": "crossref"
   },
   {
@@ -136,13 +136,13 @@
   {
    "nome": "J. Mater. Chem. A",
    "ok": true,
-   "itens": 80,
+   "itens": 82,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. C",
    "ok": true,
-   "itens": 47,
+   "itens": 51,
    "via": "crossref"
   },
   {
@@ -310,7 +310,7 @@
   {
    "nome": "Appl. Phys. Lett.",
    "ok": true,
-   "itens": 59,
+   "itens": 72,
    "via": "crossref"
   },
   {
@@ -370,19 +370,19 @@
   {
    "nome": "arXiv cond-mat.mtrl-sci",
    "ok": true,
-   "itens": 0,
+   "itens": 50,
    "via": "rss"
   },
   {
    "nome": "arXiv cond-mat.mes-hall",
    "ok": true,
-   "itens": 0,
+   "itens": 22,
    "via": "rss"
   },
   {
    "nome": "arXiv physics.comp-ph",
    "ok": true,
-   "itens": 0,
+   "itens": 24,
    "via": "rss"
   }
  ],
@@ -660,6 +660,42 @@
    ]
   },
   {
+   "id": "10.48550/arXiv.2612.18250",
+   "doi": "10.48550/arXiv.2612.18250",
+   "title": "Elucidating the Structural, Electronic, Mechanical, Optical and Thermoelectric Properties of columnar-ordered halide double perovskite, Cs_2AgPdBr_5: A DFT Approach",
+   "authors": "Heena, Vineet Kumar Pandey, Anver Aziz, B. L. Ahuja, Sung Gu Kang, C S Praveen, Syed Rashid Ahmad, K. C. Bhamu",
+   "abstract": "Recently a novel family of halide double perovskites, B-site columnar ordered A_2B(I)B(II)X_5, has opened new possibilities of their use in optoelectronic and thermoelectric devices. We present Cs_2AgPdBr_5, a double perovskite that exhibits significantly enhanced charge-transport properties along a specific crystallographic direction, owing to its distinctive structural arrangement. It crystallizes in a tetragonal structure (space group P4/mmm), where two nonequivalent crystallographic B-sites adopt a columnar ordering, resulting in distorted octahedra. The calculated band gap value using the screened Coulomb potential HSE06 is found to be 1.35 eV. This moderate bandgap along with the presence of highly degenerate bands contribute to enhancing the Seebeck coefficient. Due to the localized density of states near the Fermi level, significant absorption occurs in the visible region showing",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18250",
+   "seen": "2026-12-14T10:41Z",
+   "score": 7,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.18266",
+   "doi": "10.48550/arXiv.2612.18266",
+   "title": "Theory of the excitonic insulator phase in monolayer WTe2",
+   "authors": "Claudia Cardoso, Daniele Varsano, S. Samaneh Ataei, Elisa Molinari, Gianluca Delgado, Eric Lester, David H. Cobden, Massimo Rontani",
+   "abstract": "Monolayer WTe2 promises to host the long-sought-after excitonic insulator (EI), a stable Bose-Einstein condensate of excitons---electron-hole pairs bound by Coulomb attraction. In this paper we report a self-consistent mean-field theory of the EI phase, which builds on the first-principles knowledge of the excitons and provides a physically transparent picture of the ground state. We depart from previous Hartree-Fock studies regarding: (i) the model of strong spin-orbit and exchange interactions, which we develop from first principles; and (ii) the occurrence of two independent, valley-resolved condensates, which gives rise to a peculiar EI band structure. These advances are critical to rule out previous claims of magnetic order, which depend on the intervalley interaction. We show that the finite momentum of the condensing excitons breaks the crystal translation symmetry but does not ca",
+   "journal": "arXiv cond-mat.mes-hall",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18266",
+   "seen": "2026-12-14T10:41Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S0008622326010924?dgcid=rss_sd_all",
    "doi": "",
    "title": "DFT simulation and synthesis of 2D/2D/0D ternary nanohybrid heterostructure with Ti 3 C 2 T x /graphene/NiCo 2 S 4 for high-performance supercapacitor",
@@ -907,6 +943,24 @@
     "2D",
     "Métodos DFT",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0365403",
+   "doi": "10.1063/5.0365403",
+   "title": "Reactant-induced dynamic evolution of catalytic sites in two-dimensional porous catalysts",
+   "authors": "Yujie Bai, Haiyang Zhang, Xianghong Niu and Qinfang Zhang",
+   "abstract": "Understanding the dynamic behavior of catalytic sites under realistic reaction conditions is crucial for the rational design of promising catalysts. Herein, using transition metal (TM = Fe, Co, and Ni) atoms doped into few-layer porous g-C3N4, we demonstrate the dynamic evolution of catalytic sites induced by reactant gas molecules (O2, N2, CO, and CO2). Under non-working conditions, TM atoms are anchored in the interlayer region. Upon gas adsorption, TM atoms migrate to the surface with barriers below 0.88 eV, while the reverse migration back to the interlayer has a negligible barrier. In this dynamic evolution process, TM atoms with upward-shifted d-band centers facilitate the adsorption and activation of gas molecules. Moreover, catalytic sites anchored between layers are inert, ensuring stability. When they migrate to the surface under working conditions, they are transformed into ac",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1063/5.0365403",
+   "seen": "2026-12-14T10:41Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Superfícies e sensores",
+    "Catálise e energia"
    ]
   },
   {
@@ -1264,6 +1318,142 @@
    "tags": [
     "2D",
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6tc03651a",
+   "doi": "10.1039/d6tc03651a",
+   "title": "Optical Fingerprints of Magnetic Ordering and Spin-Lattice Coupling in CoPS 3",
+   "authors": "Katarzyna Ignatowicz, Wojciech M. Linhart, Miłosz Rybak, Magdalena Wietrzyńska, Jarosław Serafińczuk, Rafał Bartoszewicz, Iva Plutnarová, Zdenek Sofer, Nikolas Antonatos and Robert Kudrawiec",
+   "abstract": "We investigate the temperature-dependent optical, structural, and vibrational properties of the layered van der Waals antiferromagnet CoPS 3 . Absorption and photoreflectance spectroscopies reveal two optical transitions assigned to a charge-transfer excitation...",
+   "journal": "J. Mater. Chem. C",
+   "editora": "RSC",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1039/d6tc03651a",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1038/s41467-026-80234-z",
+   "doi": "10.1038/s41467-026-80234-z",
+   "title": "Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures",
+   "authors": "Fuying Wang, Lin Chen, Yueran Zhao, Haobo Zhang, Zhengyuan Zhang, Xiaotian Fang, Hongyu Liu, Wenhua Zhang, Qiuchen Zhao, Minliang Lai",
+   "abstract": "The authors develop a synergistic vapor-solid anion exchange strategy for highly lattice-mismatched epitaxial core-shell perovskite heterostructures, revealing how lattice twist and octahedral tilting accommodate strain and enhance CsPbI3 stability.",
+   "journal": "Nat. Commun.",
+   "editora": "Nature",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1038/s41467-026-80234-z",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adma.76128",
+   "doi": "10.1002/adma.76128",
+   "title": "Locking Grains in Place: A Symmetric Elastomeric Caging Strategy for Mechanically Robust Flexible Perovskite Solar Cells",
+   "authors": "Pengbo Zhong, \nTianqi Niu, \nXin Chen, \nZheng Zhang, \nCheng Ma, \nYongchao Tu, \nXuan Ji, \nLei Liu, \nPei Zhou, \nYanrong Li, \nChenchen Zhang, \nSiyi Yang, \nJianxi Yao, \nKui Zhao",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1002/adma.76128",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.17754",
+   "doi": "10.48550/arXiv.2612.17754",
+   "title": "Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics",
+   "authors": "Kyle Noordhoek, Christopher Akiki, Armand J. Lannerd, Christopher J. Bartel",
+   "abstract": "The development of foundation potentials (FPs) has accelerated high-throughput materials design and discovery by providing near-DFT accuracy at orders of magnitude lower computational cost. However, the zero-shot transferability of these bulk-trained potentials on surfaces remains an open question. We performed an extensive benchmark of the MACE family of FPs on surface thermodynamics across ~2,500 unique bulk oxide compositions, ~12,500 unique surface terminations, and ~1.35 million surface configurations. Bulk-trained FPs were found to generalize well to static estimates of surface energies, achieving mean absolute errors on the order of ~10 meV/x212B^2 compared with DFT. When FPs were used to relax nonequilibrium surface structures, disagreements between the FP-predicted and DFT-calculated potential energy surfaces manifested in an underestimation of FP-relaxed surface energies, but a",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17754",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.18175",
+   "doi": "10.48550/arXiv.2612.18175",
+   "title": "Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer",
+   "authors": "Zhenzhu Li",
+   "abstract": "Machine-learning interatomic potentials now describe long-range electrostatics in two settings: charges fixed by the local chemical environment, and electrodes coupled to an electron reservoir. Crystals built from metallic subsystems, such as the layers of the superconductors LaFeAsO and CaFeAsF, belong to neither: the subsystems exchange charge with each other at fixed total charge until their electronic chemical potentials align. We show that energies and forces of neutral cells fix the capacitance between the subsystems but leave the charge transfer undetermined in both magnitude and direction, while including atomic partial charges as training targets repairs only the direction. We find that the electronic chemical potential of each subsystem provides the essential supervision for this charge transfer. Our training scheme reproduces the charge transfer of density-functional theory to",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18175",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.18643",
+   "doi": "10.48550/arXiv.2612.18643",
+   "title": "Low-Scaling G_0W_0 with Real-Space Resolution of the Identity for Thousands of Atoms",
+   "authors": "Ritaj Tyagi, Maximilian Graml, Jan Wilhelm",
+   "abstract": "The GW approximation predicts electron addition and removal energies accurately, but its computational cost prohibits its application to many systems of interest. Low-scaling GW algorithms with atom-centered basis sets are limited by the three-center Coulomb integrals of the resolution of the identity (RI), which couple two atomic orbitals and an auxiliary function. The real-space RI (RI-RS) removes this coupling by factorizing the integrals on grid points. Existing RI-RS GW implementations, however, rely on dense matrix algebra. We present a G_0W_0 algorithm that combines RI-RS with sparsity: the polarizability and the self-energy are computed on a real-space grid from sparse matrices whose number of non-zero elements grows linearly with system size. The resulting algorithm is up to 40 times faster than a low-scaling GW algorithm based on sparse tensors. For nanographenes with up to 922",
+   "journal": "arXiv physics.comp-ph",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18643",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.18783",
+   "doi": "10.48550/arXiv.2612.18783",
+   "title": "Machine-learned molecular dynamics on a photonic processor",
+   "authors": "Pascal Friederich",
+   "abstract": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluated on one of the first commercially available photonic processors, for proton transfer in a water cluster, lithium diffusion in a solid electrolyte and a ring-closing reaction. Networks distilled from foundation models into the operations of the photonic processor reproduce the structure, dynamics and free energies of the same networks on a CPU, mostly within statistical noise. We show that the pre",
+   "journal": "arXiv physics.comp-ph",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18783",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.18298",
+   "doi": "10.48550/arXiv.2612.18298",
+   "title": "Data-Free Generative Sampling from Functional Renormalization Group",
+   "authors": "Kanta Masuki, Yuto Ashida",
+   "abstract": "Generating equilibrium configurations directly from a microscopic action remains a central challenge for interacting many-body systems. We develop a framework that employs the functional renormalization group (FRG) to learn generative samplers from a microscopic action without equilibrium training data. At each RG scale, the Legendre correspondence between the Wilsonian interaction and the effective average action in FRG provides both a field configuration and its transport velocity from a chosen mean field. This supplies supervised training pairs without solving an inverse Legendre problem for each input. A learned velocity field generates microscopic configurations by transporting independent Gaussian inputs in the reverse RG direction. We validate the construction in zero dimensions and demonstrate sampling in one- and two-dimensional lattice ^4 theories using local potential approxim",
+   "journal": "arXiv physics.comp-ph",
+   "editora": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18298",
+   "seen": "2026-12-14T10:41Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
    ]
   },
   {
@@ -1977,6 +2167,56 @@
    ]
   },
   {
+   "id": "10.1039/d6ta09537b",
+   "doi": "10.1039/d6ta09537b",
+   "title": "Reversal of H2/CO2 Adsorption Selectivity through Metal-Hydrogen Orbital Interactions",
+   "authors": "Shuta Adachi, Taku Kitayama, Shunya Tanaka, Kaiji Uchida, Hiromasa Sato, Toshiki Sugimoto, Tomoki Tateishi, Ryojun Toyoda, Ryota Sakamoto and Shinya Takaishi",
+   "abstract": "Molecular adsorbents have attracted considerable interest for selective gas adsorption because their local coordination environments and electronic structures can be precisely tuned. Among such gases, H2 is one of the...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1039/d6ta09537b",
+   "seen": "2026-12-14T10:41Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1038/s41565-026-02356-1",
+   "doi": "10.1038/s41565-026-02356-1",
+   "title": "Missing atoms, missing photons",
+   "authors": "Hyeongwoo Lee, Kyoung-Duck Park",
+   "abstract": "Gate-tunable scanning tunnelling microscopy-induced luminescence reveals how individual selenium vacancies suppress photon emission in monolayer semiconductors.",
+   "journal": "Nat. Nanotechnol.",
+   "editora": "Nature",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1038/s41565-026-02356-1",
+   "seen": "2026-12-14T10:41Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1002/adma.76092",
+   "doi": "10.1002/adma.76092",
+   "title": "Janus Photoresponsive Polymer Films Enabling Orthogonal Multimode Patterning for Updatable Bidirectional Information Encryption",
+   "authors": "Shuofeng Liang, \nYuxiao Zhang, \nChenrui Yuan, \nHaomin Yu, \nWeitao Cui, \nShenlong Jiang, \nChen Nie, \nHongyu Che, \nBoting Wang, \nSi Wu",
+   "abstract": "Advanced Materials, EarlyView.",
+   "journal": "Adv. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1002/adma.76092",
+   "seen": "2026-12-14T10:41Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
    "doi": "",
    "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
@@ -2358,6 +2598,54 @@
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp02927b",
+   "doi": "10.1039/d6cp02927b",
+   "title": "Thermally tunable crystallization of Bi2WO6 glass-ceramics for direct X-ray detection",
+   "authors": "Feng Jiang, Lishan Liu, Hanyue Zhou, Xinrui Zhao, Peng Zhao, Chuanming Li, Jingquan Liu, Xiangxin Tian and Zeliang Gao",
+   "abstract": "Direct-conversion X-ray detectors based on single-crystal semiconductors (e.g., CZT, halide perovskites) deliver excellent performance but are fundamentally constrained by complicated crystal growth, high cost, and limited scalability. Glass-ceramics, where functional...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1039/d6cp02927b",
+   "seen": "2026-12-14T10:41Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1088/2632-2153/aec6ee",
+   "doi": "10.1088/2632-2153/aec6ee",
+   "title": "Using diffusion models to estimate uncertainties in analytic continuation",
+   "authors": "Sagi Meir, Daniel Freedman and Barak Hirshberg",
+   "abstract": "Inverse problems are ubiquitous in physics, chemistry, and engineering, arising when reconstructing hidden quantities from indirect measurements. A key example is the analytic continuation of imaginary-time correlation functions (iTCFs) to the real-frequency domain. This process requires an inverse Laplace transform, which is numerically ill-posed and highly sensitive to small input variations. Recent neural network-based methods have shown promising results by learning mappings from imaginary-time to real-frequency spectra, often outperforming traditional techniques such as maximum entropy. However, because the forward transform is strongly smoothing, many spectra can fit the same iTCF. Regression-based approaches output a single spectrum, which approximates an average over the true solution space, and therefore fail to capture the full distribution of plausible power spectra. To addres",
+   "journal": "Mach. Learn.: Sci. Technol.",
+   "editora": "IOP",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1088/2632-2153/aec6ee",
+   "seen": "2026-12-14T10:41Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1038/s41467-026-79875-x",
+   "doi": "10.1038/s41467-026-79875-x",
+   "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+   "authors": "Laura J. Hoodless, Patricia Bispo, Elena MD Collins, Karl Baldacchino, Franziska Auer, Tim Czopka",
+   "abstract": "Whether remyelination recapitulates developmental myelination remains unclear. Here, the authors show that regenerative myelination engages an additional, proliferation-independent route of OPC recruitment that is absent under healthy conditions.",
+   "journal": "Nat. Commun.",
+   "editora": "Nature",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1038/s41467-026-79875-x",
+   "seen": "2026-12-14T10:41Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
