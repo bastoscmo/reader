@@ -107,13 +107,31 @@ def bibtex(doi):
     return ""
 
 
+def find_doi(title):
+    """Para feeds sem DOI (Elsevier): procura o título no Crossref."""
+    try:
+        q = urllib.parse.quote(title)
+        d = json.loads(get(f"https://api.crossref.org/works?query.bibliographic={q}&rows=3&select=DOI,title"))
+        norm = lambda t: re.sub(r"\W+", "", t).lower()
+        for it in d["message"]["items"]:
+            if it.get("title") and norm(it["title"][0]) == norm(title):
+                return it["DOI"]
+    except Exception as e:
+        print(f"  find_doi {title[:40]}: {e}", file=sys.stderr)
+    return ""
+
+
 def enrich(path, cache):
     data = json.loads(path.read_text(encoding="utf-8"))
     changed = False
     for p in data.get("picks", []):
         doi = p.get("doi")
         if not doi:
-            continue
+            doi = find_doi(p.get("title", ""))
+            if not doi:
+                continue
+            p["doi"], p["url"] = doi, "https://doi.org/" + doi
+            changed = True
         c = cache.setdefault(doi, {})
         if not p.get("resumo"):
             c.setdefault("resumo", abstract(doi))

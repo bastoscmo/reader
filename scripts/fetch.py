@@ -67,7 +67,20 @@ def parse_date(s):
         return None
 
 
-def parse_feed(xml_bytes, nome):
+def doi_from(link, ident):
+    m = re.search(r"10\.\d{4,9}/[^\s\"<>?#]+", link + " " + ident)
+    if m:
+        return m.group(0).rstrip(".")
+    m = re.search(r"pubs\.rsc\.org/.*/ArticleLanding/\d{4}/\w+/(\w+)", link, re.I)
+    if m:
+        return "10.1039/" + m.group(1).upper()
+    m = re.search(r"nature\.com/articles/([\w.-]+)", link)
+    if m:
+        return "10.1038/" + m.group(1)
+    return ""
+
+
+def parse_feed(xml_bytes, nome, editora=""):
     root = ET.fromstring(xml_bytes)
     items = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
     out = []
@@ -76,20 +89,27 @@ def parse_feed(xml_bytes, nome):
         link = child(it, "link", "id")
         doi = child(it, "doi")
         if not doi:
-            m = re.search(r"10\.\d{4,9}/[^\s\"<>?#]+", link + " " + child(it, "identifier"))
-            doi = m.group(0) if m else ""
+            doi = doi_from(link, child(it, "identifier"))
         authors = children(it, "creator") or [child(a, "name") for a in it if local(a.tag) == "author"]
         authors = ", ".join(a for a in authors if a)
         desc = strip_html(child(it, "encoded", "description", "summary", "content"))
+        # Elsevier: "Publication date: ... Source: ... Author(s): A, B"
+        m = re.search(r"Author\(s\):\s*(.+)$", desc)
+        if m and not authors:
+            authors = m.group(1).strip()
+            desc = desc[:m.start()]
+        desc = re.sub(r"Publication date:.*?(?=Source:|$)", "", desc)
+        desc = re.sub(r"Source:\s*[^.]*?(?=\s{2,}|$)", "", desc).strip()
         desc = re.sub(r"^Author\(s\):\s*", "", desc)
         if authors and desc.startswith(authors):
             desc = desc[len(authors):]
         desc = re.sub(r"\[Image credit[^\]]*\]", "", desc)
         desc = re.split(r"\[Phys\. Rev\. [^\]]*\]\s*Published", desc)[0]
         desc = tidy_tex(desc)
-        date = parse_date(child(it, "date", "publicationDate", "pubDate", "published", "updated"))
-        if not title or not date:
+        date = parse_date(child(it, "date", "publicationDate", "pubDate", "published", "updated", "coverDate"))
+        if not title:
             continue
+        date = date or dt.date.today()
         out.append({
             "id": doi or link,
             "doi": doi,
@@ -97,6 +117,7 @@ def parse_feed(xml_bytes, nome):
             "authors": authors,
             "abstract": desc[:1500],
             "journal": nome,
+            "editora": editora,
             "date": date.isoformat(),
             "url": f"https://doi.org/{doi}" if doi else link,
         })
@@ -128,7 +149,7 @@ def main():
         try:
             req = urllib.request.Request(f["url"], headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
-                arts = parse_feed(r.read(), f["nome"])
+                arts = parse_feed(r.read(), f["nome"], f.get("editora", ""))
             status.append({"nome": f["nome"], "ok": True, "itens": len(arts)})
             for a in arts:
                 fresh[a["id"]] = a

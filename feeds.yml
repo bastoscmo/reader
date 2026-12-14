@@ -1,16 +1,50 @@
 # Revistas acompanhadas. Para incluir uma nova, adicione um item com nome e url do RSS.
 # A coleta roda todo dia pelo GitHub Actions (.github/workflows/fetch.yml).
 feeds:
-  - nome: Phys. Rev. B
-    url: https://feeds.aps.org/rss/recent/prb.xml
-  - nome: Phys. Rev. Lett.
-    url: https://feeds.aps.org/rss/recent/prl.xml
-  - nome: Phys. Rev. Materials
-    url: https://feeds.aps.org/rss/recent/prmaterials.xml
-  - nome: Phys. Rev. Research
-    url: https://feeds.aps.org/rss/recent/prresearch.xml
-  - nome: Phys. Rev. Applied
-    url: https://feeds.aps.org/rss/recent/prapplied.xml
+  # APS
+  - {nome: "Phys. Rev. B", editora: APS, url: "https://feeds.aps.org/rss/recent/prb.xml"}
+  - {nome: "Phys. Rev. Lett.", editora: APS, url: "https://feeds.aps.org/rss/recent/prl.xml"}
+  - {nome: "Phys. Rev. Materials", editora: APS, url: "https://feeds.aps.org/rss/recent/prmaterials.xml"}
+  - {nome: "Phys. Rev. Research", editora: APS, url: "https://feeds.aps.org/rss/recent/prresearch.xml"}
+  - {nome: "Phys. Rev. Applied", editora: APS, url: "https://feeds.aps.org/rss/recent/prapplied.xml"}
+  # ACS
+  - {nome: "J. Phys. Chem. C", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jpccck"}
+  - {nome: "J. Phys. Chem. Lett.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jpclcd"}
+  - {nome: "ACS Nano", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=ancac3"}
+  - {nome: "Nano Lett.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=nalefd"}
+  - {nome: "Chem. Mater.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=cmatex"}
+  - {nome: "ACS Appl. Nano Mater.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=aanmf6"}
+  - {nome: "ACS Appl. Mater. Interfaces", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=aamick"}
+  - {nome: "J. Chem. Theory Comput.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jctcce"}
+  # RSC
+  - {nome: "Phys. Chem. Chem. Phys.", editora: RSC, url: "https://feeds.rsc.org/rss/cp"}
+  - {nome: "Nanoscale", editora: RSC, url: "https://feeds.rsc.org/rss/nr"}
+  - {nome: "J. Mater. Chem. A", editora: RSC, url: "https://feeds.rsc.org/rss/ta"}
+  - {nome: "J. Mater. Chem. C", editora: RSC, url: "https://feeds.rsc.org/rss/tc"}
+  - {nome: "Nanoscale Horizons", editora: RSC, url: "https://feeds.rsc.org/rss/nh"}
+  - {nome: "Digital Discovery", editora: RSC, url: "https://feeds.rsc.org/rss/dd"}
+  # IOP
+  - {nome: "2D Materials", editora: IOP, url: "https://iopscience.iop.org/journal/rss/2053-1583"}
+  - {nome: "J. Phys.: Condens. Matter", editora: IOP, url: "https://iopscience.iop.org/journal/rss/0953-8984"}
+  - {nome: "J. Phys. Mater.", editora: IOP, url: "https://iopscience.iop.org/journal/rss/2515-7639"}
+  - {nome: "Mach. Learn.: Sci. Technol.", editora: IOP, url: "https://iopscience.iop.org/journal/rss/2632-2153"}
+  - {nome: "Nanotechnology", editora: IOP, url: "https://iopscience.iop.org/journal/rss/0957-4484"}
+  # Elsevier
+  - {nome: "Carbon", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/00086223"}
+  - {nome: "Appl. Surf. Sci.", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/01694332"}
+  - {nome: "Comput. Mater. Sci.", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/09270256"}
+  - {nome: "FlatChem", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/24522627"}
+  - {nome: "Surf. Interfaces", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/24680230"}
+  - {nome: "Chem. Phys. Lett.", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/00092614"}
+  - {nome: "Physica E", editora: Elsevier, url: "https://rss.sciencedirect.com/publication/science/13869477"}
+  # Nature
+  - {nome: "npj Comput. Mater.", editora: Nature, url: "https://www.nature.com/npjcompumats.rss"}
+  - {nome: "npj 2D Mater. Appl.", editora: Nature, url: "https://www.nature.com/npj2dmaterials.rss"}
+  - {nome: "Nat. Mater.", editora: Nature, url: "https://www.nature.com/nmat.rss"}
+  - {nome: "Nat. Nanotechnol.", editora: Nature, url: "https://www.nature.com/nnano.rss"}
+  - {nome: "Nat. Comput. Sci.", editora: Nature, url: "https://www.nature.com/natcomputsci.rss"}
+  - {nome: "Commun. Mater.", editora: Nature, url: "https://www.nature.com/commsmat.rss"}
+  - {nome: "Nat. Commun.", editora: Nature, url: "https://www.nature.com/ncomms.rss"}
 
 # Quantos dias de artigos manter no feed geral (os mais antigos são apagados).
 dias: 30
