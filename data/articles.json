@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:15Z",
+ "updated": "2026-12-14T03:18Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -495,6 +495,24 @@
     "2D",
     "ML e IA",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1038/s41467-026-80842-9",
+   "doi": "10.1038/s41467-026-80842-9",
+   "title": "Wafer-scale complementary integrated LiNbO 3 /Bi 2 Se 3 heterostructures for intelligent optoelectronics",
+   "authors": "Tiefeng Yang, Manyan Xie, Heyuan Guan, Ziliang Fang, Fang Zhong, Hanrong Xie, Rui Rong, Ziyi Huang, Haoran Guo, Chui Pian, Zhenyang Luo, Tiange Zhao, Shikun Duan, Xu Ouyang, Yuming Wei, Zhen Wang, Weida Hu, Huihui Lu",
+   "abstract": "Heterogeneous integration of 2D materials with LiNbO3 could promote the development of high-performance optoelectronics, but the scalability of these structures is normally limited. Here the authors report the fabrication of wafer-scale broadband photodetector arrays based on LiNbO3/Bi2Se3 heterostructures, showing in sensor logic operations and imaging applications.",
+   "journal": "Nat. Commun.",
+   "editora": "Nature",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1038/s41467-026-80842-9",
+   "seen": "2026-12-14T03:18Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
    ]
   },
   {
