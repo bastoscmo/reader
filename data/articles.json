@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:41Z",
+ "updated": "2026-12-14T11:03Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -1457,6 +1457,23 @@
    ]
   },
   {
+   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ag–Mn Co-doped BiOCl nanostructures for improved photocatalytic degradation of methyl orange dye and ciprofloxacin antibiotic under metal-halide lamp irradiation",
+   "authors": "Reda Abdel-Hameed, Nafeesa, Tahir Iqbal, Hamza Kaleem, Asmaa Hegazy, Maram Ahmed Alhawsawi, Bader Huwaimel, Mohamed Elsafi, Muhammad Tauseef Qureshi",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007573?dgcid=rss_sd_all",
    "doi": "",
    "title": "Atomic-scale understanding of hydrogen evolution on copperene monolayer",
@@ -2214,6 +2231,40 @@
    "score": 4,
    "tags": [
     "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Synthesis, characterization and photocatalytic performance of ZnS/h-BN nanocomposite for methylene blue and malachite green degradation: Optimization, kinetics and reusability",
+   "authors": "Serhat Sezer, Nalan Erdöl-Aydın, Gülhayat Nasun-Saygılı, Ömer Şahin, Elif Öztürk Er, Sinan Kutluay",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Water-mediated NO 2 sensing and kinetic selectivity on Mo 1− x W x S 2 monolayer alloys: A spin-polarized DFT study",
+   "authors": "K. Ndang Amassa, A.J. Etindele, J.-P. Tchapet Njafa, K. Kassali, Stephane Kenmoe, N. Chetty, S.G. Nana Engo",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-14",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
    ]
   },
   {
