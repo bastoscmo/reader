@@ -19,4 +19,6 @@ Adicione um item em `feeds.yml`:
     url: https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jpccck
 ```
 
-Aceita RSS 1.0, RSS 2.0 e Atom. Para ajustar o filtro, edite os `temas` e o `minimo` no mesmo arquivo. Para rodar a coleta na hora: aba Actions → Coletar feeds → Run workflow.
+Aceita RSS 1.0, RSS 2.0 e Atom. Para editoras que bloqueiam o RSS, use `issn` no lugar de `url` (busca no Crossref); com os dois, tenta o RSS e usa o Crossref se falhar.
+
+Hoje: APS, ACS, RSC, IOP, Elsevier e Nature (45 revistas). Para ajustar o filtro, edite os `temas` e o `minimo` no mesmo arquivo. Para rodar a coleta na hora: aba Actions → Coletar feeds → Run workflow.
