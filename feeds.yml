@@ -1,4 +1,5 @@
-# Revistas acompanhadas. Para incluir uma nova, adicione um item com nome e url do RSS.
+# Revistas acompanhadas. Para incluir uma nova, adicione um item com nome e url do RSS,
+# ou nome e issn para buscar pelo Crossref (para editoras que bloqueiam o RSS).
 # A coleta roda todo dia pelo GitHub Actions (.github/workflows/fetch.yml).
 feeds:
   # APS
@@ -7,22 +8,31 @@ feeds:
   - {nome: "Phys. Rev. Materials", editora: APS, url: "https://feeds.aps.org/rss/recent/prmaterials.xml"}
   - {nome: "Phys. Rev. Research", editora: APS, url: "https://feeds.aps.org/rss/recent/prresearch.xml"}
   - {nome: "Phys. Rev. Applied", editora: APS, url: "https://feeds.aps.org/rss/recent/prapplied.xml"}
+  # ACS: tenta o RSS da edição atual; se falhar, busca no Crossref pelo ISSN.
+  # RSC: o RSS derruba a conexão vinda do GitHub, então vem do Crossref.
   # ACS
-  - {nome: "J. Phys. Chem. C", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jpccck"}
-  - {nome: "J. Phys. Chem. Lett.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jpclcd"}
-  - {nome: "ACS Nano", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=ancac3"}
-  - {nome: "Nano Lett.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=nalefd"}
-  - {nome: "Chem. Mater.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=cmatex"}
-  - {nome: "ACS Appl. Nano Mater.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=aanmf6"}
-  - {nome: "ACS Appl. Mater. Interfaces", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=aamick"}
-  - {nome: "J. Chem. Theory Comput.", editora: ACS, url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jctcce"}
+  - {nome: "J. Phys. Chem. C", editora: ACS, issn: 1932-7447, url: "https://pubs.acs.org/rss/jpccck/currentIssue.xml"}
+  - {nome: "J. Phys. Chem. Lett.", editora: ACS, issn: 1948-7185, url: "https://pubs.acs.org/rss/jpclcd/currentIssue.xml"}
+  - {nome: "ACS Nano", editora: ACS, issn: 1936-0851, url: "https://pubs.acs.org/rss/ancac3/currentIssue.xml"}
+  - {nome: "Nano Lett.", editora: ACS, issn: 1530-6984, url: "https://pubs.acs.org/rss/nalefd/currentIssue.xml"}
+  - {nome: "Chem. Mater.", editora: ACS, issn: 0897-4756, url: "https://pubs.acs.org/rss/cmatex/currentIssue.xml"}
+  - {nome: "ACS Mater. Lett.", editora: ACS, issn: 2639-4979, url: "https://pubs.acs.org/rss/amlcef/currentIssue.xml"}
+  - {nome: "ACS Appl. Mater. Interfaces", editora: ACS, issn: 1944-8244, url: "https://pubs.acs.org/rss/aamick/currentIssue.xml"}
+  - {nome: "ACS Appl. Nano Mater.", editora: ACS, issn: 2574-0970, url: "https://pubs.acs.org/rss/aanmf6/currentIssue.xml"}
+  - {nome: "ACS Appl. Energy Mater.", editora: ACS, issn: 2574-0962, url: "https://pubs.acs.org/rss/aaemcq/currentIssue.xml"}
+  - {nome: "ACS Appl. Electron. Mater.", editora: ACS, issn: 2637-6113, url: "https://pubs.acs.org/rss/aaembp/currentIssue.xml"}
+  - {nome: "ACS Sensors", editora: ACS, issn: 2379-3694, url: "https://pubs.acs.org/rss/ascefj/currentIssue.xml"}
+  - {nome: "ACS Photonics", editora: ACS, issn: 2330-4022, url: "https://pubs.acs.org/rss/apchd5/currentIssue.xml"}
+  - {nome: "J. Chem. Theory Comput.", editora: ACS, issn: 1549-9618, url: "https://pubs.acs.org/rss/jctcce/currentIssue.xml"}
+  - {nome: "J. Chem. Inf. Model.", editora: ACS, issn: 1549-9596, url: "https://pubs.acs.org/rss/jcisd8/currentIssue.xml"}
+  - {nome: "ACS Omega", editora: ACS, issn: 2470-1343, url: "https://pubs.acs.org/rss/acsodf/currentIssue.xml"}
   # RSC
-  - {nome: "Phys. Chem. Chem. Phys.", editora: RSC, url: "https://feeds.rsc.org/rss/cp"}
-  - {nome: "Nanoscale", editora: RSC, url: "https://feeds.rsc.org/rss/nr"}
-  - {nome: "J. Mater. Chem. A", editora: RSC, url: "https://feeds.rsc.org/rss/ta"}
-  - {nome: "J. Mater. Chem. C", editora: RSC, url: "https://feeds.rsc.org/rss/tc"}
-  - {nome: "Nanoscale Horizons", editora: RSC, url: "https://feeds.rsc.org/rss/nh"}
-  - {nome: "Digital Discovery", editora: RSC, url: "https://feeds.rsc.org/rss/dd"}
+  - {nome: "Phys. Chem. Chem. Phys.", editora: RSC, issn: 1463-9076}
+  - {nome: "Nanoscale", editora: RSC, issn: 2040-3364}
+  - {nome: "J. Mater. Chem. A", editora: RSC, issn: 2050-7488}
+  - {nome: "J. Mater. Chem. C", editora: RSC, issn: 2050-7526}
+  - {nome: "Nanoscale Horizons", editora: RSC, issn: 2055-6756}
+  - {nome: "Digital Discovery", editora: RSC, issn: 2635-098X}
   # IOP
   - {nome: "2D Materials", editora: IOP, url: "https://iopscience.iop.org/journal/rss/2053-1583"}
   - {nome: "J. Phys.: Condens. Matter", editora: IOP, url: "https://iopscience.iop.org/journal/rss/0953-8984"}

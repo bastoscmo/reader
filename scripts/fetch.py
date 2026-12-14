@@ -27,8 +27,10 @@ def local(tag):
 
 def child(el, *names):
     for c in el:
-        if local(c.tag) in names and (c.text or "").strip():
-            return c.text.strip()
+        if local(c.tag) in names:
+            t = "".join(c.itertext()).strip()
+            if t:
+                return t
     for c in el:
         if local(c.tag) == "link" and "link" in names and c.get("href"):
             return c.get("href")
@@ -101,6 +103,7 @@ def parse_feed(xml_bytes, nome, editora=""):
         desc = re.sub(r"Publication date:.*?(?=Source:|$)", "", desc)
         desc = re.sub(r"Source:\s*[^.]*?(?=\s{2,}|$)", "", desc).strip()
         desc = re.sub(r"^Author\(s\):\s*", "", desc)
+        desc = re.sub(r"^.{0,80}?Published online: [^;]{0,40}; doi:\S+\s*", "", desc)  # Nature
         if authors and desc.startswith(authors):
             desc = desc[len(authors):]
         desc = re.sub(r"\[Image credit[^\]]*\]", "", desc)
@@ -121,6 +124,33 @@ def parse_feed(xml_bytes, nome, editora=""):
             "date": date.isoformat(),
             "url": f"https://doi.org/{doi}" if doi else link,
         })
+    return out
+
+
+def from_crossref(issn, nome, editora, days=10):
+    since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    url = (f"https://api.crossref.org/journals/{issn}/works?filter=from-created-date:{since},type:journal-article"
+           f"&sort=created&order=desc&rows=400&select=DOI,title,author,abstract,created,published-online")
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        items = json.loads(r.read())["message"]["items"]
+    out = []
+    for it in items:
+        title = tidy_tex(strip_html(" ".join(it.get("title") or [])))
+        if not title:
+            continue
+        au = [" ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name", "") for a in it.get("author", [])]
+        au = [a for a in au if a]
+        authors = ", ".join(au[:-1]) + (" and " if len(au) > 1 else "") + au[-1] if au else ""
+        abstract = re.sub(r"^(Abstract|ABSTRACT)\s*", "", tidy_tex(strip_html(re.sub(r"<jats:title>.*?</jats:title>", " ", it.get("abstract", "")))))
+        parts = (it.get("published-online") or it.get("created") or {}).get("date-parts", [[None]])[0]
+        try:
+            date = dt.date(*[int(x) for x in parts[:3]]) if len(parts) >= 3 else dt.date.fromisoformat(it["created"]["date-time"][:10])
+        except Exception:
+            date = dt.date.today()
+        doi = it["DOI"]
+        out.append({"id": doi, "doi": doi, "title": title, "authors": authors, "abstract": abstract[:1500],
+                    "journal": nome, "editora": editora, "date": date.isoformat(), "url": f"https://doi.org/{doi}"})
     return out
 
 
@@ -147,10 +177,20 @@ def main():
     status, fresh = [], {}
     for f in cfg["feeds"]:
         try:
-            req = urllib.request.Request(f["url"], headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                arts = parse_feed(r.read(), f["nome"], f.get("editora", ""))
-            status.append({"nome": f["nome"], "ok": True, "itens": len(arts)})
+            via, arts, err = "rss", None, None
+            if f.get("url"):
+                try:
+                    req = urllib.request.Request(f["url"], headers={"User-Agent": UA})
+                    with urllib.request.urlopen(req, timeout=60) as r:
+                        arts = parse_feed(r.read(), f["nome"], f.get("editora", ""))
+                except Exception as e:
+                    err = e
+            if arts is None and f.get("issn"):
+                via = "crossref"
+                arts = from_crossref(f["issn"], f["nome"], f.get("editora", ""))
+            if arts is None:
+                raise err or ValueError("sem url nem issn")
+            status.append({"nome": f["nome"], "ok": True, "itens": len(arts), "via": via})
             for a in arts:
                 fresh[a["id"]] = a
         except Exception as e:  # um feed fora do ar não derruba os outros
