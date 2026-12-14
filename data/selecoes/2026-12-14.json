@@ -24,7 +24,8 @@
    "tema_en": "2D · Janus",
    "nota": "Monocamadas Janus MNSi2XY estudadas por primeiros princípios: fotocatálise, resposta piezoelétrica, mobilidade e desdobramento Rashba. Bom mapa de como a assimetria Janus combina várias funções num só material.",
    "nota_en": "Janus MNSi2XY monolayers studied from first principles: photocatalysis, piezoelectric response, mobility and Rashba splitting. A good map of how Janus asymmetry combines several functions in one material.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Yang_2027,\n  title={Janus MNSi 2 XY (M/N = Ga, In; X/Y = S, Se, Te) monolayers: multifunctional properties for photocatalysis, piezoelectricity, and Rashba effect},\n  ISSN={2050-7496},\n  url={https://doi.org/10.1039/d6ta05224j},\n  DOI={10.1039/d6ta05224j},\n  journal={Journal of Materials Chemistry A},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Yang, Qiu and Guo, Hua-Zhong and Zhang, Chun and Li, Zhi-Guo and Chen, Xiang-Rong},\n  year={2027}\n}"
   },
   {
    "id": "10.1126/sciadv.aeh1594",
@@ -45,18 +46,20 @@
    "tema_en": "Optics & excitons",
    "nota": "Éxcitons moiré acoplados a um estado ligado no contínuo, com aumento do acoplamento luz-matéria e das não linearidades. Mostra como a fotônica amplifica a resposta óptica de heteroestruturas 2D.",
    "nota_en": "Moiré excitons coupled to a bound state in the continuum, with stronger light-matter coupling and nonlinearities. Shows how photonics amplifies the optical response of 2D heterostructures.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "resumo": "Nonlinear optical phenomena are crucial to both quantum science and emerging photonic and polaritonic technologies, especially when nonlinear responses can be accessed at the level of individual or a few quanta. However, realizing strong optical interactions in solid-state systems at low excitation densities remains a major challenge. Moiré excitons offer a promising route forward, benefiting from their spatially localized and engineerable trap potential. In these Van der Waals heterostructures, the twist angle or lattice mismatch between layers introduces an additional degree of freedom that reshapes the exciton band structure into an equivalent lattice of quantum dots. In parallel, recent nanotechnology advances have established bound state in the continuum (BIC) photonic modes, with exceptionally large quality factors, as robust photonic building blocks for polaritons. Here, by combining moiré heterostructure excitons with BIC photonic modes, we observe the achievement therein of the strong light-matter coupling regime. Under resonant excitation, we observe pronounced and reversible density-dependent energy shifts larger than that on a monolayer, illustrating unambiguously higher nonlinearities. This hybrid lithographically defined architecture is compact and compatible with integrated photonics, providing a practical route to low-power switches, modulators, and nonlinear polaritonic circuits. Our results establish BIC-enabled moiré polaritons as a general strategy for boosting light-matter interactions and advancing polariton-based information processing.",
+   "bibtex": "@article{Zhao_2026,\n  title={Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum},\n  volume={12},\n  ISSN={2375-2548},\n  url={https://doi.org/10.1126/sciadv.aeh1594},\n  DOI={10.1126/sciadv.aeh1594},\n  number={50},\n  journal={Science Advances},\n  publisher={American Association for the Advancement of Science (AAAS)},\n  author={Zhao, Jiaxin and Shang, Qiuyu and Zanotti, Simone and Wang, Zhe and Lyu, Xiaodan and Dini, Kevin and An, Liheng and Seet, Nathan Wei En and Qiu, Cheng-Wei and Zúñiga-Pérez, Jesús and Gao, Weibo and Liew, Timothy C. H.},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.surfin.2026.111537",
    "title": "Toxic gas adsorption on pristine and metal-doped 2D SiS 2 : a first-principles study",
    "authors": "Ziyi Ran, Yao Tong, Lanyin Liu, Feifei Wang, Dongling Xie, Kai Chen, Xinghong Cai, Qun Hui, Min Wang",
    "abstract": "",
    "journal": "Surf. Interfaces",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.surfin.2026.111537",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -67,18 +70,19 @@
    "tema_en": "Surfaces & sensors",
    "nota": "Adsorção de gases tóxicos em SiS2 2D puro e dopado com metais, via DFT. Exemplo direto do protocolo de energia de adsorção, transferência de carga e mudança de gap usado em sensores.",
    "nota_en": "Toxic gas adsorption on pristine and metal-doped 2D SiS2, via DFT. A direct example of the adsorption energy, charge transfer and gap change protocol used for sensors.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Ran_2027,\n  title={Toxic gas adsorption on pristine and metal-doped 2D SiS2: a first-principles study},\n  volume={105},\n  ISSN={2468-0230},\n  url={https://doi.org/10.1016/j.surfin.2026.111537},\n  DOI={10.1016/j.surfin.2026.111537},\n  journal={Surfaces and Interfaces},\n  publisher={Elsevier BV},\n  author={Ran, Ziyi and Tong, Yao and Liu, Lanyin and Wang, Feifei and Xie, Dongling and Chen, Kai and Cai, Xinghong and Hui, Qun and Wang, Min},\n  year={2027},\n  month=Jan,\n  pages={111537}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031251?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.surfin.2026.111552",
    "title": "Transition metal triatomic clusters anchored on N-doped graphene for CO 2 electroreduction: a DFT-based descriptor identification study",
    "authors": "Shuai Yang, Huiyan Ma, Xin Yang, Zhen Peng, Shize Liu, Lin Cheng",
    "abstract": "",
    "journal": "Surf. Interfaces",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031251?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.surfin.2026.111552",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -88,7 +92,8 @@
    "tema_en": "Catalysis & energy",
    "nota": "Aglomerados triatômicos de metais de transição em grafeno dopado com N para redução eletroquímica de CO2, com busca de descritores por DFT. Útil para quem trabalha com catalisadores de átomos ancorados.",
    "nota_en": "Transition-metal triatomic clusters on N-doped graphene for CO2 electroreduction, with DFT descriptor search. Useful for anyone working on anchored-atom catalysts.",
-   "quando": "Seg 14"
+   "quando": "Seg 14",
+   "bibtex": "@article{Yang_2027,\n  title={Transition metal triatomic clusters anchored on N-doped graphene for CO2 electroreduction: a DFT-based descriptor identification study},\n  volume={105},\n  ISSN={2468-0230},\n  url={https://doi.org/10.1016/j.surfin.2026.111552},\n  DOI={10.1016/j.surfin.2026.111552},\n  journal={Surfaces and Interfaces},\n  publisher={Elsevier BV},\n  author={Yang, Shuai and Ma, Huiyan and Yang, Xin and Peng, Zhen and Liu, Shize and Cheng, Lin},\n  year={2027},\n  month=Jan,\n  pages={111552}\n}"
   },
   {
    "id": "10.1039/d6ta08242d",
@@ -111,7 +116,8 @@
    "tema_en": "Carbon allotropes · Energy",
    "nota": "Penta-octa-grafeno como ânodo de bateria de sódio: capacidade teórica e barreiras de difusão de Na por DFT. Mostra como um alótropo de carbono não hexagonal se comporta como eletrodo.",
    "nota_en": "Penta-octa-graphene as a sodium-battery anode: theoretical capacity and Na diffusion barriers from DFT. Shows how a non-hexagonal carbon allotrope behaves as an electrode.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "bibtex": "@article{Lamhani_2027,\n  title={Penta-octa-graphene monolayers as advanced anodes for sodium-ion batteries: first-principles insights into high-capacity storage and rapid Na-ion transport},\n  ISSN={2050-7496},\n  url={https://doi.org/10.1039/d6ta08242d},\n  DOI={10.1039/d6ta08242d},\n  journal={Journal of Materials Chemistry A},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Lamhani, Mohammed and Basraoui, Youssef and Chchiyai, Zakaria and Chakir, Mohamed and Faik, Abdessamad},\n  year={2027}\n}"
   },
   {
    "id": "10.1103/jppj-kdth",
@@ -132,7 +138,9 @@
    "tema_en": "Optics · Polarons",
    "nota": "Fotoluminescência larga em CrCl3 explicada pelo acoplamento vibrônico, com o fator de Huang-Rhys extraído da teoria. Boa referência para ligar defeitos e excitações d–d a espectros medidos.",
    "nota_en": "Broadband photoluminescence in CrCl3 explained by vibronic coupling, with the Huang-Rhys factor extracted from theory. A good reference for linking d–d excitations to measured spectra.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "resumo": "Pronounced vibronic coupling dresses localized d-d excitations through lattice deformation, yet its role remains unexplored in van der Waals chromium trihalides, where the coupling strength is quantified by the Huang-Rhys factor S, which relates the lattice relaxation energy to the characteristic phonon energy inferred from the structure of phonon-sideband. Here, we demonstrate strong electron-phonon coupling in the localized 4T2 → 4A2 transition of CrCl3 using temperature-dependent broadband photoluminescence. A ∼ 266 meV Stokes shift indicates substantial lattice deformation in the photoexcited state, and the Gaussian envelope of vibronic broadening in the emission spectrum yields S ≈ 4.5 and an effective phonon energy ℏΩph ≈ 29 meV. Combined first-principles calculations and phonon simulations reveal mode-resolved coupling and substantial lattice relaxation, while a Holstein model gives a polaron binding energy of ∼ 0.13 eV, establishing CrCl3 as a strongly coupled exciton-polaron system.",
+   "bibtex": "@article{Das_2026,\n  title={Broadband photoluminescence revealing polaronic excitations in CrCl3 : Implementation of Huang-Rhys theory},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/jppj-kdth},\n  DOI={10.1103/jppj-kdth},\n  number={31},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Das, Soumik and Deshpande, Swapnil S. and Chakraborty, Sudip and Datta, Subhadeep},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1039/d6cp04261a",
@@ -154,7 +162,9 @@
    "tema_en": "Sensors · Transport",
    "nota": "C3B como plataforma para distinguir nucleobases do DNA, comparado com grafeno, C3N e C6BN usando DFT-NEGF. Modelo de estudo que junta adsorção e transporte eletrônico.",
    "nota_en": "C3B as a platform to tell DNA nucleobases apart, compared with graphene, C3N and C6BN using DFT-NEGF. A model study combining adsorption and electronic transport.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "resumo": "Developing high-sensitivity, two-dimensional biosensors for DNA sequencing remains a critical frontier in bio-nanoelectronics. Using density functional theory (DFT) coupled with non-equilibrium Green's function (NEGF) formalisms, we systematically investigate the sensing...",
+   "bibtex": "@article{Sharma_2026,\n  title={C 3 B monolayer as a high-resolution platform for DNA nucleobase sensing: A comparative DFT-NEGF study with graphene, C 3 N, and C 6 BN},\n  ISSN={1463-9084},\n  url={https://doi.org/10.1039/d6cp04261a},\n  DOI={10.1039/d6cp04261a},\n  journal={Physical Chemistry Chemical Physics},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Sharma, Sitansh and Babar, Vasudeo and Shaikh, Abdul Rajjak and Jabbari, Hosna and Oliva, Romina and Chawla, Mohit and Cavallo, Luigi},\n  year={2026}\n}"
   },
   {
    "id": "10.1063/5.0361467",
@@ -176,18 +186,20 @@
    "tema_en": "ML · Catalysis",
    "nota": "Dez potenciais interatômicos de ML avaliados em oito bancos de adsorção, com um fluxo que filtra previsões ruins e combina modelos sem retreinar. Guia prático para usar MLIPs prontos em catálise.",
    "nota_en": "Ten ML interatomic potentials evaluated on eight adsorption benchmarks, with a workflow that filters bad predictions and combines models without retraining. A practical guide to off-the-shelf MLIPs in catalysis.",
-   "quando": "Ter 15"
+   "quando": "Ter 15",
+   "resumo": "Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task. We present a workflow that allows off-the-shelf adaptation across datasets of varying types and sizes by filtering unreliable model outputs and switching among ensemble strategies as new labels become available. Ten MLIPs spanning multiple architectures are evaluated on eight adsorption benchmark datasets covering metallic, oxide, and large-adsorbate regimes. Accounting for anomalies in zero-shot prediction improves accuracy in some cases, reaching RMSE reductions of up to 31.8% relative to the zero-shot all-MLIP baseline evaluated on the same retained structures. To adapt to a target dataset, we compare mean-residual correction, linear and regularized linear ensembles, and kernel ridge regression. With sparse labels, low-flexibility corrections are often most effective, whereas more expressive ensembles become preferable as data increase; no single method is uniformly best across budgets or datasets. We also test whether the most accurate method can be selected from only a small training set on the target task. Cross-validation usually identifies ensembles within ≈0.2 eV of the retrospectively best choice in the low-data regime and within 0.05 eV at 94.6% of evaluated points at larger budgets. Some methods give uncertainty estimates with good empirical coverage, but the most accurate method for a given task does not necessarily do so. Together, these results show that effective MLIP adaptation requires both inference-time reliability signals and effective selection of the method based on the available data.",
+   "bibtex": "@article{Hill_2026,\n  title={Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning},\n  volume={165},\n  ISSN={1089-7690},\n  url={https://doi.org/10.1063/5.0361467},\n  DOI={10.1063/5.0361467},\n  number={22},\n  journal={The Journal of Chemical Physics},\n  publisher={AIP Publishing},\n  author={Hill, Avery F. and Montemore, Matthew M.},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.flatc.2026.101144",
    "title": "δ -graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors",
    "authors": "Alexander S. Sinitsa, Irina V. Lebedeva, Sergey A. Vyrko, Andrey M. Popov, Andrey A. Knizhnik, Nikolai A. Poklonski",
    "abstract": "",
    "journal": "FlatChem",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.flatc.2026.101144",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "Alótropos de carbono"
@@ -196,7 +208,8 @@
    "tema_en": "Carbon allotropes",
    "nota": "δ-grafinos com hexágonos ligados por cadeias duplas de carbono: estabilidade, bandas e magnetismo. Amplia a família dos grafinos com uma conectividade diferente.",
    "nota_en": "δ-graphynes with hexagons linked by double carbon chains: stability, bands and magnetism. Extends the graphyne family with a different connectivity.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "bibtex": "@article{Sinitsa_2026,\n  title={δ-graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors},\n  volume={60},\n  ISSN={2452-2627},\n  url={https://doi.org/10.1016/j.flatc.2026.101144},\n  DOI={10.1016/j.flatc.2026.101144},\n  journal={FlatChem},\n  publisher={Elsevier BV},\n  author={Sinitsa, Alexander S. and Lebedeva, Irina V. and Vyrko, Sergey A. and Popov, Andrey M. and Knizhnik, Andrey A. and Poklonski, Nikolai A.},\n  year={2026},\n  month=Nov,\n  pages={101144}\n}"
   },
   {
    "id": "10.1002/adma.75731",
@@ -216,18 +229,20 @@
    "tema_en": "Optics · Perovskites",
    "nota": "Éxcitons escuros em perovskita 2D tornados brilhantes sem campo externo, pela fluoração do espaçador orgânico. Mostra o papel do espaçador na estrutura fina excitônica.",
    "nota_en": "Dark excitons in a 2D perovskite brightened without an external field by fluorinating the organic spacer. Shows the spacer's role in the excitonic fine structure.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "resumo": "Modifying the organic spacer is a powerful way to tune the excitonic properties of two‐dimensional (2D) Ruddlesden–Popper (R–P) hybrid halide perovskites. Here, fluorination of the spacer, replacing phenylethylammonium (PEA) with 4‐fluorophenylethylammonium (4‐FPEA), is shown to brighten dark excitons in (4‐FPEA) 2 PbI 4 without an external magnetic field. Below 30 K, (4‐FPEA) 2 PbI 4 exhibits a sharp photoluminescence (PL) signal 7.8 meV below the bright exciton that is absent in (PEA) 2 PbI 4 . Its long lifetime, strong linear polarization, and quadratic magnetic‐field dependence identify this signal as dark‐exciton emission. A magnetic field of up to 0.7 T changes this emission only weakly, whereas it strongly brightens dark excitons in (PEA) 2 PbI 4 . The response is also asymmetric, with its minimum displaced from the zero field. This offset, absent in (PEA) 2 PbI 4 , points to a built‐in mixing of dark and bright states that acts as an internal field. Under two‐photon excitation, which generates excitons deep inside the crystal, the dark‐exciton emission persists. The brightening, therefore, originates in the bulk, unlike the surface‐related brightening reported for other 2D R–P perovskites. These results identify spacer fluorination as a simple chemical route to access spin‐forbidden excitonic states in 2D R–P perovskites.",
+   "bibtex": "@article{Kang_2026,\n  title={Field‐Free Brightening of Dark Excitons in a Two‐Dimensional Perovskite by Organic Spacer Fluorination},\n  volume={38},\n  ISSN={1521-4095},\n  url={https://doi.org/10.1002/adma.75731},\n  DOI={10.1002/adma.75731},\n  number={69},\n  journal={Advanced Materials},\n  publisher={Wiley},\n  author={Kang, Sihyung and Lee, Donggyu and Kim, Jinseong and Shin, Seung Han and Cho, Jeong Bin and Kim, Donggyu and Lee, Eunji and Park, Ji‐Sang and Kim, Jeongyong and Yi, Yeonjin and Jang, Joon I.},\n  year={2026},\n  month=Nov\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.apsusc.2026.169188",
    "title": "Decoding multireaction electrocatalysis in two-dimensional pyrazine-linked TM–N 4 frameworks through first-principles calculations and interpretable machine learning",
    "authors": "Guodong Zhao, Yikang Yang, Chanon Pornrungroj, Tianwei He, Wei Ren, Cheng Tang",
    "abstract": "",
    "journal": "Appl. Surf. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.apsusc.2026.169188",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "2D",
@@ -239,7 +254,8 @@
    "tema_en": "Catalysis & energy · ML",
    "nota": "Eletrocatálise de várias reações em redes 2D TM–N4 ligadas por pirazina, com DFT e ML interpretável para achar as tendências. Bom exemplo de triagem com explicação química.",
    "nota_en": "Multireaction electrocatalysis in 2D pyrazine-linked TM–N4 frameworks, with DFT and interpretable ML to find the trends. A good example of screening with chemical explanation.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "bibtex": "@article{Zhao_2027,\n  title={Decoding multireaction electrocatalysis in two-dimensional pyrazine-linked TM–N4 frameworks through first-principles calculations and interpretable machine learning},\n  volume={758},\n  ISSN={0169-4332},\n  url={https://doi.org/10.1016/j.apsusc.2026.169188},\n  DOI={10.1016/j.apsusc.2026.169188},\n  journal={Applied Surface Science},\n  publisher={Elsevier BV},\n  author={Zhao, Guodong and Yang, Yikang and Pornrungroj, Chanon and He, Tianwei and Ren, Wei and Tang, Cheng},\n  year={2027},\n  month=Mar,\n  pages={169188}\n}"
   },
   {
    "id": "10.1039/d6dd00388e",
@@ -260,7 +276,9 @@
    "tema_en": "2D · High-throughput",
    "nota": "Três rotas de geração de candidatos 2D comparadas sobre 143 mil estruturas do Materials Project, com relaxação CHGNet e checagem de dimensionalidade. Útil para montar bases de materiais 2D.",
    "nota_en": "Three 2D candidate-generation routes compared on 143k Materials Project structures, with CHGNet relaxation and dimensionality checks. Useful for building 2D materials databases.",
-   "quando": "Qua 16"
+   "quando": "Qua 16",
+   "resumo": "We compare three established candidate-generation routes, topological, layered, and hybrid, on a common library of 143,259 Materials Project bulk structures. Shared deduplication, CHGNet relaxation, and dimensionality checks enable a consistent...",
+   "bibtex": "@article{Hu_2027,\n  title={A multi-route high-throughput workflow for 2D materials discovery},\n  ISSN={2635-098X},\n  url={https://doi.org/10.1039/d6dd00388e},\n  DOI={10.1039/d6dd00388e},\n  journal={Digital Discovery},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Hu, Shunbo and Su, Tianhao and Li, Zihang and Zhong, Jianxin and Zhang, Tong-Yi},\n  year={2027}\n}"
   },
   {
    "id": "10.1039/d6cp03747j",
@@ -282,18 +300,20 @@
    "tema_en": "2D · Magnetism",
    "nota": "Magnetismo da monocamada Janus VSSe em função da dopagem de portadores, com DFT e Monte Carlo para a temperatura de Curie. Roteiro clássico para ferromagnetos 2D.",
    "nota_en": "Magnetism of the Janus VSSe monolayer as a function of carrier doping, with DFT and Monte Carlo for the Curie temperature. A classic workflow for 2D ferromagnets.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "resumo": "Two-dimensional (2D) ferromagnetic materials with tunable spin and valley properties are promising for next generation spintronic and valleytronic devices. Herein, we investigate the carrier-doping-dependent magnetic properties of Janus VSSe monolayer...",
+   "bibtex": "@article{He_2026,\n  title={Magnetic properties of Janus VSSe monolayer from first-principles and Monte Carlo simulations},\n  ISSN={1463-9084},\n  url={https://doi.org/10.1039/d6cp03747j},\n  DOI={10.1039/d6cp03747j},\n  journal={Physical Chemistry Chemical Physics},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={He, Lin-Feng and Liu, Yuan and Li, Zhi-Guo and Zhang, Chun and Chen, Xiang-Rong},\n  year={2026}\n}"
   },
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
-   "doi": "",
+   "doi": "10.1016/j.commatsci.2026.115290",
    "title": "Bonding-based selection of shell DFT-1/2 strip parameters for FA 1-x Cs x PbI 3 mixed perovskites",
    "authors": "D.A. Toshmamatov, N.R. Ashurov, D. Matrasulov",
    "abstract": "",
    "journal": "Comput. Mater. Sci.",
    "editora": "Elsevier",
    "date": "2026-12-14",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+   "url": "https://doi.org/10.1016/j.commatsci.2026.115290",
    "seen": "2026-12-14T02:58Z",
    "tags": [
     "Óptica e éxcitons",
@@ -303,7 +323,8 @@
    "tema_en": "DFT methods",
    "nota": "Critério baseado na ligação química para escolher os parâmetros de corte do shell DFT-1/2 em perovskitas mistas FA/Cs. Torna a correção de gap barata mais reprodutível.",
    "nota_en": "A chemical-bonding criterion for choosing the cutoff parameters of shell DFT-1/2 in mixed FA/Cs perovskites. Makes the cheap gap correction more reproducible.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "bibtex": "@article{Toshmamatov_2027,\n  title={Bonding-based selection of shell DFT-1/2 strip parameters for FA1-xCsxPbI3 mixed perovskites},\n  volume={277},\n  ISSN={0927-0256},\n  url={https://doi.org/10.1016/j.commatsci.2026.115290},\n  DOI={10.1016/j.commatsci.2026.115290},\n  journal={Computational Materials Science},\n  publisher={Elsevier BV},\n  author={Toshmamatov, D.A. and Ashurov, N.R. and Matrasulov, D.},\n  year={2027},\n  month=Jan,\n  pages={115290}\n}"
   },
   {
    "id": "10.1038/s41565-026-02345-4",
@@ -324,7 +345,8 @@
    "tema_en": "Catalysis & energy",
    "nota": "Redes de poliedros haleto–poliânion em eletrólitos sólidos amorfos, ligando correlações estruturais ao transporte iônico e às propriedades mecânicas. Referência para baterias de estado sólido.",
    "nota_en": "Halide–polyanion polyhedral networks in amorphous solid electrolytes, linking structural correlations to ion transport and mechanics. A reference for solid-state batteries.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "bibtex": "@article{Yue_2026,\n  title={Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries},\n  ISSN={1748-3395},\n  url={https://doi.org/10.1038/s41565-026-02345-4},\n  DOI={10.1038/s41565-026-02345-4},\n  journal={Nature Nanotechnology},\n  publisher={Springer Science and Business Media LLC},\n  author={Yue, Junyi and Wang, Xingyu and Zhang, Simeng and Fu, Jiamin and Lin, Xiaoting and Zhang, Wanli and Wu, Han and Zhang, Nian and Xu, Yang and Liang, Yan and Zhao, Changtai and Zhu, Ye and Gu, Chunmeng and Zhang, Mingying and Han, Songbai and Xia, Yuanguang and Liang, Jianwen and Sun, Xueliang and Li, Xiaona},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1088/2053-1583/aec571",
@@ -346,7 +368,9 @@
    "tema_en": "2D · Nonlinear optics",
    "nota": "Corrente de deslocamento (shift current) em MoS2 de uma a três camadas e em moirés torcidos, com tight-binding parametrizado por DFT. Mostra como o ângulo controla a resposta fotovoltaica de volume.",
    "nota_en": "Shift current in mono- to trilayer MoS2 and twisted moiré stacks, with a DFT-parametrized tight-binding model. Shows how twist angle controls the bulk photovoltaic response.",
-   "quando": "Qui 17"
+   "quando": "Qui 17",
+   "resumo": "The bulk photovoltaic effect in non-centrosymmetric materials provides an alternative mechanism for the conversion of light into a current response compared to p – n junctions. Among its various contributions, the shift current (SC) is particularly attractive because it is governed by the geometric properties of electronic wavefunctions and can generate large photocurrents in low-dimensional materials. Here, we investigate the evolution of the SC response in mono-, bi-, and trilayer H -MoS 2 , as well as in twisted moiré bilayers and trilayers. To describe large moiré supercells we develop a Slater–Koster tight-binding (TB) model parametrized from first-principles calculations. The resulting electronic structures and shift-current responses are compared with density functional theory calculations and Wannier-interpolated results to verify the accuracy of the approach. The model reproduces the electronic structure near the band edges and captures the main spectral features of the SC conductivity. We show that twisting breaks the crystal symmetry and activates additional conductivity tensor components that are forbidden in untwisted structures, leading to new tunable in-plane photocurrent components. Analysis of the shift distance reveals a direct connection between the twist-induced modification of the electronic wavefunctions and the increase of the nonlinear response. Our results establish the twist angle as an effective parameter for engineering SC generation in multilayer transition-metal-dichalcogenide-based systems and demonstrate that TB approaches provide a practical route for exploring nonlinear optical phenomena in large-scale moiré materials beyond the limits of conventional first-principles calculations.",
+   "bibtex": "@article{Bagaglini_2026,\n  title={Twistronic control of shift current in multilayer moiré systems},\n  volume={13},\n  ISSN={2053-1583},\n  url={https://doi.org/10.1088/2053-1583/aec571},\n  DOI={10.1088/2053-1583/aec571},\n  number={4},\n  journal={2D Materials},\n  publisher={IOP Publishing},\n  author={Bagaglini, Michele and Tresca, Cesare and Bisti, Federico and Profeta, Gianni},\n  year={2026},\n  month=Dec,\n  pages={045038}\n}"
   },
   {
    "id": "10.1039/d6tc03076a",
@@ -367,7 +391,9 @@
    "tema_en": "Carbon allotropes · Spintronics",
    "nota": "Heteroestruturas de grafino com torção: filtragem de spin regida pela paridade e inversão da polarização no transporte. Leitura mais longa sobre transporte dependente de spin em carbono.",
    "nota_en": "Twisted graphyne heterostructures: parity-governed spin filtering and spin-polarization reversal in transport. A longer read on spin-dependent transport in carbon.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Twist angle manipulation in a carbon-based low-dimensional is a highly promising strategy for precise control of spin-dependent transport properties, including parity-governed filtering and spin-polarization reversal.",
+   "bibtex": "@article{Yue_2026,\n  title={Parity-governed spin filtering and spin-polarization reversal of intermediate graphyne heterostructures based on twist-engineering},\n  ISSN={2050-7534},\n  url={https://doi.org/10.1039/d6tc03076a},\n  DOI={10.1039/d6tc03076a},\n  journal={Journal of Materials Chemistry C},\n  publisher={Royal Society of Chemistry (RSC)},\n  author={Yue, Na and Pan, Cunjia and Yao, Hong-Bin and Gao, Min and Zhang, Bei},\n  year={2026}\n}"
   },
   {
    "id": "10.1103/y1ns-h3ct",
@@ -388,7 +414,9 @@
    "tema_en": "Optics & excitons · Methods",
    "nota": "BSE+ inclui as transições de alta energia na equação de Bethe-Salpeter e descreve éxcitons e plásmons em materiais 2D no mesmo cálculo. Avanço de método relevante para espectros GW/BSE.",
    "nota_en": "BSE+ adds high-energy transitions to the Bethe-Salpeter equation and describes excitons and plasmons in 2D materials in one calculation. A relevant method advance for GW/BSE spectra.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "The Bethe-Salpeter equation (BSE) accurately describes low-energy optical spectra in materials with strong excitonic effects, but its high computational cost limits the number of electron-hole transitions that can be included. Neglecting high-energy transitions leads to an underestimation of the real part of the dielectric function, often producing a spurious plasmon peak in the BSE electron energy loss spectrum (EELS). The recently introduced BSE+ method addresses this by embedding a correlated low-energy electron-hole subspace into the full transition space of the Random Phase Approximation (RPA). The screened electron-hole attraction is retained within this subspace, while all transitions are coupled through the bare Coulomb interaction in a two-point Dyson equation. Here, we present a detailed account of the method, extend it to two-dimensional materials, and apply it to a set of transition metal dichalcogenide monolayers. BSE+ preserves the excitonic features of the BSE at low energies, reproduces the plasmonic structure of the RPA at higher energies, and strongly suppresses the spurious plasmon. The result is markedly better agreement with experimental EELS data across the full energy range than either BSE or RPA alone. BSE+ converges much faster than BSE with respect to the electron-hole basis size, at a comparable computational cost, and is implemented in the GPAW code.",
+   "bibtex": "@article{Svaneborg_2026,\n  title={Enhanced Bethe-Salpeter calculations for two-dimensional materials: A unified description of excitons and plasmons using BSE+},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/y1ns-h3ct},\n  DOI={10.1103/y1ns-h3ct},\n  number={35},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Svaneborg, Amalie H. and Thygesen, Kristian S.},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1103/fnym-1ypn",
@@ -408,7 +436,9 @@
    "tema_en": "ML · Crystal structure",
    "nota": "CrystalFormer-CSP une um modelo generativo a otimização física para prever estruturas cristalinas estáveis a partir da composição. Bom panorama de IA para previsão de estruturas.",
    "nota_en": "CrystalFormer-CSP joins a generative model with physical optimization to predict stable crystal structures from composition. A good overview of AI for structure prediction.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Crystal structure prediction is a fundamental problem in materials science. We present CrystalFormer-CSP, an efficient framework that unifies data-driven heuristic and physics-driven optimization approaches to predict stable crystal structures for given chemical compositions. The approach combines pretrained generative models for space-group-informed structure generation and a universal machine learning force field for energy minimization. Reinforcement fine-tuning can be employed to further boost the accuracy of the framework. We demonstrate the effectiveness of CrystalFormer-CSP on benchmark problems and showcase its usage via web interface and language model integration.",
+   "bibtex": "@article{Cao_2026,\n  title={CrystalFormer-CSP: Thinking fast and slow for crystal structure prediction},\n  volume={114},\n  ISSN={2469-9969},\n  url={https://doi.org/10.1103/fnym-1ypn},\n  DOI={10.1103/fnym-1ypn},\n  number={31},\n  journal={Physical Review B},\n  publisher={American Physical Society (APS)},\n  author={Cao, Zhendong and Ou, Shigang and Wang, Lei},\n  year={2026},\n  month=Dec\n}"
   },
   {
    "id": "10.1063/5.0359225",
@@ -428,7 +458,9 @@
    "tema_en": "Methods · Quantum Monte Carlo",
    "nota": "Regra de parada automática para Monte Carlo de difusão que evita subestimar a incerteza, testada com conjuntos de cálculos independentes. Lição de estatística útil para qualquer cálculo estocástico.",
    "nota_en": "An automatic stopping rule for diffusion Monte Carlo that avoids underestimating uncertainty, tested with ensembles of independent runs. A statistics lesson useful for any stochastic calculation.",
-   "quando": "Sex 18"
+   "quando": "Sex 18",
+   "resumo": "Automatic stopping at a target statistical error is attractive for unattended, high-throughput diffusion Monte Carlo (DMC) calculations, but stopping when a running error estimate first falls below the target selects downward fluctuations in that estimate. We quantify this effect using ensembles of independent DMC calculations. For a representative all-electron O2 test, 30.5% of naïve stops occur before the correlation-corrected error estimate has matured, in extreme cases underestimating the uncertainty by three orders of magnitude. We introduce a guarded stopping rule that requires the on-the-fly reblocking analysis to pass a validity gate, a safety margin on the target, and persistence of the target condition while the accumulated sample increases by 30%. Matched fixed-length controls show no statistically resolved additional loss of uncertainty calibration due to the stopping decision. In the reference O2 calculation, the median run length is 1.49 ± 0.15 times the ideal fixed length. Tests over target precision, DMC time step, trial-wave-function quality, a second atomic system, and heavy-tailed synthetic data show no new failure mode at the available statistical resolution. The method is implemented in casino but is formulated in terms of quantities that can be supplied by other DMC codes.",
+   "bibtex": "@article{Towler_2026,\n  title={Automatic stopping with calibrated statistical uncertainties in diffusion Monte Carlo},\n  volume={165},\n  ISSN={1089-7690},\n  url={https://doi.org/10.1063/5.0359225},\n  DOI={10.1063/5.0359225},\n  number={22},\n  journal={The Journal of Chemical Physics},\n  publisher={AIP Publishing},\n  author={Towler, M. D.},\n  year={2026},\n  month=Dec\n}"
   }
  ]
 }
