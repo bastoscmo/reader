@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:44Z",
+ "updated": "2026-12-16T18:57Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -46,7 +46,7 @@
   {
    "nome": "ACS Nano",
    "ok": true,
-   "itens": 61,
+   "itens": 49,
    "via": "rss"
   },
   {
@@ -118,31 +118,31 @@
   {
    "nome": "ACS Omega",
    "ok": true,
-   "itens": 80,
+   "itens": 191,
    "via": "rss"
   },
   {
    "nome": "Phys. Chem. Chem. Phys.",
    "ok": true,
-   "itens": 65,
+   "itens": 71,
    "via": "crossref"
   },
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 49,
+   "itens": 53,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. A",
    "ok": true,
-   "itens": 95,
+   "itens": 102,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. C",
    "ok": true,
-   "itens": 62,
+   "itens": 64,
    "via": "crossref"
   },
   {
@@ -154,7 +154,7 @@
   {
    "nome": "Digital Discovery",
    "ok": true,
-   "itens": 18,
+   "itens": 20,
    "via": "crossref"
   },
   {
@@ -196,7 +196,7 @@
   {
    "nome": "Appl. Surf. Sci.",
    "ok": true,
-   "itens": 94,
+   "itens": 100,
    "via": "rss"
   },
   {
@@ -286,7 +286,7 @@
   {
    "nome": "Small",
    "ok": true,
-   "itens": 324,
+   "itens": 405,
    "via": "rss"
   },
   {
@@ -304,19 +304,19 @@
   {
    "nome": "J. Chem. Phys.",
    "ok": true,
-   "itens": 73,
+   "itens": 96,
    "via": "crossref"
   },
   {
    "nome": "Appl. Phys. Lett.",
    "ok": true,
-   "itens": 79,
+   "itens": 82,
    "via": "crossref"
   },
   {
    "nome": "J. Appl. Phys.",
    "ok": true,
-   "itens": 49,
+   "itens": 66,
    "via": "crossref"
   },
   {
@@ -370,19 +370,19 @@
   {
    "nome": "arXiv cond-mat.mtrl-sci",
    "ok": true,
-   "itens": 104,
+   "itens": 45,
    "via": "rss"
   },
   {
    "nome": "arXiv cond-mat.mes-hall",
    "ok": true,
-   "itens": 48,
+   "itens": 23,
    "via": "rss"
   },
   {
    "nome": "arXiv physics.comp-ph",
    "ok": true,
-   "itens": 50,
+   "itens": 19,
    "via": "rss"
   }
  ],
@@ -423,6 +423,25 @@
     "ML e IA",
     "Métodos DFT",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24245",
+   "doi": "10.48550/arXiv.2612.24245",
+   "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+   "authors": "Shiladitya Karmakar, Miroslav Ilia\\v{s}, Dipayan Sen",
+   "abstract": "Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as the test system. Reference data are computed with Quantum ESPRESSO at the PBE+D4 level, which reproduce the site ordering of all-electron results. Seven representative architectures, namely GAP, DeePMD-kit, ALIGNN-FF, NequIP, Allegro, MACE and SevenNet, are trained from scratch on a narrow 81-frame dataset and evaluated with comparable protocols. All potentials reproduce the adsorption geometries ",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24245",
+   "seen": "2026-12-16T18:57Z",
+   "score": 9,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -639,6 +658,42 @@
     "2D",
     "ML e IA",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta08167c",
+   "doi": "10.1039/d6ta08167c",
+   "title": "The dynamic behavior of a Cu( i )–catenane for stimuli-responsive electrocatalytic reactions",
+   "authors": "Mohsen Tamtaji, Xiangyi Zhou, Ziyang Hu, Jie Liu, William A. Goddard III and GuanHua Chen",
+   "abstract": "A Cu( i )-catenane molecular machine was studied using grand-canonical DFT, kinetic analyses, and machine-learning molecular dynamics, revealing applied potential-responsive dynamic coordination states that enable the CO 2 RR, NO 3 RR, HER, ORR, and OER.",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1039/d6ta08167c",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.23832",
+   "doi": "10.48550/arXiv.2612.23832",
+   "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+   "authors": "Taiping Hu, Runze Liu, Li Fu, Chang Han, Siyuan Liu, Tianze Zheng, Sheng Gong, Bin Jin, Xinyan Wang, Wen Yan, Kuang Yu, Shenzhen Xu",
+   "abstract": "Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge de",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23832",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT",
+    "Catálise e energia"
    ]
   },
   {
@@ -889,6 +944,60 @@
     "2D",
     "Métodos DFT",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial electronic reconstruction of graphene-modified SiO 2 for enhanced CO and NH 3 adsorption: a combined DFT and experimental study",
+   "authors": "Chengbin Yin, Chunqiong Li, Yuan Wang, Ling Zhang, Xiao Wang",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0364544",
+   "doi": "10.1063/5.0364544",
+   "title": "High thermoelectric performance in lead telluride monolayer allotropes",
+   "authors": "L. J. Gong, J. Y. Guo, L. S. Gu, J. Yang, Q. Z. Han, H. L. Shi, Y. H. Zhao, R. S. Cheng and Z. T. Jiang",
+   "abstract": "To find high-performance two-dimensional thermoelectric (TE) materials, three PbTe monolayer allotropes, including α-, β-, and γ-PbTe, are constructed. Employing first-principles calculations combined with the non-equilibrium Green’s function method, we systematically investigate their TE transport properties. Owing to distinct crystal symmetries, these allotropes exhibit isotropic or anisotropic TE transport properties along the X and Y directions. At room temperature, the maximum figure of merit (ZT) values can reach 2.03 (α-PbTe), 5.19 (β-PbTe), 3.61 (γ-PbTe), and 3.28 (α′-PbTe) along the X or Y direction under normal incidence, which can be further enhanced by increasing temperature. Despite the structural differences among these allotropes, the ZT peaks in each pair will uniformly increase in magnitude and shift closer together as the temperature rises. In view of the oblique-incide",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0364544",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24955",
+   "doi": "10.48550/arXiv.2612.24955",
+   "title": "Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI_2",
+   "authors": "Ali Ghojavand, Eric Bousquet, Cem Sevik, Milorad V. Milo\\v{s}evi\\'c",
+   "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI_2 as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni e_g states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15% to 1.4% enhances the net polarization by 44%, establishing the vacancy density as a control parameter for engineering 2D multiferro",
+   "journal": "arXiv physics.comp-ph",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24955",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -1285,7 +1394,7 @@
   {
    "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033842?dgcid=rss_sd_all",
    "doi": "",
-   "title": "Machine learning–enabled analysis of 5mC-associated ionic-current events in surface-charge-tunable graphene–MoS 2 heterostructure nanopores",
+   "title": "Machine learning-enabled analysis of 5mC-associated ionic-current events in surface-charge-tunable graphene–MoS 2 heterostructure nanopores",
    "authors": "Jiawen Yang, Yuanshuo Zhang, Mingming Ding",
    "abstract": "",
    "journal": "Appl. Surf. Sci.",
@@ -1331,6 +1440,295 @@
    "tags": [
     "Óptica e éxcitons",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1103/bp46-97l5",
+   "doi": "10.1103/bp46-97l5",
+   "title": "Electronic Correlations and Dynamical Screening with Ab Initio Quantum Embedding",
+   "authors": "Chia-Nan Yeh, Francesco Petocchi, Alexander Hampel, Philipp Werner, Olivier Parcollet, Antoine Georges, and Miguel A. Morales",
+   "abstract": "First-principles descriptions of correlated quantum materials require a simultaneous treatment of strong local many-body effects and nonlocal dynamical screening. We present an efficient fully self-consistent implementation of GW+EDMFT that combines nonlocal correlations at the GW level…",
+   "journal": "Phys. Rev. Lett.",
+   "editora": "APS",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1103/bp46-97l5",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta07516a",
+   "doi": "10.1039/d6ta07516a",
+   "title": "Describing Gram-Scale High-volume Laboratory Silver Nanoparticle Synthesis Through Machine-Learning Attribution",
+   "authors": "Chang Liu, Viktoriia Baibakova, Jonas Mart Linge, Xiang Lyu, Wenxiao Deng, Murillo L. Martins, Hyun June Moon, Zili Wu and Alexey Serov",
+   "abstract": "Enabling large-scale synthesis of complex materials opens a pathway to scalable, energy-efficient production of high-performance electrocatalysts. However, manufacturing of nanoparticles at scale demands accurate and energy-efficient approaches capable of high...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1039/d6ta07516a",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Optimizing PEDOT:PSS with a 3-aminoisoxazole additive for improved inverted perovskite solar cells",
+   "authors": "Enze Quan, Wang Wang, Yuncheng Deng, Yumei Chen, Lianbin Niu, Lijia Chen, Jinghai Li, Qiaoming Zhang",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Copper-mediated, molecular-weight-defined polystyrene interlayers for enhanced efficiency and stability of perovskite solar cells",
+   "authors": "Sultan Alenzi, Ibtisam S. Almalki, Abdurahman Aldukhail, Bader Alharthi, Faisal S. Alghannam, Mohammad Alzahrani, Hassan S. Albishi, Abdulmajeed Almutairi, Tarek I. Alanazi, Ahmed Shaker, Isaa S. Alshammri, Nasser Alqahtani, Fehaid M. Alsubaie, Anwar Q. Alanazi, Masaud Almalki",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "DFT and Machine Learning Screening of Ionic Liquid–PVDF Gel Polymer Electrolytes Based on Molecular Electronic Descriptors",
+   "authors": "Sadegh Kaviani",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1038/s43588-026-01083-w",
+   "doi": "10.1038/s43588-026-01083-w",
+   "title": "Learning charges without a global solver",
+   "authors": "Shenzhen Xu, Kuang Yu, Wen Yan, Sheng Gong",
+   "abstract": "A new machine learning potential assigns charges to atoms in materials without solving a global system of equations. Its efficient treatment of charge-dependent interactions enables simulations of systems such as molten salts and battery interfaces, where charge redistribution can substantially shape structure and reactivity.",
+   "journal": "Nat. Comput. Sci.",
+   "editora": "Nature",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1038/s43588-026-01083-w",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1063/5.0363917",
+   "doi": "10.1063/5.0363917",
+   "title": "Bogoliubov self-consistent GW and second-order Green’s function methods for attractive fermionic interactions",
+   "authors": "Mauricio Rodríguez-Mayorga, Johannes Tölle and Pierre-François Loos",
+   "abstract": "Describing fermionic systems with attractive interactions, such as superconductors and atomic nuclei, beyond the mean-field level remains a central challenge. In this work, we investigate the performance of Bogoliubov fully self-consistent GW (Bog. scGW) and second-order Green’s function (Bog. scGF2) methods, implemented within a unified imaginary-time and imaginary-frequency framework. Using two attractive Hubbard lattices (4 × 4 and 2 × 8) as a model study and benchmarking against full configuration interaction (FCI), we find that, for these systems, Bog. scGF2 provides a more accurate description than Bog. scGW. In particular, Bog. scGW systematically overestimates the correlation energy, with errors increasing rapidly as the attractive interaction strength grows. These results suggest the importance of exchange contributions in such strongly correlated fermionic systems, even when ex",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0363917",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1063/5.0349869",
+   "doi": "10.1063/5.0349869",
+   "title": "Alloying as a new route to generating interlayer excitons",
+   "authors": "Suvadip Masanta, Chumki Nayak, Premananda Chatterjee, Kashika Khatri, Amartya Sengupta, Atindra Nath Pal, Indrani Bose and Achintya Singha",
+   "abstract": "Interlayer excitons with unique optoelectronic properties have mostly been observed in two-dimensional heterobilayers. Here, we propose a previously unexplored route, namely alloying, for the generation of interlayer excitons at room temperature in a bilayer transition metal dichalcogenide alloy, WS2xSe2(1−x). Piezoelectric force microscopy reveals the presence of an internal electric field oriented along the out-of-plane direction, generating a type-II band alignment required for the efficient formation of interlayer excitons. Photoluminescence studies employing circularly polarized light come up with key observations like a negative degree of circular polarization of these excitons, which increases as a function of temperature. A simple theoretical model provides a physical understanding of the major experimentally observed features based on spin–valley–layer coupling, with key implica",
+   "journal": "Appl. Phys. Lett.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0349869",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Operational instability of wide-bandgap perovskite solar cells and tandems under extreme thermal cycling for space photovoltaics",
+   "authors": "Wookyung Jeon, Younggun Jang, Doyun Im, Jinyoung Lee, Sihyun Kim, Passarut Boonmongkolras, Myunghun Shin, Sangwook Lee, Gill Sang Han, Yohan Yoon",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24185",
+   "doi": "10.48550/arXiv.2612.24185",
+   "title": "Symmetry-Breaking Polar Phonons for Low-Electric-Field Control of Magnetic Domains in Monolayer NiI_2",
+   "authors": "Maoqiang Dong, Haiyan Zhu, Hongyu Yu, Zhi-Xin Guo, Hongjun Xiang, Xingao Gong",
+   "abstract": "Picosecond control of magnetic domains with low electric fields is a central goal of spintronics, but an electric field, being even under time reversal, cannot couple linearly to a time-reversal-odd magnetic order parameter. In multiferroics, it acts through spin-induced polarization, and proposed switching protocols require fields of order 10~MV/cm. Here we propose using a symmetry-breaking polar phonon, an infrared-active mode whose anisotropic squared displacement transforms like the domain order parameter. Under resonant, linearly polarized driving, the displacement reverses every half cycle, but its square does not. Through the bond-direction dependence of exchange, this cycle-averaged square breaks the symmetry relating the domains without requiring spin-induced polarization. To test this mechanism, we develop an equivariant machine-learning potential that jointly predicts spin-lat",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24185",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24230",
+   "doi": "10.48550/arXiv.2612.24230",
+   "title": "Chemical Control of Compensated Ferrimagnetism in Perovskite-Like Metal-Organic Frameworks",
+   "authors": "Diego L\\'opez-Alcal\\'a, Alberto M. Ruiz, Jos\\'e J. Baldov\\'i",
+   "abstract": "Fully compensated ferrimagnets (FC-FiMs), which combine zero net magnetization with spin-polarized electronic bands, are promising candidates for spintronics. Molecular frameworks have recently been proposed as platforms to realize such states, as exemplified by Cr(pyz)_3 (pyz = pyrazine), an FC-FiM that orders magnetically well above room temperature. Here, we introduce a general chemical design strategy to control fully compensated ferrimagnetism in the perovskite-like M(pyz)_3 family through ion intercalation, metal substitution and ligand substitution. Using first-principles calculations and atomistic spin dynamics simulations, we show that the magnetic properties of these frameworks are governed by the interplay between the electron configuration of the metal and the reduction state of the pyz sublattice. Replacing Cr with V removes one electron per formula unit and breaks the magne",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24230",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24694",
+   "doi": "10.48550/arXiv.2612.24694",
+   "title": "Machine-learning inference of high-order moir'e modulations in van der Waals heterostructures",
+   "authors": "Liwei Jing, Ale\\v{s} Cahl\\'{\\i}k, Ziying Wang, Mohammad Amini, B\\\"{u}\\c{s}ra Gamze Arslan, Antti Karjasilta, Yuxiao Ding, Anshika Mishra, Javaria Arshad, Robert Drost, Shawulienu Kezilebieke, Peter Liljeroth, Adolfo O. Fumega",
+   "abstract": "Moir'e superlattices serve as a powerful tool for engineering emergent quantum phenomena in stacked two-dimensional materials. When several intrinsic length scales coexist, such as different atomic lattices or charge density wave phases, the resulting spatial patterns often display complex higher-order moir'e modulations whose identification and interpretation remain challenging. Here, we introduce a general methodology to characterize the hierarchy of spatial modulations that emerge in vdW heterostructures. A plane-wave formalism captures how primary lattice wavevectors combine into higher-order periodicities, with the weights of all orders set by two physical parameters: the strength of the nonlinear response and the interlayer coupling. We implement it in the open-source package mylattice, which computes the exact Fourier spectrum of the model, and combine it with neural networks trai",
+   "journal": "arXiv cond-mat.mes-hall",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24694",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.23565",
+   "doi": "10.48550/arXiv.2612.23565",
+   "title": "Context-aware battery lifetime prediction across heterogeneous aging scenarios",
+   "authors": "Peiheng Lai, Chenhang Zheng, Hao Wu, Hao Cheng, Mingyu Luo, Ting Wang, Bing Li, Viktor Korzhikov-Vlakh, Xiaohe Song, Kay Chen Tan, Minggang Zeng, Ming Yang",
+   "abstract": "Accurate early prediction of lithium-ion battery lifetime is essential for accelerating cell development yet remains challenging across heterogeneous aging conditions. Variations in battery chemistry, operating temperature, and voltage window affect how early electrochemical signals relate to cycle life, making it difficult for existing data-driven models to simultaneously achieve high accuracy, low-data stability and computational scalability. Here, we present MetaLife, a context-aware framework that encodes these physical and operational conditions as metadata, with explicit residual correction to a base estimator built from early degradation spectra and statistical priors. This framework enables a robust prediction across diverse battery conditions with improved accuracy and efficiency. Validated on 707 cells from eight public datasets across multiple prediction scenarios, MetaLife ac",
+   "journal": "arXiv physics.comp-ph",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23565",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24484",
+   "doi": "10.48550/arXiv.2612.24484",
+   "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+   "authors": "Greta Lupi, Kasper Vesala, Anouar Moustaj, Ziying Wang, Somesh C. Ganguli, Adolfo O. Fumega, Peter Liljeroth, Jose L. Lado",
+   "abstract": "Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a square-lattice family of band structures, showing that our algorithm predicts the multiple solutions compatible with simulated QPI. We then demonstrate our method with experimental measurements of 1H-NbSe_2, showing that the predicted Fermi surfaces fr",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24484",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.23377",
+   "doi": "10.48550/arXiv.2612.23377",
+   "title": "Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons",
+   "authors": "Mariam Harati, Lukas Fiene, Marc A{\\ss}mann, Julian Heck\\\"otter, Ned Wheaton, Meera M. Parish, Jesper Levinsen",
+   "abstract": "The strong mutual interactions between Rydberg excitons in semiconductors can give rise to pronounced coherent many-body phenomena. Here, we investigate coherent couplings between P-envelope Rydberg excitons in Cu_2O using two-dimensional coherent spectroscopy. The experimental spectra reveal pronounced off-diagonal peaks between P exciton states of adjacent principal quantum numbers. Our theoretical model accounting solely for coherent exciton-exciton interactions reproduces the main spectral features, while deviations point toward additional inelastic scattering processes. We determine the homogeneous linewidths and corresponding optical coherence times and quantify the inhomogeneous broadening. Our results demonstrate that multidimensional coherent spectroscopy provides access to coherent many-body physics in semiconductor Rydberg systems with a rich excitonic level structure.",
+   "journal": "arXiv cond-mat.mes-hall",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23377",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.23727",
+   "doi": "10.48550/arXiv.2612.23727",
+   "title": "Machine-Learning-Assisted Rapid Raman Mapping for Stacking Evaluation in Trilayer Graphene",
+   "authors": "Ryuichi Itoh, Yusuke Oshima, Shunsuke Yashima, Kenji Watanabe, Takashi Taniguchi, Tomohiro Otsuka",
+   "abstract": "Rhombohedral (ABC) graphene and its moir'e heterostructures offer platforms for correlated and topological quantum phenomena. Studying these phenomena in hexagonal boron nitride (hBN)-encapsulated graphene devices requires preserving ABC stacking. However, fabrication-induced mechanical deformation can alter stacking order, necessitating repeated verification. Raman mapping enables nondestructive stacking evaluation, but repeated high signal-to-noise ratio (S/N) measurements are time-consuming. Here, we develop a convolutional neural network (CNN) approach to estimate stacking-sensitive Raman 2D-band skewness from short-acquisition, low-S/N spectra. Evaluation using measured high-S/N spectra with added simulated Gaussian noise showed that incorporating neighboring spectra improved estimation accuracy at moderate to high noise levels, whereas further expanding the spatial input provided n",
+   "journal": "arXiv cond-mat.mes-hall",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23727",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.24827",
+   "doi": "10.48550/arXiv.2612.24827",
+   "title": "Disorder-induced localization of exciton polarons in doped two-dimensional semiconductors",
+   "authors": "Miguel Igrejas Barbosa, Richard Schmidt, Falko Pientka",
+   "abstract": "Optical excitations in doped two-dimensional semiconductors are governed by the interplay between interactions with charge carriers and localization by disorder. Here, we develop a variational approach that incorporates both effects by mapping static point-like impurities onto a Bose-Einstein condensate of infinitely heavy bosons. We find that the resulting excitation spectrum is controlled by the competition between disorder binding and trion formation, giving rise to a low-energy disorder-localized polaron state, substantial broadening of the attractive polaron at intermediate doping, and enhanced effective mass renormalization. Finally, we show how decay into the localized state suppresses exciton diffusion at high carrier densities, providing a direct signature for time-resolved photoluminescence experiments.",
+   "journal": "arXiv cond-mat.mes-hall",
+   "editora": "arXiv",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24827",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
    ]
   },
   {
@@ -2147,6 +2545,159 @@
    ]
   },
   {
+   "id": "10.1039/d6ta06449c",
+   "doi": "10.1039/d6ta06449c",
+   "title": "Phosphate Functionalized Graphene Oxide in Glutaraldehyde Crosslinked PVA/CMC Membranes: Balancing Proton Conductivity and Methanol Crossover in DMFCs",
+   "authors": "Asmaa Attya shalaby, Dina Sobhy, Randa E. Khalifa, Yehia El-Taweel, Taghreed Zewail and Fathy Shokry",
+   "abstract": "Direct methanol fuel cells (DMFCs) are limited by the trade‑off between proton conductivity and methanol crossover in proton exchange membranes (PEMs). This work develops a glutaraldehyde (GA)‑crosslinked poly(vinyl alcohol)/carboxymethyl cellulose...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1039/d6ta06449c",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1088/2053-1583/aecae6",
+   "doi": "10.1088/2053-1583/aecae6",
+   "title": "Two-dimensional altermagnetic vanadium oxide with a buckled Lieb structure",
+   "authors": "Tamer Taşkıran, Soheil Ershadrad, Biplab Sanyal and Cüneyt Şahin",
+   "abstract": "Altermagnetism has recently emerged as a highly promising phase for spintronics, offering the combined advantages of both antiferromagnets and ferromagnets. Here, using a first-principles analysis based on density functional theory, we identify a monolayer V2O crystal in a buckled Lieb lattice as a promising two-dimensional altermagnetic material. Phonon calculations, room-temperature ab initio molecular dynamics, and the elastic stiffness matrix show that V2O is dynamically, thermally, and mechanically stable, while convex-hull analysis indicates that it is thermodynamically metastable and may be realized through nonequilibrium growth or substrate stabilization. The system is found to exhibit auxetic behavior with a negative Poisson’s ratio. Our calculations indicate an antiferromagnetic ground state with a local magnetic moment of per V atom and a magnetocrystalline anisotropy that fav",
+   "journal": "2D Materials",
+   "editora": "IOP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1088/2053-1583/aecae6",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "K-stabilized oxygen vacancies cooperating with Ni(II) hydroxide cocatalysts on TiO 2 for efficient and selective photocatalytic methane oxidation",
+   "authors": "Kai Sun, Jiacheng Hu, Jialin Wang, Jiangfeng Yang, Jinhua Ye, Hui Song",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ru single atoms embedded in MXene-derived TiSe 2 /MoSe 2 multilayer nanosheets for high-performance supercapacitors",
+   "authors": "Ruibo Zhang, Gang Wang, Fenhong Song, Wanlong Chu, Xin Wang, Qi Qi, Jing Fan",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Highly selective photocatalytic conversion of CO₂ into CH₄ over an S-scheme MXene-based heterojunction",
+   "authors": "Mingwei Xie, Xukai Li, Xi Wang, Weirui Chen, Jing Wang",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1063/5.0357838",
+   "doi": "10.1063/5.0357838",
+   "title": "Interfacial orientation and adsorption/desorption behavior of sulfonate terminals in a perfluorosulfonic acid (PFSA) ionomer at Pt(111) electrodes",
+   "authors": "Ichizo Yagi, Satoshi Nihonyanagi, Ryo Saito, Riku Kanauchi, Tomoaki Hatano, Yuki Unuma, Masaru Kato, Tatsuya Ishiyama, Kazuhisa Tamura and Tahei Tahara",
+   "abstract": "Perfluorosulfonic acid ionomers such as Nafion in catalyst layers of polymer electrolyte fuel cells have been recently considered to adsorb via sulfonate terminals of side-chains on Pt catalyst surfaces based on electrochemical and spectroscopic measurements. The positive and negative pseudocapacitive current peaks have been observed in cyclic voltammograms of Nafion-coated Pt(111) electrodes in previous studies, which have been attributed to the adsorption/desorption of sulfonate terminals on the Pt(111) surface, respectively, while the thickness of the Nafion thin film on Pt(111) electrodes has been much thicker than that in the catalyst layer, and the specific adsorption of sulfonate terminals have not been confirmed by spectroscopic measurements. Herein, the absolute orientation of the sulfonate terminals in side-chains of Nafion was inferred from the sign of the SO3-dominated lower-",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0357838",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s10853-026-14272-9",
+   "doi": "10.1007/s10853-026-14272-9",
+   "title": "Review: interfacial engineering of Li4Ti5O12/carbon composites via carbon dimensionality control for high-performance lithium-ion batteries",
+   "authors": "",
+   "abstract": "Li4Ti5O12 (LTO) is a promising high-safety anode for next-generation lithium-ion batteries, yet its low electronic conductivity and sluggish lithium-ion diffusion severely restrict rate performance. Carbon compositing is an effective strategy to overcome these bottlenecks; however, its working mechanism is far more complex than simple physical mixing. Drawing on recent literature (2010–2026) indexed in Web of Science and Scopus, this review analyzes the construction of electron/ion transport networks in LTO/C composites and their regulation of interfacial electrochemical behavior, guided by carbon dimensionality and interfacial chemistry. According to carbon dimensionality (0D, 1D, 2D, and 3D), the differentiated roles of point–point, line–point, face–point, and body–point contact modes are elaborated: 0D/1D carbons mainly improve interparticle electron transport, 2D carbons couple a lon",
+   "journal": "J. Mater. Sci.",
+   "editora": "Springer",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1007/s10853-026-14272-9",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s00894-026-07076-w",
+   "doi": "10.1007/s00894-026-07076-w",
+   "title": "Screening of catalytic sites in Pt₁₃-nM_n nanoparticles (M = Pd and Ni; n = 0, 3, 6, 9, 13) for the water–gas shift reaction",
+   "authors": "",
+   "abstract": "Context Understanding the structure-activity relationships of bimetallic nanoparticles is crucial for designing efficient catalysts for the water-gas shift reaction (WGSR). In this study, we systematically examine the structural stability, electronic properties, and catalytic performance of Pt₁₃-nM_n (M = Pd and Ni; n = 0, 3, 6, 9, 13) nanoclusters. Our findings show that Pt_7Ni_6 and Pt₁₀Pd_3 are thermodynamically favored under reaction conditions. Electronic analysis indicates that intermediate d-band center positions correlate with improved catalytic potential. Mechanistic analysis via the carboxylate pathway suggests that Pt_7Ni_6 provides a balanced combination of adsorption strength and activation barriers, making it a promising candidate for WGSR catalysis. These results emphasize the role of composition-dependent electronic effects in tuning the catalytic activity. Methods Nanocl",
+   "journal": "J. Mol. Model.",
+   "editora": "Springer",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1007/s00894-026-07076-w",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01134-z",
+   "doi": "10.1007/s43939-026-01134-z",
+   "title": "Hierarchical GO/MXene/AgNPs-decorated polyester fabrics for multifunctional filtration, VOC removal, and antibacterial activity",
+   "authors": "",
+   "abstract": "The present study reports the fabrication and characterization of multifunctional polyester fabrics coated with graphene oxide (GO), Ti₃C₂Tx MXene nanosheets, and silver nanoparticles (AgNPs) using a controlled dip-coating strategy. Single-, dual-, and tri-component coatings were deposited to explore synergistic effects on particulate filtration, volatile organic compound (VOC) adsorption, and antibacterial performance. Structural and chemical analyses via FTIR, SEM/EDS, and XPS confirmed uniform nanomaterial deposition, hierarchical surface morphology, and physical adhesion via hydrogen bonding and van der Waals forces with the polyester substrate. XPS analysis confirmed surface chemical states (Ti–C at 454.9 eV, Ag⁰/Ag⁺ at 368.1/367.6 eV) and the absence of covalent bonding, indicating physical adhesion mechanisms. Functional assessments revealed significant enhancements in environment",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1007/s43939-026-01134-z",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
    "doi": "",
    "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
@@ -2525,6 +3076,134 @@
    "date": "2026-12-16",
    "url": "https://doi.org/10.1039/d5nr04644k",
    "seen": "2026-12-16T03:44Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1039/d6tc02966c",
+   "doi": "10.1039/d6tc02966c",
+   "title": "Phosphate-based interface engineering for efficient tin-based perovskite LEDs",
+   "authors": "Xi Chen, Changchun Chai, Jiayi Liu, Ziqiang Chen, Qian Miao, Lanlan Zhai, He Huang, Yun Yang, Lijie Zhang, Jun Zou, Wai-Yeung Wong, Yunjun Li and Chao Zou",
+   "abstract": "PFA-mediated buried interface engineering improves film coverage and quality by influencing the crystallization kinetics of tin-based perovskites, thereby enhancing the performance of near-infrared PeLEDs.",
+   "journal": "J. Mater. Chem. C",
+   "editora": "RSC",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1039/d6tc02966c",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials",
+   "authors": "Houssem Rezgui, Catalina Coll Benejam, Clivia M. Sotomayor Torres, Miguel Pruneda",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-16",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77191",
+   "doi": "10.1002/smll.77191",
+   "title": "Fluorine Atom Probe Effect on the Ferroelectric Polarization Orientation in Layered Hybrid Perovskites",
+   "authors": "Na Wang, \nXiang Zhang, \nLiang‐Han Shen, \nGui‐Lin Jiang, \nSen‐Hao Chang, \nJia Hang Wu, \nHeng‐Yun Ye, \nLe‐Ping Miao",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1002/smll.77191",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0358584",
+   "doi": "10.1063/5.0358584",
+   "title": "Chemical potentials from structure factors. II. Charged multi-component mixtures",
+   "authors": "Xiaoyu Wang, Roya Savoj, Musahid Ahmed and Bingqing Cheng",
+   "abstract": "The chemical potentials of charged multi-component mixtures are central to electrolyte thermodynamics but remain difficult to compute from atomistic simulations. The S0 method enables computing chemical potentials of mixtures from equilibrium molecular dynamics simulations. Here, we extend the S0 method to charged mixtures by combining the composition-space framework developed in Paper I: Neutral multi-component mixtures [Savoj et al., arXiv:2608.08357 (2026)], with a Coulombic treatment of the small-wavenumber limits of static structure factors. This approach separates thermodynamically relevant neutral composition fluctuations from forbidden macroscopic charge fluctuations and further accounts for charge-neutrality constraints. We use the method to compute the chemical potentials of multiple-halide aqueous salt solutions, elucidating the ion-specific thermodynamic effects. We also calc",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0358584",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0359762",
+   "doi": "10.1063/5.0359762",
+   "title": "Resolving hidden rotational coherence in x-ray-excited molecules from a final-state snapshot",
+   "authors": "Quan Wei Nan, Mao Mao Gong, Hao Yu Gao, Yan Rong Liu, Yong Jun Cheng and Song Bin Zhang",
+   "abstract": "Femtosecond core-excited states in molecules are intrinsically short-lived due to Auger decay, precluding direct time-resolved observation of coherent nuclear dynamics driven by x-ray free-electron lasers. Here, we introduce Architectural Physics Embedding (APE), a physics-constrained machine learning framework that reconstructs full time-dependent rotational population evolution from a single final-state rotational distribution, requiring no dynamical equations at inference. Using CO as a prototypical system, APE disentangles the thermally averaged signal into its pure coherent constituents, unveiling two layers of rotational physics previously buried under incoherent averaging. The distinct effective Rabi frequencies and dephasing envelopes of even- and odd-parity initial manifolds become quantitatively resolved, exposing that the two parity channels evolve with markedly different cohe",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0359762",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1063/5.0365589",
+   "doi": "10.1063/5.0365589",
+   "title": "Bias-modulated photoresponse of Si-based Au/Ga2O3 Schottky photodiode via coupling of pyroelectric polarization and carrier dynamics",
+   "authors": "Zhikang Song, Linhai Gu, Zhuyou Liu, Zhiyuan Liu, Xiangxi Meng, Jinjin Wang, Shan Li, Jia-Han Zhang, Jun Zhu, Jiangang Yu and Zeng Liu",
+   "abstract": "The integration of sensing and information processing within a single device architecture is highly desirable for next-generation intelligent optoelectronic systems. In this work, a reconfigurable deep-ultraviolet photodetector based on a lateral Au/Ga2O3 Schottky photodiode is introduced and fabricated on a silicon substrate. By systematically investigating carrier transport kinetics at different biasing voltages, a controllable transition among pyroelectric-dominated, hybrid pyro-phototronic, and photoconductive-dominated operating modes is demonstrated. This reconfigurable photoresponse originates from the synergistic coupling of pyroelectric polarization, defect-related carrier dynamics, and bias-dependent carrier transport, enabling the photodetector to function as a versatile sensing and logic platform. Leveraging these nonlinear optoelectronic characteristics, a 3-bit input optoel",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0365589",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1063/5.0356732",
+   "doi": "10.1063/5.0356732",
+   "title": "Principal component analysis-based terahertz self-supervised denoising and deblurring deep neural networks",
+   "authors": "Pengfei Zhu, Stefano Sfarra, Hai Zhang, Carlo Santulli, Elena Pivarciova, Fabrizio Sarasini and Xavier Maldague",
+   "abstract": "Terahertz (THz) systems inherently introduce frequency-dependent degradation effects, resulting in low-frequency blurring and high-frequency noise in amplitude images. Conventional image-processing techniques cannot simultaneously address both issues, and manual intervention is often required due to the unknown boundary between denoising and deblurring. To tackle this challenge, we propose a principal component analysis (PCA)-based THz self-supervised denoising and deblurring (THz-SSDD) network. The network adopts a recorrupted-to-recorrupted self-supervised learning strategy, in which pairs of differently corrupted observations are generated from the same noisy image to train the denoising network without requiring clean reference images. PCA decomposition and reconstruction are then applied to restore images across both low and high frequencies. The performance of the proposed THz-SSDD",
+   "journal": "J. Appl. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1063/5.0356732",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01135-y",
+   "doi": "10.1007/s43939-026-01135-y",
+   "title": "Multivariate and explainable analysis of alkali-treatment effects in hybrid natural fiber–epoxy composites",
+   "authors": "",
+   "abstract": "Machine-learning (ML) studies of natural-fiber composites (NFCs) often report high predictive accuracy from very small datasets, while alkali-treatment studies commonly evaluate mechanical properties independently. This study presents a two-strand reanalysis of six real, formulation-level observations from a previously published alkali-treated hybrid sisal/jute/banana/palm-fiber epoxy composite dataset. No new experiments or synthetic data were generated. The first analytical strand employed Spearman correlation, principal component analysis (PCA), percentage-uplift analysis, Pareto screening, and TOPSIS ranking. Tensile strength, modulus, and flexural strength showed perfect rank agreement (ρ = 1.00), while treatment status separated formulations along PC1, explaining 67.7% of the variance (a descriptive result for N = 6; permutation p = 0.013; bootstrap 95% interval 64–98%). TOPSIS ran",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1007/s43939-026-01135-y",
+   "seen": "2026-12-16T18:57Z",
    "score": 3,
    "tags": [
     "ML e IA"
@@ -3189,6 +3868,74 @@
    ]
   },
   {
+   "id": "10.1103/fxyg-l4yz",
+   "doi": "10.1103/fxyg-l4yz",
+   "title": "Chiral flat-band exciton-polaritons in nonlocal van der Waals metagratings",
+   "authors": "Zhongtao Zhang, Junru Wang, Baohe Zhang, Jiaming Si, Haoshan Wu, Heng Wang, Jianqiang Liu, Meng Qin, and Hongju Li",
+   "abstract": "Realizing flat-band exciton-polaritons with intrinsic photonic spin control in a single platform remains a central challenge for highly integrated polaritonic devices. Here, we demonstrate chiral flat-band self-hybridized exciton-polaritons in a nonlocal van der Waals metagrating. In the weak inter-…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1103/fxyg-l4yz",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76584",
+   "doi": "10.1002/smll.76584",
+   "title": "Efficiency and Stability of Flexible Perovskite Solar Cells: A Focus on Intralayer and Interlayer Interface Engineering",
+   "authors": "Qianying Lin, \nXiangchuan Meng, \nXia Yang, \nMingbin Zhou, \nZhihua Xiong, \nXiaotian Hu",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76584",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76117",
+   "doi": "10.1002/smll.76117",
+   "title": "Pyridine‐Carboxamide Bicyclic Molecules with Multi‐Site Anchoring for Flexible Perovskite Photovoltaics with Long Operational Lifetimes",
+   "authors": "Tao Wang, \nLiao Zhang, \nChanghao Sun, \nJia Li, \nJing Wang, \nXiaohui Liu, \nJinzhao Wang, \nJunlei Liu, \nWeijie Song, \nXi Fan",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76117",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76142",
+   "doi": "10.1002/smll.76142",
+   "title": "A/B‐Site Dual Doping of YbFeO3‐Based Orthorhombic Perovskites for Activity‐Stability Balanced Air Electrodes in Reversible Solid Oxide Fuel Cells",
+   "authors": "Chaofan Yin, \nZilin Zhou, \nZixuan Xue, \nYueyue Sun, \nYanmin Wang, \nQiang Xue, \nYuechao Yao, \nLei Fu, \nJun Zhou, \nYucun Zhou, \nLiangfei Xu, \nKai Wu, \nJianqiu Li",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76142",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034161?dgcid=rss_sd_all",
    "doi": "",
    "title": "Dual-vacancy- engineered V S -CdS/V O -FeOCl S-scheme heterojunction for modulating O 2 adsorption toward enhanced photocatalytic H 2 O 2 production",
@@ -3443,6 +4190,91 @@
    ]
   },
   {
+   "id": "10.1103/jfp9-tl1w",
+   "doi": "10.1103/jfp9-tl1w",
+   "title": "Projection operator approach for ultracold bosons coupled to a cavity",
+   "authors": "Sarbarish Sen, Bimalendu Deb, and K. Sengupta",
+   "abstract": "We employ a projection operator technique to study the equilibrium phases and the nonequilibrium quench and ramp dynamics of ultracold bosons described by a two-dimensional Bose-Hubbard model coupled to a high-finesse cavity with competing local short-range and cavity-mediated long-range interaction…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1103/jfp9-tl1w",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/k95l-qd8g",
+   "doi": "10.1103/k95l-qd8g",
+   "title": "Spin-polarized core of Abrikosov vortex in a superconductor-ferromagnet bilayer with an interface spin-orbit interaction",
+   "authors": "A. V. Samokhvalov and A. S. Mel'nikov",
+   "abstract": "Starting from the Bogoliubov–de Gennes theory we analyze the distinctive features of the electronic structure of vortices in superconductors with intrinsic diode effect. We consider an exemplary planar hybrid structure consisting of a thin superconducting film proximity coupled to a ferromagnetic in…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1103/k95l-qd8g",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76082",
+   "doi": "10.1002/smll.76082",
+   "title": "Phytic Acid‐Induced Oxygen Vacancies in Self‐Supporting NiCo Metal‐Organic Frameworks for Efficient Oxygen Evolution Reaction",
+   "authors": "Hanya Ye, \nQing Zhang, \nCong Liu, \nXiaoqian Zang, \nMuhammad Nadeem, \nQiaoliang Bao, \nYoshio Bando, \nDing Yuan, \nYuhai Dou",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76082",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76105",
+   "doi": "10.1002/smll.76105",
+   "title": "Schottky Barrier and Interfacial Oxygen Vacancies Engineering Enable Low‐Barrier‐Potential Electron Injection and Polysulfide Catalysis",
+   "authors": "Haibin Lu, \nJunhua Yang, \nFu Li, \nQinyang Sheng, \nKai Meng, \nShiyun Xiong, \nHongbin Zhang, \nQi Zhang, \nShaoming Huang",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76105",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/smll.202507733",
+   "doi": "10.1002/smll.202507733",
+   "title": "Effect of Metal–Metal Distance on the Performance of Dual‐Atom Catalysts for the Oxygen Reduction Reaction: A Density Functional Theory and Micro‐kinetics Study",
+   "authors": "Yu Mao, \nYongfang Zhou, \nMengjiao Li, \nZiyun Wang, \nRun Shi, \nLu Shang, \nTierui Zhang, \nGeoffrey I. N. Waterhouse",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.202507733",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1038/s41524-026-02387-1",
    "doi": "10.1038/s41524-026-02387-1",
    "title": "FRAME: finite element reasoning and AI-agent model engine for generative physics understanding benchmark and fine-tuning",
@@ -3613,6 +4445,54 @@
    "date": "2026-12-15",
    "url": "https://doi.org/10.1007/s43939-026-01094-4",
    "seen": "2026-12-16T03:44Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76085",
+   "doi": "10.1002/smll.76085",
+   "title": "High Optical Gain in Stable MOF‐Derived Composite Films Based on Perovskite Nanocrystals",
+   "authors": "Stepan Pozdniakov, \nRuslan Azizov, \nArtem Polushkin, \nDaniel Sapori, \nValentina Safronova, \nDenis Danilov, \nJinlong Zhu, \nFedor Kochetkov, \nDmitry Gets, \nSoslan A. Khubezhov, \nLev E. Zelenkov, \nMaria Sandzhieva, \nAndrey L. Rogach, \nSergey V. Makarov",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76085",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.76539",
+   "doi": "10.1002/smll.76539",
+   "title": "Tailoring Tin‐Based Perovskite Interfaces Through Cold Reductive Plasma",
+   "authors": "Sara Covella, \nThomas W. Gries, \nLuca Gregori, \nValerio Stacchini, \nShengnan Zuo, \nChiara Frasca, \nDaniele Meggiolaro, \nFilippo De Angelis, \nFrancesco Fracassi, \nSilvia Colella, \nArtem Musiienko, \nAntonio Abate, \nAndrea Listorti",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.76539",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/smll.75168",
+   "doi": "10.1002/smll.75168",
+   "title": "Injectable Optoelectronic Probe With In Situ Photoactivation and ROS Monitoring for Oxygen‐Dependent Metronomic Photodynamic Cancer Therapy",
+   "authors": "Jagyeong Goo, \nGyan Raj Koirala, \nTaeyeon Lee, \nHanhee Cho, \nSeong Ik Jeon, \nWan Su Yun, \nJeongrae Kim, \nLili Guo, \nSuyoun Oh, \nWon‐Gun Koh, \nJongho Lee, \nTae‐il Kim, \nKwangmeyung Kim",
+   "abstract": "Small, Volume 22, Issue 70, 14 December 2026.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1002/smll.75168",
+   "seen": "2026-12-16T18:57Z",
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
@@ -7217,9 +8097,9 @@
   {
    "id": "10.1039/d6tc02964g",
    "doi": "10.1039/d6tc02964g",
-   "title": "Synergistic Charge-Transfer Engineering in Irregular Dual-Pore 2D Covalent Organic Frameworks for Multifunctional Photoredox Catalysis",
-   "authors": "Anupma Yadav, Rajesh K. Yadav, Vikrant Yadav, Ranjana Yadav, Shaifali Mishra, Kanchan Sharma, Mohit Mohit, Kamlesh Kumar and Jin-Ook Baeg",
-   "abstract": "We report a synergistic, irregular dual-pore, two-dimensional covalent organic framework (DP-2D-COFs) as an effective visible-light-active photocatalyst for dual-metal-catalyzed transformations. The DP-2D-COFs efficiently promote the regeneration of five different NAD+ analogue...",
+   "title": "Synergistic charge-transfer engineering in irregular dual-pore 2D covalent organic frameworks for multifunctional photoredox catalysis",
+   "authors": "Anupma Yadav, Rajesh K. Yadav, Vikrant Yadav, Ranjana Yadav, Shaifali Mishra, Kanchan Sharma, Mohit, Kamlesh Kumar and Jin Ook Baeg",
+   "abstract": "We report synergistic, irregular dual-pore, two-dimensional covalent organic frameworks (DP-2D-COFs) as an effective visible-light-active photocatalyst for dual-metal-catalyzed transformations.",
    "journal": "J. Mater. Chem. C",
    "editora": "RSC",
    "date": "2026-12-08",
@@ -8227,6 +9107,24 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c10398",
+   "doi": "10.1021/acsomega.6c10398",
+   "title": "Width-Dependent Strain Response and Quantum Transport in Symmetry-Equivalent Dodecanophene Nanoribbons",
+   "authors": "Laira Lanna da Silva Teixeira, Francenildo Baia Reis, Lerika do Amaral Poll, Luciana de Nazaré Pinheiro Cordeiro, and Jordan Del Nero",
+   "abstract": "Abstract Dodecanophene is a two-dimensional carbon allotrope built from fused 3-, 6-, and 12-membered rings, whose single Dirac cone remains gapless under uniaxial strain of up to 10%. Density functional theory combined with the nonequilibrium Green’s function formalism was used to examine how this behavior changes under lateral confinement in three hydrogen-passivated nanoribbons, DDCNR-1H, DDCNR-3H, and DDCNR-5H, which contain one, three, and five hexagons across the width and share ring composition, edge chemistry, and symmetry class. All three ribbons are metallic at zero strain. Under uniaxial strain of up to ±8%, DDCNR-1H develops a compression-tunable gap that grows from 0.340 eV at −1% strain to 1.003 eV at −8%, dominated by a valence-band deformation potential of +89.7 meV per percent strain. Its Fermi velocity increases by 23.3% under +5% tension. DDCNR-3H and DDCNR-5H show no ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1021/acsomega.6c10398",
+   "seen": "2026-12-16T18:57Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Alótropos de carbono",
+    "Métodos DFT"
+   ]
+  },
+  {
    "id": "10.1007/s43939-026-01105-4",
    "doi": "10.1007/s43939-026-01105-4",
    "title": "Magnetic and electronic structure engineering of Fe-doped Cs2AgBiBr6 double perovskite for enhanced photoelectrochemical response",
@@ -8241,6 +9139,24 @@
    "tags": [
     "Óptica e éxcitons",
     "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsnano.6c16455",
+   "doi": "10.1021/acsnano.6c16455",
+   "title": "Exsolution-Reconstructed Multication Perovskite Nanofibers for Photothermal-Assisted Hydrogen Evolution",
+   "authors": "Yi Lu, Shuyi Xia, Zongze Li, Deqi Fan, Pan Wu, and Han Zhu",
+   "abstract": "Abstract Synchronizing photogenerated charge extraction with photothermal-assisted interfacial reaction kinetics remains a central challenge for solar fuel production. Herein, we present a topotactic exsolution strategy that converts La 0.95 (Cu 0.2 Mn 0.2 Fe 0.2 Co 0.2 Ni 0.2 )O 3 nanofibers from passive structural scaffolds into active regulators of semiconductor reduction junctions. Driven by lattice-oxygen stripping, anchored multimetallic nanodomains and oxygen-deficient surface regions emerge, establishing a versatile metal/oxide platform that consistently boosts hydrogen evolution across CdS, ZnIn 2 S 4 , TiO 2 , and g-C 3 N 4 hosts. The optimized 10 wt % LB5O 3 -Ex/ZnIn 2 S 4 hybrid reaches 3209 μmol·h –1 ·g –1 . In this representative system, the reconstructed junction lowers charge-extraction resistance, facilitates electron extraction, and alters adsorption energetics relevant",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1021/acsnano.6c16455",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores",
     "Catálise e energia"
    ]
   },
@@ -8744,6 +9660,38 @@
    ]
   },
   {
+   "id": "10.1021/acsnano.6c19039",
+   "doi": "10.1021/acsnano.6c19039",
+   "title": "A Customizable 3D Liquid-Metal Bioelectronic Interface for Multiscale Electrophysiology during Neural Regeneration",
+   "authors": "Inhea Jeong, Jakyoung Lee, Joonho Paek, Seoyeon Hyun, Yeon-Mi Hong, and Jang-Ung Park",
+   "abstract": "Abstract Electrophysiological access to highly deformable organisms is critical for understanding how distributed neural activity gives rise to coordinated behavior and regenerative plasticity in three-dimensional (3D) nervous systems. However, large and continuous body deformations in soft-bodied animals severely limit stable in vivo recordings using conventional rigid electrodes. Here, we present a mechanically compliant and geometry-customizable 3D liquid-metal (LM) bioelectronic interface that enables stable, multiscale electrophysiological monitoring of soft-bodied animals and their functional neural dynamics during body deformation and regeneration. Using high-resolution multiaxis direct printing, we fabricate organism-specific 3D LM electrode architectures tailored to the body geometry of Hydra vulgaris . The geometry-customizable 3D LM electrodes enable direct tissue contact, whi",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1021/acsnano.6c19039",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c04791",
+   "doi": "10.1021/acsomega.6c04791",
+   "title": "Deceiving Hit-Lead Validation by X-ray Crystallography: The Perils of Quaternized (N + ) Nitrogens",
+   "authors": "Nina M. Wolf, Anna I. Selevneva, Gabriel L. Cardoso Greco, Glaucio M. Ferreira, Larry L. Klein, Farahnaz Movahedzadeh, and Celerino Abad-Zapatero",
+   "abstract": "Abstract Several physicochemical techniques are currently used to validate and confirm the binding of chemical entities to their putative targets after extensive high-throughput screening campaigns. Prominent among them are the methods related to X-ray crystallography focused on the characterization of convincing target-ligand complexes derived from active compounds in the low micromolar to nanomolar affinity values (e.g., K i , K D , IC 50 ) by various in vitro physicochemical assays. We report here a case study focused on the glpX gene, which is a component of the Glp regulon in Mycobacterium tuberculosis . The gene has been shown to code for the gluconeogenesis enzyme Class II Fructose-1,6-Bisphosphatase (MtFBPaseII) and showed credible indicators of activity inhibition in cell and biochemical assays by a library hit compound that was followed by initial optimization. However, it fail",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1021/acsomega.6c04791",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1021/acsaem.6c03213",
    "doi": "10.1021/acsaem.6c03213",
    "title": "Spatial Dopant Redistribution for Enhanced Carrier Management in HTL-Free Carbon-Based SrZrS 3 Chalcogenide Perovskite Solar Cells",
@@ -8830,6 +9778,40 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c09094",
+   "doi": "10.1021/acsomega.6c09094",
+   "title": "Adsorption of PQQ-GDH to Carbon Nanotubes: Insights from Molecular Dynamics Simulations",
+   "authors": "Lucia Buljac, Antonija Mravak, Emmanuelle Bignon, Mailys Duch, Dejan Gemeri, and Željka Sanader Maršić",
+   "abstract": "Abstract With the goal of replacing metal electrodes with more environmentally friendly products, enzymes from the oxidoreductase class offer a solution and are key ingredients in enzymatic biosensors and fuel cells (EFCs). The current challenge is to find the optimal enzyme–electrode interface that provides the greatest electron transfer. In this paper, we checked the characteristics of immobilized pyrroloquinoline quinone glucose dehydrogenase (PQQ-GDH) enzyme on the surface of electrodes made of carbon material (carbon nanotubes─CNTs) using all-atom molecular dynamics simulations. We found that the (i) PQQ-GDH enzyme remains structurally stable upon adsorption on CNTs; (ii) interactions between PQQ-GDH and CNTs are governed by hydrophobic interactions; and (iii) the active site remains open to the substrate. These results provide atomistic insight into adsorption of PQQ-GDH on CNTs an",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1021/acsomega.6c09094",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c03841",
+   "doi": "10.1021/acsomega.6c03841",
+   "title": "High-Performance Triple-Nitrate Phase Change Material Reinforced with Boron Nitride and Graphene Nanoplatelets for Enhanced PVT Panel Cooling",
+   "authors": "Muhammad Shehram, Muhammad Najwan Hamidi, and Mohd Khairunaz Mat Desa",
+   "abstract": "Abstract Elevated operating temperatures significantly reduce the electrical efficiency, reliability, and thermal energy utilization of photovoltaic (PV) and photovoltaic–thermal (PVT) systems. This study develops a high-performance composite phase change material (CPCM) based on a KNO 3 –NaNO 3 –LiNO 3 ternary nitrate eutectic PCM reinforced with 8.9 wt % hybrid hexagonal boron nitride (BN) and graphene nanoplatelets (GNPs) to enhance thermal transport, thermal stability, and PVT cooling performance. The study involved CPCM synthesis and characterization, evaluation of thermophysical properties and thermal degradation behavior, and experimental assessment of cooling performance in a closed-loop PVT system. The interconnected BN/GNP network enhanced thermal transport within the PCM matrix, increasing thermal conductivity by approximately 50% and the heat transfer coefficient by nearly 40",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1021/acsomega.6c03841",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1007/s43939-026-01058-8",
    "doi": "10.1007/s43939-026-01058-8",
    "title": "MOWCA optimised explainable machine learning for compressive strength prediction of concrete blended with supplementary cementitious materials",
@@ -8840,6 +9822,38 @@
    "date": "2026-12-03",
    "url": "https://doi.org/10.1007/s43939-026-01058-8",
    "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c02653",
+   "doi": "10.1021/acsomega.6c02653",
+   "title": "Artificial Intelligence for Predicting Leakage and Dispersion Consequences in Petrochemical Scenarios: A Review",
+   "authors": "Xinqi Zhang, Yujie Lin, Zhi Zhang, Qi Cao, Yi Liu, and Anfeng Yu",
+   "abstract": "Abstract The rapid advancement of artificial intelligence (AI) is fostering its widespread application in petrochemical safety, demonstrating significant potential, particularly for predicting the consequences of hazardous-material leakage accidents. This Review systematically summarizes recent progress in AI-powered prediction of leakage and dispersion consequences in petrochemical scenarios. It focuses on four key methodological families: data-driven surrogates, physics-informed surrogates, hybrid CFD-ML methods, and transfer learning. The review further provides a multidimensional comparison framework across these methods, a cross-scenario quantitative synthesis of representative studies, and an explicit failure-mode analysis to guide method selection under constraints on data availability, physical priors, and real-time latency. It then examines practical case studies of AI implement",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1021/acsomega.6c02653",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c09940",
+   "doi": "10.1021/acsomega.6c09940",
+   "title": "From Screening to Design: Scaffold-Guided Chemical Space Exploration for SF 6 Alternatives",
+   "authors": "Guojin Li, Pinwu Liu, Boya Zhang, Dongwei Sun, Nian Tang, Chao Chen, and Yingzhe Liu",
+   "abstract": "Abstract Sulfur hexafluoride (SF 6 ) is widely used as an insulating gas but has a high global warming potential (GWP) and a long atmospheric lifetime, motivating the development of alternatives with balanced dielectric, low-temperature, and environmental properties. This study developed a scaffold-guided molecular design framework integrating machine-learning prediction, controlled chemical space expansion, and multiconstraint screening. The models for relative dielectric strength ( E r ), boiling point ( T b ), and lg(GWP + 1) achieved test-set R 2 values of 0.82, 0.94, and 0.89, respectively. Seventeen high-frequency scaffolds extracted from molecules with reported dielectric strength or GWP data were expanded through single-step scaffold hopping and combinatorial fluorination, yielding 11,576 candidates absent from the original data set. Screening against E r ≥ 0.9, T b ≤ −20 °C, and",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1021/acsomega.6c09940",
+   "seen": "2026-12-16T18:57Z",
    "score": 3,
    "tags": [
     "ML e IA"
@@ -8862,6 +9876,25 @@
     "ML e IA",
     "Métodos DFT",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c13010",
+   "doi": "10.1021/acsomega.6c13010",
+   "title": "Defect Topologies and Thermodynamic Stability of Graphene with Atomic Vacancies via Interpretable Machine Learning",
+   "authors": "Marcos V. N. da Costa, José R. da M. Lima Filho, Kádila R. de S. Oliveira, Raphael M. Tromer, and Marcelo L. Pereira Junior",
+   "abstract": "Abstract The stability of graphene with several atomic vacancies depends on how the vacancies are arranged, but the number of possible arrangements is too large for systematic first-principles sampling. Here, we map this stability landscape with fully optimized semiempirical PM7 calculations of 1199 periodic configurations of a 72-atom cell, with two, four, or seven vacancies grown at a controlled topological separation up to the fourth neighbor shell, and of an independent set in a 288-atom cell that extends the separation to the sixth shell. The formation energy per vacancy rises from about 3 eV for compact aggregates to above 8 eV for dispersed vacancies and saturates at large separation toward 8.7 eV, which a closed-form expression with a Gaussian interaction range of 3.2 Å captures for all vacancy numbers and both cells. Gradient boosted models evaluated by nested cross-validation, ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1021/acsomega.6c13010",
+   "seen": "2026-12-16T18:57Z",
+   "score": 9,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -8895,6 +9928,57 @@
    "score": 4,
    "tags": [
     "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10240",
+   "doi": "10.1021/acsomega.6c10240",
+   "title": "Design of Direct Z-Scheme C 3 B/SiH Heterostructure for Remarkably Improved Water Splitting",
+   "authors": "Ruiqin Li, Dongxiang Li, and Dantong Zhou",
+   "abstract": "Abstract Z-scheme heterojunctions have aroused tremendous research interest in the field of high-performance photocatalysis, owing to their prominent redox capability and appealing solar-to-hydrogen (STH) conversion efficiency. Nevertheless, it is still highly desirable to rationally construct such heterostructures from distinct material components and further optimize photocatalytic activity. In this study, the C 3 B/SiH heterojunction possesses large electron mobility (365843.343 cm 2 V –1 S –1 ), a conduction band offset (2.06 eV), and a narrow bandgap of 0.87 eV, which enhances the light absorption ability in the ultraviolet and visible regions. The construction of a direct Z-scheme charge migration mechanism is mainly facilitated via synergistic coupling between the built-in electric field ( E int ) and the polarization electric field ( E p ). The as-prepared C 3 B/SiH heterojunctio",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1021/acsomega.6c10240",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c09269",
+   "doi": "10.1021/acsomega.6c09269",
+   "title": "Insights into the Mechanism of Promoting Bioleaching of Chalcopyrite by Passivating Pyrite with Ag +",
+   "authors": "Xing-fu Zheng, Xiao-yan Liu, Yan-ming Li, Meng-Xue Xu, Qiu-Feng Mo, Xian-rui Chen, Hong-chang Liu, and Jun Wang",
+   "abstract": "Abstract As chalcopyrite (CuFeS 2 ) presents challenges in bioleaching, enhancing the bioleaching of CuFeS 2 is highly important for industrial applications. This study, employing a combination of experimental techniques and first-principles density functional theory (DFT) calculations, investigated the catalytic mechanism of Ag + on the leaching of chalcopyrite in the presence of pyrite. The results revealed that when Ag + was utilized independently for leaching chalcopyrite, the optimal bioleaching efficiency was achieved at a concentration of 40 mg/L Ag + , and copper extraction reached approximately 50%. In contrast, when pyrite was leached independently, the bioleaching efficiency of FeS 2 decreased with increasing Ag + concentration. In the leaching system where both chalcopyrite and pyrite coexisted, copper extraction increased from 63.2% to 88.5% after the addition of Ag + . XPS ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1021/acsomega.6c09269",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10851",
+   "doi": "10.1021/acsomega.6c10851",
+   "title": "Construction of a Ternary Double Bi-Based S-Scheme Heterojunction and Its Immobilization on a Floating Polyurethane Sponge Support for Ciprofloxacin Degradation",
+   "authors": "Mingyue Shao, Yiwen Li, and Yongfu Guo",
+   "abstract": "Abstract To efficiently remove antibiotic pollutants from aquatic environments and overcome the difficult recovery, aggregation, and sedimentation issues of powder catalysts, a double S-scheme heterojunction Bi 5 O 7 I/BiVO 4 /Ag 2 CO 3 was designed and immobilized on a poly(vinyl alcohol) (PVA)-modified polyurethane (PU) sponge to construct a floating photocatalyst. The optimal powder catalyst (Bi/Bi/Ag-6) achieved a 90.1% degradation efficiency for ciprofloxacin (CIP) within 60 min. After immobilization, the floating Bi/Bi/Ag-6@PVA/PU system achieved a CIP degradation efficiency of 85.6% and partial mineralization. Mechanistic studies, supported by radical trapping, ESR, photoelectrochemical characterizations, and DFT calculations, suggest that the enhanced performance is driven by the proposed double S-scheme charge-transfer pathway with dual internal electric fields. Mechanistic anal",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1021/acsomega.6c10851",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
     "Catálise e energia"
    ]
   },
@@ -8947,6 +10031,22 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c07771",
+   "doi": "10.1021/acsomega.6c07771",
+   "title": "Photoluminescence Properties of Dinuclear Eu(III)-beta-Diketonate with a Branched Tetraphosphine Tetraoxide Ligand and Their LED Applications",
+   "authors": "Hiroki Iwanaga and Fumihiko Aiga",
+   "abstract": "Abstract Dinuclear Eu(III) complexes consisting of two Eu(III) β-diketonates and a branched tetraphosphine tetraoxide (BTPTO) ligand exhibit exceptionally high photoluminescence performance in the solid state, where concentration quenching is typically significant. To clarify the role of BTPTO ligands, the photophysical properties of a series of Eu(III) β-diketonate complexes were investigated in both solution and solid states. The results indicate that BTPTO ligands contribute to high luminescence efficiency through three beneficial effects: (i) formation of highly asymmetric ligand fields around Eu(III) ions, (ii) suppression of concentration quenching by spatially separating neighboring Eu(III) centers, and (iii) reduction of nonradiative energy dissipation through effective shielding from surrounding molecules. In addition, direct excitation of the Eu(III) ions at 464 nm ( 7 F 0 → 5 ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1021/acsomega.6c07771",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "10.1021/acs.jpcc.6c05353",
    "doi": "10.1021/acs.jpcc.6c05353",
    "title": "Single-Atom Catalysts Supported on HfBO h -MBene as Bifunctional Electrocatalysts for OER and ORR",
@@ -8957,6 +10057,25 @@
    "date": "2026-12-01",
    "url": "https://doi.org/10.1021/acs.jpcc.6c05353",
    "seen": "2026-12-14T03:05Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10616",
+   "doi": "10.1021/acsomega.6c10616",
+   "title": "Boosting the Catalytic Activity of Bifunctional FeN 4 –CNT Catalysts via Axial Ligand Modulation: A First-Principles Study",
+   "authors": "Zheng Yang, Shiyu Chen, Runmin Li, Shuaihe Zhang, Yunsong Li, Jianwei Li, Lu Wei, Xiaoxiao Li, Xinsheng Zhao, and Yuxiao Lin",
+   "abstract": "Abstract Axial ligand engineering has recently emerged as an effective strategy for optimizing the oxygen reduction reaction (ORR) and oxygen evolution reaction (OER) activities of FeN 4 single-atom catalysts. However, most relevant studies have focused on planar graphene substrates, and the role of axial ligand regulation on curved carbon supports remains insufficiently understood. In this work, three categories of axial ligands, including halogen ligands, unsaturated chalcogen ligands, and saturated chalcogen ligands, were constructed on FeN 4 sites supported by CNT(5,5) and CNT(8,8), and their effects on bifunctional ORR/OER catalytic performance were systematically evaluated using first-principles calculations. The results show that axial ligands can effectively regulate Fe–intermediate interactions and tune the adsorption free energies of key oxygen-containing intermediates. Among t",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsomega.6c10616",
+   "seen": "2026-12-16T18:57Z",
    "score": 8,
    "tags": [
     "2D",
@@ -8999,6 +10118,42 @@
     "2D",
     "Óptica e éxcitons",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsnano.6c10817",
+   "doi": "10.1021/acsnano.6c10817",
+   "title": "Oriented Epitaxial Attachment for Integrating Plasmonic Au with CsPbBr 3 Nanocrystals: Tracking Atomic-Scale Interfaces and Carrier Dynamics",
+   "authors": "Rajdeep Das, Akash Tripathi, Harihar Mondal, Shivam Jani, Anubhab Das, Souvik Banerjee, Sougata Karmakar, P. Sreelakshmi, K. D. M. Rao, K. V. Adarsh, Priya Mahadevan, and Narayan Pradhan",
+   "abstract": "Abstract The epitaxial integration of plasmonic metals with ionic halide perovskite nanocrystals remains a critical challenge because of their labile surfaces and structural softness. Here, we present a thermal annealing-induced epitaxially oriented attachment of CsPbBr 3 and plasmonic Au nanoparticles that yields structurally well-defined epitaxial Au–CsPbBr 3 plasmonic-semiconducting nanocrystal heterostructures. These are obtained by simply mixing and annealing preformed plasmonic Au and CsPbBr 3 perovskite nanocrystals together at a threshold reaction temperature, which leads to multiple axial approaches of Au to CsPbBr 3 , leading to several possible interfacial junctions. Atomic-resolution electron microscopy reveals lattice-matched multifacet-selective coupling between cubic Au and orthorhombic CsPbBr 3 . Density functional theory identifies the energetically favorable interfacial",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsnano.6c10817",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c08149",
+   "doi": "10.1021/acsomega.6c08149",
+   "title": "Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of Neurofilament Light Chain",
+   "authors": "Hussaini Adam, Mohd Yazed Ahmad, Fatimah Ibrahim, Subash C. B. Gopinath, and Tijjani Adam",
+   "abstract": "Abstract Neurofilament light chain (NfL) is a clinically important biomarker for the early diagnosis and monitoring of neurodegenerative disorders; however, the analytical performance of electrochemical biosensors is often compromised by biofouling, nonspecific adsorption, and unstable interfacial electron-transfer processes in biological media. In this study, an antifouling electrochemical aptasensor was developed by integrating a polyethylene glycol (PEG)/Nafion antifouling nanointerface with a gold nanoparticle/graphene oxide (AuNPs/GO)-modified screen-printed carbon electrode (SPCE) for sensitive NfL detection using Faradaic electrochemical impedance spectroscopy (EIS). The AuNPs/GO nanocomposite enhanced electron-transfer kinetics, while the PEG/Nafion coating stabilized Faradaic charge-transfer behavior by reducing nonspecific adsorption and improving interfacial stability. Compara",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsomega.6c08149",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Superfícies e sensores"
    ]
   },
   {
@@ -9203,6 +10358,40 @@
    "tags": [
     "Óptica e éxcitons",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsnano.6c14215",
+   "doi": "10.1021/acsnano.6c14215",
+   "title": "Electrically Programmed In-Sensor Masking Reservoir Computing Based on Reconfigurable WSe 2 Photodiodes",
+   "authors": "Zhou-Jie Zeng, Yinzhi Huang, Pengfei Wang, Chen Pan, Jingwen Shi, Yong Wang, Xiao-Yu Sun, Zhu-An Li, Yuekun Yang, Shi-Jun Liang, and Feng Miao",
+   "abstract": "Abstract Reservoir computing (RC) applied to optoelectronic sensors provides a promising pathway for the in situ processing of optical temporal features. Nevertheless, contemporary optoelectronic sensors are limited to basic temporal recognition and struggle with complex temporal processing tasks, largely owing to inadequate in situ feature resolution. In this work, we report an electrically programmed in-sensor masking RC strategy that substantially elevates the reservoir’s temporal feature resolution. We incorporate an electrically programmed in-sensor masking mechanism into split-gate WSe 2 photodiodes functioning as RC node devices. By electrostatically coupling the device’s ambipolar photoresponse with its fading memory dynamics, the critical masking operation of RC is natively integrated into the optoelectronic conversion dynamics. We demonstrate the computational efficiency of thi",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsnano.6c14215",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c11972",
+   "doi": "10.1021/acsomega.6c11972",
+   "title": "Dual-Mode Detectivity Enhancement in Organic Photodetectors via Al- and Yb-Doped ZnO Interfacial Layers",
+   "authors": "Jaebum Jeong, Jae Min Jeon, Gun Woong Kim, and Jun Young Kim",
+   "abstract": "Abstract Organic photodetectors (OPDs) have attracted considerable attention for next-generation optoelectronic applications owing to their mechanical flexibility, lightweight nature, tunable optical absorption, and compatibility with low-temperature solution processing. However, their practical performance is strongly limited by dark current, which determines the noise floor and specific detectivity, particularly under reverse-bias operation. In this study, low-temperature-processed ZnO, Al-doped ZnO (AZO), and Yb-doped ZnO (YZO) interfacial layers were systematically investigated as charge-selective layers for mode-dependent dark-current control in OPDs. The doped ZnO layers maintained high optical transparency while modulating the electronic structure, improving interfacial uniformity, and enhancing charge-transport characteristics. In photodiode-mode OPDs, AZO and YZO effectively red",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsomega.6c11972",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
    ]
   },
   {
@@ -9538,6 +10727,22 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c10142",
+   "doi": "10.1021/acsomega.6c10142",
+   "title": "Digital Light Processing 3D Printing of Biocompatible Poly(vinyl alcohol)-Based Hydrogels",
+   "authors": "Francesco Schimmenti, Pompeo Marco Gaudiosi, Annalisa Chiappone, Candido Fabrizio Pirri, Ignazio Roppolo, and Francesca Frascella",
+   "abstract": "Abstract Hydrogels are three-dimensional polymeric networks that have attracted significant interest in the biomedical field for their exceptional capacity to absorb and retain large amounts of water while maintaining mechanical integrity. These features make them particularly attractive for tissue-engineering and regenerative-medicine applications. Hydrogels can be fabricated from both natural and synthetic polymers. Among the synthetic materials, poly(vinyl alcohol) (PVA) is widely employed due to its biocompatibility, hydrophilicity, and tunable mechanical properties. Although the conventional techniques used for the fabrication of PVA-based hydrogels are well-established, they suffer from limitations in terms of reproducibility and structural complexity of the products. For these reasons, additive manufacturing (AM) has emerged as a powerful strategy to overcome these limitations by ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acsomega.6c10142",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1021/acsanm.6c04406",
    "doi": "10.1021/acsanm.6c04406",
    "title": "Piezoelectric Quantum Spin Hall Phases in MXH (M = In, Tl; X = As, Sb, Bi) Monolayers with High Mobility and Strain-Tunable Optical Properties: Implications for Flexible, Mechanically Responsive Nanodevices",
@@ -9659,6 +10864,57 @@
    ]
   },
   {
+   "id": "10.1021/acsnano.6c15412",
+   "doi": "10.1021/acsnano.6c15412",
+   "title": "Hot Carriers in Balance: Molecularly Functionalized Nanogaps Resolve Wavelength-Dependent Plasmonic Charge Generation",
+   "authors": "Ishaan Lohia, Santiago Rodríguez-Jiménez, Charlie Readman, Christine Joy Querebillo, Rowena Davies, Gregory Q. Wallace, Diksha Mittal, Duncan Graham, Erwin Reisner, and Bart de Nijs",
+   "abstract": "Abstract Hot-carrier generation in plasmonic nanostructures offers a route to extend photocatalysis into the near-infrared (NIR), yet the mechanisms governing their generation, extraction, and preservation remain unclear. Here, we utilize molecularly functionalized nanogap films to reveal the wavelength-dependent generation of plasmonic charge carriers and the important role of interfacial chemistry. Monolayer aggregates (MLAggs) of 20–70 nm gold nanoparticles are self-assembled using bespoke spacer molecules to form ∼1 nm nanogaps. Extreme optical confinement within more than 10 10 nanogaps enables ultrathin (∼20 nm) MLAggs to achieve broadband absorption approaching 60% from the visible to NIR range. We utilize electrochemical photovoltage spectroscopy (EC-PVS), which combines visible–NIR spectral resolution with open-circuit photovoltage measurements, to map steady-state plasmonic car",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsnano.6c15412",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsnano.6c11172",
+   "doi": "10.1021/acsnano.6c11172",
+   "title": "Dual Channel Wearable Microneedle Sensors with Hierarchical Catalytic Interfaces for Continuous Uric Acid and Glucose Monitoring in Interstitial Fluids",
+   "authors": "Min Hu, Guanyu Mu, Shanting Li, Chen Xiao, Hengrui Zhang, Dan Wang, Yankun Guo, Fei Xiao, and Yimin Sun",
+   "abstract": "Abstract Continuous, simultaneous monitoring of uric acid (UA) and glucose (Glu) is essential for the precise management of chronic metabolic disorders. However, current wearable microneedle sensor arrays for multibiomarker analysis in biofluids remain limited by insufficient system integration, poor interfacial stability, and inadequate practical validation. Herein, we developed an interface-stable wearable microneedle platform for simultaneous, real-time monitoring of UA and Glu in interstitial fluid (ISF) during daily activities in human volunteers. The platform enables multianalyte electrochemical sensing through dual-channel-functionalized microneedle electrodes and supports wireless real-time readout. For UA detection, a nickel-ferrocene metal–organic framework (NiFc-MOF) anchored on hollow mesoporous carbon spheres (HMCS) was covalently coupled to the microneedle electrode through",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsnano.6c11172",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c06372",
+   "doi": "10.1021/acsomega.6c06372",
+   "title": "Enzyme-Based Biochip Sensor for Impedimetric Detection of Penicillin-Derivatives in Water",
+   "authors": "Sapna Sudan, Sreymean Ngok, Bengt Danielsson, Magnus Willander, and Sunil Bhand",
+   "abstract": "Abstract The rapid and precise detection of antibiotic residues in water bodies is crucial in minimizing their impact on the emergence of antibiotic resistance, as well as personalizing infection treatment regimes. This study reports the development of an enzymatic biosensor specifically designed for detecting penicillin-derived β-lactam antibiotics in packaged drinking water. An α-Fe 2 O 3 /ZnO composite nanostructured thin film coated on an FTO chip was modified with a 16PHA (16-Phosphonohexadecanoic acid) cross-linker. β-Lactamase enzyme from P. aeruginosa, recombinant expressed in E. coli, was selected as a biocatalytic receptor for group-specific detection of selected penicillin-derived β-lactam antibiotics in a water matrix. Effective immobilization of the enzyme was achieved, and the apparent half-saturation constant (K 0.5 ) was determined from Hill plots using a label-free elect",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsomega.6c06372",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1088/2632-2153/aec2a2",
    "doi": "10.1088/2632-2153/aec2a2",
    "title": "Generative pseudo-force fields for molecular generation",
@@ -9707,6 +10963,86 @@
    ]
   },
   {
+   "id": "10.1021/acsnano.6c13980",
+   "doi": "10.1021/acsnano.6c13980",
+   "title": "New Chiroptical Engineering Opportunities with Apparent Circular Dichroism",
+   "authors": "Andrew Salij, Evan Smith, Chientzu Lin, Randall H. Goldsmith, and Roel Tempelaar",
+   "abstract": "Abstract Chiroptical interactions, meaning the differential response of matter to left- and right-handed circularly polarized light, have emerged as both structural probes and compelling handles for photonic and optoelectronic engineering. While chiroptical signals typically arise from optical activity in isotropic solutions, the structural anisotropy inherent to solid-state materials unlocks an entirely distinct mechanism: the interference of linear dichroism and linear birefringence, giving rise to what is known as apparent circular dichroism (ACD). This mechanism may proceed purely through electric dipolar interactions, enabling chiroptical responses far exceeding those of optical activity, and manifests across a remarkably broad range of materials. Here we provide a comprehensive account of ACD, tracing its theoretical foundations, historical arc from measurement artifact to recogniz",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsnano.6c13980",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10172",
+   "doi": "10.1021/acsomega.6c10172",
+   "title": "Continuous Flow Synthesis of Aripiprazole Using High-Throughput Experimentation as a Guide",
+   "authors": "Shadwa Eldosuky, Louden Macaig, and David H. Thompson",
+   "abstract": "Abstract Aripiprazole is an essential third-generation antipsychotic drug that is primarily used for the treatment of schizophrenia. Its indication expanded owing to its favorable safety profile and efficacy in mood disorders such as bipolar depression and pediatric irritability associated with autism spectrum disorders. Currently, they it is also being investigated for its anticancer properties. Increased demand for the drug has triggered occasional market shortages, highlighting the importance of a stable aripiprazole supply for clinical and research purposes. In this work, we have developed two different hybrid flow syntheses of aripiprazole from the readily available 1,2,3-trichlorobenzene precursor using insights from high-throughput experimentation (HTE) to guide route scouting. Aripiprazole was produced in 29% overall yield over a three-step flow sequence in Route A. The overall s",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsomega.6c10172",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.5c08769",
+   "doi": "10.1021/acsomega.5c08769",
+   "title": "Application of Machine Learning and FTIR-ATR to Identify Glycerol Origin in Cosmetic Products",
+   "authors": "Aliya Afnan Mohd Nasir, Amalia Mohd Hashim, Muhamad Shirwan Abdullah Sani, Emilia Abdulmalek, Shuhaimi Mustafa, Yanty Noorzianna Abdul Manaf, Nor Azura Husin, and Nor Nadiha Mohd Zaki",
+   "abstract": "Abstract Glycerin (glycerol) is a common ingredient in cosmetic products and may originate from plant, animal, or synthetic sources, raising provenance concerns for consumers with specific religious, dietary, or health requirements. This internally validated proof-of-concept study evaluated the feasibility of identifying glycerol origin using Fourier transform infrared (FTIR) spectroscopy combined with machine learning (ML). Principal component analysis (PCA) identified 174 discriminative spectral bands associated with origin-related variation within the ranges 663–674, 1504–1562, 2325–2361, and 3648–3713 cm –1 , which were used for subsequent unsupervised and supervised analyses. Hierarchical cluster analysis (HCA) distinctly grouped porcine-derived glycerol, while other clusters showed partial overlap between animal-derived glycerol (AG) and plant-derived glycerol (PG). Supervised clas",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsomega.5c08769",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c05397",
+   "doi": "10.1021/acsomega.6c05397",
+   "title": "Defect-Mediated Thermal Stability and Near-Infrared Photoluminescence Emissions in Mn-Doped Citrate-Coated Fe 3 O 4 Nanoparticles",
+   "authors": "Ashna Poulose, Nafih K. A., Sharanakumar T. M., Sreedevi S., Peediyekkal Jayaram, Prashanth Kumar P. N., Prasoon Prasannan, Devendra Kumar, Amana Sherin U, Ananjana Vinod, Anith M Thomas, Goutam Kumar Chandra, and Pramod K. S.",
+   "abstract": "Abstract This study examines the impact of manganese (Mn) doping and citric acid (CA) surface functionalization on the structural, thermal, and optical properties of magnetite (Fe 3 O 4 ) nanoparticles synthesized using a coprecipitation approach. To establish clear structure–property connections, an array of characterization techniques was used, including XRD, DLS, SEM, HRTEM, FTIR, VSM, TGA/DSC, and photoluminescence (PL) spectroscopy. The study confirmed the successful fabrication of cubic spinel Mn-containing Fe 3 O 4 nanoparticles. Furthermore, TGA/DSC research revealed that Mn-doping improved the thermal stability of the crystal lattice while decreasing the maghemite-to-hematite phase transition temperature. CA coating and Mn-doping were found to significantly alter the PL emission of Fe 3 O 4 nanoparticles. These results align with existing literature on surface-state formation th",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsomega.6c05397",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10787",
+   "doi": "10.1021/acsomega.6c10787",
+   "title": "Sulfonamide p K a Estimation Using Machine Learning and Semiempirical Quantum Chemistry Descriptors",
+   "authors": "Joku̅bas Preikša and Daumantas Matulis",
+   "abstract": "Abstract Primary sulfonamides are high-affinity human carbonic anhydrase inhibitors that deprotonate upon binding; their p K a values are therefore needed to estimate intrinsic binding constants. We evaluated p K a prediction for 177 sulfonamides using conformer-ensemble GFN2-xTB calculations with ALPB water solvation. The Boltzmann-weighted S–N bond length gave r = 0.836 and MAE = 0.328 p K a units in 5-fold out-of-fold prediction. Combining GFN2 and AM1 S–N lengths increased r to 0.866 (MAE = 0.290). Scaffold-grouped MAE was 0.303; imposed independent uniform ± 0.020 Å bond-length errors raised refit MAE to 0.491. PLS regression on the complete 1166-feature GFN2-xTB descriptor set gave the highest internal point estimate ( r = 0.897, R 2 = 0.802, and MAE = 0.256). An exploratory post hoc screen retained the nitrogen atomic quadrupole as a low-correlation candidate complement to the S–N",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsomega.6c10787",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1021/acsaelm.6c02208",
    "doi": "10.1021/acsaelm.6c02208",
    "title": "A Room-Temperature Terahertz Photodetector with High Stability and Polarization Sensitivity Based on MXene/Metasurface",
@@ -9721,6 +11057,22 @@
    "tags": [
     "2D",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c07560",
+   "doi": "10.1021/acsomega.6c07560",
+   "title": "Explainable Machine Learning Models for Predicting Hydrate Formation Temperature in Multi-Ions Systems: A Comparative and Optimization Study",
+   "authors": "Mahmood Riyadh Atta, Akram Fadhl Al-Mahmodi, Siak Foo Khor, and Bhajan Lal",
+   "abstract": "Abstract Prediction of the hydrate formation temperature is a vital component of flow assurance, hydrate risk management, and safe operation of oil and gas systems under salty and high-pressure conditions. This research paper builds on an explainable machine-learning model to predict the hydrate formation temperature in multicomponent aqueous systems with pressure and individual ion concentrations as input variables. The data set was assembled based on published experimental studies in the past and transformed bulk salt concentrations into ion-based concentrations expressed in ppm, including Na + , K + , NH 4 + , Zn 2+ , Ca 2+ , Mg 2+ , Cl – , Br – , I – , HCOO – , CO 3 2– , and SO 4 2– . We tested six regression algorithms: Extra Trees Regressor, HistGradientBoosting Regressor, Random Forest Regressor, Bagging Regressor, Decision Tree Regressor, and Gaussian Process Regressor. The train",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.1021/acsomega.6c07560",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
@@ -9777,6 +11129,24 @@
     "2D",
     "Óptica e éxcitons",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c09428",
+   "doi": "10.1021/acsomega.6c09428",
+   "title": "Graphene and Germanium Carbide Multistacking Layers as Anode Materials in Lithium-Ion Batteries: First-Principles Calculations",
+   "authors": "Waritsara Thajitr, Worasak Sukkabot, and Ralph H. Scheicher",
+   "abstract": "Abstract The search for and design of suitable anode materials are of critical importance for improving the performance of lithium-ion batteries. Stacking layers have attracted much attention to further improve anode performance. This study focuses on exploring the potential of multistacking layers built from either graphene or germanium carbide (GeC) as anode materials for lithium-ion batteries using both first-principles calculations based on density functional theory (DFT) and ab initio molecular dynamics (AIMD) simulations. The number of stacking layers and anode materials play vital roles in manipulating the electrochemical performance of the multistacking layers. All multistacking layers are found to be structurally stable as exhibited by their negative formation energies. The stability hierarchy follows the order: GeC-AA > GeC-AB > Graphene-AB. On the basis of the interlayer spaci",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acsomega.6c09428",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
    ]
   },
   {
@@ -9899,6 +11269,23 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c09693",
+   "doi": "10.1021/acsomega.6c09693",
+   "title": "General Rate Model of Nonisothermal Reactive Liquid Chromatography on Core–Shell Adsorbents with Competitive Dual-Site Tóth Adsorption",
+   "authors": "Muhammad Bilal, Sirajul Haq, Abuzar Ghaffari, and Ali Rashash R Alzahrani",
+   "abstract": "Abstract Core–shell particles shorten the intraparticle diffusion path in liquid chromatography. Depositing catalyst on the shell turns the packing into a chromatographic reactor, but the inert core removes active material along with retention capacity. We develop a general rate model for a nonisothermal fixed bed of core–shell particles carrying the reversible reaction C 1 ⇌ C 2 + C 3 under competitive dual-site Tóth equilibrium, retaining pore diffusion, film transfer, axial dispersion, adsorption and reaction enthalpies, Arrhenius kinetics, and a van’t Hoff equilibrium constant. The shell is mapped onto a unit interval via γ = (ρ – ρ c )/(1 – ρ c ), fixing the moving inner boundary and reducing the geometric correction to a single factor β –2 on the diffusion term. A Koren flux-limited finite-volume scheme handles the axial direction, coupled to a conservative spherical scheme on the",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acsomega.6c09693",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1021/acs.jcim.6c01713",
    "doi": "10.1021/acs.jcim.6c01713",
    "title": "Full-Length Structural Modeling of Mitofusins with AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into Oligomerization",
@@ -9912,6 +11299,42 @@
    "score": 3,
    "tags": [
     "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c12669",
+   "doi": "10.1021/acsomega.6c12669",
+   "title": "Reorientation-Enabled *NO 2 Protonation during Nitrate Reduction on Dual-Fe Sites",
+   "authors": "Zhe Zhang, Xiaoliang Wu, Shanshan Ni, Liang Zhao, Qin Jin, and Jin-Zhu Zhao",
+   "abstract": "Abstract Electrochemical nitrate reduction (NO 3 RR) to ammonia proceeds through proton-coupled transformations whose microscopic pathways are poorly captured by static end-point free-energy diagrams. This limitation is particularly important for *NO 2 hydrogenation, which is critical across several NO 3 RR systems but whose structural dynamics remain unclear. To address this issue, we use Fe 2 N x B y @G dual-metal sites as a tunable platform and combine explicit-water ab initio molecular dynamics (AIMD), machine-learning molecular dynamics, and orbital-resolved electronic-structure analyses to resolve a reorientation-enabled *NO 2 → *NO 2 H pathway. The initially O,O-coordinated *NO 2 intermediate undergoes molecular reorientation and coordination switching to an O,N-coordinated protonated precursor while one Fe–O interaction maintains interfacial anchoring. Proton transfer proceeds th",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsomega.6c12669",
+   "seen": "2026-12-16T18:57Z",
+   "score": 7,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c09629",
+   "doi": "10.1021/acsomega.6c09629",
+   "title": "Engineering Ex Situ Self-Assembled 2D Hollow BiOCl@MOF-Templated and Br-Modified Analogues for Advanced Photocatalysis: DFT Mechanism Insights and Toxicity Assessment",
+   "authors": "Cyrille Ghislain Fotsop, Livingstone Udofia, Alexandra Lieb, and Franziska Scheffler",
+   "abstract": "Abstract The growth of the pharmaceutical industry has led to increasing contamination of aquatic environments. This study highlights an innovative and improved approach to evaluating the photocatalytic performance of UiO-66 in its brominated form, (Zr)-UiO-66(Br/Br 2 ), obtained by substituting −H atoms with −Br/Br 2 followed by self-assembly with BiOCl, (Zr)-UiO-66@BiOCl and (Zr)-UiO-66(Br/Br 2 )@BiOCl, for the abatement of norfloxacin (NOR). Bromine substitution was investigated to tune the structural and optical properties of UiO-66, while BiOCl integration aimed to enhance its photocatalytic performance for NOR degradation. The hybrid materials were characterized by X-ray diffraction (XRD), Fourier-transform infrared (FTIR), energy dispersive X-ray (EDX), scanning electron microscopy (SEM), N 2 sorption analysis, Raman and ultraviolet–visible diffuse reflectance (UV–vis DRS) spectro",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsomega.6c09629",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
    ]
   },
   {
@@ -10034,6 +11457,23 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c08366",
+   "doi": "10.1021/acsomega.6c08366",
+   "title": "Boosting the Electrochemical Performance of Na 3 V 2 (PO 4 ) 3 Cathode via Dual-Site Substitution and rGO Enwrapping for Sodium-Ion Batteries",
+   "authors": "Lichen Zhao, Boxiang Ma, Qianling Cheng, Huifang Zhang, Juncheng Qi, and Rongchang Chen",
+   "abstract": "Abstract Sodium vanadium phosphate (Na 3 V 2 (PO 4 ) 3 , NVP) is recognized as a fascinating cathode candidate for sodium-ion batteries because of its robust NASICON-type framework, high operating voltage, and excellent thermal stability. However, its practical application is hampered by inferior rate capability and limited cycling lifespan caused by intrinsically low electronic conductivity and severe volume variation during repeated charge–discharge cycles. Herein, we proposed a synergistic strategy combining K + /Ni 2+ codoping with reduced graphene oxide (rGO) encapsulation via a facile sol–gel method followed by freeze-drying. The synergistic effect of K + /Ni 2+ codoping not only broadens the Na + diffusion channels but also enhances the structural stability of NVP. Meanwhile, the rGO network uniformly wraps the NVP particles, forming a continuous conductive matrix that facilitates",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsomega.6c08366",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1088/2632-2153/aebcc0",
    "doi": "10.1088/2632-2153/aebcc0",
    "title": "On-detector machine learning for beam-induced background rejection at a 10 TeV Muon collider",
@@ -10095,6 +11535,54 @@
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsnano.6c16081",
+   "doi": "10.1021/acsnano.6c16081",
+   "title": "Molecular-Reinforced Framework of FAPbI 3 Quantum Dots for High-Performance Near-Infrared Light-Emitting Diodes",
+   "authors": "Po Lu, Qi Liu, Rui Li, Danpeng Gao, Zhe Wang, Wenli Xin, Shuxuan Liao, Xiao Wu, Xinhui Lu, Yu Zhang, Zonglong Zhu, Dongxin Ma, Andrey L. Rogach, Xue Bai, Xiao Cheng Zeng, and Nan Li",
+   "abstract": "Abstract FAPbI 3 perovskite quantum dots (PQDs) exhibit great promise for next-generation optoelectronic devices owing to their excellent near-infrared (NIR) emission properties and low-cost solution processability. However, their soft lattice, characterized by dynamic [PbI 6 ] 4– octahedral vibrations, presents a fundamental barrier to efficient and stable NIR light-emitting diodes (LEDs). Here, we report a molecular lattice reinforcement strategy using 4-(trifluoromethyl)benzamidine hydrochloride (TFBH) as an in situ multifunctional surface modifier. Strong multisite interactions between TFBH and the PQD surface restrict dynamic fluctuations of the [PbI 6 ] 4– framework, while simultaneously passivating surface defects and suppressing ion migration. The synergistic effects of lattice reinforcement and surface passivation enable near-unity photoluminescence quantum yield, enhanced excit",
+   "journal": "ACS Nano",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsnano.6c16081",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c08397",
+   "doi": "10.1021/acsomega.6c08397",
+   "title": "Leave-One-Composition-Out Validated Tree-Ensemble Modeling of Frequency-Dependent Electrical Properties of CeO 2 –Polypyrrole Nanocomposites",
+   "authors": "Vishnuvardhan T K, Raghavendra S C, Rakshith V Bharadwaj, C. Basavaraja, Vijaykumar Kulkarni R, and M. V. N. A. Prasad",
+   "abstract": "Abstract Hybrid conducting polymer–oxide nanocomposites enable tunable dielectric polarization and electrical transport; however, identifying optimal compositions remains challenging due to nonlinear frequency–composition coupling. Here, polypyrrole (PPy)/CeO 2 nanocomposites (0–50 wt %) were synthesized via FeCl 3 -mediated oxidative polymerization and systematically investigated using structural, dielectric, and machine learning approaches. FTIR, XRD, and SEM confirm the incorporation of crystalline CeO 2 within the PPy matrix, leading to composition-dependent heterointerface formation. Broadband dielectric spectroscopy reveals strong low-frequency dispersion in dielectric constant, dielectric loss, and AC conductivity, governed by Maxwell–Wagner–Sillars polarization and correlated barrier hopping. Experimentally, 10 wt % CeO 2 exhibits the highest conductivity and dielectric loss, whe",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsomega.6c08397",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c09604",
+   "doi": "10.1021/acsomega.6c09604",
+   "title": "Small-Sample Melt Index Prediction for HDPE Processes Using Time-Delay Compensation, Data Augmentation, and Transfer Learning",
+   "authors": "Liangxiao Wei, Jinghui Gao, Jian Xi, Lei Guan, and Kai Zong",
+   "abstract": "Abstract Reliable prediction of key process quality variables under abnormal or fluctuating operating conditions is essential for stable operation in high-density polyethylene (HDPE) polymerization. Such conditions yield only limited effective samples, which restrict conventional data-driven models. This work develops a small-sample soft-sensing framework that integrates time-delay compensation, generative data augmentation, and transfer learning. An improved genetic algorithm with support vector regression estimates multidimensional delays between process variables and the melt index (MI), aligning process measurements with quality labels. A Wasserstein generative adversarial network enhanced with a maximum mean discrepancy regularizer (wmGAN) then generates synthetic samples in the aligned space, increasing the 276 real abnormal samples to 1656. Following the generate-then-fine-tune pr",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1021/acsomega.6c09604",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
@@ -10166,6 +11654,24 @@
    "tags": [
     "Alótropos de carbono",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c07845",
+   "doi": "10.1021/acsomega.6c07845",
+   "title": "The Role of Gamma Irradiation in Tailoring Carbon-Based Catalysts for Oxygen Reduction in Air-Cathodes: A Review",
+   "authors": "Humayrah Husna Juhari, Uzair Naeem, Nor Azmira Salleh, Subhrajit Konwar, Nor Fazila Mahamad Yusoff, Siti Nadiah M Sapihie, Fatin A’lia Mohd Bakri, Muhamed Abdul Fatah Muhamed Mukhtar, and Ahmad Azmin Mohamad",
+   "abstract": "Abstract Carbon-based catalysts have emerged as promising alternatives to noble-metal electrocatalysts for air-cathodes in metal-air batteries and fuel cells. Their limited intrinsic oxygen reduction reaction (ORR) activity and durability necessitate effective modification strategies. This review examines the role of gamma (γ) irradiation as a postsynthetic modification approach for carbon-based catalysts used in ORR. It discusses irradiation-induced structural and electronic changes, including defect generation, surface functionalization, pore development, and electronic structure tuning. These modifications increase active-site density, facilitate oxygen adsorption, and improve charge-transfer kinetics, leading to enhanced ORR activity, selectivity, and durability. It also highlighted the influence of irradiation dose and processing conditions, emphasizing the need for optimized irradi",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1021/acsomega.6c07845",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
    ]
   },
   {
@@ -10322,6 +11828,40 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c10894",
+   "doi": "10.1021/acsomega.6c10894",
+   "title": "Theoretical Investigation into the Nitrogen Reduction Reaction on Mo,S-Doped Graphene",
+   "authors": "Wentao Xue, Yingqi Li, Haiyan Wei, and Jiawei Xu",
+   "abstract": "Abstract The electrochemical nitrogen reduction reaction (NRR) is proposed to be one of the most promising and practical methods to synthesize ammonia in ambient environments. Single-atom catalysts have been investigated broadly from both experimental and theoretical points of view. In this article, a series of molybdenum- and sulfur-codoped graphene structures (dopants: MoS n , n = 1–3) are studied to evaluate their performance in the NRR. Energy and wave function analysis results show that the side-on N 2 configuration on MoS n @gra shows better potential. At the same time, the side-on configuration is extraordinarily stable in Mo,S-doped graphene ( Mo-gra-1 ) with a proportion of 97.07% calculated by Boltzmann distribution. Furthermore, Mo-gra-1 possesses the best coordination environment among the selected structures, showing the best performance with merely 0.20 V applied potential ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1021/acsomega.6c10894",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c10430",
+   "doi": "10.1021/acsomega.6c10430",
+   "title": "Controlling the Ligand Spin of Surface-Adsorbed Double-Decker Phthalocyaninato Complexes: Suggestions Based on Theoretical Calculations",
+   "authors": "Rikuya Hirota, Kohei Tada, Kazuki Ikenaga, Keiichi Katoh, Ryohei Kishi, and Yasutaka Kitagawa",
+   "abstract": "Abstract Single-molecule magnetic materials, with potential applications in molecular memory and quantum bits, have been synthesized using ligands that possess electronic spins. Unpaired electrons on ligands are strongly affected by substrate adsorption, and these electrons are transferred to the substrate; however, the mechanism behind this phenomenon remains unclear. To fully leverage the sophisticated molecular design, insight is required into how to mitigate this undesirable substrate-adsorption effect. In this study, the effects of adsorption on unpaired electrons of the ligand were investigated using density functional theory, whereby practical approaches are suggested for controlling the magnetic properties of double-decker phthalocyaninato (MPc 2 ) complexes as representative single-molecule magnetic materials via surface engineering. The key aspect of these approaches is to decr",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1021/acsomega.6c10430",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
    "id": "10.1021/acs.jpcc.6c06549",
    "doi": "10.1021/acs.jpcc.6c06549",
    "title": "High-Performance Near-Infrared Photodetectors Based on Solution-Processed Mesoporous-TiO 2 /SnS Photodiodes",
@@ -10402,6 +11942,22 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c09761",
+   "doi": "10.1021/acsomega.6c09761",
+   "title": "Piezoelectric Biomaterials as Self-Powered Bioelectrical Modulators Enabling Pathological Microenvironment Remodeling for Bone Regeneration",
+   "authors": "Yuping Huang, Xiuqing Wang, Huilin Huang, Yanli Huang, and Xiaojing Huang",
+   "abstract": "Abstract Under pathological conditions such as metabolic disorders, infections, or tumors, bone tissues exhibit impaired regenerative capacity associated with disrupted bioelectrical signaling. As self-powered bioelectrical modulators, piezoelectric biomaterials can address this challenge by harvesting biomechanical energy from body movements and converting it into bioelectrical stimulation, offering a promising strategy for pathological bone regeneration. Through biomimetic electromechanical regulation, immunomodulation, and metabolic reprogramming, piezoelectric materials actively remodel the microenvironment and promote bone regeneration. This review systematically outlines the common pathological features associated with bone defects under diverse disease conditions. It then discusses the molecular mechanisms through which piezoelectric stimulation regulates biological responses, inc",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1021/acsomega.6c09761",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
    "id": "10.1021/acs.jpclett.6c03254",
    "doi": "10.1021/acs.jpclett.6c03254",
    "title": "Precise Tuning of the Coordination Environment in Single-Atom Catalysts through an Edge Functionalization Approach",
@@ -10418,6 +11974,25 @@
     "ML e IA",
     "Métodos DFT",
     "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c08275",
+   "doi": "10.1021/acsomega.6c08275",
+   "title": "High-Throughput DFT Screening of Quantum Capacitance in 1024 Two-Dimensional Chalcogenides with Unsupervised Materials Classification",
+   "authors": "Gabriel C. Bueno, Rafael L. H. Freire, Tapasendra Adhikary, Ronaldo C. Prati, and Juarez L. F. Da Silva",
+   "abstract": "Abstract Two-dimensional transition-metal chalcogenides provide a chemically tunable platform for supercapacitor electrodes, but low intrinsic quantum capacitance can limit charge uptake within practical bias windows. To quantify this electronic constraint, we combined high-throughput density functional theory calculations with unsupervised machine learning and evaluated quantum-capacitance-driven surface charge accumulation for 1024 two-dimensional chalcogenides under gate potentials from −2 to 2 V, treated as rigid shifts of the electronic chemical potential in an electrolyte-free rigid-band model. The resulting rankings separate hole-accumulating (ϕ G < 0) and electron-accumulating (ϕ G > 0) operating regimes and reveal family-level trends; in electrochemical terms, ϕ G > 0 corresponds to a negatively charged (cathodically polarized) electrode, and ϕ G < 0 corresponds to a positively ",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acsomega.6c08275",
+   "seen": "2026-12-16T18:57Z",
+   "score": 9,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT",
     "Catálise e energia"
    ]
   },
@@ -10629,6 +12204,23 @@
    ]
   },
   {
+   "id": "10.1021/acsomega.6c08979",
+   "doi": "10.1021/acsomega.6c08979",
+   "title": "Fabrication of Large-Pore Volume Phosphorus-Doped Porous Carbon Spheres Derived from tert -Butyl Alcohol and Formaldehyde for the Removal of Rhodamine B",
+   "authors": "Shangjing Zeng, Yilin Wang, Jie Shi, Mingyao Chen, Maosheng Zhang, Xuejian Sun, Shengshu Ai, and Dejun Bian",
+   "abstract": "Abstract Hierarchical carbon materials containing both bimodal mesoporous and macroporous structures have enhanced properties with controlled morphology. In this paper, phosphorus-doped porous carbon microspheres (PMCSs) derived from the carbon deposition reaction were obtained by a novel and feasible template approach at a low temperature range of 300–500 °C, with tert -butyl alcohol and formaldehyde as carbon sources and P-impregnated commercial silica gel as the template, catalyst, and phosphorus source. More importantly, the obtained PMCSs with spherical morphology possess abundant mesopores, high specific surface areas (692 m 2 g –1 ), and ultrahollow carbon frameworks (5.83 cm 3 g –1 ), as well as phosphorus doping (0.34 wt %) in the carbon matrix. Due to these merits, PMCSs were investigated as adsorbents for the removal of Rhodamine B (RhB) and exhibited excellent adsorption perf",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acsomega.6c08979",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1103/r397-cxtl",
    "doi": "10.1103/r397-cxtl",
    "title": "Embedding stochastic dynamics in latent manifolds of recurrent neural networks",
@@ -10703,6 +12295,54 @@
    "date": "2026-11-25",
    "url": "https://doi.org/10.1021/acsanm.6c04474",
    "seen": "2026-12-14T03:05Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c08392",
+   "doi": "10.1021/acsomega.6c08392",
+   "title": "Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach",
+   "authors": "Mohammad Behdad Jamshidi, Morteza Jamshidi, Omid Moztarzadeh, Vahid Yaghoubi Naei, and Brian F. Yates",
+   "abstract": "Abstract Accurate characterization of targeted nanomedicine transport kinetics remains a challenge in cancer therapeutics due to sparse, noisy experimental biodistribution data. Conventional models separate simulation from parameter estimation and often fail to capture the multiphase uptake and prolonged matrix retention of targeted macromolecular carriers within the tumor microenvironment. Here, we present a physics-informed neural network (PINN) architecture serving as a continuous gray-box tool, a differentiable digital twin (DT), to address parameter identifiability challenges in cancer nanomedicine kinetics. The framework integrates a reduced-order phenomenological physical prior with Deep Galerkin Method (DGM) layers, residual-based attention, and self-adaptive loss scaling to ensure optimization stability while preserving structural mass balances. Validated on an ultrasparse, eigh",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acsomega.6c08392",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c07550",
+   "doi": "10.1021/acsomega.6c07550",
+   "title": "Machine Learning-Based Prediction of the BDDCS: A Comparative Study with Stacking Models",
+   "authors": "Xingrui He, Yan Liu, Zeneng Cheng, and Feifan Xie",
+   "abstract": "Abstract The biopharmaceutics drug disposition classification system (BDDCS) is widely used to characterize drug disposition and support decision-making during drug development. However, experimental determination of BDDCS classes is labor-intensive, and existing machine learning approaches often exhibit reduced predictive performance for underrepresented classes due to severe class imbalance. To address this challenge, a curated data set comprising 1,073 orally administered drugs was used, and conditional stacking models were developed by sequentially predicting drug solubility and the extent of metabolism. Following Boruta-based feature selection, model performance was evaluated using 10-fold cross-validation and a stratified holdout test set (n = 215), and descriptor contributions were investigated using SHAP analysis. Among all baseline and nonconditional ensemble models, the solubil",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acsomega.6c07550",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c11403",
+   "doi": "10.1021/acsomega.6c11403",
+   "title": "Localized Surface Plasmon Resonance in Doped Semiconductor Nanocrystals Survives under High-Temperature Annealing",
+   "authors": "Min Jeong Park, Elizaveta Tiukalova, and Shin Hum Cho",
+   "abstract": "Abstract Tin doped indium oxide (Sn:In 2 O 3 ) nanocrystals have attracted increasing attention as semiconductor-based plasmonic materials because their free-carrier concentration and localized surface plasmon resonance (LSPR) characteristics can be tuned through doping, structural control, and postligand treatment processes. However, the thermal stability of nanocrystal-based Sn:In 2 O 3 structures under high temperature conditions remains insufficiently understood, despite its importance for infrared optoelectronic and high-temperature semiconductor device processing applications. In this study, Sn:In 2 O 3 nanocrystalline thin films were fabricated on Si substrates by spin coating and annealed from 25 to 1000 °C to investigate thermally induced structural, chemical, and plasmonic-property evolution. FTIR combined with Drude model fitting was used to evaluate the infrared plasmonic res",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acsomega.6c11403",
+   "seen": "2026-12-16T18:57Z",
    "score": 3,
    "tags": [
     "Óptica e éxcitons"
@@ -10831,6 +12471,24 @@
    "tags": [
     "Óptica e éxcitons",
     "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsomega.6c08030",
+   "doi": "10.1021/acsomega.6c08030",
+   "title": "Coupling NO Activation with CO–Driven Site Regeneration: Oxygen-Tolerant CO-SCR over Ru–Pt/Al 2 O 3 Catalysts",
+   "authors": "Dikra Bakhchin, Rajesh Ravi, Elhachmi Essadiqi, and Mustapha Faqir",
+   "abstract": "Abstract Low-temperature CO-assisted selective catalytic reduction of NOx under oxygen-rich conditions remains limited by competitive CO oxidation, oxygen-induced active-site blocking, and the high noble-metal demand of conventional Pt-based catalysts. Here, a Ru@Pt/Al 2 O 3 catalyst comprising partially alloyed Pt–Ru nanoparticles was developed to couple efficient NO activation with rapid regeneration of oxygen-covered active sites. Comprehensive physicochemical characterization, temperature-programmed measurements, kinetic analysis, and density functional theory calculations demonstrate that the Ru@Pt interfacial interaction modifies the electronic structure of the surface Pt sites, shifts the d-band center, and optimizes the adsorption energies of NO*, CO*, and O* intermediates. The partially alloyed architecture consequently enhances low-temperature NOx conversion and N 2 selectivity",
+   "journal": "ACS Omega",
+   "editora": "ACS",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1021/acsomega.6c08030",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
    ]
   },
   {
