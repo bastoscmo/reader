@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Journal club · Conversa da semana</title>
+  <link>https://bastoscmo.github.io/journal-club/podcast/</link>
+  <language>pt-br</language>
+  <description>Conversa semanal sobre os cinco artigos mais relevantes da seleção do Journal club, com a física de base explicada de forma didática. Roteiro e vozes gerados com IA.</description>
+  <itunes:category text="Science"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+   <title>Ep. 1 · Éxcitons, plásmons e a física por trás da torção</title>
+   <description>Dora e Alex conversam sobre os cinco artigos de destaque da semana de 14 a 18 de dezembro: o BSE+ para éxcitons e plásmons em 2D, polaritons moiré num estado ligado no contínuo, shift current em MoS2 torcido, potenciais de ML para catálise e a parada automática no Monte Carlo de difusão. Com a física de base explicada em cada bloco.</description>
+   <enclosure url="https://bastoscmo.github.io/reader/podcast/2026-12-14.mp3" length="13557455" type="audio/mpeg"/>
+   <guid isPermaLink="false">journal-club-podcast-2026-12-14</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 -0300</pubDate>
+   <link>https://bastoscmo.github.io/journal-club/podcast/#2026-12-14</link>
+   <itunes:duration>1694</itunes:duration>
+  </item>
+ </channel>
+</rss>
