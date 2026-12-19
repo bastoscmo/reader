@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:58Z",
+ "updated": "2026-12-19T19:51Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -352,19 +352,19 @@
   {
    "nome": "J. Mater. Sci.",
    "ok": true,
-   "itens": 0,
+   "itens": 20,
    "via": "rss"
   },
   {
    "nome": "J. Mol. Model.",
    "ok": true,
-   "itens": 0,
+   "itens": 20,
    "via": "rss"
   },
   {
    "nome": "Discover Materials",
    "ok": true,
-   "itens": 0,
+   "itens": 20,
    "via": "rss"
   },
   {
@@ -2883,6 +2883,22 @@
    "date": "2026-12-19",
    "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002746?dgcid=rss_sd_all",
    "seen": "2026-12-19T18:42Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-01104-5",
+   "doi": "10.1007/s43939-026-01104-5",
+   "title": "Piezocatalytic degradation of multicomponent dyes using Bi12TiO20",
+   "authors": "",
+   "abstract": "Bi12TiO20 was prepared by solid-state synthesis method, and its piezocatalytic degradation performance was assessed using methylene blue (MB), rhodamine B (RhB), methyl violet (MV), and methyl orange (MO) dyes. Bi12TiO20 exhibited excellent piezocatalytic activity of 89% for MO and 90% for RhB degradation within 100 min. Additionally, it degraded 77% of MV and 52% of MB over the same duration. The corresponding pseudo-first-order rate constants obtained were 0.0022, 0.0021, 0.0015, and 0.0007 min− 1 for RhB, MO, MV, and MB dye, respectively. The scavenger tests revealed the primary reactive oxygen species responsible for degradation was superoxide radical (•O2−). The contributions of hydroxyl (•OH)radical and holes (h+)were also significant for the piezocatalytic dye degradation. Further, degradation performance was also evaluated in binary, ternary, and a mixture of the above-mentioned ",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-19",
+   "url": "https://doi.org/10.1007/s43939-026-01104-5",
+   "seen": "2026-12-19T19:51Z",
    "score": 3,
    "tags": [
     "Catálise e energia"
@@ -6272,6 +6288,22 @@
    ]
   },
   {
+   "id": "10.1007/s10853-026-14313-3",
+   "doi": "10.1007/s10853-026-14313-3",
+   "title": "Cellulose butyrate films with enhanced ionic conductivity for high-performance separators in lithium-ion batteries application",
+   "authors": "",
+   "abstract": "Soluble cellulose derivatives have been widely employed in research of lithium-ion battery separators owing to their excellent film-forming ability and thermal stability. However, the ionic conductivity of as-formed films is relatively low. To obtain cellulose-based separators with high ion conductivity, in this study, microcrystalline cellulose was modified with butyryl chloride followed by solvent casting and phase inversion. The generated cellulose butyrate (CB) film showed excellent liquid electrolyte uptake due to its high porosity and affinity to the electrolyte. The ionic conductivity of the CB film reached 0.77 mS cm−1, which was higher than that of reported soluble cellulose derivatives-fabricated separators. In particular, the CB film exhibited better discharge capacity and cycling stability (capacity retention of 95.4% after 200 cycles at 0.5 C.) than that of the PP-PE-PP sepa",
+   "journal": "J. Mater. Sci.",
+   "editora": "Springer",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1007/s10853-026-14313-3",
+   "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.48550/arXiv.2612.19205",
    "doi": "10.48550/arXiv.2612.19205",
    "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
@@ -7752,6 +7784,38 @@
    ]
   },
   {
+   "id": "10.1007/s10853-026-14169-7",
+   "doi": "10.1007/s10853-026-14169-7",
+   "title": "Catalytic decolorization of azo dye DB6 by Fe–Mn–Cr–Ni-based high-entropy alloys",
+   "authors": "",
+   "abstract": "Azo dyes are widely used in industrial applications but pose serious environmental risks due to their persistence and toxicity. In this study, Fe40Mn20Cr20Ni20, Fe40Mn19Cr20Ni20Mo1 ribbons, and Fe40Mn19Cr20Ni20Mo1 microwires were employed as catalysts for the decolorization of Direct Blue 6 (DB6) via a Fenton-like process. Among them, the Mo-doped microwire exhibited the highest catalytic activity and stability, achieving superior decolorization efficiency under optimized conditions. The effects of key parameters, including H2O2 dosage, pH, and initial dye concentration, were systematically investigated. The decolorization followed pseudo-first-order kinetics and was significantly enhanced under acidic conditions (pH = 3). Structural characterization confirmed that the alloys maintained stable FCC phases during the reaction, while electrochemical and XPS analyses revealed that Fe and Mn ",
+   "journal": "J. Mater. Sci.",
+   "editora": "Springer",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1007/s10853-026-14169-7",
+   "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s10853-026-14301-7",
+   "doi": "10.1007/s10853-026-14301-7",
+   "title": "Modulating interfacial charge migration via in situ coupling g-C3N4 quantum dots with europium-based MOFs toward high efficient visible-light photocatalytic elimination",
+   "authors": "",
+   "abstract": "Abstract The escalating contamination of water bodies by antibiotics and chlorophenols has become a pressing environmental concern, endangering ecological stability and human health. Developing eco-friendly, cost-effective, and high-efficiency water purification technologies is therefore imperative. In this work, a series of g-C3N4 quantum dots (QDs)/europium-based metal–organic framework (EuMOFs) composite photocatalysts with varying g-C3N4 QDs loadings (10, 15, and 20%) were successfully fabricated via an in situ growth approach. The photocatalytic performance of the composites was evaluated by degrading tetracycline (TC) under visible-light illumination. The results demonstrated that the 15% g-C3N4 QDs/EuMOFs composite exhibited the superior photocatalytic activity, achieving complete degradation (100%) of TC within 140 min. The rate constant for TC degradation by the 15% composite wa",
+   "journal": "J. Mater. Sci.",
+   "editora": "Springer",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1007/s10853-026-14301-7",
+   "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1103/l6z8-4v33",
    "doi": "10.1103/l6z8-4v33",
    "title": "Layer-selective chirality switch in bilayer graphene intercalated by Janus monolayers",
@@ -9116,6 +9180,22 @@
    "score": 3,
    "tags": [
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1007/s10853-026-14293-4",
+   "doi": "10.1007/s10853-026-14293-4",
+   "title": "Metal–organic framework/covalent organic framework heterojunction with boosted charge separation for photocatalytic CO2 reduction",
+   "authors": "",
+   "abstract": "Electron–hole recombination can limit CO2 photoreduction by covalent organic frameworks (COFs). We grew tripyridyltriazine-containing Tp-TAPyT-COF on preformed UiO-66-NH2, a zirconium-based metal–organic framework (MOF), to test whether in situ growth improves CO production relative to physical mixing. Electron microscopy showed MOF nanocrystals dispersed in the COF matrix, with thin COF layers wrapping parts of the particles. Of five nominal MOF/COF feed ratios, 4:6 gave the highest CO yield under visible light. In a gas–solid reactor containing CO2 and water vapor, this composite produced CO at 109.20 μmol g−1 h−1 without an added sacrificial agent or photosensitizer. This rate was 3.5 times that of the parent COF and 1.42 times that of a 4:6 physical mixture of the parent powders. The dark, Ar and catalyst-free controls each gave less than 3% of the CO rate measured with the illuminat",
+   "journal": "J. Mater. Sci.",
+   "editora": "Springer",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1007/s10853-026-14293-4",
+   "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
    ]
   },
   {
@@ -12480,6 +12560,22 @@
    "score": 3,
    "tags": [
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1007/s43939-026-00985-w",
+   "doi": "10.1007/s43939-026-00985-w",
+   "title": "Tribological performance of additively manufactured PEEK composites under multidirectional articulation relevant to orthopaedic bearings",
+   "authors": "",
+   "abstract": "Additive manufacturing (AM) of polyetheretherketone (PEEK) has emerged for producing patient specific orthopaedic bearing components; however, its tribological performance remains insufficiently understood under clinically relevant conditions. This study evaluated the multidirectional wear behaviour of AM PEEK and composite formulations containing hexagonal boron nitride (hBN) and silicon nitride (Si3N4), following promising screening. Multidirectional pin-on-disc testing was conducted using PEEK pins articulating against zirconia-toughened alumina (ZTA) discs in bovine calf serum (30 g.L−1) lubrication at contact pressures of 2 and 5 MPa for up to 2 million cycles (Mc). Wear was quantified gravimetrically; debris and surface damage were characterised using scanning electron microscopy and image analysis. Wear increased significantly with pressure for all materials (p < 0.05). Contrary t",
+   "journal": "Discover Materials",
+   "editora": "Springer",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1007/s43939-026-00985-w",
+   "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "2D"
    ]
   },
   {
