@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:00Z",
+ "updated": "2026-12-19T14:09Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -76,7 +76,7 @@
   {
    "nome": "ACS Appl. Nano Mater.",
    "ok": true,
-   "itens": 60,
+   "itens": 27,
    "via": "rss"
   },
   {
@@ -124,31 +124,31 @@
   {
    "nome": "Phys. Chem. Chem. Phys.",
    "ok": true,
-   "itens": 75,
+   "itens": 70,
    "via": "crossref"
   },
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 57,
+   "itens": 54,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. A",
    "ok": true,
-   "itens": 114,
+   "itens": 104,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. C",
    "ok": true,
-   "itens": 65,
+   "itens": 55,
    "via": "crossref"
   },
   {
    "nome": "Nanoscale Horizons",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "via": "crossref"
   },
   {
@@ -196,7 +196,7 @@
   {
    "nome": "Appl. Surf. Sci.",
    "ok": true,
-   "itens": 82,
+   "itens": 95,
    "via": "rss"
   },
   {
@@ -226,7 +226,7 @@
   {
    "nome": "Physica E",
    "ok": true,
-   "itens": 34,
+   "itens": 36,
    "via": "rss"
   },
   {
@@ -304,19 +304,19 @@
   {
    "nome": "J. Chem. Phys.",
    "ok": true,
-   "itens": 107,
+   "itens": 95,
    "via": "crossref"
   },
   {
    "nome": "Appl. Phys. Lett.",
    "ok": true,
-   "itens": 68,
+   "itens": 53,
    "via": "crossref"
   },
   {
    "nome": "J. Appl. Phys.",
    "ok": true,
-   "itens": 68,
+   "itens": 57,
    "via": "crossref"
   },
   {
@@ -334,7 +334,7 @@
   {
    "nome": "Sci. Adv.",
    "ok": true,
-   "itens": 48,
+   "itens": 90,
    "via": "rss"
   },
   {
@@ -370,19 +370,19 @@
   {
    "nome": "arXiv cond-mat.mtrl-sci",
    "ok": true,
-   "itens": 51,
+   "itens": 0,
    "via": "rss"
   },
   {
    "nome": "arXiv cond-mat.mes-hall",
    "ok": true,
-   "itens": 29,
+   "itens": 0,
    "via": "rss"
   },
   {
    "nome": "arXiv physics.comp-ph",
    "ok": true,
-   "itens": 19,
+   "itens": 0,
    "via": "rss"
   }
  ],
@@ -395,7 +395,7 @@
    "abstract": "",
    "journal": "Comput. Mater. Sci.",
    "editora": "Elsevier",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008104?dgcid=rss_sd_all",
    "seen": "2026-12-14T02:58Z",
    "score": 8,
@@ -403,6 +403,2023 @@
     "Óptica e éxcitons",
     "ML e IA",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S000926142600535X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Synergistic integration of Ti 3 C 2 MXene with perovskite DyMnO 3 for efficient oxygen evolution catalysis",
+   "authors": "Farhat Bibi, B.M. Alotaibi, Hamad AlMohamadi, Raja Venkatesan, Khaled Alsaikhan, Rizwan Ul Hassan",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S000926142600535X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007676?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-Principles Investigation of Spin-Polarized Electronic Structure, Ferromagnetic Ordering, and Thermoelectric Properties of ZCrH 3 Perovskites for Spintronics Application",
+   "authors": "Li Fang, Wahidullah Khan, M. Kashif Masood, Rania Charif, Shadiullah, Tahani A. Alrebdi, Javed Rehman",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007676?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001029?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Nanoscale atomic Cu Ti coupling at TiO₂/N-graphene interfaces enabling efficient charge management in perovskite solar cells",
+   "authors": "Rafid Mueen, Wala Dizayee, Mohammed Zorah, Normurot Fayzullaev, Nouf Alharbi, G. Abdulkareem-Alsultan, Maadh Fawzi Nassar",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001029?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603169X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Tunable optoelectronic properties and enhanced photovoltaic performance of the lead-free quasi-2D layered halide perovskites CsSn 2 X 5 (X = Cl, Br, I)",
+   "authors": "Izaz Ul Haq, Najah Alwadie",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603169X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004914?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Enhancing light harvesting and photovoltaic performance of 2D/3D double absorber perovskite solar cells across indoor–outdoor environments: a numerical investigation",
+   "authors": "Shivani Gohri",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004914?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Reconciling the surface and bulk oxygen vacancies in ITO for efficient inverted perovskite solar cells",
+   "authors": "Dongbo Zhang, Keonwoo Park, Seung-Gu Choi, Dong-Jun Lee, Jiaming Miao, Peide Zhu, Peiyan Zhang, Yuanming Peng, Xinyi Fan, Yuqi Bao, Wenting Zheng, Jae-Hwan Kim, Seo-Ryoung Lee, Carolin M. Sutter-Fella, Ying Zhou, Yong Zhang, Jin-Wook Lee",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "2D perovskite as three-in-one interface modifier for efficient Pb-Sn perovskite solar cells and all-perovskite tandems",
+   "authors": "Zelin Wang, Jin Liu, Xiaojia Zhao, Weiyin Gao, Yuexin Lin, Yang Lan, Chen Zhang, Wangyue Li, Rui Huang, Fan Yang, Changshun Chen, Jia Guo, He Dong, Lingfeng Chao, Guichuan Xing, Yonghua Chen, Chao Liang, Chenxin Ran, Wei Huang",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600156X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "An integrated GMR biosensor with magnetite/reduced graphene oxide nanotag labels and machine learning for differential albumin-creatinine recognition",
+   "authors": "Zurnansyah, Iman Rahman, Putri Dwi Jayanti, Fazri Firdaus, Ni'’matil Mabarroh, Larrisa Jestha Mahardhika, Citra Dwi Lestari, Julia Angel, Tri Marji Atmono, Eko Sulistya, Edi Suharyadi",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600156X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001534?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Stacking-dependent magnetic ground-state switching in CrTe₂ bilayers: A first-principles and interpretable machine-learning study of 1H-CrX₂ (X = S, se, Te)",
+   "authors": "Abdullah F. Al Naim, Dhafer O Alshahrani, Ali Mujtaba, Qurat Ul Ain, Babar Ali",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001534?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002547?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine learning prediction of bandgaps in silicon-doped graphene nanoribbons using DFT-guided datasets",
+   "authors": "Cuong Luong Hoang, Nam Hoang Vu, Hao Duc Nguyen, Lan Duc Vu, Son Hoa Vo, Doan Vuong Le Pham, Hoa Phuoc Trung Nguyen, Hieu Van Le",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002547?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034884?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Positional fluorination and surface phase control tune energy-level alignment in 2D/3D perovskite solar cells",
+   "authors": "Xiao Jia, Jianming Yang, Pinghui Yang, Kaiwen Zheng, Shiqi Hong, Maohua Huang, Wenjin Guo, Sajian Wu, Tao Yuan, Zhixin Yu, Dexu Zheng",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034884?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0008622326010924?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "DFT simulation and synthesis of 2D/2D/0D ternary nanohybrid heterostructure with Ti 3 C 2 T x /graphene/NiCo 2 S 4 for high-performance supercapacitor",
+   "authors": "Syeda Khair Un Nisa, Tingkai Zhao, Adil Ahmad, Marium Mushtaq, Xianghong Li",
+   "abstract": "",
+   "journal": "Carbon",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0008622326010924?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001145?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Enhancing synergistic efficiency of rGONCs heterostructure for wastewater removal via photocatalysis and adsorption against cationic and anionic dyes",
+   "authors": "Aliya Zahid, Shaista Ali, Muhammad Shahid, Muhammad Akhyar Farrukh",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001145?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600111X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Robust photoactive Co/1,4-benzenedicarboxylate MOF composite for synergistic adsorption and visible-light-driven photocatalysis treatment of real oil-field produced water: Experimental and DFT study",
+   "authors": "Tutuk Djoko Kusworo, Athya Chaerwuina Ersa Dianti, Zhafran Octa Yuandika, Meitri Bella Puspa, Osi Arutanti, Ahmad Fauzi Ismail, Febio Dalanta",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600111X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004598?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-principles investigation of high capacity and ultralow Mg diffusion barrier in metallic propylenidene monolayers for Mg-ion batteries",
+   "authors": "Rahadian Zainul, Kamel A. Saleh, Muhammad Nasir Bashir, Maharshikumar B. Shukla, Roshan Singh, Sujeet Kumar, Harvinder Singh Sohal, Asilbek Abdullaev, Kamoliddin Jabbarov",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004598?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005191?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-principles study on the photocatalytic water-splitting performance of InSe/ MoSi 2 As 4 S-scheme heterostructure",
+   "authors": "Luxing Qiao, Bin Lv, Gangyuan Yu, Lei Mu, Quan Xie",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005191?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008517?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine-learning generalisation under chemical distribution shift: multi-fidelity learning and descriptor evaluation for HSE06 band gaps of hybrid halide perovskites",
+   "authors": "Purnachary Munigadapa, Indira B, Avula Edukondalu, Shyam Sunder Pabboju, M. Sunitha, B. Srinivasa S.P. Kumar",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008517?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "Óptica e éxcitons",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007974?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Surface-reconstruction-mediated gas adsorption and electronic responses in an AlN/ZnO heterostructure: A first-principles study",
+   "authors": "Weiyin Li, Xuyu Lin, Jiandong Wu, Meng Wang",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007974?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Facing-chalcogen chemistry predicts band alignment and identifies S-scheme-like candidates in Janus M 2 XY van der Waals heterostructures",
+   "authors": "Congsheng Xu, Xiong Liu, Gencai Guo, Gang Guo",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005142?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-principles study of oxygen adsorption and Se vacancies on the magnetic behavior of 1T-VSe 2 (001) monolayers",
+   "authors": "Qingyu Hou, Hailan Li, Wen Ma, Zhenchao Xu",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005142?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008463?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Quantum capacitance in functionalized graphene for supercapacitors: A first-principles study",
+   "authors": "E. Fernandez-Garcia, Jesús Muñiz, A.K. Cuentas-Gallegos, Christian A. Celaya",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008463?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial electronic reconstruction of graphene-modified SiO 2 for enhanced CO and NH 3 adsorption: a combined DFT and experimental study",
+   "authors": "Chengbin Yin, Chunqiong Li, Yuan Wang, Ling Zhang, Xiao Wang",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032244?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Halogen-driven modulation of electronic and thermoelectric properties in anisotropic TiOX 2 (X = Cl, Br) monolayers: A DFT study",
+   "authors": "Bhavya Janghel, B.K. Sahoo, S.M. Saini",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032244?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032086?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine-learning-guided screening of lead-free double perovskites for multimodal anti-counterfeiting: Cs 2 LiSbBr 6 as promising candidate",
+   "authors": "Ruixin Tu, Jingwen Deng, Changcheng Chen, Yunpu Wen, Meng Bao, Xinhui Zhang, Chunling Zhang, Yaxin Xu, Jiangzhou Xie, Gang Liu, Xiaoning Guan, Pengfei Lu",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032086?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 6,
+   "tags": [
+    "Óptica e éxcitons",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008360?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine learning-accelerated screening of dual-atom catalysts for electrocatalytic CO 2 to CO conversion: unveiling the mechanism and activity origin",
+   "authors": "Liangshi Wang, Jiaxing Ma, Hangbo Zhang, Chengwei Yang, Jueming Yang, Yanwen Zhang, Hongxia Yan, Guixian Ge",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008360?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005130?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine learning-assisted optimization of high-efficiency C₂N-based solar cells for diverse illumination conditions",
+   "authors": "Nikhil Shrivastav, Ramesh Sharma, Jisha Annie Abraham, Savita Kashyap",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005130?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Target-oriented generative inverse design of thermoelectric generators",
+   "authors": "Airan Li, Longquan Wang, Xinzhi Wu, Gang Wu, Jayachandran Babu, Tianqi Deng, Tiejun Zhu, Takao Mori",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells",
+   "authors": "Ziwei Li, Zhujie Wu, Xijie Li, Xueyun Mai, Wei Xiong, Lei Liu, Fengjin Yang, Weizi Cai, Guizhi Zhang, Huashang Rao, Xinhua Zhong, Zhenxiao Pan",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells",
+   "authors": "Chenli Zhao, Tianyi Zhu, Weijie Chen, Denghui Ma, Gaoyin Wang, Jialei Zheng, Zhao Qi, Pengpeng Dong, Ziyue Wang, Haiyang Chen, Yunxiu Shen, Jianlin Yao, Yaowen Li",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial redox mediation enables efficient, stable wide-bandgap perovskites for perovskite-organic tandem solar cells",
+   "authors": "Fanbo Feng, Lingchen Kong, Yiming Yang, Xiaofeng Huang, Kai-Kai Liu, Mingqian Chen, Alex K.-Y. Jen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Accelerated aging replicates spatially non-uniform degradation modes observed in outdoor-aged perovskite solar cells",
+   "authors": "Ulas Erdil, Lars Bergenholtz, Mark Khenkin, Marko Remec, Florian Ruske, René Schwiddessen, Guillermo Farias-Basulto, Philippe Holzhey, Erik Wutke, Quiterie Emery, Wander Max Bernardes de Araujo, Lorenzo Angiolini, Roland Mainz, Bernd Stannowski, Steve Albrecht, Eugene A. Katz, Rutger Schlatmann, Antonio Abate, Carolin Ulbrich, Andreas Bartelt",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Efficient organic photovoltaics with thermalization-controlled exciton management",
+   "authors": "Yuan Li, Zhaoyun Jin, Chuanlin Gao, Zhengfei Wang, Yongxi Li, Shaokuan Gong, Chengcheng Wu, Xin Hong, Jiazhi Meng, Tonghui Wang, Zhenghao Liu, Yihui Chen, Xihan Chen, Hongbin Wu, Jiangyu Li, Bin Liu, Xugang Guo, Feiyu Kang, Guangye Zhang, Guodan Wei",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thermal effects in perovskite solar cells",
+   "authors": "Mingzhe Zhu, Sirui Han, Zhongmin Zhou",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells",
+   "authors": "Xiaofeng Huang, Geping Qu, Qifan Feng, Ze-Fan Yao, Shulin Chen, Chaowei Zhao, Deng Wang, Baobing Fan, Wenlin Jiang, Yuanjia Ding, Martin Stolterfoht, Alex K.-Y. Jen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "High efficiency through light management in semitransparent perovskite-organic tandem modules for window-integrated photovoltaics",
+   "authors": "Jessica Barichello, Michael Wagner, Eswaran Jayaraman, Francesco Viero, Karen Forberich, Robin Basu, Mehrad Ahmadpour, Irina Vyalih, Sambathkumar Balasubramanian, Vida Turkovic, Jani Lamminaho, Hans-Joachim Egelhaaf, Andreas Distler, Søren Peder Madsen, Jacek Fiutowski, Chun Yuen Ho, David Tanenbaum, Markus Babin, Sune Thorsteinsson, Peter Behrensdorff Poulsen",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Bonding-based selection of shell DFT-1/2 strip parameters for FA 1-x Cs x PbI 3 mixed perovskites",
+   "authors": "D.A. Toshmamatov, N.R. Ashurov, D. Matrasulov",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004720?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Structure–reactivity relationships in IBX-mediated alcohol oxidation: Insights from DFT and machine learning",
+   "authors": "Morteza Jamshidi, Jason A. Smith, Brian F. Yates",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004720?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002419?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Cross-dimensional machine learning of in-plane dielectric constants in two-dimensional materials from three-dimensional layered van der Waals crystals",
+   "authors": "Zhengxiang Wang, Yahan Liu, Shiling Yu, Tao Zhu",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002419?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002420?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Fabry-Perot cavity-enhanced broadband and self-powered photodetector of (C 6 H 13 NH 3 ) 2 PbI 4 perovskite/MoSe 2 heterostructure",
+   "authors": "Shuo Feng, Jie Wang, Qi Zhang, Yujie Zheng, Lei Jin, Jingyi Hu, Yudi Tu, Yuexiang Yan, Zhuo Wang",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002420?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ag–Mn Co-doped BiOCl nanostructures for improved photocatalytic degradation of methyl orange dye and ciprofloxacin antibiotic under metal-halide lamp irradiation",
+   "authors": "Reda Abdel-Hameed, Nafeesa, Tahir Iqbal, Hamza Kaleem, Asmaa Hegazy, Maram Ahmed Alhawsawi, Bader Huwaimel, Mohamed Elsafi, Muhammad Tauseef Qureshi",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033842?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Machine learning-enabled analysis of 5mC-associated ionic-current events in surface-charge-tunable graphene–MoS 2 heterostructure nanopores",
+   "authors": "Jiawen Yang, Yuanshuo Zhang, Mingming Ding",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226033842?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032013?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Unravelling a 3D-triple cation Csx(FA 0.4 MA 0.6 ) 1-x PbI 2.8 Br 0.2 /Ba 3 SbI 3 perovskites based staggered active layer composition for high spectral utilization in bifacial building integrated photovoltaics",
+   "authors": "Smriti Baruah, Janmoni Borah",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032013?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Optimizing PEDOT:PSS with a 3-aminoisoxazole additive for improved inverted perovskite solar cells",
+   "authors": "Enze Quan, Wang Wang, Yuncheng Deng, Yumei Chen, Lianbin Niu, Lijia Chen, Jinghai Li, Qiaoming Zhang",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Copper-mediated, molecular-weight-defined polystyrene interlayers for enhanced efficiency and stability of perovskite solar cells",
+   "authors": "Sultan Alenzi, Ibtisam S. Almalki, Abdurahman Aldukhail, Bader Alharthi, Faisal S. Alghannam, Mohammad Alzahrani, Hassan S. Albishi, Abdulmajeed Almutairi, Tarek I. Alanazi, Ahmed Shaker, Isaa S. Alshammri, Nasser Alqahtani, Fehaid M. Alsubaie, Anwar Q. Alanazi, Masaud Almalki",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "DFT and Machine Learning Screening of Ionic Liquid–PVDF Gel Polymer Electrolytes Based on Molecular Electronic Descriptors",
+   "authors": "Sadegh Kaviani",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Operational instability of wide-bandgap perovskite solar cells and tandems under extreme thermal cycling for space photovoltaics",
+   "authors": "Wookyung Jeon, Younggun Jang, Doyun Im, Jinyoung Lee, Sihyun Kim, Passarut Boonmongkolras, Myunghun Shin, Sangwook Lee, Gill Sang Han, Yohan Yoon",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003211?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Supramolecular coordination homogenizes multi-cation wide-band-gap perovskites for high-voltage all-perovskite tandem solar cells",
+   "authors": "Tingfeng Lei, Chengda Ge, Yiting Jiang, Yidan An, Lingyi Ke, Quanrun Qiu, Wei Yang, Zhihong Wang, Zaiwei Wang, Hin-Lap Yip",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003211?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002606?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "In situ growth and crystal monitoring for high-efficiency vacuum-deposited perovskite-based solar cells",
+   "authors": "Yunseong Choi, Vladimir Held, Maximiliano Senno, Kassio P.S. Zanoni, Javier E. Sebastian Alonso, Carsen Cartledge, Cristina Roldán-Carmona, Lidón Gil-Escrig, Joaquín Calbo, Federico Ventosinos, Michele Sessolo, Henk J. Bolink",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002606?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002813?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial charge transfer acceleration and thermal stress release for high-performance perovskite/silicon tandem solar cells",
+   "authors": "Shengjie Du, Mingming Hu, Zhewei Zhang, Jiwei Liang, Feng Ye, Yangyang Guo, Kaijing Gao, Tie Guo, Xiaohua Xu, Enbing Bi, Weijun Ke, Guojia Fang",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002813?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thickness and twist engineering of excitonic responses in symmetry-mismatched WS 2 /CrOCl heterostructures",
+   "authors": "Yu Chen, Xiangzhe Zhang, Haixia Cheng, Xiaoming Zheng, Zhongqiang Hu, Yuehua Wei, Wei Luo, Tianqi Chen, Guozheng Nie, Han Huang, Gang Peng",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032268?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Wrinkle-engineered sol-gel ZnO optoelectronic synapses for in-sensor memory and neuromorphic computing",
+   "authors": "Seyeon Tak, JunHyeong Park, Seungmin Song, JeongBeen Cho, Sung-Nam Lee",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032268?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta07245c",
+   "doi": "10.1039/d6ta07245c",
+   "title": "Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage",
+   "authors": "Zhe Wang, Cong Liao, Wenli Xin, Po Lu, Xintong Li, Zonglong Zhu and Nan LI",
+   "abstract": "Metal halide perovskites (MHPs) have emerged as a promising platform for electrochemical energy conversion and storage, owing to their soft ionic lattices, tunable compositions, and rich cation-anion redox chemistry. Unlike...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-19",
+   "url": "https://doi.org/10.1039/d6ta07245c",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603244X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Operating conditions outweigh formulation descriptors in photocatalytic nitrogen oxides (NO x ) removal by TiO 2 building coatings: Evidence from cross-campaign machine learning and SHAP analysis",
+   "authors": "Weihua Li, Xulu Cao, Yong Li, Jianle Wang, Yongqing Zhang, Hong Deng",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603244X?dgcid=rss_sd_all",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1038/s41467-026-80998-4",
+   "doi": "10.1038/s41467-026-80998-4",
+   "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+   "authors": "Minghao Fan, Conghui Wang, Zhuoya Fang, Junjun Pei, Shenglian Luo, Kai Yin, Jinming Luo",
+   "abstract": "Incorporating a disulfonated stilbene skeleton within cobalt single-atom COFs strengthens the internal electric field, to achieve ultrafast charge transfer and accelerated catalytic kinetics for selective photocatalytic pollutant oxidation.",
+   "journal": "Nat. Commun.",
+   "editora": "Nature",
+   "date": "2026-12-19",
+   "url": "https://doi.org/10.1038/s41467-026-80998-4",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Unveiling CaLiX (X = P, as, Sb, bi) monolayers as promising Zintl-phase photocatalysts for solar water splitting",
+   "authors": "Mohamed El Amine El Goutni, Sahar Abdalla, Mohammed Batouche, Mohamed Houcine Dhaou, Amani S. .Almutairi, Abdulrahman Alsawi, Hela Ferjani",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001558?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Highly oxidized graphene–silver nanocatalyst for one-pot detoxification of organophosphates and nitrophenols",
+   "authors": "Mayara G. Gonçalves, Gabriel C.B. Gomes, Sergio H. Domingues, Aldo G. Zarbin, Elisa S. Orth",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001558?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001480?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Hierarchical Mo-doped NiCoP/MXene heterostructures with tunable composition for enhanced bifunctional electrocatalysis for water and seawater electrolysis",
+   "authors": "Nurul Atiqah Izzati Md Ishak, Nur Qurratul Ainni Muhammad Esham, Suhaila Mohd Sauid, Noor Fitrah Abu Bakar, Saidur Rahman, Azran Mohd Zainoodin, Siti Kartom Kamarudin, Dong-Hyun Peck",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001480?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Conformal growth of hexagonal boron nitride on three-dimensional nanoporous metals for electronic modulation in electrocatalysis",
+   "authors": "Guoan Wang, Christopher Florencio Aleman, Longfei Guo, Linshan Zhu, Yahao Wang, Ang Xiao, Qinhao Liu, Ping Guo, Hua-Jun Qiu, Mingwei Chen",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001200?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "MXene cathodes for high-performance zinc-ion hybrid capacitors: From surface termination control to 3D-printed architectures",
+   "authors": "Sandip Kumar De, Debajyoti Palai, Amit K. Chakraborty",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001200?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001492?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Hierarchically porous copper–graphene current collectors via material extrusion additive manufacturing for dendrite free lithium metal batteries",
+   "authors": "Rajat Kumar Dixit, Pawan Sharma, Vivek Mani Tripathi, Monodwip Das, Priyansh Sharaf",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001492?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001510?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial engineering of 2D/2D BiVO 4 /V 2 CT x heterostructures for enhanced symmetric supercapacitor performance across various electrolytes",
+   "authors": "Sana Akir, Roussin Lontio Fomekong, Lukas Dekanovský, Bing Wu, Jan Luxa, Zdeněk Sofer",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001510?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600142X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Boron-doped yeast-derived carbon heterostructure electrode for flexible symmetric solid-state supercapacitor application",
+   "authors": "Meshary Abdullah Toraba, Srinivasan Alagar, Mohammed Albarqan, Khalid Matar Alshamrani, Chelladurai Karuppiah, Abdullah Saeed Bajunaid, Khulud A. Abuhaimed, Michael Ruby Raj",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600142X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001236?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Metal–organic framework-derived Zn–Co–S and Fe–Co–S Nanoarrays on three-dimensional graphene hydrogel for high-performance supercapacitors",
+   "authors": "Ersan Harputlu, Buse Sert, Fatih Tezcan, Engincan Eroğlu, Cihan Geçgel, Kasım Ocakoğlu",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001236?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005361?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Facet-dependent nitrogen reduction on monoclinic WO 3 : insights into intermediate stabilization and competitive hydrogen adsorption",
+   "authors": "Linyue Li, Xinyu Pan, Yao Yang, Min Xiao, Jing Su, Yanxuan Wen, Haixiang He",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005361?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005269?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Multi-scale modeling Pt single-atom alloy precipitation on Fe-Pt surfaces starting from first-principles",
+   "authors": "Qingkun Tian, Maoyou Yang, Yan Meng, Mingjian Zhang, Junmei Wang",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005269?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S000926142600480X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-principles study of efficient photocatalytic water splitting in In 2 Se 3 /In 2 XY (X, Y S, Se) heterojunctions",
+   "authors": "Haojie Li, Bin Lv, Qian Yang, Bikang Lin, Sili Huang, Quan Xie",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S000926142600480X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004492?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Entropy-driven phase regulation for efficient and stable indoor photovoltaics based on Dion-Jacobson 2D materials",
+   "authors": "Renjie Wang, Can Cheng, Jionghua Wu, Qiao Zheng, Hui Deng, Weihuang Wang, Xinghui Wang, Mingdeng Wei, Shuying Cheng",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004492?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0008622326011644?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Achieving simultaneously high sensitivity, strain range, and stability with templated graphene composite sensors",
+   "authors": "Raquel I. Cano Cordero, Aline Amorim Graf, Matthew J. Large, Peter J. Lynch, Sean P. Ogilvie, Alice A.K. King, Alan B. Dalton",
+   "abstract": "",
+   "journal": "Carbon",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0008622326011644?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034124?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Sulfur vacancies-rich Cu-doped MoS 2 nanosheets supported on reduced graphene oxide for electrochemical reduction of N 2 to NH 3",
+   "authors": "Feifei Zhang, Mang Niu, Wenhui Bai, Da Li, Jingquan Liu, Wenrong Yang, Zhen Liu",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034124?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007950?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Synergistic effect of oxygen vacancies and Pd 8 cluster on ZrO 2 (111) for selective hydrogenation of furfural to furfuryl alcohol: A DFT study",
+   "authors": "Li Liu, Cuihua Dong, Zhiqiang Pang, Qianqian Zhang",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007950?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007007?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First principles study of hydrogen trapping by mono vacancies in ruthenium",
+   "authors": "Minghui Wang, Zongbiao Ye, Tao Gao, Jianjun Wei, Hao Xiu, Fujun Gou",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007007?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007822?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "First-principles insight into transition metal-mediated hydrogen-vacancy interactions in Ni-based single-crystal superalloys",
+   "authors": "Tingting Zhao, Guangxian Lu, William Yi Wang, Yunsong Zhao, Yushi Luo, Jinshan Li",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007822?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "δ -graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors",
+   "authors": "Alexander S. Sinitsa, Irina V. Lebedeva, Sergey A. Vyrko, Andrey M. Popov, Andrey A. Knizhnik, Nikolai A. Poklonski",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001261?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Unveiling adsorption mechanisms of emerging pharmaceutical contaminants on graphene oxide via an integrative experimental–theoretical approach",
+   "authors": "Iván Martínez Díaz, Christopher González Ponce, Manuel Escudero, Ignacio Cea Wendt, Kerry Wrighton-Araneda, Alejandra Garcia-Garcia, Bárbara Rodríguez",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001261?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001212?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Borophene-engineered carbon screen-printed electrodes for ultrasensitive dual-analyte monitoring of uric acid and ascorbic acid in human biofluids",
+   "authors": "Akanksha Shrivastav, Mitva Choudhary, Rana Amit Kumar, Susanta Sinha Roy, Ajeet Kaushik, Pankaj Kumar, Ashish Mathur",
+   "abstract": "",
+   "journal": "FlatChem",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001212?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031469?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Mechanism insight into transition metal doping-modulated H 2 O adsorption on rutile TiO 2 surfaces: A combined DFT and AIMD simulation",
+   "authors": "Yang Yang, Jiu-Ning Wang, Li-Xia Hu, Xue-Cheng Liu, Wei Xu, Xu Hou",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031469?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002456?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Strain-tunable SnO 2 /graphene nanoribbon phototransistor for low-intensity UV sensing: From DFT bandgap engineering to quantum-transport analysis",
+   "authors": "A. Benyahya, F. Djeffal",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002456?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002316?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Valley-polarized Andreev and crossed Andreev reflections in massive 8- Pmmn borophene heterojunctions",
+   "authors": "Zhao Jin, Hai-Li Li, Jia-Yao Wei, Dong-Yan Liu, Wen-Bo Lou, Xue-Si Li",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002316?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "Alótropos de carbono"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Synthesis, characterization and photocatalytic performance of ZnS/h-BN nanocomposite for methylene blue and malachite green degradation: Optimization, kinetics and reusability",
+   "authors": "Serhat Sezer, Nalan Erdöl-Aydın, Gülhayat Nasun-Saygılı, Ömer Şahin, Elif Öztürk Er, Sinan Kutluay",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Water-mediated NO 2 sensing and kinetic selectivity on Mo 1− x W x S 2 monolayer alloys: A spin-polarized DFT study",
+   "authors": "K. Ndang Amassa, A.J. Etindele, J.-P. Tchapet Njafa, K. Kassali, Stephane Kenmoe, N. Chetty, S.G. Nana Engo",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
+   "seen": "2026-12-14T11:03Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034495?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Facet-and coverage-dependent water adsorption and hydroxylation on PuO 2 surfaces: a first-principles thermodynamic study",
+   "authors": "Songlin Zhu, Jialu Song, Tengfei Ma, Xiaofeng Tian, You Yu",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034495?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034525?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Reconciling the crystallinity-nitrogen vacancy trade-off in porous carbon nitride for simultaneously enhanced photocatalytic hydrogen evolution and pollutant degradation",
+   "authors": "Xinhui Jiang, Xinding Lv, Zongliang Zhang, Longling Ruan, Junjie Cheng, Xinman Tu",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034525?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603446X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Adsorption–photocatalysis dual regulation-driven ZIF-8-derived Hollow ZnO/BiOI S-scheme heterojunction for efficient tetracycline removal",
+   "authors": "Feng Guo, Dongyi Kong, Xiaoqian Chen, Zhenguo Xu, Dawei Peng, Yangxin Zhai, Baojun Yi",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603446X?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034446?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Oxygen vacancy engineering triggers the lattice oxygen mechanism in CoFe PBA‑derived hollow cuboid catalysts for oxygen evolution reaction",
+   "authors": "Qin Yan, Xiangqun Zeng, Shuanghui Zeng, Wenjie Yu, Qiang Wang, Dongjing Liu, Jie Zhao",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034446?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034513?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Centroid-based geometrical and interfacial topological descriptors for gas adsorption on pristine, N-doped, and vacancy-defective graphene",
+   "authors": "R. Flores-Cruz, E. Vallejo-Castañeda, M.E. Rodríguez-Alvarez, J. de J. Pelayo-Cárdenas, D. Hernández-Cerón, K. Alemán-Ayala, V. Rodríguez-Lugo",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034513?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031780?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "2D g-C 3 N 4 sheet supported 1D V 2 O 5 nanowires for visible-light-driven photocatalytic degradation of tetracycline",
+   "authors": "Vijayalakshmi Mule, R.S.B. Pranav, B. Babu, Narendra Bandaru, Shim Jaesool, Venkata Reddy Ch.",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031780?dgcid=rss_sd_all",
+   "seen": "2026-12-16T03:44Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "K-stabilized oxygen vacancies cooperating with Ni(II) hydroxide cocatalysts on TiO 2 for efficient and selective photocatalytic methane oxidation",
+   "authors": "Kai Sun, Jiacheng Hu, Jialin Wang, Jiangfeng Yang, Jinhua Ye, Hui Song",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ru single atoms embedded in MXene-derived TiSe 2 /MoSe 2 multilayer nanosheets for high-performance supercapacitors",
+   "authors": "Ruibo Zhang, Gang Wang, Fenhong Song, Wanlong Chu, Xin Wang, Qi Qi, Jing Fan",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Highly selective photocatalytic conversion of CO₂ into CH₄ over an S-scheme MXene-based heterojunction",
+   "authors": "Mingwei Xie, Xukai Li, Xi Wang, Weirui Chen, Jing Wang",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034938?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Phosphorus-doped 3D Ti 3 C 2 T x MXene/rGO aerogels with synergistic surface electronic modulation and porous scaffolding for high-performance zinc-ion hybrid supercapacitors",
+   "authors": "Siyi Liu, Qi Xiong, Cong Li, Hailong Shen, Fafei Wang, Ziyuan Xu, Xianqing Liang, Wenzheng Zhou, Zhiqiang Lan, Haifu Huang, Jin Guo",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034938?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005439?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Oxygen-bridged Ru 1 single-atom alloys for C C bond cleavage: a DFT study",
+   "authors": "Wenjing Tu, Shiyi Zhang, Feifei Jiang, Yun Zhao",
+   "abstract": "",
+   "journal": "Chem. Phys. Lett.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005439?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034094?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Multimetallic doping: A facile strategy to construct high-efficiency Sr-free heterostructured air electrode via oxygen vacancy induction",
+   "authors": "Caiyan Feng, Tianlong Bian, Ruijie Ji, Bo Chen, Zhanfeng Li, Yanting Tian, Yongjia Zhang",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034094?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034367?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Direct Z-scheme charge transfer in MOF-derived hollow In 2 O 3 nanotubes/sulfur vacancy-rich ZnIn 2 S 4 nanosheet core–shell heterojunctions for boosted visible-light photocatalytic hydrogen evolution",
+   "authors": "Shuaishuai Liu, Yuhao Shi, Zongyang Cheng, Jingsi Liu, Zhisheng Shi, Zengming Man, Yuhan Wu, Renchun Yang, Kun Chang",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034367?dgcid=rss_sd_all",
+   "seen": "2026-12-15T05:03Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034161?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Dual-vacancy- engineered V S -CdS/V O -FeOCl S-scheme heterojunction for modulating O 2 adsorption toward enhanced photocatalytic H 2 O 2 production",
+   "authors": "Fangyuan Xing, Jiayi Cheng, Xuejian Shan, Xin Hu, Junlin Yang, Xiaoju Lu",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034161?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:24Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6nr03988j",
+   "doi": "10.1039/d6nr03988j",
+   "title": "Steering selective HMF photooxidation to DFF over defective ZnIn2S4 by reaction network engineering",
+   "authors": "Chuang Han, Ziteng Wang, Wencong Liu, Yajuan Wang, Baoan Fan and Lan Yuan",
+   "abstract": "Photocatalytic selective oxidation of 5-hydroxymethylfurfural (HMF) to 2,5-diformylfuran (DFF) faces several competing reaction pathways, and thus requires rational catalyst design and reaction network engineering. Herein, we engineered sulfur vacancies into...",
+   "journal": "Nanoscale",
+   "editora": "RSC",
+   "date": "2026-12-19",
+   "url": "https://doi.org/10.1039/d6nr03988j",
+   "seen": "2026-12-19T14:09Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
+   "authors": "Xiangzhi Wang, Zhao Gao, Jiaji Hu, Xingqiang Li, Jie Hong, Zhi Yang, Haijie He, Shuang E, Chuang He",
+   "abstract": "",
+   "journal": "Carbon",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "A self-evolving machine-learning-based kinetic Monte Carlo method for modelling thin-film growth",
+   "authors": "Jyri Kimari, Flyura Djurabekova, Kostas Sarakinos",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S092702562600813X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Bridging scales using data-driven dislocation mobility laws",
+   "authors": "Nicole K. Aragon, David Montes de Oca Zapiain, Seongjin Yun, Eric Rothchild, Ill Ryu, Hojun Lim",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S092702562600813X?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008128?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thermodynamic regulation of plasticizer migration by neutral polymeric bonding agents at HMX/NEPE interfaces: insights from machine learning molecular dynamics",
+   "authors": "Zihan Zhou, Mingjie Wen, Jiahe Han, Dongping Chen, Qingzhao Chu",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008128?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008256?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thermodynamic resolution beyond a fixed hull-energy cutoff: a tiered screening criterion for generatively screened multicomponent oxides",
+   "authors": "Dowon Song",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008256?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007962?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Defect-limited thermal transport in AlN using pretrained machine-learning interatomic potentials",
+   "authors": "Minseok Moon, Wonjun Choi, Seungwu Han, Youngho Kang",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007962?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008062?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Structural search and thermodynamic stability of Zr x S y clusters guided by a machine-learning potential and structural priors",
+   "authors": "Jianwei Cai, Mingxiang Zhang, Yuanlin Fang, Siyan Liu, Zhiqiang Yu, Yuhua Chi, Feng Ding, Wen Zhao",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008062?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007287?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ab-initio and local probe study of the CsNdNb 2 O 7 Dion–Jacobson perovskite: Modeling 4f -states",
+   "authors": "Pedro A. Sousa, E. Lora da Silva, P. Neenu Lekshmi, António N. Cesário, P. Rocha-Rodrigues, J.G. Correia, Lucy V.C. Assali, Helena M. Petrilli, J.P. Araújo, A.M.L. Lopes",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007287?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007135?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Performance of two machine-learning interatomic potentials for studying hydrogen isotope diffusion in vanadium",
+   "authors": "Prashanth Srinivasan, Krishna Chaitanya Pitike, Wahyu Setyawan, Mark R. Gilbert, Duc Nguyen-Manh",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007135?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007329?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Prediction and latent space interpretation of multi-component electrochemical stability using graph neural networks",
+   "authors": "S. Oturak, I. Dabo",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007329?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002274?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Computational and symmetry-driven architecture of tripartite entanglement and terahertz optoelectronic profiles in a Gallium Arsenide (GaAs) triple quantum dot system for quantum dot-based qubits and single-electron electronics applications",
+   "authors": "Alemu Gurmessa Gindaba, Sampandam Elangovan, Yonas Etafa Tasisa, Kebede Legesse Kabeta, Krishnaraj Ramaswamy, Shanmugam Ramaswamy, L. Priyanka Dwarampudi, Shubham Sharma, Razaullah Hafiz Ullah",
+   "abstract": "",
+   "journal": "Physica E",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002274?dgcid=rss_sd_all",
+   "seen": "2026-12-14T02:58Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Tailoring metal–oxygen covalency of 3 d -based perovskite oxides for ultrawide-potential-window and ampere-level hydrogen peroxide electrosynthesis",
+   "authors": "Beibei Wang, Zheng Tang, Bin Chen, Huanhuan Tao, Lingjie Yuan, Chien-Te Chen, Chang-Yang Kuo, Shaochun Tang, Zhiwei Hu, Yinlong Zhu",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Exciton-phonon interaction suppression enables efficient near-infrared perovskite quantum dot LEDs",
+   "authors": "Ying-Ying Pan, Jia-Lin Pan, Hua-Hui Li, Wan-Shan Shen, Shuai-Hao Xu, Meng-Jiao Li, Xin Gu, Kejun Liu, Ya-Kun Wang, Liang-Sheng Liao",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ultraviolet exciton-polaritons in silver phenylthiolate",
+   "authors": "Bongjun Choi, Bonnie Chen, Thuc T. Mai, Rahul Rao, Adam D. Alfieri, Du Chen, Peijun Guo, Ha-Reem Kim, Michael A. Altvater, Nicholas A. Glavin, Deep Jariwala",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "High-throughput screen printing of solution-processable cholesteric liquid crystal materials enables full-color stereoscopic 3D displays",
+   "authors": "Yue Wu, Ran Bi, Yufan Feng, Yuan Liu, Yanzhao Yang, Wei Feng, Ling Wang",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Control of spin-to-charge conversion by chirality switching of spin texture in a three-dimensional hybrid perovskite",
+   "authors": "Chunmei Wang, Zhengqing Wei, Jingying Wang, Tongpeng Zhao, Kang Du, Xiaobin Chen, Chuanxiang Sheng, Lingling Tao, Tao Liu, Zhaoguo Qiu, Zhao-Hua Cheng, Qinghai Song, Haoliang Liu",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Benchmarking wafer-scale perovskite/silicon tandems",
+   "authors": "Tao Song, David Hinken, Sebastian Denke, Karsten Bothe, Nikos Kopidakis",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Regulating carrier transport and oxychloride interphase formation by increasing configurational complexity in solid-state halide electrolytes",
+   "authors": "Zhuo Yu, Yubo Wang, Ning Chen, Linda F. Nazar",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Singlet fission and triplet transfer to a metal halide perovskite absorber",
+   "authors": "Yutong Ren, Manting Gui, Maayan Persky Poss, Elyasaf D. Newman, Hui Taou Kok, Quinn C. Burlingame, Yueh-Lin Loo, Igal Levine, Dan Oron, Barry P. Rand, Antoine Kahn",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
+   "seen": "2026-12-14T03:15Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials",
+   "authors": "Houssem Rezgui, Catalina Coll Benejam, Clivia M. Sotomayor Torres, Miguel Pruneda",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
+   "seen": "2026-12-16T18:57Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032049?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Synergistic interplay of Mn 3d states and Y-induced donor electrons in co-doped CdS for multifunctional optoelectronic applications",
+   "authors": "Sha Huang, Zhisen Meng, Yun Wu, Shan Yin, Le Chen, Changlai Yuan, Jing Wang, Jinliang Li",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032049?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002618?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Electrochemical reactions under reverse bias create additional mobile ions that enable hole tunneling in metal halide perovskite diodes",
+   "authors": "Kell Fremouw, Ryan A. DeCrescent, Xianfu Zhang, Yi Yang, Bin Chen, Daniel A. Morales, Matteo R.S. Poma, Kelly Schutt, Fangyuan Jiang, Edward H. Sargent, Neal R. Armstrong, David S. Ginger, Joseph M. Luther, Michael D. McGehee",
+   "abstract": "",
+   "journal": "Joule",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002618?dgcid=rss_sd_all",
+   "seen": "2026-12-17T15:05Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta08754j",
+   "doi": "10.1039/d6ta08754j",
+   "title": "Perovskite-pyrochlore heterostructuring enables exceptional high-field cycling stability in lead-free relaxor ferroelectrics †",
+   "authors": "TianCheng Luo, Hongmei Jing, Hu Zhang, Wenjun Cao, Jingru Xu, Ye Tian, Pan Gao, Ting Wang, Wanbiao Hu, Zibin Chen, Jin Li and Zixiong Sun",
+   "abstract": "Maintaining high energy-storage performance under prolonged high-field electrical cycling remains a critical challenge for lead-free dielectric capacitors because local electric-field concentration and defect-mediated charge transport can progressively destabilize polarization and...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-19",
+   "url": "https://doi.org/10.1039/d6ta08754j",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526005060?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Photo-iontronics in halide perovskites: Beyond optoelectronics through photon-electron-ion coupling",
+   "authors": "Ramesh Kumar, Wolfgang Tress, Monojit Bag",
+   "abstract": "",
+   "journal": "Matter",
+   "editora": "Cell Press",
+   "date": "2026-12-19",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526005060?dgcid=rss_sd_all",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
    ]
   },
   {
@@ -438,204 +2455,6 @@
    "tags": [
     "Óptica e éxcitons",
     "ML e IA",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S000926142600535X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Synergistic integration of Ti 3 C 2 MXene with perovskite DyMnO 3 for efficient oxygen evolution catalysis",
-   "authors": "Farhat Bibi, B.M. Alotaibi, Hamad AlMohamadi, Raja Venkatesan, Khaled Alsaikhan, Rizwan Ul Hassan",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S000926142600535X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007676?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-Principles Investigation of Spin-Polarized Electronic Structure, Ferromagnetic Ordering, and Thermoelectric Properties of ZCrH 3 Perovskites for Spintronics Application",
-   "authors": "Li Fang, Wahidullah Khan, M. Kashif Masood, Rania Charif, Shadiullah, Tahani A. Alrebdi, Javed Rehman",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007676?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "Óptica e éxcitons",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001029?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Nanoscale atomic Cu Ti coupling at TiO₂/N-graphene interfaces enabling efficient charge management in perovskite solar cells",
-   "authors": "Rafid Mueen, Wala Dizayee, Mohammed Zorah, Normurot Fayzullaev, Nouf Alharbi, G. Abdulkareem-Alsultan, Maadh Fawzi Nassar",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001029?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603169X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Tunable optoelectronic properties and enhanced photovoltaic performance of the lead-free quasi-2D layered halide perovskites CsSn 2 X 5 (X = Cl, Br, I)",
-   "authors": "Izaz Ul Haq, Najah Alwadie",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603169X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004914?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Enhancing light harvesting and photovoltaic performance of 2D/3D double absorber perovskite solar cells across indoor–outdoor environments: a numerical investigation",
-   "authors": "Shivani Gohri",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004914?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Reconciling the surface and bulk oxygen vacancies in ITO for efficient inverted perovskite solar cells",
-   "authors": "Dongbo Zhang, Keonwoo Park, Seung-Gu Choi, Dong-Jun Lee, Jiaming Miao, Peide Zhu, Peiyan Zhang, Yuanming Peng, Xinyi Fan, Yuqi Bao, Wenting Zheng, Jae-Hwan Kim, Seo-Ryoung Lee, Carolin M. Sutter-Fella, Ying Zhou, Yong Zhang, Jin-Wook Lee",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004332?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 7,
-   "tags": [
-    "Óptica e éxcitons",
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "2D perovskite as three-in-one interface modifier for efficient Pb-Sn perovskite solar cells and all-perovskite tandems",
-   "authors": "Zelin Wang, Jin Liu, Xiaojia Zhao, Weiyin Gao, Yuexin Lin, Yang Lan, Chen Zhang, Wangyue Li, Rui Huang, Fan Yang, Changshun Chen, Jia Guo, He Dong, Lingfeng Chao, Guichuan Xing, Yonghua Chen, Chao Liang, Chenxin Ran, Wei Huang",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002059?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600156X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "An integrated GMR biosensor with magnetite/reduced graphene oxide nanotag labels and machine learning for differential albumin-creatinine recognition",
-   "authors": "Zurnansyah, Iman Rahman, Putri Dwi Jayanti, Fazri Firdaus, Ni'’matil Mabarroh, Larrisa Jestha Mahardhika, Citra Dwi Lestari, Julia Angel, Tri Marji Atmono, Eko Sulistya, Edi Suharyadi",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600156X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "ML e IA",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001534?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Stacking-dependent magnetic ground-state switching in CrTe₂ bilayers: A first-principles and interpretable machine-learning study of 1H-CrX₂ (X = S, se, Te)",
-   "authors": "Abdullah F. Al Naim, Dhafer O Alshahrani, Ali Mujtaba, Qurat Ul Ain, Babar Ali",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001534?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "ML e IA",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002547?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine learning prediction of bandgaps in silicon-doped graphene nanoribbons using DFT-guided datasets",
-   "authors": "Cuong Luong Hoang, Nam Hoang Vu, Hao Duc Nguyen, Lan Duc Vu, Son Hoa Vo, Doan Vuong Le Pham, Hoa Phuoc Trung Nguyen, Hieu Van Le",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002547?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "ML e IA",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034884?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Positional fluorination and surface phase control tune energy-level alignment in 2D/3D perovskite solar cells",
-   "authors": "Xiao Jia, Jianming Yang, Pinghui Yang, Kaiwen Zheng, Shiqi Hong, Maohua Huang, Wenjin Guo, Sajian Wu, Tao Yuan, Zhixin Yu, Dexu Zheng",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034884?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 7,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons",
     "Catálise e energia"
    ]
   },
@@ -694,148 +2513,6 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0008622326010924?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "DFT simulation and synthesis of 2D/2D/0D ternary nanohybrid heterostructure with Ti 3 C 2 T x /graphene/NiCo 2 S 4 for high-performance supercapacitor",
-   "authors": "Syeda Khair Un Nisa, Tingkai Zhao, Adil Ahmad, Marium Mushtaq, Xianghong Li",
-   "abstract": "",
-   "journal": "Carbon",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0008622326010924?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001145?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Enhancing synergistic efficiency of rGONCs heterostructure for wastewater removal via photocatalysis and adsorption against cationic and anionic dyes",
-   "authors": "Aliya Zahid, Shaista Ali, Muhammad Shahid, Muhammad Akhyar Farrukh",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001145?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600111X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Robust photoactive Co/1,4-benzenedicarboxylate MOF composite for synergistic adsorption and visible-light-driven photocatalysis treatment of real oil-field produced water: Experimental and DFT study",
-   "authors": "Tutuk Djoko Kusworo, Athya Chaerwuina Ersa Dianti, Zhafran Octa Yuandika, Meitri Bella Puspa, Osi Arutanti, Ahmad Fauzi Ismail, Febio Dalanta",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600111X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004598?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-principles investigation of high capacity and ultralow Mg diffusion barrier in metallic propylenidene monolayers for Mg-ion batteries",
-   "authors": "Rahadian Zainul, Kamel A. Saleh, Muhammad Nasir Bashir, Maharshikumar B. Shukla, Roshan Singh, Sujeet Kumar, Harvinder Singh Sohal, Asilbek Abdullaev, Kamoliddin Jabbarov",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004598?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005191?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-principles study on the photocatalytic water-splitting performance of InSe/ MoSi 2 As 4 S-scheme heterostructure",
-   "authors": "Luxing Qiao, Bin Lv, Gangyuan Yu, Lei Mu, Quan Xie",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005191?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008517?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine-learning generalisation under chemical distribution shift: multi-fidelity learning and descriptor evaluation for HSE06 band gaps of hybrid halide perovskites",
-   "authors": "Purnachary Munigadapa, Indira B, Avula Edukondalu, Shyam Sunder Pabboju, M. Sunitha, B. Srinivasa S.P. Kumar",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008517?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "Óptica e éxcitons",
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007974?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Surface-reconstruction-mediated gas adsorption and electronic responses in an AlN/ZnO heterostructure: A first-principles study",
-   "authors": "Weiyin Li, Xuyu Lin, Jiandong Wu, Meng Wang",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007974?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Facing-chalcogen chemistry predicts band alignment and identifies S-scheme-like candidates in Janus M 2 XY van der Waals heterostructures",
-   "authors": "Congsheng Xu, Xiong Liu, Gencai Guo, Gang Guo",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007809?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Alótropos de carbono"
-   ]
-  },
-  {
    "id": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
    "doi": "",
    "title": "Toxic gas adsorption on pristine and metal-doped 2D SiS 2 : a first-principles study",
@@ -851,95 +2528,6 @@
     "2D",
     "Métodos DFT",
     "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005142?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-principles study of oxygen adsorption and Se vacancies on the magnetic behavior of 1T-VSe 2 (001) monolayers",
-   "authors": "Qingyu Hou, Hailan Li, Wen Ma, Zhenchao Xu",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005142?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008463?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Quantum capacitance in functionalized graphene for supercapacitors: A first-principles study",
-   "authors": "E. Fernandez-Garcia, Jesús Muñiz, A.K. Cuentas-Gallegos, Christian A. Celaya",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008463?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial electronic reconstruction of graphene-modified SiO 2 for enhanced CO and NH 3 adsorption: a combined DFT and experimental study",
-   "authors": "Chengbin Yin, Chunqiong Li, Yuan Wang, Ling Zhang, Xiao Wang",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034732?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032244?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Halogen-driven modulation of electronic and thermoelectric properties in anisotropic TiOX 2 (X = Cl, Br) monolayers: A DFT study",
-   "authors": "Bhavya Janghel, B.K. Sahoo, S.M. Saini",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032244?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 6,
-   "tags": [
-    "2D",
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032086?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine-learning-guided screening of lead-free double perovskites for multimodal anti-counterfeiting: Cs 2 LiSbBr 6 as promising candidate",
-   "authors": "Ruixin Tu, Jingwen Deng, Changcheng Chen, Yunpu Wen, Meng Bao, Xinhui Zhang, Chunling Zhang, Yaxin Xu, Jiangzhou Xie, Gang Liu, Xiaoning Guan, Pengfei Lu",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032086?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 6,
-   "tags": [
-    "Óptica e éxcitons",
-    "ML e IA"
    ]
   },
   {
@@ -961,428 +2549,20 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008360?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine learning-accelerated screening of dual-atom catalysts for electrocatalytic CO 2 to CO conversion: unveiling the mechanism and activity origin",
-   "authors": "Liangshi Wang, Jiaxing Ma, Hangbo Zhang, Chengwei Yang, Jueming Yang, Yanwen Zhang, Hongxia Yan, Guixian Ge",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
+   "id": "10.1103/9yr1-21zd",
+   "doi": "10.1103/9yr1-21zd",
+   "title": "Coexistence of dual Dirac nodal loops, topological bands, and strain-tunable superconductivity in hexagonal AlB₇ nanosheets",
+   "authors": "Guang-ren Na, Meng-hui Wang, Hao-lin Song, and Zhong-hua Cui",
+   "abstract": "Two-dimensional borophenes, both pure and metal doped, provide an ideal platform for exploring the interplay between quantum topology and superconductivity. Through comprehensive structure prediction, we identify a hexagonal AlB₇ nanosheet as a thermodynamically competitive phase amo…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
    "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008360?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
-   "tags": [
-    "ML e IA",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005130?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine learning-assisted optimization of high-efficiency C₂N-based solar cells for diverse illumination conditions",
-   "authors": "Nikhil Shrivastav, Ramesh Sharma, Jisha Annie Abraham, Savita Kashyap",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005130?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
-   "tags": [
-    "ML e IA",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Target-oriented generative inverse design of thermoelectric generators",
-   "authors": "Airan Li, Longquan Wang, Xinzhi Wu, Gang Wu, Jayachandran Babu, Tianqi Deng, Tiejun Zhu, Takao Mori",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004411?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "ML e IA",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells",
-   "authors": "Ziwei Li, Zhujie Wu, Xijie Li, Xueyun Mai, Wei Xiong, Lei Liu, Fengjin Yang, Weizi Cai, Guizhi Zhang, Huashang Rao, Xinhua Zhong, Zhenxiao Pan",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004356?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells",
-   "authors": "Chenli Zhao, Tianyi Zhu, Weijie Chen, Denghui Ma, Gaoyin Wang, Jialei Zheng, Zhao Qi, Pengpeng Dong, Ziyue Wang, Haiyang Chen, Yunxiu Shen, Jianlin Yao, Yaowen Li",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004368?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial redox mediation enables efficient, stable wide-bandgap perovskites for perovskite-organic tandem solar cells",
-   "authors": "Fanbo Feng, Lingchen Kong, Yiming Yang, Xiaofeng Huang, Kai-Kai Liu, Mingqian Chen, Alex K.-Y. Jen",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003983?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Accelerated aging replicates spatially non-uniform degradation modes observed in outdoor-aged perovskite solar cells",
-   "authors": "Ulas Erdil, Lars Bergenholtz, Mark Khenkin, Marko Remec, Florian Ruske, René Schwiddessen, Guillermo Farias-Basulto, Philippe Holzhey, Erik Wutke, Quiterie Emery, Wander Max Bernardes de Araujo, Lorenzo Angiolini, Roland Mainz, Bernd Stannowski, Steve Albrecht, Eugene A. Katz, Rutger Schlatmann, Antonio Abate, Carolin Ulbrich, Andreas Bartelt",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002229?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Efficient organic photovoltaics with thermalization-controlled exciton management",
-   "authors": "Yuan Li, Zhaoyun Jin, Chuanlin Gao, Zhengfei Wang, Yongxi Li, Shaokuan Gong, Chengcheng Wu, Xin Hong, Jiazhi Meng, Tonghui Wang, Zhenghao Liu, Yihui Chen, Xihan Chen, Hongbin Wu, Jiangyu Li, Bin Liu, Xugang Guo, Feiyu Kang, Guangye Zhang, Guodan Wei",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002047?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Thermal effects in perovskite solar cells",
-   "authors": "Mingzhe Zhu, Sirui Han, Zhongmin Zhou",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003272?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells",
-   "authors": "Xiaofeng Huang, Geping Qu, Qifan Feng, Ze-Fan Yao, Shulin Chen, Chaowei Zhao, Deng Wang, Baobing Fan, Wenlin Jiang, Yuanjia Ding, Martin Stolterfoht, Alex K.-Y. Jen",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004216?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "High efficiency through light management in semitransparent perovskite-organic tandem modules for window-integrated photovoltaics",
-   "authors": "Jessica Barichello, Michael Wagner, Eswaran Jayaraman, Francesco Viero, Karen Forberich, Robin Basu, Mehrad Ahmadpour, Irina Vyalih, Sambathkumar Balasubramanian, Vida Turkovic, Jani Lamminaho, Hans-Joachim Egelhaaf, Andreas Distler, Søren Peder Madsen, Jacek Fiutowski, Chun Yuen Ho, David Tanenbaum, Markus Babin, Sune Thorsteinsson, Peter Behrensdorff Poulsen",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004010?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Bonding-based selection of shell DFT-1/2 strip parameters for FA 1-x Cs x PbI 3 mixed perovskites",
-   "authors": "D.A. Toshmamatov, N.R. Ashurov, D. Matrasulov",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004720?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Structure–reactivity relationships in IBX-mediated alcohol oxidation: Insights from DFT and machine learning",
-   "authors": "Morteza Jamshidi, Jason A. Smith, Brian F. Yates",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426004720?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
-   "tags": [
-    "ML e IA",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002419?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Cross-dimensional machine learning of in-plane dielectric constants in two-dimensional materials from three-dimensional layered van der Waals crystals",
-   "authors": "Zhengxiang Wang, Yahan Liu, Shiling Yu, Tao Zhu",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002419?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
+   "url": "https://doi.org/10.1103/9yr1-21zd",
+   "seen": "2026-12-19T14:09Z",
+   "score": 6,
    "tags": [
     "2D",
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002420?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Fabry-Perot cavity-enhanced broadband and self-powered photodetector of (C 6 H 13 NH 3 ) 2 PbI 4 perovskite/MoSe 2 heterostructure",
-   "authors": "Shuo Feng, Jie Wang, Qi Zhang, Yujie Zheng, Lei Jin, Jingyi Hu, Yudi Tu, Yuexiang Yan, Zhuo Wang",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002420?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 5,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Ag–Mn Co-doped BiOCl nanostructures for improved photocatalytic degradation of methyl orange dye and ciprofloxacin antibiotic under metal-halide lamp irradiation",
-   "authors": "Reda Abdel-Hameed, Nafeesa, Tahir Iqbal, Hamza Kaleem, Asmaa Hegazy, Maram Ahmed Alhawsawi, Bader Huwaimel, Mohamed Elsafi, Muhammad Tauseef Qureshi",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S246802302603172X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T11:03Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033842?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Machine learning-enabled analysis of 5mC-associated ionic-current events in surface-charge-tunable graphene–MoS 2 heterostructure nanopores",
-   "authors": "Jiawen Yang, Yuanshuo Zhang, Mingming Ding",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226033842?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 5,
-   "tags": [
-    "2D",
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032013?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Unravelling a 3D-triple cation Csx(FA 0.4 MA 0.6 ) 1-x PbI 2.8 Br 0.2 /Ba 3 SbI 3 perovskites based staggered active layer composition for high spectral utilization in bifacial building integrated photovoltaics",
-   "authors": "Smriti Baruah, Janmoni Borah",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032013?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Optimizing PEDOT:PSS with a 3-aminoisoxazole additive for improved inverted perovskite solar cells",
-   "authors": "Enze Quan, Wang Wang, Yuncheng Deng, Yumei Chen, Lianbin Niu, Lijia Chen, Jinghai Li, Qiaoming Zhang",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032025?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Copper-mediated, molecular-weight-defined polystyrene interlayers for enhanced efficiency and stability of perovskite solar cells",
-   "authors": "Sultan Alenzi, Ibtisam S. Almalki, Abdurahman Aldukhail, Bader Alharthi, Faisal S. Alghannam, Mohammad Alzahrani, Hassan S. Albishi, Abdulmajeed Almutairi, Tarek I. Alanazi, Ahmed Shaker, Isaa S. Alshammri, Nasser Alqahtani, Fehaid M. Alsubaie, Anwar Q. Alanazi, Masaud Almalki",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031822?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "DFT and Machine Learning Screening of Ionic Liquid–PVDF Gel Polymer Electrolytes Based on Molecular Electronic Descriptors",
-   "authors": "Sadegh Kaviani",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031706?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 5,
-   "tags": [
-    "ML e IA",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Operational instability of wide-bandgap perovskite solar cells and tandems under extreme thermal cycling for space photovoltaics",
-   "authors": "Wookyung Jeon, Younggun Jang, Doyun Im, Jinyoung Lee, Sihyun Kim, Passarut Boonmongkolras, Myunghun Shin, Sangwook Lee, Gill Sang Han, Yohan Yoon",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004691?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003211?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Supramolecular coordination homogenizes multi-cation wide-band-gap perovskites for high-voltage all-perovskite tandem solar cells",
-   "authors": "Tingfeng Lei, Chengda Ge, Yiting Jiang, Yidan An, Lingyi Ke, Quanrun Qiu, Wei Yang, Zhihong Wang, Zaiwei Wang, Hin-Lap Yip",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003211?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002606?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "In situ growth and crystal monitoring for high-efficiency vacuum-deposited perovskite-based solar cells",
-   "authors": "Yunseong Choi, Vladimir Held, Maximiliano Senno, Kassio P.S. Zanoni, Javier E. Sebastian Alonso, Carsen Cartledge, Cristina Roldán-Carmona, Lidón Gil-Escrig, Joaquín Calbo, Federico Ventosinos, Michele Sessolo, Henk J. Bolink",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002606?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002813?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial charge transfer acceleration and thermal stress release for high-performance perovskite/silicon tandem solar cells",
-   "authors": "Shengjie Du, Mingming Hu, Zhewei Zhang, Jiwei Liang, Feng Ye, Yangyang Guo, Kaijing Gao, Tie Guo, Xiaohua Xu, Enbing Bi, Weijun Ke, Guojia Fang",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002813?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Catálise e energia"
+    "Alótropos de carbono"
    ]
   },
   {
@@ -1400,40 +2580,6 @@
    "tags": [
     "Óptica e éxcitons",
     "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Thickness and twist engineering of excitonic responses in symmetry-mismatched WS 2 /CrOCl heterostructures",
-   "authors": "Yu Chen, Xiangzhe Zhang, Haixia Cheng, Xiaoming Zheng, Zhongqiang Hu, Yuehua Wei, Wei Luo, Tianqi Chen, Guozheng Nie, Han Huang, Gang Peng",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 5,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032268?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Wrinkle-engineered sol-gel ZnO optoelectronic synapses for in-sensor memory and neuromorphic computing",
-   "authors": "Seyeon Tak, JunHyeong Park, Seungmin Song, JeongBeen Cho, Sung-Nam Lee",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032268?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 5,
-   "tags": [
-    "Óptica e éxcitons",
-    "Superfícies e sensores"
    ]
   },
   {
@@ -1607,6 +2753,159 @@
    ]
   },
   {
+   "id": "10.1103/kt2t-zdmd",
+   "doi": "10.1103/kt2t-zdmd",
+   "title": "Symmetry-lowering-driven gapping in two-dimensional metal dihalides revealed by the r2SCAN functional",
+   "authors": "Fahmida Fakhera, Oliver J. Conquest, Carla Verdi, and Catherine Stampfl",
+   "abstract": "In this study, we investigate the structural features and electronic properties of two-dimensional metal dihalides, namely, 1T-phase FeX₂ (with X = Cl, Br, I), AgCl₂, AgBr₂, CoCl₂, and CrCl₂ using the generalized gradient …",
+   "journal": "Phys. Rev. Materials",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/kt2t-zdmd",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/slxj-t564",
+   "doi": "10.1103/slxj-t564",
+   "title": "Universal stability of Ga split vacancies across α-, β-, and κ−Ga₂O₃ polymorphs: A machine-learning accelerated study",
+   "authors": "Mohamed Abdelilah Fadla, Myrta Grüning, and Lorenzo Stella",
+   "abstract": "Split Ga vacancies are the dominant native acceptor in β−Ga₂O₃; however, their role in α and κ phases has been largely overlooked or assumed to be unfavorable. A detailed understanding of these defects is critical for tailoring the electrical conductivity and…",
+   "journal": "Phys. Rev. Materials",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/slxj-t564",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1103/ywql-9cqd",
+   "doi": "10.1103/ywql-9cqd",
+   "title": "Majorana zero mode edgetronics in topological superconductors with s-wave pairing",
+   "authors": "Vyacheslav D. Neverov, Andrey V. Krasavin, Natalia A. Kononova, and Alexei Vagov",
+   "abstract": "We demonstrate that local electrostatic gating enables control of topology in two-dimensional topological superconductors realized as heterostructures composed of an s-wave superconductor, a Rashba spin-orbit coupling semiconductor, and a ferromagnetic insulator and hosting vortex-bound Majorana z…",
+   "journal": "Phys. Rev. Materials",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/ywql-9cqd",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta05926k",
+   "doi": "10.1039/d6ta05926k",
+   "title": "Stabilization of Cu-doped La 0.3 Sr 1.7 Fe 1.5 Mo 0.5 O 6−δ decorated with bimetallic nanoparticles for the improvement of syngas production",
+   "authors": "Agata Ducka, Patryk Błaszczak, Muhammad Imran Asghar, Beata Bochentyn and Piotr Jasiński",
+   "abstract": "A Cu-doped double perovskite series, La 0.3 Sr 1.7 Fe 1.5−0.75 x Mo 0.5−0.25 x Cu x O 6− δ (LSFCM, x = 0.10, 0.15, 0.2) was synthesized and studied for enhanced redox stability and catalytic performance in RWGS reaction. Novel quasi-core-shell NPs were formed.",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1039/d6ta05926k",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta09683b",
+   "doi": "10.1039/d6ta09683b",
+   "title": "Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map",
+   "authors": "Dongwook Lee and Jiwon Seo",
+   "abstract": "Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1039/d6ta09683b",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6nh00270f",
+   "doi": "10.1039/d6nh00270f",
+   "title": "Nitrogen-induced strain in highly mismatched core-shell-shell nanowires: a Raman spectroscopy investigation",
+   "authors": "Riccardo Pallucchi, Akant  Sagar Sharma, Paolo De Vincenzi, Nadine Denis, Francesca Santangeli, Ada Krasnovsky, Alexander Vogel, Naiyin Wang, Hark Hoe Tan, Ilaria Zardo, Fumitaro Ishikawa, Riccardo Rurali and Marta De Luca",
+   "abstract": "Investigating strain mechanisms in III-V core-multishell nanowires (NWs) is crucial for predicting band structure properties and tuning the optoelectronic performance of semiconducting devices. In dilute nitride heterostructured NWs, conventional strain...",
+   "journal": "Nanoscale Horizons",
+   "editora": "RSC",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1039/d6nh00270f",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80326",
+   "doi": "10.1002/adfm.80326",
+   "title": "Structurally Robust LaNiO3 Perovskite Catalyst for Oxygen Evolution Reaction With Limited Surface Self‐Reconstruction",
+   "authors": "Juliana Bruneli Falqueto, \nDariusz J. Gawryluk, \nAdam H. Clark, \nAnna Paola Panunzi, \nMateusz Wojtas, \nKyle J. Stephens, \nJinzhen Huang, \nNicola P. M. Casati, \nCamelia N. Borca, \nThomas Huthwelker, \nVladimir Pomjakushin, \nPeter Jacob Stensgaard Beck, \nIvano E. Castelli, \nThomas J. Schmidt, \nEmiliana Fabbri",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1002/adfm.80326",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80336",
+   "doi": "10.1002/adfm.80336",
+   "title": "Reactive Plasma Deposited SnOX Buffer Layer for Perovskite/Silicon Tandem Solar Cells",
+   "authors": "Yunyun Yu, \nZhiqin Ying, \nXin Li, \nHuan Li, \nHaofan Ma, \nZiyu He, \nFanshu Kong, \nYan Zheng, \nQingchun Fu, \nRui Li, \nMeili Zhang, \nLuyao Zheng, \nWei Xu, \nYuheng Zeng, \nXi Yang, \nJichun Ye",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1002/adfm.80336",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1002/smll.77280",
+   "doi": "10.1002/smll.77280",
+   "title": "Zwitterion‐Mediated Growth of High‐Quality Perovskite Enables 22.1% Efficient Printable Mesoscopic Perovskite Solar Cells",
+   "authors": "Yue Zhao, \nJiale Liu, \nKai Chen, \nDang Xu, \nHongbing Ran, \nYulin Wang, \nXiangjie Chen, \nXin Song, \nAnyi Mei, \nHongwei Han, \nYiwen Tang",
+   "abstract": "Small, EarlyView.",
+   "journal": "Small",
+   "editora": "Wiley",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1002/smll.77280",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007573?dgcid=rss_sd_all",
    "doi": "",
    "title": "Atomic-scale understanding of hydrogen evolution on copperene monolayer",
@@ -1624,378 +2923,6 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Unveiling CaLiX (X = P, as, Sb, bi) monolayers as promising Zintl-phase photocatalysts for solar water splitting",
-   "authors": "Mohamed El Amine El Goutni, Sahar Abdalla, Mohammed Batouche, Mohamed Houcine Dhaou, Amani S. .Almutairi, Abdulrahman Alsawi, Hela Ferjani",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001558?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Highly oxidized graphene–silver nanocatalyst for one-pot detoxification of organophosphates and nitrophenols",
-   "authors": "Mayara G. Gonçalves, Gabriel C.B. Gomes, Sergio H. Domingues, Aldo G. Zarbin, Elisa S. Orth",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001558?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001480?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Hierarchical Mo-doped NiCoP/MXene heterostructures with tunable composition for enhanced bifunctional electrocatalysis for water and seawater electrolysis",
-   "authors": "Nurul Atiqah Izzati Md Ishak, Nur Qurratul Ainni Muhammad Esham, Suhaila Mohd Sauid, Noor Fitrah Abu Bakar, Saidur Rahman, Azran Mohd Zainoodin, Siti Kartom Kamarudin, Dong-Hyun Peck",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001480?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Conformal growth of hexagonal boron nitride on three-dimensional nanoporous metals for electronic modulation in electrocatalysis",
-   "authors": "Guoan Wang, Christopher Florencio Aleman, Longfei Guo, Linshan Zhu, Yahao Wang, Ang Xiao, Qinhao Liu, Ping Guo, Hua-Jun Qiu, Mingwei Chen",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004674?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001200?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "MXene cathodes for high-performance zinc-ion hybrid capacitors: From surface termination control to 3D-printed architectures",
-   "authors": "Sandip Kumar De, Debajyoti Palai, Amit K. Chakraborty",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001200?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001492?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Hierarchically porous copper–graphene current collectors via material extrusion additive manufacturing for dendrite free lithium metal batteries",
-   "authors": "Rajat Kumar Dixit, Pawan Sharma, Vivek Mani Tripathi, Monodwip Das, Priyansh Sharaf",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001492?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001510?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial engineering of 2D/2D BiVO 4 /V 2 CT x heterostructures for enhanced symmetric supercapacitor performance across various electrolytes",
-   "authors": "Sana Akir, Roussin Lontio Fomekong, Lukas Dekanovský, Bing Wu, Jan Luxa, Zdeněk Sofer",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001510?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S245226272600142X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Boron-doped yeast-derived carbon heterostructure electrode for flexible symmetric solid-state supercapacitor application",
-   "authors": "Meshary Abdullah Toraba, Srinivasan Alagar, Mohammed Albarqan, Khalid Matar Alshamrani, Chelladurai Karuppiah, Abdullah Saeed Bajunaid, Khulud A. Abuhaimed, Michael Ruby Raj",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S245226272600142X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001236?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Metal–organic framework-derived Zn–Co–S and Fe–Co–S Nanoarrays on three-dimensional graphene hydrogel for high-performance supercapacitors",
-   "authors": "Ersan Harputlu, Buse Sert, Fatih Tezcan, Engincan Eroğlu, Cihan Geçgel, Kasım Ocakoğlu",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001236?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005361?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Facet-dependent nitrogen reduction on monoclinic WO 3 : insights into intermediate stabilization and competitive hydrogen adsorption",
-   "authors": "Linyue Li, Xinyu Pan, Yao Yang, Min Xiao, Jing Su, Yanxuan Wen, Haixiang He",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005361?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005269?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Multi-scale modeling Pt single-atom alloy precipitation on Fe-Pt surfaces starting from first-principles",
-   "authors": "Qingkun Tian, Maoyou Yang, Yan Meng, Mingjian Zhang, Junmei Wang",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005269?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S000926142600480X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-principles study of efficient photocatalytic water splitting in In 2 Se 3 /In 2 XY (X, Y S, Se) heterojunctions",
-   "authors": "Haojie Li, Bin Lv, Qian Yang, Bikang Lin, Sili Huang, Quan Xie",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S000926142600480X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004492?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Entropy-driven phase regulation for efficient and stable indoor photovoltaics based on Dion-Jacobson 2D materials",
-   "authors": "Renjie Wang, Can Cheng, Jionghua Wu, Qiao Zheng, Hui Deng, Weihuang Wang, Xinghui Wang, Mingdeng Wei, Shuying Cheng",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004492?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0008622326011644?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Achieving simultaneously high sensitivity, strain range, and stability with templated graphene composite sensors",
-   "authors": "Raquel I. Cano Cordero, Aline Amorim Graf, Matthew J. Large, Peter J. Lynch, Sean P. Ogilvie, Alice A.K. King, Alan B. Dalton",
-   "abstract": "",
-   "journal": "Carbon",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0008622326011644?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034124?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Sulfur vacancies-rich Cu-doped MoS 2 nanosheets supported on reduced graphene oxide for electrochemical reduction of N 2 to NH 3",
-   "authors": "Feifei Zhang, Mang Niu, Wenhui Bai, Da Li, Jingquan Liu, Wenrong Yang, Zhen Liu",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034124?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007950?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Synergistic effect of oxygen vacancies and Pd 8 cluster on ZrO 2 (111) for selective hydrogenation of furfural to furfuryl alcohol: A DFT study",
-   "authors": "Li Liu, Cuihua Dong, Zhiqiang Pang, Qianqian Zhang",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007950?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007007?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First principles study of hydrogen trapping by mono vacancies in ruthenium",
-   "authors": "Minghui Wang, Zongbiao Ye, Tao Gao, Jianjun Wei, Hao Xiu, Fujun Gou",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007007?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007822?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "First-principles insight into transition metal-mediated hydrogen-vacancy interactions in Ni-based single-crystal superalloys",
-   "authors": "Tingting Zhao, Guangxian Lu, William Yi Wang, Yunsong Zhao, Yushi Luo, Jinshan Li",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007822?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "δ -graphynes composed of hexagons linked by double carbon chains: Structural, electronic, and magnetic behaviors",
-   "authors": "Alexander S. Sinitsa, Irina V. Lebedeva, Sergey A. Vyrko, Andrey M. Popov, Andrey A. Knizhnik, Nikolai A. Poklonski",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Alótropos de carbono"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001261?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Unveiling adsorption mechanisms of emerging pharmaceutical contaminants on graphene oxide via an integrative experimental–theoretical approach",
-   "authors": "Iván Martínez Díaz, Christopher González Ponce, Manuel Escudero, Ignacio Cea Wendt, Kerry Wrighton-Araneda, Alejandra Garcia-Garcia, Bárbara Rodríguez",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001261?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001212?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Borophene-engineered carbon screen-printed electrodes for ultrasensitive dual-analyte monitoring of uric acid and ascorbic acid in human biofluids",
-   "authors": "Akanksha Shrivastav, Mitva Choudhary, Rana Amit Kumar, Susanta Sinha Roy, Ajeet Kaushik, Pankaj Kumar, Ashish Mathur",
-   "abstract": "",
-   "journal": "FlatChem",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2452262726001212?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Alótropos de carbono"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031469?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Mechanism insight into transition metal doping-modulated H 2 O adsorption on rutile TiO 2 surfaces: A combined DFT and AIMD simulation",
-   "authors": "Yang Yang, Jiu-Ning Wang, Li-Xia Hu, Xue-Cheng Liu, Wei Xu, Xu Hou",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031469?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
    "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031305?dgcid=rss_sd_all",
    "doi": "",
    "title": "Atomically Pt/Rh-doped MoTe 2 -WTe 2 heterojunctions with interfacial sensitization into adsorption and sensing of C 4 F 7 N decomposition gases: a first-principles theory",
@@ -2010,226 +2937,6 @@
    "tags": [
     "Métodos DFT",
     "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002456?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Strain-tunable SnO 2 /graphene nanoribbon phototransistor for low-intensity UV sensing: From DFT bandgap engineering to quantum-transport analysis",
-   "authors": "A. Benyahya, F. Djeffal",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002456?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002316?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Valley-polarized Andreev and crossed Andreev reflections in massive 8- Pmmn borophene heterojunctions",
-   "authors": "Zhao Jin, Hai-Li Li, Jia-Yao Wei, Dong-Yan Liu, Wen-Bo Lou, Xue-Si Li",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002316?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "Alótropos de carbono"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Synthesis, characterization and photocatalytic performance of ZnS/h-BN nanocomposite for methylene blue and malachite green degradation: Optimization, kinetics and reusability",
-   "authors": "Serhat Sezer, Nalan Erdöl-Aydın, Gülhayat Nasun-Saygılı, Ömer Şahin, Elif Öztürk Er, Sinan Kutluay",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031688?dgcid=rss_sd_all",
-   "seen": "2026-12-14T11:03Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Water-mediated NO 2 sensing and kinetic selectivity on Mo 1− x W x S 2 monolayer alloys: A spin-polarized DFT study",
-   "authors": "K. Ndang Amassa, A.J. Etindele, J.-P. Tchapet Njafa, K. Kassali, Stephane Kenmoe, N. Chetty, S.G. Nana Engo",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026030828?dgcid=rss_sd_all",
-   "seen": "2026-12-14T11:03Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Métodos DFT"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034495?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Facet-and coverage-dependent water adsorption and hydroxylation on PuO 2 surfaces: a first-principles thermodynamic study",
-   "authors": "Songlin Zhu, Jialu Song, Tengfei Ma, Xiaofeng Tian, You Yu",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034495?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034525?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Reconciling the crystallinity-nitrogen vacancy trade-off in porous carbon nitride for simultaneously enhanced photocatalytic hydrogen evolution and pollutant degradation",
-   "authors": "Xinhui Jiang, Xinding Lv, Zongliang Zhang, Longling Ruan, Junjie Cheng, Xinman Tu",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034525?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603446X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Adsorption–photocatalysis dual regulation-driven ZIF-8-derived Hollow ZnO/BiOI S-scheme heterojunction for efficient tetracycline removal",
-   "authors": "Feng Guo, Dongyi Kong, Xiaoqian Chen, Zhenguo Xu, Dawei Peng, Yangxin Zhai, Baojun Yi",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603446X?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034446?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Oxygen vacancy engineering triggers the lattice oxygen mechanism in CoFe PBA‑derived hollow cuboid catalysts for oxygen evolution reaction",
-   "authors": "Qin Yan, Xiangqun Zeng, Shuanghui Zeng, Wenjie Yu, Qiang Wang, Dongjing Liu, Jie Zhao",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034446?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034513?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Centroid-based geometrical and interfacial topological descriptors for gas adsorption on pristine, N-doped, and vacancy-defective graphene",
-   "authors": "R. Flores-Cruz, E. Vallejo-Castañeda, M.E. Rodríguez-Alvarez, J. de J. Pelayo-Cárdenas, D. Hernández-Cerón, K. Alemán-Ayala, V. Rodríguez-Lugo",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034513?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031780?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "2D g-C 3 N 4 sheet supported 1D V 2 O 5 nanowires for visible-light-driven photocatalytic degradation of tetracycline",
-   "authors": "Vijayalakshmi Mule, R.S.B. Pranav, B. Babu, Narendra Bandaru, Shim Jaesool, Venkata Reddy Ch.",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031780?dgcid=rss_sd_all",
-   "seen": "2026-12-16T03:44Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "K-stabilized oxygen vacancies cooperating with Ni(II) hydroxide cocatalysts on TiO 2 for efficient and selective photocatalytic methane oxidation",
-   "authors": "Kai Sun, Jiacheng Hu, Jialin Wang, Jiangfeng Yang, Jinhua Ye, Hui Song",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034677?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Ru single atoms embedded in MXene-derived TiSe 2 /MoSe 2 multilayer nanosheets for high-performance supercapacitors",
-   "authors": "Ruibo Zhang, Gang Wang, Fenhong Song, Wanlong Chu, Xin Wang, Qi Qi, Jing Fan",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034689?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Highly selective photocatalytic conversion of CO₂ into CH₄ over an S-scheme MXene-based heterojunction",
-   "authors": "Mingwei Xie, Xukai Li, Xi Wang, Weirui Chen, Jing Wang",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026031962?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
    ]
   },
   {
@@ -2301,40 +3008,6 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034938?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Phosphorus-doped 3D Ti 3 C 2 T x MXene/rGO aerogels with synergistic surface electronic modulation and porous scaffolding for high-performance zinc-ion hybrid supercapacitors",
-   "authors": "Siyi Liu, Qi Xiong, Cong Li, Hailong Shen, Fafei Wang, Ziyuan Xu, Xianqing Liang, Wenzheng Zhou, Zhiqiang Lan, Haifu Huang, Jin Guo",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034938?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0009261426005439?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Oxygen-bridged Ru 1 single-atom alloys for C C bond cleavage: a DFT study",
-   "authors": "Wenjing Tu, Shiyi Zhang, Feifei Jiang, Yun Zhao",
-   "abstract": "",
-   "journal": "Chem. Phys. Lett.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0009261426005439?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 4,
-   "tags": [
-    "Métodos DFT",
-    "Catálise e energia"
-   ]
-  },
-  {
    "id": "10.1038/s43246-026-01435-z",
    "doi": "10.1038/s43246-026-01435-z",
    "title": "Thickness modulation of magneto-transport and Fermi surface in ZrSiSe",
@@ -2403,163 +3076,20 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
-   "authors": "Xiangzhi Wang, Zhao Gao, Jiaji Hu, Xingqiang Li, Jie Hong, Zhi Yang, Haijie He, Shuang E, Chuang He",
-   "abstract": "",
-   "journal": "Carbon",
-   "editora": "Elsevier",
+   "id": "10.1103/zc7m-c9h2",
+   "doi": "10.1103/zc7m-c9h2",
+   "title": "Anisotropic magnetoelastic coupling in the quasi-two-dimensional Ising magnet Li₂FeSiO₄ and thermodynamic signature of low-energy orbital excitations",
+   "authors": "W. Hergett, K. Ackermann, S. Spachmann, M. Jonak, M. Abdel-Hafiez, H. Shahed, M. Merz, M. W. Haverkort, and R. Klingeler",
+   "abstract": "Orbital physics is key to understanding and tuning transition metal compounds, yet disentangling it from spin and lattice degrees of freedom remains challenging. Here, the authors isolate the orbital contribution to thermal expansion and heat capacity of the two-dimensional Ising-like magnet Li 2 FeSiO 4 . The resulting orbital excitation gap and its pressure dependence agree excellently with density functional theory calculations, which also explain the origin of the Ising-like anisotropy. Moreover, the uniaxial-pressure dependences are experimentally derived and reveal distinct origins of long- and short-range magnetic order.",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
    "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
+   "url": "https://doi.org/10.1103/zc7m-c9h2",
+   "seen": "2026-12-19T14:09Z",
+   "score": 4,
    "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "A self-evolving machine-learning-based kinetic Monte Carlo method for modelling thin-film growth",
-   "authors": "Jyri Kimari, Flyura Djurabekova, Kostas Sarakinos",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S092702562600813X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Bridging scales using data-driven dislocation mobility laws",
-   "authors": "Nicole K. Aragon, David Montes de Oca Zapiain, Seongjin Yun, Eric Rothchild, Ill Ryu, Hojun Lim",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S092702562600813X?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008128?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Thermodynamic regulation of plasticizer migration by neutral polymeric bonding agents at HMX/NEPE interfaces: insights from machine learning molecular dynamics",
-   "authors": "Zihan Zhou, Mingjie Wen, Jiahe Han, Dongping Chen, Qingzhao Chu",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008128?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008256?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Thermodynamic resolution beyond a fixed hull-energy cutoff: a tiered screening criterion for generatively screened multicomponent oxides",
-   "authors": "Dowon Song",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008256?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007962?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Defect-limited thermal transport in AlN using pretrained machine-learning interatomic potentials",
-   "authors": "Minseok Moon, Wonjun Choi, Seungwu Han, Youngho Kang",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007962?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008062?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Structural search and thermodynamic stability of Zr x S y clusters guided by a machine-learning potential and structural priors",
-   "authors": "Jianwei Cai, Mingxiang Zhang, Yuanlin Fang, Siyan Liu, Zhiqiang Yu, Yuhua Chi, Feng Ding, Wen Zhao",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008062?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007287?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Ab-initio and local probe study of the CsNdNb 2 O 7 Dion–Jacobson perovskite: Modeling 4f -states",
-   "authors": "Pedro A. Sousa, E. Lora da Silva, P. Neenu Lekshmi, António N. Cesário, P. Rocha-Rodrigues, J.G. Correia, Lucy V.C. Assali, Helena M. Petrilli, J.P. Araújo, A.M.L. Lopes",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007287?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007135?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Performance of two machine-learning interatomic potentials for studying hydrogen isotope diffusion in vanadium",
-   "authors": "Prashanth Srinivasan, Krishna Chaitanya Pitike, Wahyu Setyawan, Mark R. Gilbert, Duc Nguyen-Manh",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007135?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626007329?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Prediction and latent space interpretation of multi-component electrochemical stability using graph neural networks",
-   "authors": "S. Oturak, I. Dabo",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626007329?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
+    "2D",
+    "Métodos DFT"
    ]
   },
   {
@@ -2592,198 +3122,6 @@
    "score": 3,
    "tags": [
     "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S1386947726002274?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Computational and symmetry-driven architecture of tripartite entanglement and terahertz optoelectronic profiles in a Gallium Arsenide (GaAs) triple quantum dot system for quantum dot-based qubits and single-electron electronics applications",
-   "authors": "Alemu Gurmessa Gindaba, Sampandam Elangovan, Yonas Etafa Tasisa, Kebede Legesse Kabeta, Krishnaraj Ramaswamy, Shanmugam Ramaswamy, L. Priyanka Dwarampudi, Shubham Sharma, Razaullah Hafiz Ullah",
-   "abstract": "",
-   "journal": "Physica E",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1386947726002274?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Tailoring metal–oxygen covalency of 3 d -based perovskite oxides for ultrawide-potential-window and ampere-level hydrogen peroxide electrosynthesis",
-   "authors": "Beibei Wang, Zheng Tang, Bin Chen, Huanhuan Tao, Lingjie Yuan, Chien-Te Chen, Chang-Yang Kuo, Shaochun Tang, Zhiwei Hu, Yinlong Zhu",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004947?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Exciton-phonon interaction suppression enables efficient near-infrared perovskite quantum dot LEDs",
-   "authors": "Ying-Ying Pan, Jia-Lin Pan, Hua-Hui Li, Wan-Shan Shen, Shuai-Hao Xu, Meng-Jiao Li, Xin Gu, Kejun Liu, Ya-Kun Wang, Liang-Sheng Liao",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004595?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Ultraviolet exciton-polaritons in silver phenylthiolate",
-   "authors": "Bongjun Choi, Bonnie Chen, Thuc T. Mai, Rahul Rao, Adam D. Alfieri, Du Chen, Peijun Guo, Ha-Reem Kim, Michael A. Altvater, Nicholas A. Glavin, Deep Jariwala",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004571?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "High-throughput screen printing of solution-processable cholesteric liquid crystal materials enables full-color stereoscopic 3D displays",
-   "authors": "Yue Wu, Ran Bi, Yufan Feng, Yuan Liu, Yanzhao Yang, Wei Feng, Ling Wang",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526003619?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Control of spin-to-charge conversion by chirality switching of spin texture in a three-dimensional hybrid perovskite",
-   "authors": "Chunmei Wang, Zhengqing Wei, Jingying Wang, Tongpeng Zhao, Kang Du, Xiaobin Chen, Chuanxiang Sheng, Lingling Tao, Tao Liu, Zhaoguo Qiu, Zhao-Hua Cheng, Qinghai Song, Haoliang Liu",
-   "abstract": "",
-   "journal": "Matter",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004510?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Benchmarking wafer-scale perovskite/silicon tandems",
-   "authors": "Tao Song, David Hinken, Sebastian Denke, Karsten Bothe, Nikos Kopidakis",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126004344?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Regulating carrier transport and oxychloride interphase formation by increasing configurational complexity in solid-state halide electrolytes",
-   "authors": "Zhuo Yu, Yubo Wang, Ning Chen, Linda F. Nazar",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003971?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Singlet fission and triplet transfer to a metal halide perovskite absorber",
-   "authors": "Yutong Ren, Manting Gui, Maayan Persky Poss, Elyasaf D. Newman, Hui Taou Kok, Quinn C. Burlingame, Yueh-Lin Loo, Igal Levine, Dan Oron, Barry P. Rand, Antoine Kahn",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126003892?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:15Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials",
-   "authors": "Houssem Rezgui, Catalina Coll Benejam, Clivia M. Sotomayor Torres, Miguel Pruneda",
-   "abstract": "",
-   "journal": "Comput. Mater. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
-   "seen": "2026-12-16T18:57Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032049?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Synergistic interplay of Mn 3d states and Y-induced donor electrons in co-doped CdS for multifunctional optoelectronic applications",
-   "authors": "Sha Huang, Zhisen Meng, Yun Wu, Shan Yin, Le Chen, Changlai Yuan, Jing Wang, Jinliang Li",
-   "abstract": "",
-   "journal": "Surf. Interfaces",
-   "editora": "Elsevier",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032049?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S2542435126002618?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Electrochemical reactions under reverse bias create additional mobile ions that enable hole tunneling in metal halide perovskite diodes",
-   "authors": "Kell Fremouw, Ryan A. DeCrescent, Xianfu Zhang, Yi Yang, Bin Chen, Daniel A. Morales, Matteo R.S. Poma, Kelly Schutt, Fangyuan Jiang, Edward H. Sargent, Neal R. Armstrong, David S. Ginger, Joseph M. Luther, Michael D. McGehee",
-   "abstract": "",
-   "journal": "Joule",
-   "editora": "Cell Press",
-   "date": "2026-12-18",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2542435126002618?dgcid=rss_sd_all",
-   "seen": "2026-12-17T15:05Z",
-   "score": 3,
-   "tags": [
-    "Óptica e éxcitons"
    ]
   },
   {
@@ -2832,6 +3170,102 @@
    "score": 3,
    "tags": [
     "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1103/8xnl-7bpj",
+   "doi": "10.1103/8xnl-7bpj",
+   "title": "Robust superconducting and excitonic states at twofold higher-order Van Hove singularities in hexagonal lattices",
+   "authors": "Xinloong Han and Xianxin Wu",
+   "abstract": "We investigate competing electronic instabilities in hexagonal systems hosting twofold higher-order van Hove singularities at two valleys using the parquet renormalization group approach. Owing to the power-law divergence of the density of states in two dimensions, particle–particle and particle–hol…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/8xnl-7bpj",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/r5qs-bfbp",
+   "doi": "10.1103/r5qs-bfbp",
+   "title": "Modulation of complex refractive index by ionic electro-optic effect",
+   "authors": "Shengwen Wang, Zhi Li, and Yue Wang",
+   "abstract": "InP-based electro-absorption modulators (EAMs) exploiting the quantum-confined Stark effect (QCSE) in InGaAsP/InP multiple quantum wells are key optoelectronic devices for electrical-to-optical signal conversion, yet their modulation efficiency at high frequencies is fundamentally limited by carrier…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/r5qs-bfbp",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/rcqx-wt82",
+   "doi": "10.1103/rcqx-wt82",
+   "title": "Surface accumulation layers govern ultrafast carrier dynamics in indium arsenide microparticles",
+   "authors": "Hyunmin Jang, JunWoo Kim, Dong-Won Jeong, Gi Rim Han, Dasol Kim, Tai Hyun Yoon, and Minhaeng Cho",
+   "abstract": "Controlling the fate of photoexcited carriers at semiconductor surfaces is a central problem connecting ultrafast materials science with infrared detection, high-speed optoelectronics, and quantum-device engineering. Yet, carrier lifetimes are commonly reported as intrinsic material constants. In na…",
+   "journal": "Phys. Rev. Research",
+   "editora": "APS",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1103/rcqx-wt82",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1038/s43588-026-01104-8",
+   "doi": "10.1038/s43588-026-01104-8",
+   "title": "Hit or miss: open problems in generative structure-based drug design",
+   "authors": "Rebecca M. Neeser, Arne Schneuing, Ilia Igashov, Bruno Correia",
+   "abstract": "Generative structure-based drug design (SBDD) is gaining popularity, yet computational campaigns rarely deliver lead-like compounds in a single round. Here, we highlight key challenges whose resolution would strengthen the role of SBDD in the discovery of new medicines.",
+   "journal": "Nat. Comput. Sci.",
+   "editora": "Nature",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1038/s43588-026-01104-8",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1038/s43588-026-01098-3",
+   "doi": "10.1038/s43588-026-01098-3",
+   "title": "Welcome to the machine, a new era in enhanced sampling of rare events",
+   "authors": "Alberto Megías, Radu A. Talmazan, Cheng Giuseppe Chen, Chenyu Tang, Sergio Contreras Arredondo, Christophe Chipot",
+   "abstract": "Rare events in biomolecules remain difficult to simulate. This Perspective discusses how machine learning and enhanced sampling can work in synergy and outlines the most promising directions for the field.",
+   "journal": "Nat. Comput. Sci.",
+   "editora": "Nature",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1038/s43588-026-01098-3",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80330",
+   "doi": "10.1002/adfm.80330",
+   "title": "Defect Passivation and Carrier Regulation for High‐Efficiency CsSnI3 Perovskite LEDs via Buried Interface Modification Strategy",
+   "authors": "Junnan Wang, \nChunli Zhao, \nJinli Liu, \nJiaqi Wang, \nXueting Liu, \nYourong Wu, \nBowen Feng, \nXiuling Li, \nRenjing Chen, \nPeng Wu, \nMiao Shui, \nZemin Wang, \nZihao Zhu, \nZongwen Liu, \nKebin Lin",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "journal": "Adv. Funct. Mater.",
+   "editora": "Wiley",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1002/adfm.80330",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
    ]
   },
   {
@@ -4397,23 +4831,6 @@
    ]
   },
   {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034094?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Multimetallic doping: A facile strategy to construct high-efficiency Sr-free heterostructured air electrode via oxygen vacancy induction",
-   "authors": "Caiyan Feng, Tianlong Bian, Ruijie Ji, Bo Chen, Zhanfeng Li, Yanting Tian, Yongjia Zhang",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-16",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034094?dgcid=rss_sd_all",
-   "seen": "2026-12-14T02:58Z",
-   "score": 4,
-   "tags": [
-    "2D",
-    "Superfícies e sensores"
-   ]
-  },
-  {
    "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031081?dgcid=rss_sd_all",
    "doi": "",
    "title": "Site-resolved electronic structure and hydrogen adsorption thermodynamics on the CoFeNiWPt(111) high-entropy alloy surface: a density functional theory study",
@@ -4428,23 +4845,6 @@
    "tags": [
     "Métodos DFT",
     "Superfícies e sensores"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034367?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Direct Z-scheme charge transfer in MOF-derived hollow In 2 O 3 nanotubes/sulfur vacancy-rich ZnIn 2 S 4 nanosheet core–shell heterojunctions for boosted visible-light photocatalytic hydrogen evolution",
-   "authors": "Shuaishuai Liu, Yuhao Shi, Zongyang Cheng, Jingsi Liu, Zhisheng Shi, Zengming Man, Yuhan Wu, Renchun Yang, Kun Chang",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-16",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034367?dgcid=rss_sd_all",
-   "seen": "2026-12-15T05:03Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
-    "Catálise e energia"
    ]
   },
   {
@@ -5648,23 +6048,6 @@
    "score": 5,
    "tags": [
     "Óptica e éxcitons",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226034161?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Dual-vacancy- engineered V S -CdS/V O -FeOCl S-scheme heterojunction for modulating O 2 adsorption toward enhanced photocatalytic H 2 O 2 production",
-   "authors": "Fangyuan Xing, Jiayi Cheng, Xuejian Shan, Xin Hu, Junlin Yang, Xiaoju Lu",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-15",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226034161?dgcid=rss_sd_all",
-   "seen": "2026-12-14T03:24Z",
-   "score": 4,
-   "tags": [
-    "Superfícies e sensores",
     "Catálise e energia"
    ]
   },
@@ -8072,6 +8455,23 @@
    ]
   },
   {
+   "id": "10.1039/d6ta06613e",
+   "doi": "10.1039/d6ta06613e",
+   "title": "Uncertainty-aware retrospective active learning for electrodeposited Fe–Co–Ni oxygen evolution catalysts",
+   "authors": "Samuel Brhane Alemayohu, Andraž Stariha, Marjan Bele, Črtomir Donik, Irena Paulin, Jakob Starec Oman, Vid Pungerčar, Miha Osredkar, Nejc Hodnik, Ana Rebeka Kamšek and Luka Suhadolnik",
+   "abstract": "Uncertainty-aware machine learning on 100 electrodeposited Fe–Co–Ni films maps how composition affects catalytic activity for the oxygen evolution reaction. The model identifies a Ni-rich, intermediate-Fe region predicted to be among the most active.",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1039/d6ta06613e",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1039/d6ta07647e",
    "doi": "10.1039/d6ta07647e",
    "title": "Strong oxide–support interactions enable efficient photocatalytic reduction of atmospheric CO 2 to CO",
@@ -9438,6 +9838,25 @@
    ]
   },
   {
+   "id": "10.1021/acsanm.6c05373",
+   "doi": "10.1021/acsanm.6c05373",
+   "title": "Intrinsic Behavior of Rhodium Nanoclusters on Highly Oriented Pyrolytic Graphite for an Atomic-Scale Investigation of Thermal Stability and CO Adsorption",
+   "authors": "Maxwell Gillum, Chidozie Ezeakunne, Charbel Tawny, Gallage K. P. A. Ariyaratne, Erik Polik, Paul Alimenti, Anna Houseknecht, Sukriti Manna, Shyam Kattel, and Mausumi Mahapatra",
+   "abstract": "Abstract Supported metal catalysts possess complex surfaces that can restructure under reaction conditions, making an understanding of their stability essential for elucidating catalytic behavior. Herein, we investigate the structure, growth, thermal stability, and CO adsorption behavior of submonolayer Rh nanoclusters supported on highly oriented pyrolytic graphite (HOPG) using scanning tunneling microscopy (STM) and density functional theory (DFT) calculations. STM measurements show that Rh deposition produces three-dimensional nanoclusters with relatively narrow size distributions. At low coverages (0.001−0.01 ML), the average particle width remains nearly unchanged at approximately 1.7−1.8 nm, while increasing coverage primarily increases particle density. At a higher coverage of 0.09 ML, the average particle width increases to roughly 2.7 nm. The nanoclusters exhibit considerable re",
+   "journal": "ACS Appl. Nano Mater.",
+   "editora": "ACS",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1021/acsanm.6c05373",
+   "seen": "2026-12-19T14:09Z",
+   "score": 8,
+   "tags": [
+    "2D",
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1063/5.0361467",
    "doi": "10.1063/5.0361467",
    "title": "Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning",
@@ -9926,6 +10345,23 @@
    "date": "2026-12-08",
    "url": "https://doi.org/10.1039/d6nr03945f",
    "seen": "2026-12-14T03:05Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1021/acsanm.6c04552",
+   "doi": "10.1021/acsanm.6c04552",
+   "title": "Defect Engineering-Based Band Alignment of ZnO/Bi 2 O 3 /BiOCl/UiO-66/MXene Heterostructure for Photoelectrochemical Surface Electromyography Sensor",
+   "authors": "Wei Zeng, Fanzhen Dong, Yuan Zhang, Zewei Zheng, Cheng Gao, Bo Li, Yuhao Liao, Wenyi Xu, Yumin Wang, Zhenfei Fu, Pengfei Fang, Yun Tang, Yi Xiong, and Yigang Cheng",
+   "abstract": "Abstract Surface electromyography (sEMG) sensing requires interfaces capable of resolving weak muscle-associated electrical changes. Here, a nanoscale defect-repair strategy is proposed for a silicon-supported ZnO/Bi 2 O 3 /BiOCl/UiO-66-NH 2 /Nb 2 C MXene heterostructure. Sequential UiO-66-NH 2 and Nb 2 C modification fills or covers nanoscale voids in the original framework, reduces surface roughness, and improves wettability. This structural repair is accompanied by enhanced photoelectrochemical (PEC) response. Under illumination, ZnBi, ZnBiU, and ZnBiUM deliver photocurrent densities of 4.1, 11, and 14 μA cm −2 , respectively, while the Nb 2 C-only control reaches 6.3 μA cm −2 . At 0.3 V versus SCE under illumination and wireless-charger excitation, ZnBiUM reaches 19 μA cm −2 , corresponding to a 1.4-fold increase over illumination alone. It retains 85% of its initial photocurrent aft",
+   "journal": "ACS Appl. Nano Mater.",
+   "editora": "ACS",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1021/acsanm.6c04552",
+   "seen": "2026-12-19T14:09Z",
    "score": 4,
    "tags": [
     "2D",
@@ -10893,6 +11329,22 @@
    "score": 3,
    "tags": [
     "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1021/acsanm.6c05317",
+   "doi": "10.1021/acsanm.6c05317",
+   "title": "Green Chiral Sulfur Quantum Dots as Nanoscale Chiral Sources with High Dissymmetry in Luminescence",
+   "authors": "Karthika S. Sunil, Hung-Ming Chen, Bramhaiah Kommula, Samir F. El-Mashtoly, Felix Otto, Marco Diegel, Christoph Krafft, Hao-Wu Lin, and Jer-Shing Huang",
+   "abstract": "Abstract We report a rapid 1 h hydrothermal synthesis of nanoscale chiral sulfur quantum dots (cSDs) using l - and d -cysteine as chiral precursors. Cysteine functionalization enhances the photoluminescence quantum yield by up to ∼25-fold, while the resulting cSDs exhibit mirror-image circularly polarized luminescence (CPL) with a maximum luminescence dissymmetry factor of approximately ±0.01 under 375 nm excitation.",
+   "journal": "ACS Appl. Nano Mater.",
+   "editora": "ACS",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1021/acsanm.6c05317",
+   "seen": "2026-12-19T14:09Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
    ]
   },
   {
@@ -14084,6 +14536,23 @@
    "tags": [
     "2D",
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1021/acsanm.6c03987",
+   "doi": "10.1021/acsanm.6c03987",
+   "title": "Sequential Low-Temperature Slot-Die Coating of Perovskite Nanocrystal Multilayers for Optoelectronic Devices: Interplay of Solvent Evaporation, Intermixing, and Structural Disorder",
+   "authors": "Thomas Baier, Altantulga Buyan-Arivjikh, Xiaojing Ci, Markus Döblinger, Lixing Li, Matthias Schwartzkopf, Sarathlal  Koyiloth Vayalil, and Peter Müller-Buschbaum",
+   "abstract": "Abstract Perovskite nanocrystals (PNCs) are promising materials for scalable optoelectronic thin films due to their solution processability, compositional tunability, and compatibility with large-area coating techniques. In compositionally differentiated photovoltaic architectures, sequential deposition offers opportunities to tailor the optical and structural properties throughout the film, but repeated solvent exposure may alter previously deposited PNC material, compromising the intended interfacial structure. Here, homogeneous multilayer PNC films are fabricated by sequentially low-temperature slot-die coating with different nanocrystal inks using octane as a nonpolar solvent. The FAPbI 3 , Cs 0 . 25 FA 0 . 75 PbI 3 , and CsPbI 3 compositions are selected to span a sequence from a hybrid organic−inorganic lead halide perovskite to an all-inorganic lead halide perovskite, including an",
+   "journal": "ACS Appl. Nano Mater.",
+   "editora": "ACS",
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acsanm.6c03987",
+   "seen": "2026-12-19T14:09Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
    ]
   },
   {
