@@ -62,3 +62,58 @@ Por último, atualize `data/tendencias.json`, que alimenta a página https://bas
 3. Grave com `semana` e `gerado` (data desta segunda). Use a versão atual como modelo de formato e faça o commit junto com a seleção.
 
 Não preencha `resumo` nem `bibtex`: depois do push, o GitHub Actions (`scripts/enrich.py`) busca o resumo completo e o BibTeX de cada artigo selecionado no Crossref/OpenAlex e atualiza o índice de semanas (`data/selecoes/index.json`).
+
+## Estudo completo (só para os 20 selecionados com texto completo aberto)
+
+Para cada artigo da seleção cujo texto completo esteja aberto, escreva um estudo longo, que aparece no site como "Versão completa" (página `/journal-club/estudo/?a=<slug>`). Artigos sem texto completo aberto ficam como estão.
+
+1. **Descobrir o que está aberto.** Para cada DOI, consulte `https://api.openalex.org/works/doi:<DOI>` (`open_access.is_oa`, `best_oa_location`) e procure o título no arXiv (`https://export.arxiv.org/api/query?search_query=ti:...`). Pré-prints do arXiv sempre contam.
+2. **Baixar o texto** só de fontes que permitem acesso automático: arXiv (`https://arxiv.org/pdf/<id>`), PMC (`https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai:pubmedcentral.nih.gov:<PMCID>&metadataPrefix=pmc`; o PMCID vem do Europe PMC) ou o link aberto da editora, se ele responder normalmente. Se a editora bloquear (403), não tente contornar: pule o artigo. Converta PDF com `pdftotext`.
+3. **Escrever** o estudo lendo o texto completo inteiro e grave em `data/estudos/<slug>.json`, com `slug` = DOI em minúsculas com tudo que não é letra ou número trocado por `-` (ex.: `10-1103-y1ns-h3ct`). `data/estudos/index.json` é gerado pelo `scripts/enrich.py` (rode-o depois); ele só lista estudos de artigos selecionados e apaga os com mais de 2 anos.
+
+### Regras
+- Baseie TUDO no texto completo. Não invente números, métodos, resultados ou citações que não estejam no
+  texto. Números citados devem aparecer no artigo (com unidade). Conhecimento geral da área para o
+  background é permitido, mas sem atribuir afirmações específicas a trabalhos que você não pode verificar
+  (não invente referências; pode citar trabalhos que o próprio artigo cita, pelo nome dos autores/ano se o
+  texto der).
+- Não copie trechos longos do artigo: escreva com suas palavras (no máximo frases curtas entre aspas).
+- Texto público: só tema e método. Nunca mencione projetos, manuscritos, submissões, revisores, editais,
+  prazos, alunos ou dados pessoais. Não mencione "nosso grupo" com dados pessoais.
+- Longo e completo: cada seção com vários parágrafos densos (a metodologia e os achados devem ser as mais
+  longas; total por idioma da ordem de 3000–4500 palavras). Explique fórmulas/ideias com clareza;
+  pode usar notação simples em texto (ex.: ε(q,ω), E_b, Δ). Não use LaTeX nem Markdown; use texto puro.
+  Para destacar um termo use <b>...</b> e para itálico <i>...</i> (só essas tags).
+- Português do Brasil, impecável, e inglês acadêmico, com o MESMO conteúdo (o inglês não é resumo do PT).
+- Seja crítico onde fizer sentido: limitações, hipóteses, o que falta testar.
+
+### Formato (JSON UTF-8, `ensure_ascii=False`)
+```
+{
+ "id": "<DOI>", "semana": "<segunda da seleção>", "gerado": "<data>",
+ "fonte": {"tipo": "arXiv" ou "acesso aberto", "url": "<url do texto completo usado>", "versao": "pré-print" | "versão publicada"},
+ "pt": { ...bloco... }, "en": { ...mesmo bloco em inglês... }
+}
+Bloco (chaves idênticas nos dois idiomas):
+{
+ "subtitulo": "uma frase que resume o artigo e o que ele muda (máx. 30 palavras)",
+ "em_uma_frase": "a mensagem central em 1 frase",
+ "numeros": [ {"valor": "ex.: 0,47 eV", "rotulo": "o que esse número é (curto)"} ]  (3 a 5, todos do texto),
+ "secoes": [
+   {"id": "background",   "titulo": "Background da área", "paragrafos": [...]},
+   {"id": "problema",     "titulo": "O problema e sua relevância", "paragrafos": [...]},
+   {"id": "importancia",  "titulo": "Por que importa para a área", "paragrafos": [...]},
+   {"id": "metodologia",  "titulo": "Metodologia em detalhe", "paragrafos": [...], "itens": [ {"nome": "ex.: código / funcional / modelo / técnica", "detalhe": "parâmetros e escolhas relevantes"} ]},
+   {"id": "contexto",     "titulo": "Contextualização", "paragrafos": [...]}   (como o trabalho se posiciona frente ao que existia),
+   {"id": "achados",      "titulo": "Principais achados", "paragrafos": [...], "itens": [ {"nome": "achado curto", "detalhe": "evidência/números/figura"} ]},
+   {"id": "conclusoes",   "titulo": "Conclusões", "paragrafos": [...]},
+   {"id": "limites",      "titulo": "Limitações e pontos de atenção", "paragrafos": [...]},
+   {"id": "implicacoes",  "titulo": "O que isso implica para a área", "paragrafos": [...]}
+ ],
+ "glossario": [ {"termo": "...", "def": "definição curta"} ] (6 a 10 termos),
+ "perguntas": [ "perguntas para discussão no journal club" ] (4 a 6)
+}
+```
+Títulos das seções em inglês: "Background", "The problem and why it matters", "Why it matters for the field",
+"Methodology in detail", "Context", "Main findings", "Conclusions", "Limitations and caveats",
+"Implications for the field".

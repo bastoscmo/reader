@@ -182,6 +182,43 @@ def revistas(cutoff):
     (rd / "index.json").write_text(json.dumps(ed, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def estudos(cutoff):
+    """Apaga estudos antigos e gera data/estudos/index.json (só estudos de artigos selecionados)."""
+    ed_dir = ROOT / "data" / "estudos"
+    if not ed_dir.exists():
+        return
+    picks = {}
+    for f in sorted(ARQ.glob("*.json")):
+        if f.name == "index.json":
+            continue
+        try:
+            for p in json.loads(f.read_text(encoding="utf-8")).get("picks", []):
+                picks[p["id"]] = p
+        except Exception:
+            pass
+    out = []
+    for f in sorted(ed_dir.glob("*.json")):
+        if f.name == "index.json":
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if d.get("semana", "") < cutoff:
+            f.unlink()
+            print(f"estudo antigo apagado: {f.name}")
+            continue
+        p = picks.get(d.get("id"))
+        if not p:
+            continue
+        out.append({"id": p["id"], "slug": f.stem, "arquivo": f.name, "semana": d.get("semana", ""),
+                    "title": p.get("title", ""), "authors": p.get("authors", ""), "journal": p.get("journal", ""),
+                    "url": p.get("url", ""), "tema": p.get("tema", ""), "tema_en": p.get("tema_en", ""),
+                    "fonte": d.get("fonte", {})})
+    out.sort(key=lambda e: (e["semana"], e["slug"]), reverse=True)
+    (ed_dir / "index.json").write_text(json.dumps({"estudos": out}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
     cache = {}
     weeks = []
@@ -201,6 +238,7 @@ def main():
         enrich(SEL, cache)
     weeks.sort(key=lambda w: w["semana"], reverse=True)
     revistas(cutoff)
+    estudos(cutoff)
     (ARQ / "index.json").write_text(json.dumps(weeks, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = sum(1 for c in cache.values() if c.get("resumo"))
     bb = sum(1 for c in cache.values() if c.get("bibtex"))

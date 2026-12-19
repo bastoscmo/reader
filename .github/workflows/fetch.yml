@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/selection.json", "data/selecoes/**","data/revista.json","data/revistas/**","data/tendencias.json", "scripts/**", "feeds.yml"]
+    paths: ["data/selection.json", "data/selecoes/**","data/revista.json","data/revistas/**","data/tendencias.json", "data/estudos/**", "scripts/**", "feeds.yml"]
 
 permissions:
   contents: write

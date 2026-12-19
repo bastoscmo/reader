@@ -1,0 +1,502 @@
+{
+ "id": "10.1088/2053-1583/aec571",
+ "semana": "2026-12-14",
+ "gerado": "2026-12-19",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2606.16416",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Um modelo tight-binding Slater–Koster ajustado a DFT mostra que torcer camadas de MoS2 ativa novas componentes da shift current e torna o ângulo de torção um controle da fotocorrente.",
+  "em_uma_frase": "Em bicamadas e tricamadas de MoS2 torcidas, a quebra de simetria do moiré liga a componente σ^yyy da shift current, antes proibida, que cresce com o ângulo até ficar da mesma ordem da componente dominante σ^xxx.",
+  "numeros": [
+   {
+    "valor": "1,66 eV",
+    "rotulo": "gap PBE da monocamada de MoS2 (vs. 1,8–1,9 eV de gap óptico experimental)"
+   },
+   {
+    "valor": "6,80 Å",
+    "rotulo": "distância entre camadas usada nas bi e tricamadas (empilhamento AA)"
+   },
+   {
+    "valor": "21,787°",
+    "rotulo": "maior ângulo de torção estudado, célula comensurada (n; m) = (1; 2)"
+   },
+   {
+    "valor": "≈ 1 Å",
+    "rotulo": "shift distance na componente yyy no maior ângulo (zero sem torção)"
+   },
+   {
+    "valor": "150 × 150 × 1",
+    "rotulo": "malha de pontos k usada no cálculo da shift current"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "O efeito fotovoltaico convencional depende de uma junção p–n: o campo elétrico interno da junção separa o par elétron–buraco criado pela absorção de um fóton e produz corrente. Esse desenho tem limites bem conhecidos. A eficiência máxima de uma célula de junção única é dada pelo limite de Shockley–Queisser, e parte da energia absorvida se perde por termalização dos portadores e por processos de deriva até os contatos. Por isso, há décadas se buscam mecanismos de conversão de luz em corrente que não dependam de uma junção e que, em princípio, não estejam sujeitos às mesmas restrições.",
+     "Um desses mecanismos é o <b>efeito fotovoltaico de volume</b> (bulk photovoltaic effect, BPVE). Em um cristal sem centro de inversão, a simples iluminação uniforme com luz pode gerar uma corrente contínua, sem campo interno e sem interface. Trata-se de uma resposta óptica não linear de segunda ordem: a corrente DC é proporcional ao produto de duas componentes do campo elétrico da luz, J^a = σ^abc(0; ω, −ω) E^b E^c. O tensor σ^abc só pode ser não nulo se a inversão estiver quebrada, e quais de suas componentes sobrevivem é ditado pelo grupo pontual do material. A simetria, portanto, é a primeira variável de engenharia do BPVE.",
+     "Entre as contribuições ao BPVE, a <b>shift current</b> é considerada a dominante em muitos materiais e é a de maior apelo conceitual. Na formulação de Sipe e Shkrebtii (2000), ela surge porque, quando um elétron é promovido da banda de valência para a de condução, o centro de sua carga no espaço real se desloca: as funções de Bloch das duas bandas têm centros de Wannier diferentes, e a transição óptica carrega consigo esse deslocamento. Esse deslocamento é expresso em termos de quantidades geométricas da função de onda, a conexão de Berry interbandas r^b_nm = i⟨u_n|∂_kb|u_m⟩ e sua derivada generalizada, o que dá à shift current um vínculo direto com a geometria quântica das bandas. Por ser uma corrente gerada pela evolução coerente das funções de onda, e não por deriva sob campo, ela envolve todo o volume do material e permite fotovoltagens acima do gap.",
+     "Os materiais bidimensionais entram nesse cenário por vários motivos. São facilmente integráveis em circuitos, respondem fortemente a perturbações externas como deformação e campo elétrico, e — graças à fraca interação de van der Waals entre camadas — podem ser empilhados em heteroestruturas arbitrárias. Quando duas camadas são sobrepostas com um pequeno ângulo relativo, forma-se uma superrede de moiré, cuja periodicidade é muito maior que a da célula primitiva. Esse é o campo da <b>twistrônica</b>, que já produziu transições metal–isolante, supercondutividade e fases topológicas não triviais em sistemas torcidos.",
+     "Os dicalcogenetos de metais de transição (TMDs), e o MoS2 em particular, são candidatos naturais para estudos de BPVE em 2D. A monocamada H-MoS2 (fase 1H, grupo espacial P-6m2) não tem centro de inversão, tem gap na faixa do visível e forte interação luz–matéria. Em multicamadas, a simetria depende do empilhamento: o empilhamento natural 2H do cristal volumétrico restaura a inversão em bicamadas, mas o empilhamento AA (camadas idênticas sobrepostas sem rotação) a mantém quebrada. Torcer as camadas é uma forma adicional de reduzir a simetria, e é exatamente essa alavanca que o artigo explora.",
+     "Do ponto de vista computacional, a ferramenta padrão para calcular σ^abc em materiais reais é DFT seguida de interpolação de Wannier, como implementado no módulo postw90 do Wannier90 (Ibañez-Azpiroz, Tsirkin e Souza, 2018) ou no código WannierBerri. Há também abordagens com bases gaussianas localizadas. Todas compartilham uma limitação prática: o custo cresce rapidamente com o número de átomos da célula, e uma superrede de moiré pode ter centenas a milhares de átomos. Modelos tight-binding (TB) parametrizados a partir de DFT, no espírito de Slater e Koster (1954), são a rota usual para contornar esse custo em sistemas torcidos — algo bem estabelecido para grafeno torcido e TMDs no contexto da estrutura eletrônica, mas bem menos explorado para respostas ópticas não lineares, que dependem das funções de onda e não só das energias."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema central é duplo. O primeiro é físico: como a shift current de sistemas baseados em MoS2 evolui com o número de camadas e, principalmente, com o ângulo de torção entre elas? Na monocamada e na bicamada AA, a simetria D3h faz com que apenas um conjunto de componentes do tensor seja não nulo (−σ^xxx = σ^xyy = σ^yxy = σ^yyx, no sistema de eixos do artigo, em que os átomos da célula ficam no plano xz). Em particular, σ^yyy é identicamente zero. Isso significa que a direção da fotocorrente em relação à polarização da luz é rigidamente fixada pela rede cristalina. A pergunta é se a torção, ao quebrar simetrias do empilhamento AA, ativa novas componentes e se a magnitude delas é relevante.",
+     "Essa questão tem relevância prática. Os autores lembram que, para que um material responda de forma eficaz à luz solar não polarizada, é desejável uma resposta fortemente anisotrópica: com luz não polarizada, contribuições de diferentes orientações de campo tendem a se compensar, e só um tensor com estrutura adequada gera corrente líquida significativa. Ter um parâmetro geométrico contínuo — o ângulo — que liga e desliga componentes do tensor seria, portanto, uma ferramenta de projeto. Além disso, a shift current da monocamada de MoS2 tem picos justamente na faixa do espectro solar, o que torna o sistema interessante para fins fotovoltaicos.",
+     "O segundo problema é metodológico. Calcular σ^abc exige elementos de matriz de dipolo entre bandas e suas derivadas em k, em malhas densas de pontos k. Em células de moiré, mesmo para ângulos não tão pequenos, isso se torna proibitivo em DFT. Sem um método mais barato, a dependência angular da shift current em sistemas torcidos permanece essencialmente inacessível a cálculos sistemáticos. A pergunta, então, é se um modelo tight-binding Slater–Koster relativamente simples, ajustado a DFT apenas para os sistemas não torcidos, consegue reproduzir não só as bandas mas também o espectro da shift current — uma grandeza muito mais sensível à forma das funções de onda — e se seus parâmetros podem ser transferidos para geometrias torcidas sem novo ajuste.",
+     "Os dois problemas estão ligados: a resposta física só é confiável se o método for validado, e o método só tem valor se permitir explorar a física que DFT não alcança. O artigo trata ambos em sequência: primeiro parametriza e valida o modelo nos sistemas não torcidos (mono, bi e tricamada), depois o aplica a bicamadas e tricamadas torcidas."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de física computacional de materiais, o artigo toca em três frentes. A primeira é a da <b>engenharia de simetria</b> de respostas não lineares. A maior parte dos estudos de shift current em 2D compara materiais diferentes ou aplica perturbações externas (deformação, campo). Aqui a variável é puramente geométrica e contínua: o ângulo entre camadas idênticas. Mostrar que esse ângulo ativa componentes proibidas e controla a anisotropia da resposta amplia o repertório de estratégias de design para fotovoltaicos baseados em BPVE e para detectores sensíveis à polarização.",
+     "A segunda frente é a da <b>escala</b>. Respostas ópticas não lineares calculadas de primeiros princípios estão hoje restritas, na prática, a células de algumas dezenas de átomos. A twistrônica, por outro lado, vive em células grandes. Um modelo TB que reproduza a estrutura eletrônica perto das bordas de banda e a forma espectral da shift current, e cujos parâmetros sejam transferíveis de um empilhamento para outro, é uma ponte entre esses dois mundos. A ideia de usar uma regra de escala exponencial dos hoppings com a distância — testada em grafeno torcido — e combiná-la com um código de respostas não lineares baseado em Wannier (WannierBerri) aponta para um fluxo de trabalho reutilizável.",
+     "A terceira frente é interpretativa. O artigo usa a <b>shift distance</b>, uma grandeza intensiva que normaliza a shift current pela absorção, para conectar a variação da resposta ao deslocamento real dos centros de carga. Isso ajuda a separar dois efeitos que costumam se misturar: mais corrente porque há mais absorção (mais estados, mais volume) e mais corrente porque cada transição desloca mais a carga. Para quem trabalha com geometria quântica de bandas e com propriedades ópticas de TMDs, essa leitura é útil por si só.",
+     "Por fim, o trabalho se insere numa linha experimental ativa: há relatos de BPVE em bicamadas torcidas de TMDs, e o artigo cita evidência experimental recente nesse sentido (Huang et al., 2025). Previsões teóricas sobre quais componentes do tensor aparecem e como escalam com o ângulo são exatamente o tipo de informação necessária para desenhar e interpretar esses experimentos."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Cálculos de referência em DFT.</b> As estruturas de mono, bi e tricamada de MoS2 foram calculadas com o Quantum ESPRESSO, usando o funcional PBE, energia de corte de 100 Ry para as ondas planas, malha de 12 × 12 × 1 pontos k para o cálculo autoconsistente e alargamento gaussiano de 0,001 Ry. Foi introduzido um vácuo de cerca de 20 Å entre réplicas periódicas e aplicado o truncamento da interação coulombiana na direção z (método de Sohier, Calandra e Mauri), para aproximar um sistema isolado. O parâmetro de rede da monocamada foi fixado em a = 3,18 Å, com a altura dos átomos de S em z_S = 1,56 Å em relação ao plano de Mo. Para bi e tricamadas, a distância entre camadas foi de 6,80 Å, com empilhamento AA (e AAA), no qual os átomos de cada camada ficam exatamente sobre os átomos equivalentes da camada inferior e a simetria P-6m2 da monocamada é preservada.",
+     "O gap PBE obtido para a monocamada é ∆_DFT ≃ 1,66 eV, que os autores comparam ao gap óptico experimental de 1,8–1,9 eV e consideram próximo o bastante para dispensar correções como o operador tesoura. A partir das funções de onda DFT, foram construídas 11 funções de Wannier maximamente localizadas por camada, com projeções iniciais nos orbitais 4d do Mo e 3p do S, usando o Wannier90. As bandas obtidas por interpolação de Wannier são tratadas no artigo como “dados DFT” para fins de comparação, e a shift current de referência é calculada com o postw90.",
+     "<b>O modelo tight-binding.</b> O modelo é construído com o pacote Python TBPLaS, com uma base de 5 orbitais d no Mo e 3 orbitais p em cada S (11 orbitais por camada, como nas funções de Wannier). Os parâmetros de Slater–Koster são ajustados sobre as bandas de Wannier, dando ênfase à banda de valência mais alta e à primeira banda de condução. Dentro de cada camada entram os primeiros vizinhos Mo–Mo, Mo–S e S–S em células diferentes, além do termo S–S dentro da mesma célula (os dois S verticalmente alinhados), e o artigo distingue parâmetros S–S “intra” e “inter” célula. A Tabela I lista as energias on-site obtidas: −1,189 eV para d_z², −0,817 eV para d_xy e d_x²−y², −0,977 eV para d_yz e d_zx, −22,36 eV para p_x e p_y e −25,08 eV para p_z; e os hoppings V_ddσ = −0,701, V_ddπ = 0,534, V_ddδ = 0,198, V_dpσ = −5,469 e V_dpπ = 2,274 eV, entre outros. O ajuste é, portanto, um ajuste efetivo, voltado às bordas de banda, e não pretende ter significado químico orbital a orbital (as energias on-site muito profundas dos orbitais p do S são um sinal disso).",
+     "Os parâmetros entre camadas (Tabela II) foram ajustados nas bandas da bicamada AA, considerando apenas primeiros vizinhos Mo–Mo, Mo–S e S–S entre camadas: V_ddσ = −0,0358, V_ddπ = −0,310, V_ddδ = 0,0475, V_dpσ = −0,403, V_dpπ = −0,0636, V_ppσ = 1,223 e V_ppπ = −2,411 eV. Para a tricamada AAA não houve novo ajuste: o Hamiltoniano foi montado apenas com os parâmetros da mono e da bicamada, o que funciona como um teste de transferibilidade.",
+     "<b>Do empilhamento AA às geometrias torcidas.</b> Quando uma camada é girada, as distâncias entre átomos de camadas diferentes deixam de ser as do empilhamento AA. Para incorporar isso, cada parâmetro entre camadas é escalado com a distância segundo uma regra exponencial usada em TMDs e em grafeno torcido: V_i(d) = V_i0 · exp[−q_i (d − d0_i)/d0_i] · F_c(d), em que V_i0 é o parâmetro da Tabela II, d0_i é a distância daquele par de vizinhos no empilhamento AA e d é a distância após a torção. O coeficiente q_i é fixado (seguindo Trambly de Laissardière, Mayou e Magaud) de modo que o hopping caia por um fator 10 entre primeiros e segundos vizinhos, q_i = √3 ln(10) d0_i / [(√3 − 1) a]. F_c(d) = {1 + exp[(d − r_c)/l_c]}^−1 é uma função de corte suave (Mehl e Papaconstantopoulos), com r_c = 2,5a = 7,95 Å e l_c = 0,265 Å, que vale ≈ 1 para d ≪ r_c e ≈ 0 para d ≫ r_c. Os parâmetros intracamada permanecem os da monocamada.",
+     "As células de moiré comensuradas seguem a construção padrão para redes triangulares: dois inteiros (n; m) definem os vetores da superrede t1 = n a1 + m a2 e t2 = −m a1 + (n + m) a2, e o ângulo satisfaz cos θ = (n² + 4nm + m²) / [2(n² + nm + m²)]. Foram usados os pares (1; 2), (2; 3), (3; 4) e (4; 5), correspondentes a θ = 21,787°, 13,174°, 9,430° e 7,341°. Pela própria construção, a área da célula de moiré é n² + nm + m² vezes a da célula primitiva, isto é, 7, 19, 37 e 61 células primitivas por camada — de 42 a 366 átomos na bicamada. A geometria não é relaxada: as camadas são rígidas, mantendo a distância de 6,80 Å, e a torção parte do empilhamento AA.",
+     "Como validação no regime torcido, os autores comparam as bandas TB e DFT para a menor célula de moiré (o texto do pré-print escreve 27,787° nesse trecho, mas, pela lista de pares (n; m), a menor célula corresponde a 21,787°, e se trata quase certamente de erro tipográfico). A comparação é feita apenas para a estrutura de bandas; não há cálculo DFT da shift current para os sistemas torcidos.",
+     "<b>Cálculo da shift current.</b> A condutividade é calculada com o postw90 para os dados DFT e com o WannierBerri para o Hamiltoniano TB, em ambos os casos com malha de 150 × 150 × 1 pontos k e alargamento de 0,005 eV. A definição segue Sipe–Shkrebtii e Ibañez-Azpiroz et al.: J^a = σ^abc(0; ω, −ω) E^b E^c, com σ^abc = −(iπe³/4ħ²) ∫dk Σ_nm (f_n − f_m) (r^b_mn r^c;a_nm + r^c_mn r^b;a_nm) [δ(ω_mn − ω) + δ(ω_nm + ω)]. Aqui f é a ocupação de Fermi–Dirac, r^b_nm é o elemento de matriz de dipolo interbanda (igual à conexão de Berry interbanda A^b_nm) e r^c;a_nm = ∂_a r^c_nm − i(A^a_nn − A^a_mm) r^c_nm é sua derivada generalizada, que contém a diferença entre as conexões de Berry intrabanda — o ingrediente que codifica o deslocamento do centro de carga. A expressão deixa claro por que o método TB precisa reproduzir não só as energias, mas também a fase e a forma das funções de onda.",
+     "Como os sistemas são 2D, a condutividade 3D é convertida para 2D multiplicando pela dimensão da célula fora do plano, σ_2D = σ_3D · c, com c = 20 Å para a monocamada e c = 40 Å para bi e tricamadas. O acoplamento spin–órbita é desprezado em todos os cálculos, com base em trabalho anterior que mostrou efeito desprezível sobre o perfil da shift current do MoS2. Não há efeitos excitônicos nem correções de quasipartícula: trata-se de uma resposta de partícula independente.",
+     "<b>A shift distance.</b> Para interpretar a dependência angular, os autores calculam a shift distance (Nastos e Sipe; Krishna et al.), D^ijk = ħ σ^ijk / [ε0 e Im(ε^jk)], em que ε^jk = 1 + iσ^jk/(ε0 ω) é a função dielétrica obtida da condutividade linear. Ao dividir a shift current pela parte absortiva da resposta linear, D^ijk mede o deslocamento médio, em comprimento, dos centros de carga por transição óptica. Por ser intensiva, permite comparar sistemas com volumes e números de átomos diferentes — como células de moiré de tamanhos distintos —, o que a própria σ não permite de forma limpa."
+    ],
+    "itens": [
+     {
+      "nome": "Código DFT / funcional",
+      "detalhe": "Quantum ESPRESSO, PBE; corte de 100 Ry; malha 12 × 12 × 1; alargamento gaussiano 0,001 Ry; vácuo ≈ 20 Å e truncamento coulombiano em z."
+     },
+     {
+      "nome": "Geometria",
+      "detalhe": "a = 3,18 Å; z_S = 1,56 Å; distância entre camadas 6,80 Å; empilhamentos AA e AAA (P-6m2); sem relaxação após a torção."
+     },
+     {
+      "nome": "Wannierização",
+      "detalhe": "Wannier90; 11 funções de Wannier maximamente localizadas por camada (Mo 4d, S 3p); bandas de Wannier usadas como referência DFT."
+     },
+     {
+      "nome": "Modelo TB",
+      "detalhe": "TBPLaS; Slater–Koster com primeiros vizinhos intra e entre camadas; ajuste priorizando a última banda de valência e a primeira de condução; tricamada sem novo ajuste."
+     },
+     {
+      "nome": "Escala dos hoppings na torção",
+      "detalhe": "V(d) = V0 exp[−q(d − d0)/d0] F_c(d); q escolhido para queda de 10× entre 1º e 2º vizinhos; corte suave com r_c = 7,95 Å e l_c = 0,265 Å."
+     },
+     {
+      "nome": "Células de moiré",
+      "detalhe": "(n; m) = (1; 2), (2; 3), (3; 4), (4; 5) → θ = 21,787°, 13,174°, 9,430°, 7,341°; tricamadas torcidas em 21,787° (camada central, ou externas em ±θ)."
+     },
+     {
+      "nome": "Shift current",
+      "detalhe": "postw90 (DFT) e WannierBerri (TB); malha 150 × 150 × 1; alargamento 0,005 eV; normalização 2D com c = 20 Å (mono) e 40 Å (bi/tri); sem SOC nem éxcitons."
+     },
+     {
+      "nome": "Análise",
+      "detalhe": "Shift distance D^ijk = ħσ^ijk / [ε0 e Im ε^jk], grandeza intensiva usada para comparar células diferentes."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "A shift current da monocamada de MoS2 já havia sido calculada em trabalhos anteriores citados pelo artigo (entre eles Cheng et al., 2025, e Ghosh, Schankler e Rappe, 2025), e a bicamada não torcida foi estudada por Xiao et al. (2022). O artigo usa esses resultados como âncora: os autores afirmam que sua shift current DFT da monocamada é comparável aos valores da literatura, o que serve de verificação do fluxo DFT + Wannier. A novidade não está nos sistemas não torcidos em si, mas no uso deles como base de ajuste para um modelo que depois é levado a geometrias torcidas.",
+     "No lado metodológico, o artigo se apoia em ferramentas consolidadas. A formulação da shift current em termos de conexões de Berry e derivadas generalizadas vem de Sipe e Shkrebtii, e sua implementação com interpolação de Wannier, de Ibañez-Azpiroz, Tsirkin e Souza; o WannierBerri (Tsirkin, 2021) permite aplicar a mesma maquinaria a um Hamiltoniano TB arbitrário. A regra de escala exponencial dos hoppings e a construção de células comensuradas vêm da literatura de grafeno torcido (Trambly de Laissardière, Mayou e Magaud), e o uso de modelos TB para TMDs, de trabalhos como o de Fang et al. (2015). A contribuição é combinar essas peças num fluxo coerente e testá-lo sobre uma grandeza não linear.",
+     "Há outros caminhos para respostas não lineares em sistemas grandes, como os métodos com bases gaussianas localizadas citados pelos autores (García-Blázquez et al., 2023), que mantêm um tratamento ab initio dos elementos de matriz ópticos. Comparado a eles, o modelo SK é mais barato e flexível, mas também mais dependente do ajuste: ele herda de DFT apenas aquilo que o ajuste conseguiu capturar. O artigo é explícito sobre isso ao atribuir as discrepâncias espectrais às diferenças nas funções de onda entre as duas abordagens.",
+     "Do ponto de vista físico, o trabalho dialoga com a literatura de twistrônica em TMDs, onde o foco tem sido sobretudo estrutura eletrônica, bandas planas e fases correlacionadas. Respostas ópticas não lineares de segunda ordem em moiré são um tema mais recente, com experimentos de BPVE em bicamadas torcidas já relatados (Huang et al., 2025, citado no texto). O artigo se posiciona como uma contribuição teórica que conecta, de forma sistemática, simetria do moiré, componentes do tensor e geometria das funções de onda, num regime de ângulos relativamente grandes (de 7° a 22°)."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Validação na monocamada.</b> As bandas do modelo SK reproduzem muito bem as bandas de Wannier, especialmente o máximo da banda de valência e o mínimo da banda de condução, com concordância essencialmente perfeita nos pontos de alta simetria (Fig. 2a). Por simetria, as únicas componentes não nulas da shift current são −σ^xxx = σ^xyy = σ^yxy = σ^yyx. Na faixa do espectro solar, o cálculo DFT mostra dois picos positivos principais; o modelo TB os reproduz como um único pico mais largo, de magnitude comparável (Fig. 2c). Os autores atribuem a impossibilidade de uma concordância quantitativa completa às diferenças entre as funções de onda das duas abordagens e classificam o acordo como qualitativamente bom, tanto dentro quanto fora da faixa solar.",
+     "<b>Bicamada AA.</b> Com os parâmetros entre camadas ajustados, as bandas TB seguem as bandas DFT (Fig. 2b). Como todos os átomos da célula estão no plano xz, a componente σ^yyy continua nula, tal como na monocamada. Novamente, os dois picos principais da shift current DFT aparecem no TB como um pico único mais largo, de magnitude comparável (Fig. 2d).",
+     "<b>Tricamada AAA e transferibilidade.</b> Sem nenhum ajuste adicional, o Hamiltoniano da tricamada construído com os parâmetros das Tabelas I e II reproduz bem a estrutura de bandas próxima ao nível de Fermi e as principais características da shift current (Fig. 3). Esse é o resultado mais forte da parte de validação: indica que o conjunto de parâmetros, ajustado em uma e duas camadas, é transferível para empilhamentos maiores.",
+     "<b>Escala com o número de camadas.</b> Tanto no DFT quanto no TB, o valor máximo do pico principal da shift current é aproximadamente proporcional ao número de camadas em relação à monocamada. Os autores interpretam isso como efeito do acoplamento entre camadas sobre a posição dos centros de carga, levando a um aumento global da resposta. É preciso, porém, ler esse resultado junto com a convenção de normalização 2D (c = 20 Å na monocamada e 40 Å na bi e na tricamada), que afeta comparações de magnitude entre sistemas com números de camadas diferentes; voltamos a isso nas limitações.",
+     "<b>Bandas no regime torcido.</b> Para a menor célula de moiré, as bandas SK obtidas com os parâmetros das Tabelas I e II e a regra de escala exponencial concordam muito bem com o DFT, sem parâmetros adicionais (Fig. 4). Isso sustenta o uso do modelo nas células maiores, onde não há comparação direta.",
+     "<b>Ativação de novas componentes pela torção.</b> Este é o resultado central. Ao girar uma camada, a simetria do empilhamento AA é quebrada e componentes antes proibidas passam a ser permitidas. Para θ = 21,787°, as duas maiores contribuições ao tensor são o conjunto já presente no sistema não torcido (−σ^xxx = σ^xyy = σ^yxy = σ^yyx) e um conjunto novo, −σ^yyy = σ^yxx = σ^xyx = σ^xxy. A Fig. 5 mostra σ^xxx e σ^yyy para os quatro ângulos e para o caso não torcido. Para ângulos pequenos, as posições atômicas mudam pouco em relação ao AA, e σ^xxx varia pouco. σ^yyy, por outro lado, aparece já em ângulos pequenos, por pura quebra de simetria, e cresce fortemente com o ângulo, chegando à mesma ordem de grandeza da componente dominante σ^xxx no maior ângulo. A torção, portanto, liga e modula a anisotropia da resposta no plano.",
+     "<b>Shift distance.</b> A componente yyy da shift distance é exatamente zero no sistema não torcido e cresce com o ângulo nos sistemas torcidos, chegando a cerca de 1 Å no maior ângulo considerado (Fig. 5, painel superior esquerdo). Como D é intensiva, esse crescimento não se explica por mais volume ou mais estados: é o deslocamento real dos centros de carga por transição que aumenta. Os autores usam esse resultado para ligar diretamente a modificação das funções de onda induzida pela torção ao aumento da resposta não linear.",
+     "<b>Tricamadas torcidas.</b> O modelo é aplicado a duas tricamadas com θ = 21,787°. Na primeira, só a camada central é girada: aparecem duas componentes ortogonais não nulas (xxx e yyy), como na bicamada torcida, e ambas são maiores que na bicamada, o que os autores atribuem às interações entre camadas que modificam as funções de onda (Fig. 6). Na segunda, as camadas superior e inferior são giradas por +θ e −θ, respectivamente: nesse caso, sobrevive apenas o conjunto de componentes do sistema não torcido (−σ^xxx = σ^xyy = σ^yxy = σ^yyx). A torção oposta “conserva” a simetria no plano através da camada central não girada. Isso mostra que não basta torcer: a forma como se torce determina quais componentes aparecem."
+    ],
+    "itens": [
+     {
+      "nome": "Modelo SK reproduz bandas de borda",
+      "detalhe": "Concordância com bandas de Wannier no VBM e CBM, perfeita nos pontos de alta simetria (Fig. 2a, 2b)."
+     },
+     {
+      "nome": "Shift current TB qualitativamente correta",
+      "detalhe": "Os dois picos DFT na faixa solar viram um pico único mais largo de magnitude comparável (Figs. 2c, 2d, 3)."
+     },
+     {
+      "nome": "Transferibilidade para a tricamada",
+      "detalhe": "Tricamada AAA descrita sem novo ajuste, só com as Tabelas I e II (Fig. 3)."
+     },
+     {
+      "nome": "Escala com o número de camadas",
+      "detalhe": "Pico principal aproximadamente proporcional ao número de camadas, em DFT e TB."
+     },
+     {
+      "nome": "Torção ativa σ^yyy",
+      "detalhe": "Novo conjunto −σ^yyy = σ^yxx = σ^xyx = σ^xxy; σ^yyy cresce com θ até a ordem de σ^xxx em 21,787° (Fig. 5)."
+     },
+     {
+      "nome": "Shift distance cresce com θ",
+      "detalhe": "D^yyy = 0 sem torção, até ≈ 1 Å no maior ângulo (Fig. 5)."
+     },
+     {
+      "nome": "Padrão de torção importa",
+      "detalhe": "Tricamada com camada central girada: xxx e yyy maiores que na bicamada; camadas externas em ±θ: só o conjunto não torcido sobrevive (Fig. 6)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que um modelo tight-binding Slater–Koster, ajustado a DFT nos sistemas não torcidos, reproduz a estrutura eletrônica perto das bordas de banda e captura as principais características espectrais da condutividade de shift current em mono, bi e tricamadas de MoS2. Com isso, oferece uma forma eficiente de estudar respostas ópticas não lineares em sistemas grandes demais para DFT padrão.",
+     "Em multicamadas, a magnitude da shift current aumenta com o número de camadas, o que é interpretado como consequência da hibridização entre camadas e da redistribuição dos centros de carga eletrônicos associada a ela. A torção, por sua vez, é tratada como um parâmetro de quebra de simetria: enquanto as estruturas não torcidas têm apenas um conjunto de componentes do tensor, o moiré ativa componentes adicionais e cria anisotropia no plano. O aparecimento de componentes σ^yyy grandes, dependentes do ângulo, mostra que a rotação relativa entre camadas controla tanto a magnitude quanto a direção da fotocorrente.",
+     "A análise da shift distance confirma que a resposta não linear está associada à mudança do deslocamento real dos centros de carga, oferecendo um elo direto entre a geometria de moiré e o BPVE. Os autores apresentam os sistemas de moiré como estratégia promissora para controlar fenômenos fotovoltaicos não lineares em 2D, pedem verificação experimental dedicada e sugerem como próximos passos heterobicamadas e sistemas de moiré correlacionados, além da aplicação do método a superredes maiores."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>Validação da shift current torcida.</b> O modelo é validado contra DFT na shift current apenas para os sistemas não torcidos. No regime torcido, a comparação é feita só com as bandas da menor célula de moiré. Como a shift current depende da forma das funções de onda e das derivadas da conexão de Berry — e já nos casos não torcidos o TB funde dois picos DFT em um só —, o principal resultado do artigo (o crescimento de σ^yyy com o ângulo) não tem verificação ab initio direta. Um cálculo DFT + Wannier da shift current para a célula de 21,787° seria viável e decisivo.",
+     "<b>Argumento de custo.</b> A motivação do método é que células de moiré podem ter milhares de átomos. Mas as células efetivamente estudadas vão de 42 a 366 átomos na bicamada (7 a 61 células primitivas por camada, pela fórmula de comensurabilidade), e a menor delas foi de fato calculada em DFT. Os ângulos estudados (7,3° a 21,8°) são grandes para padrões de twistrônica; o regime de ângulos pequenos, em que surgem bandas planas e a reconstrução da rede se torna importante, não foi explorado. A ferramenta é promissora para esse regime, mas o artigo ainda não o demonstra.",
+     "<b>Geometria rígida e empilhamento AA.</b> As camadas não são relaxadas após a torção, e a distância entre camadas é mantida em 6,80 Å. Em TMDs torcidos reais há corrugação e reconstrução de domínios, sobretudo em ângulos pequenos, que alteram localmente as simetrias e as distâncias. Além disso, o ponto de partida é o empilhamento AA, e não o 2H natural (que em bicamada é centrossimétrico); a escolha é justificada por manter a inversão quebrada, mas condiciona quais componentes aparecem e a relação com amostras experimentais. O texto chama a bicamada de “2H-MoS2” embora use AA, o que pode confundir o leitor.",
+     "<b>Nível de teoria.</b> Os cálculos são de partícula independente, em PBE, sem acoplamento spin–órbita e sem efeitos excitônicos. Os autores justificam a ausência de correção de gap comparando o gap PBE (1,66 eV) com o gap óptico experimental (1,8–1,9 eV). Essa comparação é conceitualmente frágil: o gap óptico de TMDs 2D inclui uma grande energia de ligação excitônica, e o gap de quasipartícula é sensivelmente maior; a coincidência entre gap PBE e gap óptico é, em boa parte, cancelamento de erros. Como se sabe que éxcitons podem modificar fortemente a forma e a intensidade da shift current em TMDs, as posições e amplitudes absolutas dos picos devem ser lidas com cautela. As tendências de simetria (quais componentes se ligam) são mais robustas que as magnitudes. A omissão do SOC é justificada por trabalho anterior, mas em sistemas torcidos, onde a quebra de simetria é o ponto central, seu papel poderia ser reavaliado.",
+     "<b>Normalização e comparação entre sistemas.</b> A conversão 3D → 2D usa c = 20 Å para a monocamada e o mesmo c = 40 Å para bi e tricamada. A afirmação de que o pico cresce aproximadamente em proporção ao número de camadas depende dessa convenção, e a escolha de c idêntico para dois e três camadas não é discutida. A shift distance, intensiva, seria um teste melhor da tendência com o número de camadas, mas não é apresentada nessa comparação. O artigo também não dá valores numéricos de pico de σ no texto (os resultados estão nas figuras), o que dificulta comparações quantitativas com outros trabalhos.",
+     "<b>Natureza do ajuste.</b> Os parâmetros SK resultam de um ajuste efetivo às bordas de banda, com energias on-site dos orbitais p do S muito profundas (cerca de −22 a −25 eV) e alguns hoppings grandes; não têm interpretação química direta. Isso é aceitável para o objetivo, mas significa que a qualidade das funções de onda longe das bordas de banda — relevante para a shift current em energias maiores — não é garantida. Também não há estudo de sensibilidade aos parâmetros da regra de escala (q_i, r_c, l_c), que controlam como a torção entra no modelo.",
+     "<b>Do tensor à aplicação.</b> O argumento sobre luz solar não polarizada é qualitativo. O artigo não calcula a resposta média para luz não polarizada nem uma figura de mérito fotovoltaica (corrente de curto-circuito, eficiência de Glass etc.), nem discute o papel do substrato, dos contatos ou da desordem angular. As previsões são sobre a estrutura do tensor, e é nesse nível que devem ser tomadas."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "A implicação mais imediata é conceitual: o ângulo de torção funciona como um botão de simetria para a shift current. Em vez de procurar novos materiais com o grupo pontual adequado, é possível, em princípio, partir de um único material bem conhecido e ajustar quais componentes do tensor existem e qual é seu peso relativo. O exemplo da tricamada, em que torções opostas restauram a simetria do sistema não torcido, mostra que padrões de empilhamento torcido podem ser desenhados para ligar ou desligar seletivamente componentes — uma ideia que se estende naturalmente a heteroestruturas com mais camadas.",
+     "Para quem faz cálculos, o artigo oferece um protocolo replicável: DFT em células pequenas, wannierização, ajuste SK com foco nas bordas de banda, regra exponencial para os hoppings entre camadas, e cálculo da resposta não linear com WannierBerri no Hamiltoniano TB. O mesmo esquema pode ser aplicado a outras respostas que dependem da geometria quântica das bandas (corrente de injeção, geração de segundo harmônico, efeito Hall não linear) e a outros TMDs ou heterobicamadas. Ao mesmo tempo, o trabalho deixa claro qual é o ponto fraco desse protocolo: respostas não lineares são mais sensíveis às funções de onda que as bandas, e por isso é necessário validar a própria resposta, não só a estrutura eletrônica. Combinar o modelo com DFT em uma ou duas células torcidas pequenas, ou com modelos de aprendizado de máquina treinados em Hamiltonianos DFT, seria um caminho natural para ganhar confiança.",
+     "A shift distance aparece como uma ferramenta de análise valiosa: por ser intensiva, permite comparar células de moiré de tamanhos muito diferentes e distinguir aumento de absorção de aumento real do deslocamento de carga. Adotá-la de forma sistemática em estudos de BPVE em sistemas de moiré e multicamadas tornaria as comparações mais limpas.",
+     "Por fim, o trabalho gera previsões testáveis. Medidas de BPVE resolvidas em polarização em bicamadas torcidas de MoS2 deveriam revelar uma componente yyy ausente nas amostras não torcidas e crescente com o ângulo no intervalo estudado. Para que essas previsões se tornem quantitativas, faltam ainda efeitos excitônicos, reconstrução da rede e o regime de ângulos pequenos — temas que, justamente por exigirem células grandes, devem se beneficiar de abordagens como a proposta aqui."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Efeito fotovoltaico de volume (BPVE)",
+    "def": "Geração de corrente DC por iluminação uniforme em cristais sem centro de inversão, sem junção ou campo interno."
+   },
+   {
+    "termo": "Shift current",
+    "def": "Contribuição ao BPVE causada pelo deslocamento do centro de carga do elétron na transição óptica entre bandas."
+   },
+   {
+    "termo": "Conexão de Berry interbanda",
+    "def": "r^b_nm = i⟨u_n|∂_kb|u_m⟩; elemento de matriz de dipolo entre bandas, base do cálculo da shift current."
+   },
+   {
+    "termo": "Derivada generalizada",
+    "def": "r^c;a_nm = ∂_a r^c_nm − i(A^a_nn − A^a_mm) r^c_nm; inclui a diferença das conexões de Berry intrabanda."
+   },
+   {
+    "termo": "Shift distance",
+    "def": "D^ijk = ħσ^ijk / [ε0 e Im ε^jk]; deslocamento médio dos centros de carga por transição, grandeza intensiva."
+   },
+   {
+    "termo": "Slater–Koster",
+    "def": "Parametrização de hoppings tight-binding em termos de integrais de dois centros (σ, π, δ) e cossenos diretores."
+   },
+   {
+    "termo": "Célula de moiré comensurada",
+    "def": "Superrede periódica de duas camadas torcidas, definida por inteiros (n; m) que fixam o ângulo."
+   },
+   {
+    "termo": "Empilhamento AA",
+    "def": "Camadas idênticas sobrepostas sem translação nem rotação; em MoS2 mantém a simetria P-6m2 sem inversão."
+   },
+   {
+    "termo": "Funções de Wannier maximamente localizadas",
+    "def": "Orbitais localizados obtidos das funções de Bloch DFT, usados para interpolar bandas e elementos de matriz."
+   },
+   {
+    "termo": "Twistrônica",
+    "def": "Controle de propriedades eletrônicas e ópticas pela rotação relativa entre camadas de materiais 2D."
+   }
+  ],
+  "perguntas": [
+   "O modelo TB funde em um só pico os dois picos DFT da shift current já nos sistemas não torcidos. Que nível de confiança podemos ter no crescimento de σ^yyy com o ângulo sem um benchmark DFT da shift current numa célula torcida?",
+   "A tendência de aumento da shift current com o número de camadas depende da normalização 2D (c = 20 Å vs. 40 Å). Como reformular essa comparação, por exemplo com a shift distance ou por camada, para torná-la independente da convenção?",
+   "Quão importantes seriam os efeitos excitônicos e a correção de quasipartícula para as posições e intensidades dos picos na faixa solar? É justificável comparar o gap PBE com o gap óptico experimental?",
+   "A relaxação e a reconstrução da rede em ângulos pequenos mudariam as conclusões de simetria? O regime de bandas planas traria um aumento ou uma supressão da shift current?",
+   "Por que torções opostas das camadas externas da tricamada preservam o conjunto de componentes do sistema não torcido? Que regras gerais de simetria permitiriam projetar empilhamentos que liguem componentes específicas?",
+   "Como seria um experimento de BPVE resolvido em polarização capaz de isolar a componente yyy em bicamadas torcidas de MoS2, e que obstáculos práticos (contatos, substrato, desordem angular) poderiam mascará-la?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A DFT-fitted Slater–Koster tight-binding model shows that twisting MoS2 layers switches on new shift-current components, making the twist angle a handle on the photocurrent.",
+  "em_uma_frase": "In twisted MoS2 bilayers and trilayers, moiré symmetry breaking turns on the previously forbidden σ^yyy shift-current component, which grows with angle until it reaches the same order as the dominant σ^xxx component.",
+  "numeros": [
+   {
+    "valor": "1.66 eV",
+    "rotulo": "PBE gap of monolayer MoS2 (vs. 1.8–1.9 eV experimental optical gap)"
+   },
+   {
+    "valor": "6.80 Å",
+    "rotulo": "interlayer distance used for bi- and trilayers (AA stacking)"
+   },
+   {
+    "valor": "21.787°",
+    "rotulo": "largest twist angle studied, commensurate cell (n; m) = (1; 2)"
+   },
+   {
+    "valor": "≈ 1 Å",
+    "rotulo": "yyy shift distance at the largest angle (zero without twist)"
+   },
+   {
+    "valor": "150 × 150 × 1",
+    "rotulo": "k-point mesh used for the shift-current calculation"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "The conventional photovoltaic effect relies on a p–n junction: the built-in electric field of the junction separates the electron–hole pair created by photon absorption and drives a current. This design has well-known limits. The maximum efficiency of a single-junction cell is set by the Shockley–Queisser limit, and part of the absorbed energy is lost through carrier thermalization and drift toward the contacts. For decades, therefore, people have looked for light-to-current mechanisms that do not need a junction and that, in principle, are not bound by the same constraints.",
+     "One such mechanism is the <b>bulk photovoltaic effect</b> (BPVE). In a crystal lacking an inversion center, uniform illumination alone can produce a DC current, with no built-in field and no interface. It is a second-order nonlinear optical response: the DC current is proportional to the product of two components of the optical electric field, J^a = σ^abc(0; ω, −ω) E^b E^c. The tensor σ^abc can be nonzero only if inversion is broken, and which of its components survive is dictated by the material's point group. Symmetry is thus the first engineering variable of the BPVE.",
+     "Among the contributions to the BPVE, the <b>shift current</b> is considered dominant in many materials and is the most conceptually appealing. In the Sipe–Shkrebtii formulation (2000), it arises because, when an electron is promoted from the valence to the conduction band, the center of its charge in real space moves: Bloch functions of the two bands have different Wannier centers, and the optical transition carries this displacement with it. The displacement is expressed through geometric quantities of the wavefunction, the interband Berry connection r^b_nm = i⟨u_n|∂_kb|u_m⟩ and its generalized derivative, which gives the shift current a direct link to the quantum geometry of the bands. Because it is a current generated by the coherent evolution of wavefunctions rather than by drift under a field, it involves the whole volume of the material and allows photovoltages above the band gap.",
+     "Two-dimensional materials enter this picture for several reasons. They are easy to integrate into circuits, respond strongly to external perturbations such as strain and electric field, and — thanks to weak van der Waals interlayer bonding — can be stacked into arbitrary heterostructures. When two layers are superposed with a small relative angle, a moiré superlattice forms, with a periodicity much larger than that of the primitive cell. This is the field of <b>twistronics</b>, which has already produced metal–insulator transitions, superconductivity and nontrivial topological phases in twisted systems.",
+     "Transition-metal dichalcogenides (TMDs), and MoS2 in particular, are natural candidates for BPVE studies in 2D. The H-MoS2 monolayer (1H phase, space group P-6m2) has no inversion center, a gap in the visible range and strong light–matter coupling. In multilayers, symmetry depends on stacking: the natural 2H stacking of the bulk crystal restores inversion in bilayers, whereas AA stacking (identical layers superposed without rotation) keeps it broken. Twisting the layers is an additional way of lowering symmetry, and this is exactly the lever the paper explores.",
+     "On the computational side, the standard tool for computing σ^abc in real materials is DFT followed by Wannier interpolation, as implemented in the postw90 module of Wannier90 (Ibañez-Azpiroz, Tsirkin and Souza, 2018) or in the WannierBerri code. There are also approaches based on localized Gaussian basis sets. All share a practical limitation: the cost grows quickly with the number of atoms in the cell, and a moiré superlattice can contain hundreds to thousands of atoms. Tight-binding (TB) models parametrized from DFT, in the spirit of Slater and Koster (1954), are the usual way around this cost for twisted systems — well established for twisted graphene and TMDs in the context of electronic structure, but much less explored for nonlinear optical responses, which depend on the wavefunctions and not only on the energies."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The central problem is twofold. The first part is physical: how does the shift current of MoS2-based systems evolve with the number of layers and, above all, with the twist angle between them? In the monolayer and the AA bilayer, D3h symmetry allows only one set of nonzero tensor components (−σ^xxx = σ^xyy = σ^yxy = σ^yyx, in the paper's axes, where the atoms of the cell lie in the xz plane). In particular, σ^yyy vanishes identically. This means that the direction of the photocurrent relative to the light polarization is rigidly fixed by the crystal lattice. The question is whether twisting, by breaking symmetries of the AA stacking, activates new components and whether their magnitude is significant.",
+     "The question has practical relevance. The authors recall that, for a material to respond effectively to unpolarized sunlight, a strongly anisotropic response is desirable: with unpolarized light, contributions from different field orientations tend to cancel, and only a tensor with a suitable structure yields a significant net current. A continuous geometric parameter — the angle — that switches tensor components on and off would therefore be a design tool. In addition, the shift current of monolayer MoS2 has peaks precisely in the solar range, which makes the system interesting for photovoltaic purposes.",
+     "The second part is methodological. Computing σ^abc requires interband dipole matrix elements and their k-derivatives on dense k-point meshes. In moiré cells, even at not-so-small angles, this becomes prohibitive in DFT. Without a cheaper method, the angular dependence of the shift current in twisted systems remains essentially inaccessible to systematic calculation. The question then becomes whether a relatively simple Slater–Koster tight-binding model, fitted to DFT only for untwisted systems, can reproduce not only the bands but also the shift-current spectrum — a quantity far more sensitive to the shape of the wavefunctions — and whether its parameters can be transferred to twisted geometries without refitting.",
+     "The two problems are linked: the physical answer is reliable only if the method is validated, and the method is valuable only if it allows exploring physics that DFT cannot reach. The paper addresses both in sequence: it first parametrizes and validates the model on untwisted systems (mono-, bi- and trilayer), then applies it to twisted bilayers and trilayers."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the computational materials physics community, the paper touches three fronts. The first is <b>symmetry engineering</b> of nonlinear responses. Most shift-current studies in 2D compare different materials or apply external perturbations (strain, field). Here the variable is purely geometric and continuous: the angle between identical layers. Showing that this angle activates forbidden components and controls the anisotropy of the response broadens the repertoire of design strategies for BPVE-based photovoltaics and for polarization-sensitive detectors.",
+     "The second front is <b>scale</b>. First-principles nonlinear optical responses are today restricted, in practice, to cells of a few tens of atoms. Twistronics, by contrast, lives in large cells. A TB model that reproduces the electronic structure near the band edges and the spectral shape of the shift current, and whose parameters transfer from one stacking to another, is a bridge between these two worlds. The idea of using an exponential distance-scaling rule for hoppings — tested on twisted graphene — and combining it with a Wannier-based nonlinear-response code (WannierBerri) points to a reusable workflow.",
+     "The third front is interpretive. The paper uses the <b>shift distance</b>, an intensive quantity that normalizes the shift current by absorption, to connect the change in the response to the actual displacement of charge centers. This helps separate two effects that are often mixed: more current because there is more absorption (more states, more volume) and more current because each transition displaces the charge further. For those working on band quantum geometry and on optical properties of TMDs, this reading is useful in its own right.",
+     "Finally, the work sits within an active experimental line: BPVE has been reported in twisted TMD bilayers, and the paper cites recent experimental evidence in this direction (Huang et al., 2025). Theoretical predictions about which tensor components appear and how they scale with angle are exactly the kind of information needed to design and interpret such experiments."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>DFT reference calculations.</b> Mono-, bi- and trilayer MoS2 were computed with Quantum ESPRESSO, using the PBE functional, a 100 Ry plane-wave cutoff, a 12 × 12 × 1 k-point mesh for the self-consistent calculation and a Gaussian smearing of 0.001 Ry. A vacuum of about 20 Å was placed between periodic replicas, and Coulomb truncation along z (the Sohier, Calandra and Mauri scheme) was applied to approximate an isolated system. The monolayer lattice parameter was set to a = 3.18 Å, with the S atoms at z_S = 1.56 Å from the Mo plane. For bi- and trilayers, the interlayer distance was 6.80 Å, with AA (and AAA) stacking, in which each layer's atoms sit exactly above the equivalent atoms of the layer below and the monolayer P-6m2 symmetry is preserved.",
+     "The PBE gap obtained for the monolayer is ∆_DFT ≃ 1.66 eV, which the authors compare with the experimental optical gap of 1.8–1.9 eV and deem close enough to dispense with corrections such as a scissor operator. From the DFT wavefunctions, 11 maximally localized Wannier functions per layer were built, with Mo 4d and S 3p initial projections, using Wannier90. Wannier-interpolated bands are treated in the paper as the “DFT data” for comparison, and the reference shift current is computed with postw90.",
+     "<b>The tight-binding model.</b> The model is built with the Python package TBPLaS, with a basis of 5 d orbitals on Mo and 3 p orbitals on each S (11 orbitals per layer, as in the Wannier functions). Slater–Koster parameters are fitted to the Wannier bands, with emphasis on the top valence band and the first conduction band. Within each layer, first-neighbor Mo–Mo, Mo–S and S–S hoppings between different cells are included, plus the S–S term within the same cell (the two vertically aligned S atoms), and the paper distinguishes “intra” and “inter” cell S–S parameters. Table I lists the fitted on-site energies: −1.189 eV for d_z², −0.817 eV for d_xy and d_x²−y², −0.977 eV for d_yz and d_zx, −22.36 eV for p_x and p_y, and −25.08 eV for p_z; and the hoppings V_ddσ = −0.701, V_ddπ = 0.534, V_ddδ = 0.198, V_dpσ = −5.469 and V_dpπ = 2.274 eV, among others. The fit is thus an effective, band-edge-oriented one and does not aim at orbital-by-orbital chemical meaning (the very deep on-site energies of the S p orbitals are a sign of this).",
+     "Interlayer parameters (Table II) were fitted to the AA bilayer bands, including only first-neighbor Mo–Mo, Mo–S and S–S interlayer pairs: V_ddσ = −0.0358, V_ddπ = −0.310, V_ddδ = 0.0475, V_dpσ = −0.403, V_dpπ = −0.0636, V_ppσ = 1.223 and V_ppπ = −2.411 eV. For the AAA trilayer there was no refitting: the Hamiltonian was assembled only from the mono- and bilayer parameters, which serves as a transferability test.",
+     "<b>From AA stacking to twisted geometries.</b> When one layer is rotated, the distances between atoms of different layers are no longer those of AA stacking. To account for this, each interlayer parameter is scaled with distance according to an exponential rule used for TMDs and twisted graphene: V_i(d) = V_i0 · exp[−q_i (d − d0_i)/d0_i] · F_c(d), where V_i0 is the Table II parameter, d0_i is the distance of that neighbor pair in AA stacking, and d is the distance after twisting. The coefficient q_i is fixed (following Trambly de Laissardière, Mayou and Magaud) so that the hopping drops by a factor of 10 between first and second neighbors, q_i = √3 ln(10) d0_i / [(√3 − 1) a]. F_c(d) = {1 + exp[(d − r_c)/l_c]}^−1 is a smooth cutoff (Mehl and Papaconstantopoulos), with r_c = 2.5a = 7.95 Å and l_c = 0.265 Å, which is ≈ 1 for d ≪ r_c and ≈ 0 for d ≫ r_c. Intralayer parameters remain those of the monolayer.",
+     "Commensurate moiré cells follow the standard construction for triangular lattices: two integers (n; m) define the superlattice vectors t1 = n a1 + m a2 and t2 = −m a1 + (n + m) a2, and the angle satisfies cos θ = (n² + 4nm + m²) / [2(n² + nm + m²)]. The pairs (1; 2), (2; 3), (3; 4) and (4; 5) were used, corresponding to θ = 21.787°, 13.174°, 9.430° and 7.341°. By construction, the moiré cell area is n² + nm + m² times the primitive one, i.e., 7, 19, 37 and 61 primitive cells per layer — from 42 to 366 atoms in the bilayer. The geometry is not relaxed: the layers are rigid, keeping the 6.80 Å separation, and the twist starts from AA stacking.",
+     "As validation in the twisted regime, the authors compare TB and DFT bands for the smallest moiré cell (the preprint text gives 27.787° at that point, but from the list of (n; m) pairs the smallest cell corresponds to 21.787°, and this is almost certainly a typo). The comparison covers only the band structure; there is no DFT shift-current calculation for the twisted systems.",
+     "<b>Shift-current calculation.</b> The conductivity is computed with postw90 for the DFT data and with WannierBerri for the TB Hamiltonian, in both cases with a 150 × 150 × 1 k-point mesh and a 0.005 eV broadening. The definition follows Sipe–Shkrebtii and Ibañez-Azpiroz et al.: J^a = σ^abc(0; ω, −ω) E^b E^c, with σ^abc = −(iπe³/4ħ²) ∫dk Σ_nm (f_n − f_m) (r^b_mn r^c;a_nm + r^c_mn r^b;a_nm) [δ(ω_mn − ω) + δ(ω_nm + ω)]. Here f is the Fermi–Dirac occupation, r^b_nm is the interband dipole matrix element (equal to the interband Berry connection A^b_nm), and r^c;a_nm = ∂_a r^c_nm − i(A^a_nn − A^a_mm) r^c_nm is its generalized derivative, which contains the difference of intraband Berry connections — the ingredient that encodes the shift of the charge center. The expression makes clear why the TB method must reproduce not only the energies but also the phase and shape of the wavefunctions.",
+     "Since the systems are 2D, the 3D conductivity is converted to 2D by multiplying by the out-of-plane cell dimension, σ_2D = σ_3D · c, with c = 20 Å for the monolayer and c = 40 Å for bi- and trilayers. Spin–orbit coupling is neglected throughout, based on prior work showing a negligible effect on the MoS2 shift-current profile. There are no excitonic effects and no quasiparticle corrections: this is an independent-particle response.",
+     "<b>The shift distance.</b> To interpret the angular dependence, the authors compute the shift distance (Nastos and Sipe; Krishna et al.), D^ijk = ħ σ^ijk / [ε0 e Im(ε^jk)], where ε^jk = 1 + iσ^jk/(ε0 ω) is the dielectric function obtained from the linear conductivity. By dividing the shift current by the absorptive part of the linear response, D^ijk measures the average displacement, as a length, of the charge centers per optical transition. Being intensive, it allows comparing systems with different volumes and atom counts — such as moiré cells of different sizes — which σ itself does not allow cleanly."
+    ],
+    "itens": [
+     {
+      "nome": "DFT code / functional",
+      "detalhe": "Quantum ESPRESSO, PBE; 100 Ry cutoff; 12 × 12 × 1 mesh; 0.001 Ry Gaussian smearing; ≈ 20 Å vacuum and Coulomb truncation along z."
+     },
+     {
+      "nome": "Geometry",
+      "detalhe": "a = 3.18 Å; z_S = 1.56 Å; 6.80 Å interlayer distance; AA and AAA stackings (P-6m2); no relaxation after twisting."
+     },
+     {
+      "nome": "Wannierization",
+      "detalhe": "Wannier90; 11 maximally localized Wannier functions per layer (Mo 4d, S 3p); Wannier bands used as the DFT reference."
+     },
+     {
+      "nome": "TB model",
+      "detalhe": "TBPLaS; Slater–Koster with first neighbors intra- and interlayer; fit prioritizing the top valence and first conduction bands; trilayer without refitting."
+     },
+     {
+      "nome": "Hopping scaling under twist",
+      "detalhe": "V(d) = V0 exp[−q(d − d0)/d0] F_c(d); q chosen for a 10× drop between 1st and 2nd neighbors; smooth cutoff with r_c = 7.95 Å and l_c = 0.265 Å."
+     },
+     {
+      "nome": "Moiré cells",
+      "detalhe": "(n; m) = (1; 2), (2; 3), (3; 4), (4; 5) → θ = 21.787°, 13.174°, 9.430°, 7.341°; twisted trilayers at 21.787° (middle layer, or outer layers at ±θ)."
+     },
+     {
+      "nome": "Shift current",
+      "detalhe": "postw90 (DFT) and WannierBerri (TB); 150 × 150 × 1 mesh; 0.005 eV broadening; 2D normalization with c = 20 Å (mono) and 40 Å (bi/tri); no SOC, no excitons."
+     },
+     {
+      "nome": "Analysis",
+      "detalhe": "Shift distance D^ijk = ħσ^ijk / [ε0 e Im ε^jk], an intensive quantity used to compare different cells."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The shift current of monolayer MoS2 had already been computed in earlier works cited by the paper (among them Cheng et al., 2025, and Ghosh, Schankler and Rappe, 2025), and the untwisted bilayer was studied by Xiao et al. (2022). The paper uses these results as an anchor: the authors state that their DFT monolayer shift current is comparable to literature values, which serves as a check of the DFT + Wannier workflow. The novelty is not the untwisted systems themselves, but their use as a fitting base for a model that is then carried to twisted geometries.",
+     "Methodologically, the paper builds on established tools. The formulation of the shift current in terms of Berry connections and generalized derivatives comes from Sipe and Shkrebtii, and its Wannier-interpolation implementation from Ibañez-Azpiroz, Tsirkin and Souza; WannierBerri (Tsirkin, 2021) makes it possible to apply the same machinery to an arbitrary TB Hamiltonian. The exponential hopping-scaling rule and the commensurate-cell construction come from the twisted-graphene literature (Trambly de Laissardière, Mayou and Magaud), and the use of TB models for TMDs from works such as Fang et al. (2015). The contribution is to combine these pieces into a coherent workflow and test it on a nonlinear quantity.",
+     "There are other routes to nonlinear responses in large systems, such as the localized Gaussian-basis methods cited by the authors (García-Blázquez et al., 2023), which keep an ab initio treatment of the optical matrix elements. Compared with them, the SK model is cheaper and more flexible, but also more fit-dependent: it inherits from DFT only what the fit managed to capture. The paper is explicit about this when it attributes the spectral discrepancies to differences in the wavefunctions between the two approaches.",
+     "Physically, the work engages with the TMD twistronics literature, where the focus has mostly been electronic structure, flat bands and correlated phases. Second-order nonlinear optical responses in moiré systems are a more recent topic, with BPVE experiments on twisted bilayers already reported (Huang et al., 2025, cited in the text). The paper positions itself as a theoretical contribution that systematically connects moiré symmetry, tensor components and wavefunction geometry, in a regime of relatively large angles (7° to 22°)."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>Monolayer validation.</b> The SK model bands reproduce the Wannier bands very well, especially the valence band maximum and conduction band minimum, with essentially perfect agreement at the high-symmetry points (Fig. 2a). By symmetry, the only nonzero shift-current components are −σ^xxx = σ^xyy = σ^yxy = σ^yyx. In the solar range, the DFT calculation shows two main positive peaks; the TB model reproduces them as a single broader peak of comparable magnitude (Fig. 2c). The authors attribute the impossibility of full quantitative agreement to differences between the wavefunctions of the two approaches and describe the agreement as qualitatively good, both inside and outside the solar range.",
+     "<b>AA bilayer.</b> With the fitted interlayer parameters, the TB bands follow the DFT bands (Fig. 2b). Since all atoms of the cell lie in the xz plane, σ^yyy remains zero, as in the monolayer. Again, the two main DFT shift-current peaks appear in TB as a single broader peak of comparable magnitude (Fig. 2d).",
+     "<b>AAA trilayer and transferability.</b> Without any additional fitting, the trilayer Hamiltonian built from the Table I and II parameters reproduces well the band structure near the Fermi level and the main features of the shift current (Fig. 3). This is the strongest result of the validation part: it indicates that the parameter set, fitted on one and two layers, transfers to larger stacks.",
+     "<b>Scaling with the number of layers.</b> In both DFT and TB, the maximum of the main shift-current peak is approximately proportional to the number of layers relative to the monolayer. The authors interpret this as the effect of interlayer coupling on the positions of the charge centers, leading to an overall enhancement of the response. This result must, however, be read together with the 2D normalization convention (c = 20 Å for the monolayer and 40 Å for both bi- and trilayer), which affects magnitude comparisons across systems with different numbers of layers; we return to this under limitations.",
+     "<b>Bands in the twisted regime.</b> For the smallest moiré cell, the SK bands obtained with the Table I and II parameters and the exponential scaling rule agree very well with DFT, with no additional parameters (Fig. 4). This supports the use of the model in larger cells, where there is no direct comparison.",
+     "<b>Twist-activated components.</b> This is the central result. Rotating a layer breaks the symmetry of AA stacking, and previously forbidden components become allowed. For θ = 21.787°, the two largest contributions to the tensor are the set already present in the untwisted system (−σ^xxx = σ^xyy = σ^yxy = σ^yyx) and a new set, −σ^yyy = σ^yxx = σ^xyx = σ^xxy. Fig. 5 shows σ^xxx and σ^yyy for the four angles and the untwisted case. At small angles, atomic positions change little relative to AA, and σ^xxx changes little. σ^yyy, by contrast, already appears at small angles, purely from symmetry breaking, and grows strongly with angle, reaching the same order of magnitude as the dominant σ^xxx at the largest angle. Twisting thus switches on and modulates the in-plane anisotropy of the response.",
+     "<b>Shift distance.</b> The yyy component of the shift distance is exactly zero in the untwisted system and grows with angle in the twisted ones, reaching about 1 Å at the largest angle considered (Fig. 5, top-left panel). Since D is intensive, this growth cannot be explained by more volume or more states: it is the actual per-transition displacement of the charge centers that increases. The authors use this result to directly link the twist-induced change in the wavefunctions to the enhancement of the nonlinear response.",
+     "<b>Twisted trilayers.</b> The model is applied to two trilayers with θ = 21.787°. In the first, only the middle layer is rotated: two orthogonal nonzero components (xxx and yyy) appear, as in the twisted bilayer, and both are larger than in the bilayer, which the authors attribute to interlayer interactions modifying the wavefunctions (Fig. 6). In the second, the top and bottom layers are rotated by +θ and −θ, respectively: in this case only the untwisted set of components survives (−σ^xxx = σ^xyy = σ^yxy = σ^yyx). The opposite twist “conserves” the in-plane symmetry through the unrotated middle layer. This shows that twisting is not enough: how one twists determines which components appear."
+    ],
+    "itens": [
+     {
+      "nome": "SK model reproduces band edges",
+      "detalhe": "Agreement with Wannier bands at the VBM and CBM, perfect at high-symmetry points (Fig. 2a, 2b)."
+     },
+     {
+      "nome": "TB shift current qualitatively correct",
+      "detalhe": "The two DFT peaks in the solar range become a single broader peak of comparable magnitude (Figs. 2c, 2d, 3)."
+     },
+     {
+      "nome": "Transferability to the trilayer",
+      "detalhe": "AAA trilayer described without refitting, using only Tables I and II (Fig. 3)."
+     },
+     {
+      "nome": "Scaling with the number of layers",
+      "detalhe": "Main peak roughly proportional to the number of layers, in both DFT and TB."
+     },
+     {
+      "nome": "Twist activates σ^yyy",
+      "detalhe": "New set −σ^yyy = σ^yxx = σ^xyx = σ^xxy; σ^yyy grows with θ up to the order of σ^xxx at 21.787° (Fig. 5)."
+     },
+     {
+      "nome": "Shift distance grows with θ",
+      "detalhe": "D^yyy = 0 without twist, up to ≈ 1 Å at the largest angle (Fig. 5)."
+     },
+     {
+      "nome": "Twist pattern matters",
+      "detalhe": "Trilayer with rotated middle layer: xxx and yyy larger than in the bilayer; outer layers at ±θ: only the untwisted set survives (Fig. 6)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that a Slater–Koster tight-binding model, fitted to DFT on untwisted systems, reproduces the electronic structure near the band edges and captures the main spectral features of the shift-current conductivity in mono-, bi- and trilayer MoS2. It thereby offers an efficient way to study nonlinear optical responses in systems too large for standard DFT.",
+     "In multilayers, the shift-current magnitude increases with the number of layers, which is interpreted as a consequence of interlayer hybridization and the associated redistribution of electronic charge centers. Twisting, in turn, is treated as a symmetry-breaking parameter: whereas untwisted structures have only one set of tensor components, the moiré activates additional components and creates in-plane anisotropy. The emergence of large, angle-dependent σ^yyy components shows that the relative rotation between layers controls both the magnitude and the direction of the photocurrent.",
+     "The shift-distance analysis confirms that the nonlinear response is associated with a change in the real-space displacement of the charge centers, providing a direct link between moiré geometry and the BPVE. The authors present moiré systems as a promising strategy to control nonlinear photovoltaic phenomena in 2D, call for dedicated experimental verification, and suggest heterobilayers and correlated moiré systems as next steps, as well as applying the method to larger superlattices."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>Validation of the twisted shift current.</b> The model is validated against DFT for the shift current only in untwisted systems. In the twisted regime, the comparison covers only the bands of the smallest moiré cell. Since the shift current depends on the shape of the wavefunctions and on derivatives of the Berry connection — and TB already merges two DFT peaks into one in the untwisted cases — the paper's main result (the growth of σ^yyy with angle) has no direct ab initio check. A DFT + Wannier shift-current calculation for the 21.787° cell would be feasible and decisive.",
+     "<b>The cost argument.</b> The method is motivated by moiré cells that can contain thousands of atoms. But the cells actually studied range from 42 to 366 atoms in the bilayer (7 to 61 primitive cells per layer, from the commensuration formula), and the smallest one was in fact computed with DFT. The angles studied (7.3° to 21.8°) are large by twistronics standards; the small-angle regime, where flat bands emerge and lattice reconstruction becomes important, was not explored. The tool is promising for that regime, but the paper does not yet demonstrate it.",
+     "<b>Rigid geometry and AA stacking.</b> The layers are not relaxed after twisting, and the interlayer distance is kept at 6.80 Å. In real twisted TMDs there is corrugation and domain reconstruction, especially at small angles, which locally change symmetries and distances. Moreover, the starting point is AA stacking rather than the natural 2H stacking (which is centrosymmetric in a bilayer); the choice is justified by keeping inversion broken, but it conditions which components appear and how the results relate to experimental samples. The text calls the bilayer “2H-MoS2” although it uses AA, which may confuse the reader.",
+     "<b>Level of theory.</b> The calculations are independent-particle PBE, without spin–orbit coupling and without excitonic effects. The authors justify the absence of a gap correction by comparing the PBE gap (1.66 eV) with the experimental optical gap (1.8–1.9 eV). This comparison is conceptually fragile: the optical gap of 2D TMDs includes a large exciton binding energy, and the quasiparticle gap is considerably larger; the agreement between the PBE gap and the optical gap is largely an error cancellation. Since excitons are known to be able to reshape and strongly change the intensity of the shift current in TMDs, absolute peak positions and amplitudes should be read with caution. Symmetry trends (which components switch on) are more robust than magnitudes. Neglecting SOC is justified by prior work, but in twisted systems, where symmetry breaking is the central point, its role might deserve re-examination.",
+     "<b>Normalization and cross-system comparison.</b> The 3D → 2D conversion uses c = 20 Å for the monolayer and the same c = 40 Å for both bi- and trilayer. The claim that the peak grows roughly in proportion to the number of layers depends on this convention, and the choice of an identical c for two and three layers is not discussed. The intensive shift distance would be a better test of the layer-number trend, but it is not shown for that comparison. The paper also gives no numerical peak values of σ in the text (results are in the figures), which makes quantitative comparison with other works harder.",
+     "<b>Nature of the fit.</b> The SK parameters result from an effective fit to the band edges, with very deep S p on-site energies (about −22 to −25 eV) and some large hoppings; they have no direct chemical interpretation. This is acceptable for the purpose, but it means that the quality of the wavefunctions away from the band edges — relevant for the shift current at higher energies — is not guaranteed. There is also no sensitivity study on the scaling-rule parameters (q_i, r_c, l_c), which control how the twist enters the model.",
+     "<b>From tensor to application.</b> The argument about unpolarized sunlight is qualitative. The paper does not compute the response averaged over unpolarized light or a photovoltaic figure of merit (short-circuit current, Glass coefficient, etc.), nor does it discuss the role of the substrate, contacts or angular disorder. The predictions concern the structure of the tensor, and that is the level at which they should be taken."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "The most immediate implication is conceptual: the twist angle works as a symmetry knob for the shift current. Rather than searching for new materials with the right point group, one can in principle start from a single well-known material and tune which tensor components exist and their relative weight. The trilayer example, in which opposite twists restore the symmetry of the untwisted system, shows that twisted stacking patterns can be designed to selectively switch components on or off — an idea that naturally extends to heterostructures with more layers.",
+     "For practitioners, the paper offers a reproducible protocol: DFT on small cells, Wannierization, SK fitting focused on the band edges, an exponential rule for interlayer hoppings, and computation of the nonlinear response with WannierBerri on the TB Hamiltonian. The same scheme can be applied to other responses that depend on band quantum geometry (injection current, second-harmonic generation, nonlinear Hall effect) and to other TMDs or heterobilayers. At the same time, the work makes clear where the weak point of this protocol lies: nonlinear responses are more sensitive to wavefunctions than bands are, so the response itself must be validated, not only the electronic structure. Combining the model with DFT on one or two small twisted cells, or with machine-learning models trained on DFT Hamiltonians, would be a natural way to gain confidence.",
+     "The shift distance emerges as a valuable analysis tool: being intensive, it allows comparing moiré cells of very different sizes and distinguishing increased absorption from a genuine increase in charge displacement. Adopting it systematically in BPVE studies of moiré and multilayer systems would make comparisons cleaner.",
+     "Finally, the work yields testable predictions. Polarization-resolved BPVE measurements on twisted MoS2 bilayers should reveal a yyy component absent in untwisted samples and growing with angle over the studied range. For these predictions to become quantitative, excitonic effects, lattice reconstruction and the small-angle regime are still missing — topics that, precisely because they require large cells, should benefit from approaches like the one proposed here."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Bulk photovoltaic effect (BPVE)",
+    "def": "DC current generated by uniform illumination in crystals without an inversion center, with no junction or built-in field."
+   },
+   {
+    "termo": "Shift current",
+    "def": "BPVE contribution caused by the displacement of the electron's charge center during an interband optical transition."
+   },
+   {
+    "termo": "Interband Berry connection",
+    "def": "r^b_nm = i⟨u_n|∂_kb|u_m⟩; interband dipole matrix element, the basis of the shift-current calculation."
+   },
+   {
+    "termo": "Generalized derivative",
+    "def": "r^c;a_nm = ∂_a r^c_nm − i(A^a_nn − A^a_mm) r^c_nm; includes the difference of intraband Berry connections."
+   },
+   {
+    "termo": "Shift distance",
+    "def": "D^ijk = ħσ^ijk / [ε0 e Im ε^jk]; average charge-center displacement per transition, an intensive quantity."
+   },
+   {
+    "termo": "Slater–Koster",
+    "def": "Parametrization of tight-binding hoppings in terms of two-center integrals (σ, π, δ) and direction cosines."
+   },
+   {
+    "termo": "Commensurate moiré cell",
+    "def": "Periodic superlattice of two twisted layers, defined by integers (n; m) that fix the angle."
+   },
+   {
+    "termo": "AA stacking",
+    "def": "Identical layers superposed without translation or rotation; in MoS2 it keeps the non-centrosymmetric P-6m2 symmetry."
+   },
+   {
+    "termo": "Maximally localized Wannier functions",
+    "def": "Localized orbitals obtained from DFT Bloch functions, used to interpolate bands and matrix elements."
+   },
+   {
+    "termo": "Twistronics",
+    "def": "Control of electronic and optical properties through the relative rotation between layers of 2D materials."
+   }
+  ],
+  "perguntas": [
+   "The TB model merges the two DFT shift-current peaks into one already in untwisted systems. How much confidence can we place in the growth of σ^yyy with angle without a DFT shift-current benchmark on a twisted cell?",
+   "The trend of increasing shift current with layer number depends on the 2D normalization (c = 20 Å vs. 40 Å). How could this comparison be reformulated, e.g., using the shift distance or a per-layer quantity, to make it convention-independent?",
+   "How important would excitonic effects and quasiparticle corrections be for peak positions and intensities in the solar range? Is it justified to compare the PBE gap with the experimental optical gap?",
+   "Would lattice relaxation and reconstruction at small angles change the symmetry conclusions? Would the flat-band regime enhance or suppress the shift current?",
+   "Why do opposite twists of the outer layers of the trilayer preserve the untwisted set of components? What general symmetry rules would allow designing stackings that switch on specific components?",
+   "What would a polarization-resolved BPVE experiment capable of isolating the yyy component in twisted MoS2 bilayers look like, and which practical obstacles (contacts, substrate, angular disorder) could mask it?"
+  ]
+ }
+}

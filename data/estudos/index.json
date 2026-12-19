@@ -1,0 +1,72 @@
+{
+ "estudos": [
+  {
+   "id": "10.1126/sciadv.aeh1594",
+   "slug": "10-1126-sciadv-aeh1594",
+   "arquivo": "10-1126-sciadv-aeh1594.json",
+   "semana": "2026-12-14",
+   "title": "Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum",
+   "authors": "Jiaxin Zhao, Qiuyu Shang, Simone Zanotti, Zhe Wang, Xiaodan Lyu, Kevin Dini, Liheng An, Nathan Wei En Seet, Cheng-Wei Qiu, Jesús Zúñiga-Pérez, Weibo Gao, Timothy C. H. Liew",
+   "journal": "Sci. Adv.",
+   "url": "https://doi.org/10.1126/sciadv.aeh1594",
+   "tema": "Óptica e éxcitons",
+   "tema_en": "Optics & excitons",
+   "fonte": {
+    "tipo": "acesso aberto",
+    "url": "https://doi.org/10.1126/sciadv.aeh1594",
+    "versao": "versão publicada"
+   }
+  },
+  {
+   "id": "10.1103/y1ns-h3ct",
+   "slug": "10-1103-y1ns-h3ct",
+   "arquivo": "10-1103-y1ns-h3ct.json",
+   "semana": "2026-12-14",
+   "title": "Enhanced Bethe-Salpeter calculations for two-dimensional materials: A unified description of excitons and plasmons using BSE+",
+   "authors": "Amalie H. Svaneborg and Kristian S. Thygesen",
+   "journal": "Phys. Rev. B",
+   "url": "https://doi.org/10.1103/y1ns-h3ct",
+   "tema": "Óptica e éxcitons · Métodos",
+   "tema_en": "Optics & excitons · Methods",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2606.09192",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/fnym-1ypn",
+   "slug": "10-1103-fnym-1ypn",
+   "arquivo": "10-1103-fnym-1ypn.json",
+   "semana": "2026-12-14",
+   "title": "CrystalFormer-CSP: Thinking fast and slow for crystal structure prediction",
+   "authors": "Zhendong Cao, Shigang Ou, and Lei Wang",
+   "journal": "Phys. Rev. B",
+   "url": "https://doi.org/10.1103/fnym-1ypn",
+   "tema": "ML · Estrutura cristalina",
+   "tema_en": "ML · Crystal structure",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2512.18251",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1088/2053-1583/aec571",
+   "slug": "10-1088-2053-1583-aec571",
+   "arquivo": "10-1088-2053-1583-aec571.json",
+   "semana": "2026-12-14",
+   "title": "Twistronic control of shift current in multilayer moiré systems",
+   "authors": "Michele Bagaglini, Cesare Tresca, Federico Bisti and Gianni Profeta",
+   "journal": "2D Materials",
+   "url": "https://doi.org/10.1088/2053-1583/aec571",
+   "tema": "2D · Óptica não linear",
+   "tema_en": "2D · Nonlinear optics",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2606.16416",
+    "versao": "pré-print"
+   }
+  }
+ ]
+}

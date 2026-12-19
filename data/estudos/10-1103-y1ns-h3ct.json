@@ -1,0 +1,472 @@
+{
+ "id": "10.1103/y1ns-h3ct",
+ "semana": "2026-12-14",
+ "gerado": "2026-12-19",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2606.09192",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "O BSE+ embute a equação de Bethe-Salpeter num esquema tipo RPA sem limite de bandas e descreve, num só espectro de perda de energia, éxcitons e plásmons de monocamadas de TMDs.",
+  "em_uma_frase": "Tratar as transições de alta energia no nível RPA dentro da polarizabilidade irredutível, em vez de descartá-las, faz o BSE convergir muito mais rápido, elimina quase por completo o plásmon espúrio e reproduz o EELS experimental de monocamadas de TMDs da borda excitônica até a região de plásmons.",
+  "numeros": [
+   {
+    "valor": "5 monocamadas",
+    "rotulo": "TMDs 2H estudados: MoS2, WSe2, WS2, MoTe2 e MoSe2"
+   },
+   {
+    "valor": "2 + 2 bandas",
+    "rotulo": "valência + condução em T já suficientes para o BSE+ descrever bem o espectro do WSe2"
+   },
+   {
+    "valor": "40 meV e 4·10⁻³ eV⁻¹",
+    "rotulo": "parâmetros η0 e η2 do alargamento η(ω) = η0 + η2ω², ajustados só no WSe2"
+   },
+   {
+    "valor": "≈11 eV vs. ≈15 eV",
+    "rotulo": "plásmon do MoTe2 na RPA e no BSE+ versus o experimento (erro herdado)"
+   },
+   {
+    "valor": "2 eV",
+    "rotulo": "janela padrão ΔE_B de cada lado do gap usada para montar o espaço de transições T"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "A resposta dielétrica de um sólido é o elo entre a estrutura eletrônica calculada e quase todas as espectroscopias ópticas e de elétrons. Formalmente, tudo parte da função de resposta de densidade χ(q,ω), que diz quanto a densidade eletrônica muda quando se aplica uma perturbação externa de vetor de onda q e frequência ω. Numa base de ondas planas, a matriz dielétrica inversa é ε⁻¹_GG′(q,ω) = δ_GG′ + V_G(q) χ_GG′(q,ω), em que G são vetores da rede recíproca e V_G é a interação de Coulomb. A função dielétrica macroscópica ε_M sai do elemento G = G′ = 0 de ε⁻¹, e daí seguem a absorção óptica (parte imaginária de ε_M), o índice de refração estático (ligado à parte real) e o espectro de perda de energia de elétrons, o EELS, proporcional a −Im χ_00, que em sólidos tridimensionais equivale a Im(−1/ε_M).",
+     "Há duas grandes escolas para calcular χ. A primeira é a aproximação de fase aleatória, a <b>RPA</b>: constrói-se a polarizabilidade de partículas independentes χ0 a partir dos orbitais e autovalores de Kohn-Sham (ou de quasipartícula) e resolve-se uma equação de Dyson de dois pontos, χ = χ0 + χ0 V χ. A RPA inclui o efeito de campo local e a blindagem coletiva, e por isso descreve bem plásmons de metais e o comportamento de semicondutores moderadamente blindados. Como χ0 é uma soma direta sobre transições, ela pode ser convergida com muitas bandas vazias e muitos pontos k a custo moderado. O que falta à RPA é a atração entre o elétron excitado e o buraco: ela não produz estados ligados abaixo do gap nem a redistribuição de intensidade que os éxcitons provocam.",
+     "A segunda escola é a equação de <b>Bethe-Salpeter</b> (BSE), herdada da teoria de perturbação de muitos corpos e usada rotineiramente sobre um cálculo GW. Na aproximação estática para a interação direta blindada, a BSE vira um problema de autovalores para um hamiltoniano de dois corpos escrito na base de pares elétron-buraco S = {n, m, k}: na diagonal estão as diferenças de energia de quasipartícula e fora dela o núcleo K = V − W, a soma de um termo de troca (Coulomb nu V, repulsivo) e de um termo direto (Coulomb estaticamente blindado W, atrativo). Os autovetores A^λ e autovalores E^λ montam χ na base de pares, e as densidades de par ρ_S(G) = ⟨ψ_nk|e^{−i(q+G)·r}|ψ_mk+q⟩ projetam esse objeto de quatro pontos na base de ondas planas. A BSE é o padrão-ouro para picos excitônicos em isolantes e, sobretudo, em materiais bidimensionais.",
+     "Materiais 2D como os dicalcogenetos de metais de transição (TMDs) em monocamada são o caso extremo. A blindagem dielétrica fraca, típica da geometria atômica com vácuo dos dois lados, gera éxcitons com energias de ligação de centenas de meV, de modo que o espectro óptico perto do gap é dominado pelos picos excitônicos A, B e seguintes. Ao mesmo tempo, esses sistemas pedem amostragens muito densas de pontos k, porque os éxcitons são localizados no espaço recíproco perto dos vales e a blindagem 2D tem dependência forte em q. Isso torna a BSE particularmente cara justamente onde ela é mais necessária. Há ainda uma sutileza geométrica: códigos de ondas planas tratam a monocamada numa supercélula periódica com vácuo, e é preciso truncar a interação de Coulomb para que as imagens periódicas não conversem; no 2D a interação truncada passa a se comportar como 1/q em vez de 1/q².",
+     "Entre as duas escolas existe uma terceira via, a TDDFT linear em formulação de dois pontos, em que um núcleo de troca e correlação f_xc tenta reproduzir os efeitos excitônicos dentro de uma equação de Dyson barata. O artigo lembra as principais tentativas: o núcleo de longo alcance f_xc = −α/q² (Reining e colaboradores, 2002), eficiente mas dependente de um parâmetro α específico do sistema; o núcleo bootstrap (Sharma e colaboradores, 2011), sem parâmetros e autoconsistente, mas fraco para isolantes de gap largo com éxcitons fortemente ligados (como avaliado por Byun e Ullrich, 2017); e o núcleo nanoquanta (Sottile e colaboradores, 2003), derivado da própria BSE e capaz de qualidade BSE, mas a um custo comparável ao dela. A conclusão dos autores é que nenhum núcleo de dois pontos se mostrou ao mesmo tempo confiável para muitos materiais e barato."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O gargalo da BSE é de escala. O hamiltoniano tem N_v N_c N_k pares elétron-buraco, logo o número de elementos de matriz cresce como (N_v N_c N_k)². Construir o núcleo exige o W blindado para cada q, o que já é um cálculo RPA completo por ponto, e diagonalizar a matriz é o passo dominante. Existem muitas técnicas para aliviar esse custo e o artigo as cita: métodos que evitam a soma explícita sobre estados vazios (Rocca e colaboradores), esquemas de diagonalização eficientes (Fuchs e colaboradores), solucionadores iterativos do tipo Lanczos (Grüning e colaboradores) e interpolação em grade dupla ou por funções de Wannier (Kammerlander e colaboradores; Gillet e colaboradores; Alliati e colaboradores). Todas elas tornam a BSE mais barata, mas nenhuma muda o fato de que, na prática, só se incluem bandas próximas ao gap.",
+     "Isso basta para a parte imaginária da função dielétrica perto da borda de absorção, onde vivem os éxcitons. Mas as relações de Kramers-Kronig impõem um problema mais profundo: a parte real em qualquer frequência depende da parte imaginária em todas as frequências. Os autores ilustram isso de forma didática na Figura 1, somando lorentzianas estreitas à parte imaginária e obtendo a parte real cumulativa por transformada de Hilbert. Cada pico, embora espectralmente localizado, desloca a parte real em todo o eixo de frequências, inclusive em baixa energia. Consequência direta: ao cortar as transições de alta energia, a BSE subestima sistematicamente Re ε, mesmo no regime estático e mesmo perto do gap. Isso afeta o índice de refração e qualquer grandeza que dependa da blindagem total.",
+     "O EELS é onde esse defeito aparece de forma mais dramática. Apesar de o EELS medir apenas a parte imaginária de χ, essa parte imaginária sai de uma equação de Dyson cujo denominador depende das partes real e imaginária da resposta irredutível. Esquematicamente, um plásmon aparece onde 1 − V_trunc Re χ̃_irr tem autovalor nulo. Se Re χ̃_irr está errada por falta de transições, o zero do denominador acontece numa energia não física, que depende do tamanho do espaço de transições escolhido. O resultado é um <b>plásmon espúrio</b> no EELS calculado com BSE, um pico pouco antes de o espectro cair a zero, que se desloca quando se adicionam bandas e não converge no alcance computacional usual. A RPA, por sua vez, converge a parte de alta energia, mas erra a de baixa por não ter éxcitons. Ou seja, nenhum dos dois métodos padrão produz um EELS correto do gap à região de plásmons."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O EELS com resolução em momento, feito em microscópios eletrônicos de transmissão com monocromador, tornou-se uma ferramenta central para monocamadas: ele mede éxcitons em q finito, suas dispersões, transições de interbanda acima do gap e os plásmons π e π+σ numa só aquisição, com resolução espacial nanométrica. Para interpretar esses dados é preciso uma teoria que seja confiável em toda a janela, de 1 a 20 ou 30 eV. Até aqui, a prática era combinar mentalmente uma BSE para os picos de baixa energia e uma RPA para os plásmons, aceitando que cada uma está errada na metade do espectro. Um único método que reproduza as duas regiões de uma vez simplifica a comparação com experimentos e evita atribuir picos espúrios a física real.",
+     "A questão vai além do EELS. A função dielétrica completa, convergida em toda a faixa de energia e com efeitos excitônicos, é o insumo de cálculos de energia de correlação via teorema de flutuação-dissipação com conexão adiabática (ACFDT), em que tanto as contribuições de baixa quanto as de alta energia pesam. Os autores mencionam explicitamente essa aplicação como motivação. Também a constante dielétrica estática e o índice de refração, importantes para a modelagem de heteroestruturas de van der Waals e de dispositivos ópticos, dependem da parte real que a BSE truncada subestima. Para grupos que trabalham com bancos de dados de materiais 2D, um método que converge com poucas bandas e mantém o custo da BSE torna plausível gerar espectros dielétricos confiáveis em larga escala.",
+     "Por fim, há um valor conceitual. O trabalho explicita o que cada aproximação descarta. Ele mostra que o erro mais grave da BSE prática não é a interação elétron-buraco em si, e sim a perda de peso espectral por truncamento, e que esse erro pode ser corrigido de maneira barata sem abandonar a estrutura de quatro pontos onde ela importa. Para quem ensina ou aprende teoria de resposta, é uma demonstração limpa de como as relações de Kramers-Kronig e a estrutura da equação de Dyson se manifestam numa observável experimental."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O ponto de partida é reescrever a BSE como uma cadeia de duas equações de Dyson. Na base de pares restrita ao espaço ativo T (marcado com til), a BSE usual é χ̃_BSE = χ̃0 + χ̃0 K χ̃_BSE, com K = V − W. Os autores definem uma resposta <b>irredutível</b> χ̃_irr que contém apenas a interação direta blindada, χ̃_irr = χ̃0 − ½ χ̃0 W χ̃_irr (o artigo escreve esse termo com um fator ½). Com isso, a BSE na base de ondas planas fica χ̃_BSE = χ̃_irr + χ̃_irr V χ̃_BSE: a atração elétron-buraco está toda dentro de χ̃_irr e a troca (o Coulomb nu, responsável pelos efeitos de campo local e pelos modos coletivos) aparece numa equação de Dyson de dois pontos idêntica em forma à da RPA.",
+     "O passo central do BSE+ é a equação que estende χ̃_irr para fora de T no nível RPA: χ_irr = χ̃_irr − χ̃0 + χ0. Em palavras, toma-se a resposta irredutível calculada na base restrita, subtrai-se a parte de partículas independentes dessa mesma base e soma-se a χ0 completa, calculada com todas as bandas e uma grade k mais densa por uma soma direta de Adler-Wiser sobre transições (Eq. 17 do artigo). Dentro de T a resposta continua tendo W e os estados ligados; fora de T ela se reduz à bolha RPA. Substituindo χ̃_irr por χ_irr na equação de Dyson de ondas planas obtém-se a equação BSE+: χ_BSE+ = χ_irr + χ_irr V χ_BSE+, resolvida com o Coulomb truncado no caso 2D.",
+     "Os autores tornam a aproximação explícita escrevendo o núcleo efetivo em blocos. Chamando de U as transições fora de T, o núcleo BSE+ tem V − W no bloco T–T e apenas V nos blocos T–U, U–T e U–U. Ou seja, despreza-se W entre transições de alta energia e também o acoplamento cruzado via W entre transições dentro e fora de T; os pares dentro de T ainda se acoplam aos de fora, mas só pelo Coulomb nu. A justificativa é de escalas de energia: perto da borda, as energias de transição são comparáveis à energia de ligação excitônica e W pode formar estados ligados; muito acima do gap, a energia de transição é muito maior do que qualquer ligação que W poderia fornecer, e o par se comporta como excitação livre. No limite formal em que T cobre todas as transições, o BSE+ reduz-se exatamente à BSE.",
+     "O tamanho de T é, portanto, o parâmetro de controle. Ele precisa abranger a região onde os efeitos excitônicos importam, e o artigo é franco sobre dois riscos: se houver estruturas excitônicas originadas de transições fora de T, elas não aparecerão (assim como numa BSE comum), e na fronteira de T a resposta irredutível passa abruptamente de incluir W a ignorá-lo, o que pode gerar artefatos na faixa intermediária. A recomendação prática é escolher T de forma que essa transição caia numa região espectral pouco interessante.",
+     "Para materiais 2D, a formulação é adaptada com cuidado. Como Ω = A·L e a resposta na base de pares independe da altura L da supercélula, a função dielétrica macroscópica de uma monocamada vai como ε_M = 1 + O(1/L) e tende a 1 quando o vácuo cresce, perdendo significado físico. O objeto correto é a resposta de densidade 2D, χ2D, obtida integrando χ(z, z′) nas coordenadas fora do plano. Com condições periódicas em z, isso equivale a χ2D_GG′ = L χ_G‖G′‖, ou seja, calcula-se a resposta com Coulomb truncado e multiplica-se por L, o que cancela a dependência espúria em 1/L. O EELS é obtido inserindo χ2D na expressão EELS(ω) = −(4π/q²) Im χ_00. Um detalhe importante: o truncamento é aplicado apenas dentro das equações de Dyson, para eliminar interação entre imagens; o acoplamento entre a sonda externa e a densidade induzida usa o Coulomb nu.",
+     "O alargamento é tratado com uma forma dependente da frequência, η(ω) = η0 + η2 ω², motivada pela teoria de líquidos de Fermi: a parte imaginária da autoenergia GW cresce aproximadamente como o quadrado da distância ao nível de Fermi (ou, em semicondutores, à borda de banda), pelo aumento do espaço de fase para espalhamento elétron-elétron. O termo constante absorve mecanismos aproximadamente independentes da energia. Isso preserva picos excitônicos estreitos em baixa energia e suaviza as oscilações rápidas em alta energia, onde as quasipartículas vivem pouco.",
+     "O protocolo computacional é inteiramente feito no GPAW, com PBE, ondas planas e acoplamento spin-órbita incluído de forma não autoconsistente (os estados são espinores de duas componentes e os índices de banda correm sobre bandas espinoriais). As estruturas relaxadas vêm do C2DB. A partir de uma densidade de estado fundamental muito bem convergida, dois cálculos não autoconsistentes geram as funções de onda: uma grade mais grossa para χ̃_irr (BSE) e outra mais fina, 2 a 3 vezes mais densa em cada direção no plano, para a χ0 convergida. Essa relação entre grades garante que o mesmo q exista nas duas, já que o momento transferido precisa cair num ponto da grade BSE; usa-se o ponto da grade mais próximo do q experimental. Não há cálculo GW: aplica-se um operador tesoura que alinha o primeiro pico excitônico da BSE ao pico experimental correspondente, e o mesmo deslocamento é usado em RPA, BSE e BSE+.",
+     "A comparação com o experimento usa dados de EELS de monocamadas de várias fontes, com um ou dois valores de q por material. Para MoS2 e MoSe2, o q da região de baixa energia é menor que o da região de alta, porque os dados de baixa energia no q maior não resolviam os éxcitons; para MoTe2 os dados de baixa energia não tinham resolução em q e foram comparados a um cálculo em q = 0. As curvas experimentais foram reescaladas por uma constante por material para igualar a altura do primeiro pico BSE, já que a escala vertical é arbitrária. O teste de convergência é feito no WSe2, variando o número n de bandas de valência e de condução em T."
+    ],
+    "itens": [
+     {
+      "nome": "Código e funcional",
+      "detalhe": "GPAW com ondas planas, PBE; estado fundamental com corte de 800 eV e malha Monkhorst-Pack centrada em Γ de 70 pontos k por Å⁻¹."
+     },
+     {
+      "nome": "Estruturas",
+      "detalhe": "Monocamadas 2H de MoS2, WSe2, WS2, MoTe2 e MoSe2, relaxadas, retiradas do C2DB."
+     },
+     {
+      "nome": "Grade k da BSE (χ̃_irr)",
+      "detalhe": "Densidade específica por material; teste no MoS2 indicou que cerca de 25–30 pontos k por Å⁻¹ bastam. Grade de χ0 2 a 3 vezes mais densa em cada direção do plano."
+     },
+     {
+      "nome": "Espaço de transições T",
+      "detalhe": "Bandas dentro de ΔE_B de cada lado do gap, cobrindo transições até E_gap^QP + ΔE_B; ΔE_B padrão de 2 eV, reduzido quando a memória não comportava."
+     },
+     {
+      "nome": "Campos locais",
+      "detalhe": "Corte de 50 eV nas densidades de par ρ(G) (40 eV para MoTe2, por memória)."
+     },
+     {
+      "nome": "Spin-órbita",
+      "detalhe": "Incluído de forma não autoconsistente; essencial para a estrutura excitônica em TMDs com elementos pesados."
+     },
+     {
+      "nome": "Gap de quasipartícula",
+      "detalhe": "Sem GW: operador tesoura ajustado para alinhar o primeiro éxciton da BSE ao experimento, aplicado igualmente a RPA, BSE e BSE+."
+     },
+     {
+      "nome": "Alargamento",
+      "detalhe": "η(ω) = η0 + η2ω² com η0 = 40 meV e η2 = 4·10⁻³ eV⁻¹, escolhidos empiricamente no WSe2 e usados sem reajuste nos demais."
+     },
+     {
+      "nome": "Geometria 2D",
+      "detalhe": "Coulomb truncado (∝ 1/q) nas equações de Dyson; χ2D = L·χ; EELS com Coulomb nu, EELS(ω) = −(4π/q²) Im χ_00."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O BSE+ foi introduzido pelo mesmo grupo numa carta de 2024 (Søndersted e colaboradores, Physical Review Letters 133, 026403), aplicada a semicondutores e isolantes volumétricos. Ali já se mostrava que o método captura os picos excitônicos de baixa energia e descreve o índice de refração estático muito melhor do que a BSE e a RPA, e que no limite de T completo recupera a BSE. O presente artigo tem dois papéis: dar a derivação completa, com as aproximações escritas em forma de núcleo em blocos e a discussão de limitações que a carta não comportava, e estender o formalismo para materiais 2D, com o tratamento cuidadoso da resposta 2D independente de L e do Coulomb truncado.",
+     "Em relação às técnicas de aceleração da BSE (Lanczos, grade dupla, Wannier, métodos sem estados vazios), o BSE+ é ortogonal: ele não resolve a BSE mais rápido, e sim corrige o que falta a qualquer BSE truncada. Em princípio, poderia ser combinado com elas. Em relação aos núcleos TDDFT, a filosofia é oposta: em vez de tentar condensar toda a física excitônica num f_xc de dois pontos, o BSE+ mantém a estrutura completa de quatro pontos onde ela é necessária (perto do gap) e usa a estrutura de dois pontos apenas onde a RPA já é boa. Isso evita o problema de transferibilidade dos núcleos com parâmetro e a fragilidade do bootstrap para éxcitons fortemente ligados, sem pagar o custo do núcleo nanoquanta. Na nossa leitura, também se diferencia de abordagens pragmáticas em que BSE e RPA são \"costuradas\" numa energia de corte, porque aqui a junção ocorre no nível da resposta irredutível, antes da equação de Dyson, e portanto os modos coletivos sentem as duas partes de modo consistente.",
+     "No contexto 2D, o trabalho se apoia numa tradição de cálculos de excitações em monocamadas e heteroestruturas do mesmo grupo (revisão de Thygesen em 2D Materials, 2017; trabalho de Hüser, Olsen e Thygesen sobre convergência em MoS2) e nos dados experimentais de EELS de alta resolução em monocamadas de TMDs, em particular os de Hong, Suenaga e colaboradores (incluindo as dispersões de éxcitons em WSe2 livre e a análise das absorções intensas acima do gap). O artigo se posiciona, assim, como uma ponte entre um formalismo de primeiros princípios e um tipo de experimento cuja interpretação até agora exigia mais de uma teoria."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O resultado principal está na Figura 2, que compara EELS calculados com RPA, BSE e BSE+ aos dados experimentais para as cinco monocamadas. Em todos os casos, o BSE+ reproduz os picos excitônicos de baixa energia no nível da BSE e a estrutura plasmônica de alta energia no nível da RPA. A concordância global com o experimento ao longo de toda a faixa de energia é, nas palavras dos autores, marcadamente melhor do que a de cada método isolado, e com custo comparável ao da BSE. Em termos práticos, o BSE+ comporta-se como uma \"BSE que não esquece a RPA\": abaixo da fronteira de T ele é indistinguível da BSE, acima dela converge para a RPA.",
+     "O achado mais marcante é a supressão do plásmon espúrio. Em q finito, a BSE produz um pico coletivo artificial pouco antes de o espectro decair a zero. O mecanismo é explicado com clareza: a resposta irredutível truncada tem parte real subestimada, o denominador de Dyson 1 − V_trunc Re χ̃_irr se anula numa energia não física que depende do tamanho de T, e surge um modo coletivo que não existe. O artigo enfatiza que esse defeito é genérico, aparece em sistemas volumétricos e 2D sempre que o espaço de transições não basta para convergir a parte real em toda a faixa, e que no BSE+ ele é fortemente suprimido ou ausente, porque as transições que faltavam são restauradas no nível RPA.",
+     "A Figura 3 quantifica a convergência no WSe2 variando o número n de bandas de valência e de condução em T. Na BSE, o plásmon espúrio se desloca para energias mais altas à medida que se adicionam bandas, mas persiste em todo o intervalo acessível com os recursos dos autores. No BSE+, resta apenas um pequeno remanescente, com dependência muito mais fraca no tamanho de T; com apenas duas bandas de valência e duas de condução o BSE+ já descreve bem o espectro inteiro, e melhora gradualmente com mais bandas. Os autores notam que valores ímpares de n incluem só um membro de um par de bandas acopladas por spin-órbita, o que não seria adequado num cálculo de produção; esses pontos servem apenas para amostrar a curva de convergência com mais densidade.",
+     "Os autores também são explícitos sobre o que o BSE+ não corrige: ele não melhora posições ou formas de picos além do que BSE e RPA já fornecem, e herda os erros de ambos. No WSe2, a intensidade experimental cai acima de 5 eV, enquanto RPA e BSE+ ainda não começaram a decair. No MoTe2, o plásmon experimental perto de 15 eV aparece por volta de 11 eV na RPA, e o BSE+ repete esse desvio. Em MoS2 e MoSe2, os dois primeiros éxcitons são bem descritos pela BSE, mas a posição do pico seguinte é subestimada, e o BSE+ também não a corrige. Além disso, no WS2 o BSE+ mostra um pequeno pico perto de 5 eV sem contrapartida experimental, interpretado como remanescente do mesmo mecanismo do plásmon espúrio: reduzido, mas não eliminado pela correção RPA. Aumentar T empurraria esse remanescente para energias mais altas e reduziria sua amplitude, o que é coerente com o comportamento da Figura 3."
+    ],
+    "itens": [
+     {
+      "nome": "Éxcitons e plásmons num só espectro",
+      "detalhe": "Figura 2: para MoS2, WSe2, WS2, MoTe2 e MoSe2, o BSE+ segue a BSE nos picos excitônicos e a RPA na região plasmônica, com melhor acordo global com o EELS experimental."
+     },
+     {
+      "nome": "Plásmon espúrio suprimido",
+      "detalhe": "O pico coletivo artificial da BSE em q finito, causado por Re χ̃_irr subestimada no denominador de Dyson, fica fortemente reduzido ou ausente no BSE+."
+     },
+     {
+      "nome": "Convergência rápida em bandas",
+      "detalhe": "Figura 3 (WSe2): com 2 bandas de valência e 2 de condução em T o BSE+ já descreve bem o espectro; na BSE o plásmon espúrio apenas se desloca com mais bandas."
+     },
+     {
+      "nome": "Custo comparável à BSE",
+      "detalhe": "A parte cara (diagonalização em T) é a mesma; o extra é uma χ0 em grade mais densa, de custo RPA."
+     },
+     {
+      "nome": "Erros herdados",
+      "detalhe": "MoTe2: plásmon experimental perto de 15 eV previsto em torno de 11 eV por RPA e BSE+; WSe2: decaimento acima de 5 eV não reproduzido; MoS2/MoSe2: terceiro pico excitônico subestimado."
+     },
+     {
+      "nome": "Artefato residual",
+      "detalhe": "WS2: pequeno pico do BSE+ perto de 5 eV sem correspondente experimental, remanescente do plásmon espúrio."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que incluir as transições fora do subespaço ativo da BSE no nível RPA, dentro da resposta irredutível, converge muito melhor a parte real da resposta de densidade sem aumentar o custo em relação à BSE padrão. Aplicado a monocamadas de TMDs, o método reproduz éxcitons no nível BSE e plásmons no nível RPA, concordando com EELS experimentais em toda a faixa de energia, e o plásmon espúrio da BSE é fortemente suprimido ou ausente.",
+     "A mensagem metodológica é que o erro dominante das BSE práticas em grandezas que dependem da parte real não vem da física excitônica, e sim do truncamento do espaço de transições; negligenciar só a atração elétron-buraco fora de T, e não as transições em si, traduz-se diretamente em convergência mais rápida e controlada. Os autores apontam como próximo passo natural o uso dessas respostas convergidas em toda a faixa espectral em cálculos de energia total via ACFDT."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A ausência de GW é a limitação mais visível. O gap é corrigido por um operador tesoura ajustado ao primeiro pico excitônico experimental, o que é razoável para testar o formalismo de resposta, mas faz com que a posição absoluta do espectro não seja uma previsão. Mais importante, um deslocamento rígido não corrige a dispersão relativa das bandas em alta energia, e parte dos erros herdados (o terceiro pico em MoS2 e MoSe2, o plásmon do MoTe2) pode vir justamente de estrutura de bandas PBE e não da teoria de resposta. Para uma validação mais exigente seria preciso repetir o exercício sobre energias de quasipartícula e um W consistente com elas.",
+     "O alargamento η(ω) = η0 + η2ω² é fisicamente motivado, mas seus parâmetros foram escolhidos empiricamente num único material (WSe2). Que eles funcionem nos outros quatro sem reajuste é encorajador, mas a qualidade visual do acordo em alta energia depende dessa escolha, e o reescalonamento vertical dos dados experimentais pelo primeiro pico BSE impede comparações de intensidade absoluta. A seleção de q também envolve compromissos: o q calculado é o ponto da grade mais próximo do experimental, em alguns materiais compara-se baixa e alta energia em q diferentes, e no MoTe2 dados sem resolução em q foram comparados a q = 0.",
+     "Do ponto de vista formal, o BSE+ despreza W entre transições fora de T e o acoplamento cruzado via W entre T e U. O artigo reconhece que a troca abrupta na fronteira de T pode deixar artefatos, e o pico residual do WS2 perto de 5 eV é um exemplo concreto. Para materiais com éxcitons ressonantes acima do gap (por exemplo, picos associados a regiões de bandas paralelas longe da borda) ou com estruturas excitônicas em energias altas, a escolha de T deixa de ser trivial. Também seria útil um critério automático para definir T e uma medida quantitativa do erro de convergência, em vez da inspeção visual das curvas.",
+     "Por fim, faltam números explícitos de custo: o artigo afirma custo comparável à BSE, mas tempos de CPU e uso de memória não são detalhados no texto principal, e várias escolhas (ΔE_B reduzido, corte de 40 eV no MoTe2) foram ditadas por memória. O conjunto testado é homogêneo (cinco TMDs 2H semicondutores); ainda falta ver o desempenho em sistemas 2D metálicos ou dopados, em hBN de gap largo, em heteroestruturas e em materiais com éxcitons ainda mais fortemente ligados, onde a premissa de que W é irrelevante acima de T precisa ser testada."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem calcula espectros de materiais 2D, a implicação imediata é prática: picos coletivos que aparecem perto do fim de um EELS calculado com BSE devem ser vistos com desconfiança, e o BSE+ oferece um teste simples, com o mesmo custo dominante, para separar física de artefato de truncamento. Como o método está implementado no GPAW e suporta tanto sistemas volumétricos quanto 2D, ele pode se tornar o padrão para EELS e funções dielétricas completas em fluxos de alto rendimento, a exemplo dos bancos de dados como o C2DB, onde convergir BSE banda a banda para centenas de materiais é inviável.",
+     "Num nível mais conceitual, o trabalho reforça uma estratégia de \"embedding\" espectral: tratar com teoria cara apenas a janela de energia onde ela muda a física e preencher o restante com uma teoria barata, mas fazendo a junção no lugar certo da hierarquia de equações (a resposta irredutível) para que os modos coletivos fiquem consistentes. Essa ideia pode inspirar extensões, como incluir W de forma aproximada também nos blocos de alta energia, combinar o BSE+ com interpolação em grade dupla para reduzir o custo da parte de baixa energia, ou usar a mesma separação em cálculos de resposta dependentes de q para dispersão de éxcitons e plásmons em heteroestruturas.",
+     "Por fim, uma resposta de densidade convergida em toda a faixa e com éxcitons abre caminho para energias de correlação além da RPA via ACFDT em sistemas 2D, para constantes dielétricas estáticas mais confiáveis usadas em modelos de blindagem de heteroestruturas, e para comparações quantitativas com EELS de momento resolvido, que tende a ganhar resolução em energia e em q nos próximos anos. O próximo teste decisivo será repetir o exercício sobre energias GW e em classes de materiais mais diversas."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Função de resposta de densidade χ(q,ω)",
+    "def": "Mede a variação da densidade eletrônica induzida por um potencial externo de vetor de onda q e frequência ω; dela saem ε, EELS e absorção."
+   },
+   {
+    "termo": "RPA",
+    "def": "Aproximação de fase aleatória: χ = χ0 + χ0Vχ, com χ0 de partículas independentes; inclui blindagem e plásmons, mas não a atração elétron-buraco."
+   },
+   {
+    "termo": "BSE",
+    "def": "Equação de Bethe-Salpeter: problema de dois corpos com núcleo K = V − W na base de pares elétron-buraco; descreve éxcitons ligados."
+   },
+   {
+    "termo": "Resposta irredutível χ_irr",
+    "def": "Parte da resposta que contém só a interação direta blindada W; a troca V entra depois, numa equação de Dyson de dois pontos."
+   },
+   {
+    "termo": "Espaço de transições T",
+    "def": "Conjunto limitado de pares elétron-buraco (bandas perto do gap) em que a BSE é efetivamente resolvida; U denota as transições fora dele."
+   },
+   {
+    "termo": "Plásmon espúrio",
+    "def": "Pico coletivo artificial no EELS da BSE causado pela parte real subestimada de χ̃_irr num espaço de transições truncado."
+   },
+   {
+    "termo": "Relações de Kramers-Kronig",
+    "def": "Relações que ligam as partes real e imaginária de uma resposta causal: a parte real em cada frequência depende da imaginária em todas."
+   },
+   {
+    "termo": "χ2D",
+    "def": "Resposta de densidade de uma monocamada integrada na direção fora do plano, independente da altura L da supercélula; na prática, L vezes χ calculada com Coulomb truncado."
+   },
+   {
+    "termo": "Coulomb truncado",
+    "def": "Interação de Coulomb cortada na direção fora do plano para eliminar acoplamento entre imagens periódicas; em 2D comporta-se como 1/q."
+   },
+   {
+    "termo": "ACFDT",
+    "def": "Teorema de flutuação-dissipação com conexão adiabática: expressa a energia de correlação a partir de funções de resposta em toda a faixa de frequências."
+   }
+  ],
+  "perguntas": [
+   "A justificativa para desprezar W fora de T é de escala de energia. Em que tipo de material ou faixa espectral (por exemplo, éxcitons ressonantes acima do gap) essa hipótese pode falhar, e como detectar isso sem fazer a BSE completa?",
+   "Quanto dos erros herdados (plásmon do MoTe2, terceiro pico em MoS2/MoSe2) se deve à estrutura de bandas PBE com tesoura e quanto à própria teoria de resposta? Que cálculo isolaria os dois efeitos?",
+   "O alargamento η(ω) foi ajustado no WSe2 e as curvas experimentais foram reescaladas pelo primeiro pico. Como isso afeta a avaliação quantitativa do acordo, e que métrica objetiva vocês proporiam?",
+   "Como definir automaticamente o tamanho de T num fluxo de alto rendimento, de modo que a fronteira BSE/RPA caia numa região espectralmente pouco relevante?",
+   "Vale a pena combinar BSE+ com técnicas de interpolação (grade dupla, Wannier) ou com solucionadores de Lanczos? Onde ficaria então o gargalo de custo?",
+   "Que impacto o BSE+ teria em grandezas estáticas, como a constante dielétrica de uma monocamada usada em modelos de blindagem de heteroestruturas, em comparação com BSE e RPA?"
+  ]
+ },
+ "en": {
+  "subtitulo": "BSE+ embeds the Bethe-Salpeter equation in an RPA-like scheme with no band limit and describes excitons and plasmons of TMD monolayers in a single energy-loss spectrum.",
+  "em_uma_frase": "Treating high-energy transitions at the RPA level inside the irreducible polarisability, instead of discarding them, makes the BSE converge much faster, nearly removes the spurious plasmon and reproduces experimental EELS of TMD monolayers from the excitonic edge up to the plasmon region.",
+  "numeros": [
+   {
+    "valor": "5 monolayers",
+    "rotulo": "2H TMDs studied: MoS2, WSe2, WS2, MoTe2 and MoSe2"
+   },
+   {
+    "valor": "2 + 2 bands",
+    "rotulo": "valence + conduction bands in T already enough for BSE+ to describe the WSe2 spectrum well"
+   },
+   {
+    "valor": "40 meV and 4·10⁻³ eV⁻¹",
+    "rotulo": "η0 and η2 in the broadening η(ω) = η0 + η2ω², tuned on WSe2 only"
+   },
+   {
+    "valor": "≈11 eV vs. ≈15 eV",
+    "rotulo": "MoTe2 plasmon in RPA and BSE+ versus experiment (inherited error)"
+   },
+   {
+    "valor": "2 eV",
+    "rotulo": "default window ΔE_B on each side of the gap used to build the transition space T"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "The dielectric response of a solid is the link between a computed electronic structure and almost every optical and electron spectroscopy. Formally, everything starts from the density response function χ(q,ω), which tells how much the electron density changes under an external perturbation of wave vector q and frequency ω. In a plane-wave basis the inverse dielectric matrix is ε⁻¹_GG′(q,ω) = δ_GG′ + V_G(q) χ_GG′(q,ω), where G are reciprocal lattice vectors and V_G is the Coulomb interaction. The macroscopic dielectric function ε_M follows from the G = G′ = 0 element of ε⁻¹, and from it one obtains optical absorption (the imaginary part of ε_M), the static refractive index (tied to the real part) and the electron energy loss spectrum, EELS, proportional to −Im χ_00, which in three-dimensional solids is equivalent to Im(−1/ε_M).",
+     "There are two main schools for computing χ. The first is the random phase approximation, <b>RPA</b>: one builds the independent-particle polarisability χ0 from Kohn-Sham (or quasiparticle) orbitals and eigenvalues and solves a two-point Dyson equation, χ = χ0 + χ0 V χ. The RPA includes local-field effects and collective screening, and therefore describes plasmons in metals and the behaviour of moderately screened semiconductors well. Because χ0 is a direct sum over transitions, it can be converged with many empty bands and many k-points at moderate cost. What the RPA lacks is the attraction between the excited electron and the hole: it produces neither bound states below the gap nor the redistribution of intensity caused by excitons.",
+     "The second school is the <b>Bethe-Salpeter</b> equation (BSE), inherited from many-body perturbation theory and routinely used on top of a GW calculation. In the static approximation for the screened direct interaction, the BSE becomes an eigenvalue problem for a two-particle Hamiltonian written in the electron-hole pair basis S = {n, m, k}: the diagonal holds quasiparticle energy differences and the off-diagonal part is the kernel K = V − W, the sum of an exchange term (bare Coulomb V, repulsive) and a direct term (statically screened Coulomb W, attractive). The eigenvectors A^λ and eigenvalues E^λ build χ in the pair basis, and the pair densities ρ_S(G) = ⟨ψ_nk|e^{−i(q+G)·r}|ψ_mk+q⟩ project this four-point object onto plane waves. The BSE is the gold standard for excitonic peaks in insulators and, above all, in two-dimensional materials.",
+     "2D materials such as monolayer transition metal dichalcogenides (TMDs) are the extreme case. The weak dielectric screening typical of an atomically thin layer with vacuum on both sides produces excitons with binding energies of hundreds of meV, so the optical spectrum near the gap is dominated by the A, B and higher excitonic peaks. At the same time these systems require very dense k-point sampling, because the excitons are localised in reciprocal space near the valleys and 2D screening depends strongly on q. This makes the BSE particularly expensive precisely where it is most needed. There is also a geometric subtlety: plane-wave codes treat the monolayer in a periodic supercell with vacuum, and the Coulomb interaction must be truncated so that periodic images do not interact; in 2D the truncated interaction behaves as 1/q rather than 1/q².",
+     "Between the two schools there is a third route, linear-response TDDFT in its two-point form, in which an exchange-correlation kernel f_xc tries to reproduce excitonic effects inside a cheap Dyson equation. The paper recalls the main attempts: the long-range kernel f_xc = −α/q² (Reining and co-workers, 2002), efficient but dependent on a system-specific parameter α; the bootstrap kernel (Sharma and co-workers, 2011), parameter-free and self-consistent but poor for wide-gap insulators with strongly bound excitons (as assessed by Byun and Ullrich, 2017); and the nanoquanta kernel (Sottile and co-workers, 2003), derived from the BSE itself and able to reach BSE quality, but at a cost comparable to it. The authors' conclusion is that no two-point kernel has proven both reliable across many materials and affordable."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The BSE bottleneck is one of scaling. The Hamiltonian has N_v N_c N_k electron-hole pairs, so the number of matrix elements grows as (N_v N_c N_k)². Building the kernel requires the screened W for each q, which is already a full RPA calculation per point, and diagonalising the matrix is the dominant step. Many techniques exist to ease this cost and the paper cites them: methods that avoid the explicit sum over empty states (Rocca and co-workers), efficient diagonalisation schemes (Fuchs and co-workers), iterative Lanczos-type solvers (Grüning and co-workers) and double-grid or Wannier interpolation (Kammerlander and co-workers; Gillet and co-workers; Alliati and co-workers). All of them make the BSE cheaper, but none changes the fact that, in practice, only bands close to the gap are included.",
+     "That is enough for the imaginary part of the dielectric function near the absorption edge, where the excitons live. But the Kramers-Kronig relations impose a deeper problem: the real part at any frequency depends on the imaginary part at all frequencies. The authors illustrate this didactically in Figure 1 by adding narrow Lorentzians to the imaginary part and obtaining the cumulative real part through a Hilbert transform. Each peak, although spectrally localised, shifts the real part along the whole frequency axis, including at low energy. Direct consequence: by cutting the high-energy transitions, the BSE systematically underestimates Re ε, even in the static regime and even close to the gap. This affects the refractive index and any quantity that depends on the total screening.",
+     "EELS is where this defect shows up most dramatically. Although EELS measures only the imaginary part of χ, that imaginary part comes out of a Dyson equation whose denominator depends on both the real and imaginary parts of the irreducible response. Schematically, a plasmon appears where 1 − V_trunc Re χ̃_irr has a zero eigenvalue. If Re χ̃_irr is wrong because transitions are missing, the zero of the denominator occurs at an unphysical energy that depends on the size of the chosen transition space. The result is a <b>spurious plasmon</b> in the BSE EELS, a peak just before the spectrum decays to zero, which moves as bands are added and does not converge within the usual computational reach. The RPA, in turn, converges the high-energy part but gets the low-energy part wrong for lack of excitons. Neither standard method thus produces a correct EELS from the gap to the plasmon region."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "Momentum-resolved EELS, performed in monochromated transmission electron microscopes, has become a central tool for monolayers: it measures excitons at finite q, their dispersions, interband transitions above the gap and the π and π+σ plasmons in a single acquisition, with nanometre spatial resolution. Interpreting these data requires a theory that is reliable across the whole window, from 1 to 20 or 30 eV. Until now the practice was to combine mentally a BSE for the low-energy peaks and an RPA for the plasmons, accepting that each is wrong in half of the spectrum. A single method that reproduces both regions at once simplifies comparison with experiments and avoids attributing spurious peaks to real physics.",
+     "The issue goes beyond EELS. The complete dielectric function, converged over the whole energy range and including excitonic effects, is the input to correlation-energy calculations via the adiabatic-connection fluctuation-dissipation theorem (ACFDT), where both low- and high-energy contributions matter. The authors explicitly mention this application as a motivation. The static dielectric constant and the refractive index, important for modelling van der Waals heterostructures and optical devices, also depend on the real part that the truncated BSE underestimates. For groups working with 2D materials databases, a method that converges with few bands while keeping the BSE cost makes it plausible to generate reliable dielectric spectra at scale.",
+     "Finally, there is conceptual value. The work makes explicit what each approximation discards. It shows that the most serious error of practical BSE is not the electron-hole interaction itself but the loss of spectral weight through truncation, and that this error can be fixed cheaply without abandoning the four-point structure where it matters. For those teaching or learning response theory, it is a clean demonstration of how the Kramers-Kronig relations and the structure of the Dyson equation manifest in an experimental observable."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The starting point is to rewrite the BSE as a chain of two Dyson equations. In the pair basis restricted to the active space T (marked with a tilde), the usual BSE is χ̃_BSE = χ̃0 + χ̃0 K χ̃_BSE, with K = V − W. The authors define an <b>irreducible</b> response χ̃_irr containing only the screened direct interaction, χ̃_irr = χ̃0 − ½ χ̃0 W χ̃_irr (the paper writes this term with a factor ½). With this, the BSE in the plane-wave basis becomes χ̃_BSE = χ̃_irr + χ̃_irr V χ̃_BSE: the electron-hole attraction is entirely inside χ̃_irr, and exchange (the bare Coulomb term, responsible for local-field effects and collective modes) appears in a two-point Dyson equation identical in form to the RPA one.",
+     "The central step of BSE+ is the equation that extends χ̃_irr beyond T at the RPA level: χ_irr = χ̃_irr − χ̃0 + χ0. In words, one takes the irreducible response computed in the restricted basis, subtracts the independent-particle part of that same basis and adds the complete χ0, computed with all bands and a denser k-grid through a direct Adler-Wiser-type sum over transitions (Eq. 17 of the paper). Inside T the response still contains W and the bound states; outside T it reduces to the RPA bubble. Substituting χ_irr for χ̃_irr in the plane-wave Dyson equation gives the BSE+ equation: χ_BSE+ = χ_irr + χ_irr V χ_BSE+, solved with the truncated Coulomb interaction in the 2D case.",
+     "The authors make the approximation explicit by writing the effective kernel in blocks. Calling U the transitions outside T, the BSE+ kernel has V − W in the T–T block and only V in the T–U, U–T and U–U blocks. That is, W is neglected among high-energy transitions and also in the cross-coupling between transitions inside and outside T; pairs inside T still couple to those outside, but only through the bare Coulomb interaction. The justification is one of energy scales: near the edge, transition energies are comparable to the exciton binding energy and W can form bound states; far above the gap, the transition energy is much larger than any binding W could provide, and the pair behaves as a free excitation. In the formal limit where T covers all transitions, BSE+ reduces exactly to the BSE.",
+     "The size of T is therefore the control parameter. It must span the region where excitonic effects matter, and the paper is frank about two risks: if there are excitonic structures originating from transitions outside T, they will not appear (just as in an ordinary BSE), and at the boundary of T the irreducible response switches abruptly from including W to ignoring it, which may produce artefacts in the intermediate range. The practical recommendation is to choose T so that this crossover falls in a spectrally uninteresting region.",
+     "For 2D materials the formulation is adapted carefully. Since Ω = A·L and the pair-basis response does not depend on the supercell height L, the macroscopic dielectric function of a monolayer goes as ε_M = 1 + O(1/L) and tends to 1 as vacuum grows, losing physical meaning. The correct object is the 2D density response χ2D, obtained by integrating χ(z, z′) over the out-of-plane coordinates. With periodic boundary conditions in z this amounts to χ2D_GG′ = L χ_G‖G′‖, i.e. one computes the response with truncated Coulomb and multiplies by L, which cancels the spurious 1/L dependence. EELS is obtained by inserting χ2D into EELS(ω) = −(4π/q²) Im χ_00. An important detail: truncation is applied only inside the Dyson equations, to remove interaction between images; the coupling between the external probe and the induced density uses the bare Coulomb interaction.",
+     "Broadening is treated with a frequency-dependent form, η(ω) = η0 + η2 ω², motivated by Fermi-liquid theory: the imaginary part of the GW self-energy grows roughly as the square of the distance from the Fermi level (or, in semiconductors, from the band edge), because of the growing phase space for electron-electron scattering. The constant term absorbs roughly energy-independent mechanisms. This keeps narrow excitonic peaks at low energy and smooths the rapid oscillations at high energy, where quasiparticles are short-lived.",
+     "The computational protocol is carried out entirely in GPAW, with PBE, plane waves and spin-orbit coupling included non-self-consistently (states are two-component spinors and band indices run over spinor bands). Relaxed structures are taken from C2DB. Starting from a very well converged ground-state density, two non-self-consistent calculations produce the wave functions: a coarser grid for χ̃_irr (BSE) and a finer one, 2 to 3 times denser in each in-plane direction, for the converged χ0. This grid relation guarantees that the same q exists on both, since the momentum transfer must fall on a BSE grid point; the grid point closest to the experimental q is used. There is no GW calculation: a scissors operator aligns the first BSE excitonic peak with the corresponding experimental peak, and the same shift is used in RPA, BSE and BSE+.",
+     "The comparison with experiment uses monolayer EELS data from several sources, with one or two q values per material. For MoS2 and MoSe2, the q of the low-energy region is smaller than that of the high-energy region, because low-energy data at the larger q did not resolve the excitons; for MoTe2 the low-energy data were not q-resolved and were compared with a q = 0 calculation. Experimental curves were rescaled by a material-specific constant to match the height of the first BSE peak, since the vertical scale is arbitrary. The convergence test is done on WSe2, varying the number n of valence and conduction bands in T."
+    ],
+    "itens": [
+     {
+      "nome": "Code and functional",
+      "detalhe": "GPAW with plane waves, PBE; ground state with an 800 eV cutoff and a Γ-centred Monkhorst-Pack mesh of 70 k-points per Å⁻¹."
+     },
+     {
+      "nome": "Structures",
+      "detalhe": "2H monolayers of MoS2, WSe2, WS2, MoTe2 and MoSe2, relaxed, taken from C2DB."
+     },
+     {
+      "nome": "BSE k-grid (χ̃_irr)",
+      "detalhe": "Material-specific density; a test on MoS2 indicated that about 25–30 k-points per Å⁻¹ suffice. χ0 grid 2 to 3 times denser in each in-plane direction."
+     },
+     {
+      "nome": "Transition space T",
+      "detalhe": "Bands within ΔE_B on each side of the gap, covering transitions up to E_gap^QP + ΔE_B; default ΔE_B of 2 eV, reduced when memory was insufficient."
+     },
+     {
+      "nome": "Local fields",
+      "detalhe": "50 eV cutoff for the pair densities ρ(G) (40 eV for MoTe2, due to memory)."
+     },
+     {
+      "nome": "Spin-orbit coupling",
+      "detalhe": "Included non-self-consistently; essential for the excitonic structure of TMDs with heavy elements."
+     },
+     {
+      "nome": "Quasiparticle gap",
+      "detalhe": "No GW: scissors operator tuned to align the first BSE exciton with experiment, applied equally to RPA, BSE and BSE+."
+     },
+     {
+      "nome": "Broadening",
+      "detalhe": "η(ω) = η0 + η2ω² with η0 = 40 meV and η2 = 4·10⁻³ eV⁻¹, chosen empirically on WSe2 and used without readjustment for the others."
+     },
+     {
+      "nome": "2D geometry",
+      "detalhe": "Truncated Coulomb (∝ 1/q) in the Dyson equations; χ2D = L·χ; EELS with bare Coulomb, EELS(ω) = −(4π/q²) Im χ_00."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "BSE+ was introduced by the same group in a 2024 letter (Søndersted and co-workers, Physical Review Letters 133, 026403), applied to bulk semiconductors and insulators. There it was already shown that the method captures low-energy excitonic peaks and describes the static refractive index much better than BSE and RPA, and that it recovers the BSE in the limit of a complete T. The present paper plays two roles: it provides the full derivation, with the approximations written as a block kernel and a discussion of limitations that the letter could not accommodate, and it extends the formalism to 2D materials, with careful treatment of the L-independent 2D response and of the truncated Coulomb interaction.",
+     "Relative to BSE acceleration techniques (Lanczos, double grid, Wannier, methods without empty states), BSE+ is orthogonal: it does not solve the BSE faster, it corrects what any truncated BSE lacks. In principle it could be combined with them. Relative to TDDFT kernels the philosophy is the opposite: instead of trying to condense all excitonic physics into a two-point f_xc, BSE+ keeps the full four-point structure where it is needed (near the gap) and uses the two-point structure only where the RPA is already good. This avoids the transferability problem of parameterised kernels and the fragility of the bootstrap kernel for strongly bound excitons, without paying the cost of the nanoquanta kernel. In our reading, it also differs from pragmatic approaches in which BSE and RPA are \"stitched\" at a cutoff energy, because here the junction happens at the level of the irreducible response, before the Dyson equation, so collective modes feel both parts consistently.",
+     "In the 2D context the work builds on a tradition of excited-state calculations for monolayers and heterostructures from the same group (Thygesen's review in 2D Materials, 2017; Hüser, Olsen and Thygesen on convergence in MoS2) and on high-resolution EELS data for TMD monolayers, in particular those by Hong, Suenaga and co-workers (including exciton dispersions in free-standing WSe2 and the analysis of intense post-gap absorptions). The paper thus positions itself as a bridge between a first-principles formalism and a type of experiment whose interpretation so far required more than one theory."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The main result is Figure 2, which compares EELS computed with RPA, BSE and BSE+ against experimental data for the five monolayers. In every case BSE+ reproduces the low-energy excitonic peaks at the BSE level and the high-energy plasmonic structure at the RPA level. The overall agreement with experiment across the full energy range is, in the authors' words, markedly better than that of either method alone, at a cost comparable to the BSE. In practical terms, BSE+ behaves like a \"BSE that does not forget the RPA\": below the boundary of T it is indistinguishable from the BSE, above it it converges to the RPA.",
+     "The most striking finding is the suppression of the spurious plasmon. At finite q, the BSE produces an artificial collective peak just before the spectrum decays to zero. The mechanism is clearly explained: the truncated irreducible response has an underestimated real part, the Dyson denominator 1 − V_trunc Re χ̃_irr vanishes at an unphysical energy that depends on the size of T, and a non-existent collective mode appears. The paper stresses that this defect is generic, appearing in bulk and 2D systems whenever the transition space is not large enough to converge the real part over the full range, and that in BSE+ it is strongly suppressed or absent, because the missing transitions are restored at the RPA level.",
+     "Figure 3 quantifies convergence for WSe2 by varying the number n of valence and conduction bands in T. In the BSE, the spurious plasmon moves to higher energies as bands are added but persists throughout the range accessible with the authors' resources. In BSE+, only a small remnant survives, with a much weaker dependence on the size of T; with only two valence and two conduction bands BSE+ already describes the whole spectrum well, and it improves gradually with more bands. The authors note that odd values of n include only one member of a spin-orbit-coupled band pair, which would not be appropriate in a production calculation; these points only serve to sample the convergence curve more densely.",
+     "The authors are also explicit about what BSE+ does not fix: it does not improve peak positions or shapes beyond what BSE and RPA already provide, and it inherits the errors of both. In WSe2 the experimental intensity drops above 5 eV, while RPA and BSE+ have not yet started to decay. In MoTe2 the experimental plasmon near 15 eV appears around 11 eV in the RPA, and BSE+ repeats this deviation. In MoS2 and MoSe2 the two lowest excitons are well described by the BSE, but the position of the next peak is underestimated, and BSE+ does not correct it either. Moreover, in WS2 BSE+ shows a small peak near 5 eV with no experimental counterpart, interpreted as a remnant of the same mechanism as the spurious plasmon: reduced but not eliminated by the RPA-level correction. Enlarging T would push this remnant to higher energies and reduce its amplitude, consistent with the behaviour in Figure 3."
+    ],
+    "itens": [
+     {
+      "nome": "Excitons and plasmons in one spectrum",
+      "detalhe": "Figure 2: for MoS2, WSe2, WS2, MoTe2 and MoSe2, BSE+ follows the BSE for excitonic peaks and the RPA in the plasmonic region, with better overall agreement with experimental EELS."
+     },
+     {
+      "nome": "Spurious plasmon suppressed",
+      "detalhe": "The artificial collective peak of the BSE at finite q, caused by an underestimated Re χ̃_irr in the Dyson denominator, is strongly reduced or absent in BSE+."
+     },
+     {
+      "nome": "Fast band convergence",
+      "detalhe": "Figure 3 (WSe2): with 2 valence and 2 conduction bands in T, BSE+ already describes the spectrum well; in the BSE the spurious plasmon merely shifts with more bands."
+     },
+     {
+      "nome": "Cost comparable to the BSE",
+      "detalhe": "The expensive part (diagonalisation in T) is the same; the extra is a χ0 on a denser grid, at RPA cost."
+     },
+     {
+      "nome": "Inherited errors",
+      "detalhe": "MoTe2: experimental plasmon near 15 eV predicted around 11 eV by RPA and BSE+; WSe2: decay above 5 eV not reproduced; MoS2/MoSe2: third excitonic peak underestimated."
+     },
+     {
+      "nome": "Residual artefact",
+      "detalhe": "WS2: small BSE+ peak near 5 eV with no experimental counterpart, a remnant of the spurious plasmon."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that including transitions outside the active BSE subspace at the RPA level, within the irreducible response, converges the real part of the density response much better without increasing the cost relative to standard BSE. Applied to TMD monolayers, the method reproduces excitons at the BSE level and plasmons at the RPA level, agreeing with experimental EELS across the full energy range, and the spurious BSE plasmon is strongly suppressed or absent.",
+     "The methodological message is that the dominant error of practical BSE calculations in quantities that depend on the real part does not come from excitonic physics but from truncation of the transition space; neglecting only the electron-hole attraction outside T, rather than the transitions themselves, translates directly into faster and more controlled convergence. The authors point to the use of these full-range converged responses in total-energy calculations via the ACFDT as a natural next step."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The absence of GW is the most visible limitation. The gap is corrected by a scissors operator fitted to the first experimental excitonic peak, which is reasonable for testing the response formalism but means that the absolute position of the spectrum is not a prediction. More importantly, a rigid shift does not correct the relative dispersion of bands at high energy, and part of the inherited errors (the third peak in MoS2 and MoSe2, the MoTe2 plasmon) may stem precisely from the PBE band structure rather than from response theory. A more demanding validation would require repeating the exercise on quasiparticle energies with a W consistent with them.",
+     "The broadening η(ω) = η0 + η2ω² is physically motivated, but its parameters were chosen empirically on a single material (WSe2). That they work for the other four without readjustment is encouraging, yet the visual quality of the high-energy agreement depends on this choice, and the vertical rescaling of experimental data to the first BSE peak precludes comparisons of absolute intensity. The choice of q also involves compromises: the computed q is the grid point closest to the experimental one, in some materials low and high energies are compared at different q, and for MoTe2 non-q-resolved data were compared with q = 0.",
+     "Formally, BSE+ neglects W among transitions outside T and the W-mediated cross-coupling between T and U. The paper acknowledges that the abrupt switch at the boundary of T may leave artefacts, and the residual WS2 peak near 5 eV is a concrete example. For materials with resonant excitons well above the gap (for instance, peaks associated with band-nesting regions far from the edge) or with excitonic structures at high energies, the choice of T is no longer trivial. An automatic criterion for defining T and a quantitative measure of the convergence error, instead of visual inspection of the curves, would also be useful.",
+     "Finally, explicit cost figures are missing: the paper states a cost comparable to the BSE, but CPU time and memory usage are not detailed in the main text, and several choices (reduced ΔE_B, 40 eV cutoff for MoTe2) were dictated by memory. The tested set is homogeneous (five semiconducting 2H TMDs); performance remains to be seen for metallic or doped 2D systems, wide-gap hBN, heterostructures and materials with even more strongly bound excitons, where the premise that W is irrelevant above T needs to be tested."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those computing spectra of 2D materials, the immediate implication is practical: collective peaks appearing near the end of a BSE-computed EELS should be viewed with suspicion, and BSE+ offers a simple test, at the same dominant cost, to separate physics from truncation artefacts. Since the method is implemented in GPAW and supports both bulk and 2D systems, it could become the standard for EELS and full dielectric functions in high-throughput workflows, as in databases such as C2DB, where converging the BSE band by band for hundreds of materials is unfeasible.",
+     "At a more conceptual level, the work reinforces a strategy of spectral \"embedding\": treating with expensive theory only the energy window where it changes the physics and filling in the rest with a cheap theory, but making the junction at the right place in the hierarchy of equations (the irreducible response) so that collective modes remain consistent. This idea may inspire extensions, such as including W approximately also in the high-energy blocks, combining BSE+ with double-grid interpolation to reduce the cost of the low-energy part, or using the same separation in q-dependent response calculations for exciton and plasmon dispersion in heterostructures.",
+     "Finally, a density response converged over the full range and including excitons opens the way to beyond-RPA correlation energies via the ACFDT in 2D systems, to more reliable static dielectric constants used in screening models of heterostructures, and to quantitative comparisons with momentum-resolved EELS, which is likely to gain energy and q resolution in the coming years. The next decisive test will be to repeat the exercise on GW energies and in more diverse classes of materials."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Density response function χ(q,ω)",
+    "def": "Measures the change in electron density induced by an external potential of wave vector q and frequency ω; ε, EELS and absorption follow from it."
+   },
+   {
+    "termo": "RPA",
+    "def": "Random phase approximation: χ = χ0 + χ0Vχ, with independent-particle χ0; includes screening and plasmons but not the electron-hole attraction."
+   },
+   {
+    "termo": "BSE",
+    "def": "Bethe-Salpeter equation: two-particle problem with kernel K = V − W in the electron-hole pair basis; describes bound excitons."
+   },
+   {
+    "termo": "Irreducible response χ_irr",
+    "def": "Part of the response that contains only the screened direct interaction W; exchange V enters afterwards, in a two-point Dyson equation."
+   },
+   {
+    "termo": "Transition space T",
+    "def": "Limited set of electron-hole pairs (bands near the gap) in which the BSE is actually solved; U denotes the transitions outside it."
+   },
+   {
+    "termo": "Spurious plasmon",
+    "def": "Artificial collective peak in the BSE EELS caused by the underestimated real part of χ̃_irr in a truncated transition space."
+   },
+   {
+    "termo": "Kramers-Kronig relations",
+    "def": "Relations linking the real and imaginary parts of a causal response: the real part at each frequency depends on the imaginary part at all frequencies."
+   },
+   {
+    "termo": "χ2D",
+    "def": "Density response of a monolayer integrated over the out-of-plane direction, independent of the supercell height L; in practice, L times χ computed with truncated Coulomb."
+   },
+   {
+    "termo": "Truncated Coulomb",
+    "def": "Coulomb interaction cut off in the out-of-plane direction to remove coupling between periodic images; in 2D it behaves as 1/q."
+   },
+   {
+    "termo": "ACFDT",
+    "def": "Adiabatic-connection fluctuation-dissipation theorem: expresses the correlation energy in terms of response functions over the full frequency range."
+   }
+  ],
+  "perguntas": [
+   "The justification for neglecting W outside T is one of energy scales. In what kind of material or spectral range (for example, resonant excitons above the gap) could this assumption fail, and how could one detect it without running the full BSE?",
+   "How much of the inherited errors (MoTe2 plasmon, third peak in MoS2/MoSe2) is due to the scissor-corrected PBE band structure and how much to response theory itself? Which calculation would isolate the two effects?",
+   "The broadening η(ω) was tuned on WSe2 and experimental curves were rescaled to the first peak. How does this affect the quantitative assessment of the agreement, and what objective metric would you propose?",
+   "How could the size of T be set automatically in a high-throughput workflow so that the BSE/RPA crossover falls in a spectrally irrelevant region?",
+   "Is it worth combining BSE+ with interpolation techniques (double grid, Wannier) or Lanczos solvers? Where would the cost bottleneck then lie?",
+   "What impact would BSE+ have on static quantities, such as the dielectric constant of a monolayer used in heterostructure screening models, compared with BSE and RPA?"
+  ]
+ }
+}
