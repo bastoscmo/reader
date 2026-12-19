@@ -117,3 +117,30 @@ Bloco (chaves idênticas nos dois idiomas):
 Títulos das seções em inglês: "Background", "The problem and why it matters", "Why it matters for the field",
 "Methodology in detail", "Context", "Main findings", "Conclusions", "Limitations and caveats",
 "Implications for the field".
+
+## Podcast da semana (conversa sobre o top 5)
+
+Um episódio em áudio, só em português, com cerca de **30 minutos** (5.000 palavras; o Kokoro fala ~180 palavras por minuto). Dois apresentadores conversam: **Dora** (`pf_dora`) explica e **Alex** (`pm_alex`) faz as perguntas de quem está aprendendo, e também contribui. O foco é a **física de base** por trás de cada artigo, de forma didática.
+
+Grave o roteiro em `data/podcast/AAAA-MM-DD.json` (data da segunda). O GitHub Actions ("Gerar podcast") sintetiza o áudio com `scripts/podcast.py`, publica o MP3 como release `podcast-AAAA-MM-DD`, anota os tempos de cada fala e bloco no JSON, atualiza `data/podcast/index.json` e `data/podcast/feed.xml` e mantém só os **últimos 8** episódios. Não preencha `audio` nem `ini`: o script faz isso.
+
+```json
+{"semana": "AAAA-MM-DD", "episodio": 2, "titulo": "Ep. 2 · ...", "descricao": "1 a 2 frases",
+ "gerado": "AAAA-MM-DD", "velocidade": 1.0,
+ "apresentadores": {"D": {"nome": "Dora", "voz": "pf_dora"}, "A": {"nome": "Alex", "voz": "pm_alex"}},
+ "blocos": [
+  {"titulo": "Abertura", "artigo": null, "falas": [{"q": "D", "t": "..."}, {"q": "A", "t": "..."}]},
+  {"titulo": "...", "artigo": "<id do artigo do top 5>", "falas": [...]},
+  {"titulo": "Fechamento", "artigo": null, "falas": [...]}
+ ]}
+```
+
+Estrutura: abertura (~1 min, com o fio da semana e o aviso de que roteiro e vozes são gerados com IA), um bloco por artigo do top 5 da revista (~5 min cada: primeiro a física de base, com analogias e perguntas de aluno; depois o que o artigo fez, os números principais, as limitações e por que importa) e fechamento (~2 min, ligando os cinco e a tendência da semana; mencione quais têm estudo completo).
+
+Regras:
+- Fontes: a revista da semana, os estudos completos (`data/estudos/`) e os resumos. Números só se estiverem nessas fontes. Física de base pode vir do conhecimento geral, sem atribuir afirmações específicas a trabalhos não verificados.
+- Mesmas regras de privacidade dos outros textos.
+- Escreva para o ouvido: frases curtas, sem fórmulas, sem tabelas, sem parênteses longos, sem abreviações como "ex." ou "eq.". Números por extenso quando ajudar ("seis graus e meio"). Fórmulas químicas por extenso ("dissulfeto de molibdênio", não "MoS2").
+- Pronúncia: siglas e termos em inglês são trocados só no áudio pelo `scripts/pronuncia.yml` (expressão regular → grafia fonética). Se aparecer um termo novo, acrescente lá. Para siglas use letras soletradas com hífen ("bê-ésse-é"); nunca deixe uma letra acentuada isolada ("ê" vira "e circunflexo").
+- Episódio = anterior + 1 (veja `data/podcast/index.json`).
+

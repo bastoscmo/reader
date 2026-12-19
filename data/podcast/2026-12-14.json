@@ -1,0 +1,618 @@
+{
+ "semana": "2026-12-14",
+ "episodio": 1,
+ "titulo": "Ep. 1 · Éxcitons, plásmons e a física por trás da torção",
+ "descricao": "Dora e Alex conversam sobre os cinco artigos de destaque da semana de 14 a 18 de dezembro: o BSE+ para éxcitons e plásmons em 2D, polaritons moiré num estado ligado no contínuo, shift current em MoS2 torcido, potenciais de ML para catálise e a parada automática no Monte Carlo de difusão. Com a física de base explicada em cada bloco.",
+ "gerado": "2026-12-19",
+ "velocidade": 1.0,
+ "apresentadores": {
+  "D": {
+   "nome": "Dora",
+   "voz": "pf_dora"
+  },
+  "A": {
+   "nome": "Alex",
+   "voz": "pm_alex"
+  }
+ },
+ "blocos": [
+  {
+   "titulo": "Abertura",
+   "artigo": null,
+   "falas": [
+    {
+     "q": "D",
+     "t": "Olá, e bem-vindos à conversa da semana do Journal club. Eu sou a Dora."
+    },
+    {
+     "q": "A",
+     "t": "E eu sou o Alex. A ideia aqui é simples: pegar os cinco artigos que mais chamaram a atenção na seleção da semana e conversar sobre eles. Mas, antes de cada artigo, a gente volta um passo e explica a física de base, para que dê para acompanhar mesmo sem ser especialista naquele assunto."
+    },
+    {
+     "q": "D",
+     "t": "E a semana foi boa para isso. A manchete da revista diz que foi a semana em que éxcitons e plásmons fizeram as pazes. Vamos falar de um método que descreve os dois no mesmo espectro, de éxcitons presos numa rede moiré dentro de uma armadilha de luz, de corrente elétrica que nasce da geometria das funções de onda, de potenciais de aprendizado de máquina para catálise, e, para fechar, de uma questão estatística que parece pequena, mas não é: quando parar um cálculo de Monte Carlo."
+    },
+    {
+     "q": "A",
+     "t": "Um aviso antes de começar: este episódio foi roteirizado e narrado com ajuda de inteligência artificial, a partir dos resumos e, quando disponível, do texto completo dos artigos. Os links estão na página do Journal club. E, como sempre, nada substitui ler o original."
+    },
+    {
+     "q": "D",
+     "t": "Combinado. Vamos lá."
+    }
+   ]
+  },
+  {
+   "titulo": "Éxcitons, plásmons e o BSE+",
+   "artigo": "10.1103/y1ns-h3ct",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Dora, vamos começar pelo começo. O que é um éxciton?"
+    },
+    {
+     "q": "D",
+     "t": "Imagina um semicondutor. Ele tem uma banda de valência cheia de elétrons e uma banda de condução vazia, separadas por um gap de energia. Quando um fóton com energia suficiente é absorvido, ele promove um elétron da valência para a condução. Só que o elétron deixa para trás um lugar vazio, que se comporta como uma partícula de carga positiva: o buraco."
+    },
+    {
+     "q": "A",
+     "t": "E elétron e buraco se atraem."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. Carga negativa e carga positiva se atraem pela interação de Coulomb. Se essa atração for forte o bastante, o par fica ligado, quase como um átomo de hidrogênio dentro do cristal. Esse estado ligado é o éxciton. A energia dele fica um pouco abaixo do gap, e essa diferença é a energia de ligação do éxciton."
+    },
+    {
+     "q": "A",
+     "t": "E por que os materiais bidimensionais são tão famosos por causa disso?"
+    },
+    {
+     "q": "D",
+     "t": "Por causa da blindagem. Num material volumoso, o elétron e o buraco estão cercados de material polarizável por todos os lados, e esse meio enfraquece a atração entre eles. Numa monocamada, as linhas de campo elétrico escapam para o vácuo, onde quase não há blindagem. Resultado: a atração fica muito mais forte. Em monocamadas de dicalcogenetos de metais de transição, como o dissulfeto de molibdênio, a energia de ligação dos éxcitons chega a centenas de mili-elétron-volts. Por isso eles aparecem nitidamente no espectro óptico, mesmo à temperatura ambiente."
+    },
+    {
+     "q": "A",
+     "t": "Certo. E o plásmon?"
+    },
+    {
+     "q": "D",
+     "t": "O plásmon é outra coisa. É uma oscilação coletiva da nuvem eletrônica. Em vez de um par elétron-buraco isolado, é o gás de elétrons inteiro oscilando junto, com a força restauradora vindo do campo elétrico que a própria oscilação cria. Nos dicalcogenetos, esses modos coletivos aparecem em energias bem mais altas, da ordem de dez, quinze, vinte elétron-volts."
+    },
+    {
+     "q": "A",
+     "t": "Então são dois fenômenos em pontas opostas do espectro."
+    },
+    {
+     "q": "D",
+     "t": "Isso. E a ferramenta que mede as duas pontas ao mesmo tempo é a espectroscopia de perda de energia de elétrons, conhecida pela sigla em inglês EELS. Num microscópio eletrônico de transmissão, você manda um feixe de elétrons rápidos atravessar a amostra e mede quanto de energia eles perderam. Os picos de baixa energia são os éxcitons, os de alta energia são os plásmons. E, com resolução em momento, dá para ver como a energia de cada pico muda com o vetor de onda."
+    },
+    {
+     "q": "A",
+     "t": "E onde está a dificuldade?"
+    },
+    {
+     "q": "D",
+     "t": "Na teoria. Para descrever os éxcitons, o padrão é a equação de Bethe-Salpeter, a BSE. Ela inclui explicitamente a atração blindada entre elétron e buraco. Para os plásmons, o mais comum é a aproximação de fase aleatória, a RPA, que descreve bem a blindagem coletiva, mas ignora a atração elétron-buraco."
+    },
+    {
+     "q": "A",
+     "t": "Antes de seguir, deixa eu fazer uma pergunta de aluno: o que exatamente essas teorias calculam? Você fala em função dielétrica o tempo todo."
+    },
+    {
+     "q": "D",
+     "t": "Boa pergunta. A função dielétrica diz como o material responde a um campo elétrico que oscila numa certa frequência e com um certo comprimento de onda. Ela tem uma parte imaginária, que está ligada à absorção, ou seja, a quanto de energia o material tira do campo. E tem uma parte real, ligada à blindagem e ao índice de refração. Quase toda a espectroscopia óptica e de elétrons é, no fundo, uma medida de alguma combinação dessas duas partes."
+    },
+    {
+     "q": "A",
+     "t": "E o espectro de perda de energia mede o quê, exatamente?"
+    },
+    {
+     "q": "D",
+     "t": "Ele mede a parte imaginária do inverso da função dielétrica. Esse detalhe do inverso é importante. Um plásmon aparece justamente onde a parte real da função dielétrica passa perto de zero e a parte imaginária é pequena. Nessa condição, o inverso fica enorme, e você vê um pico forte de perda. Então, se a teoria erra a parte real, ela erra onde estão os plásmons. Guarda essa ideia, que ela vai ser a chave do problema."
+    },
+    {
+     "q": "A",
+     "t": "Guardado. E por que não usar a BSE para tudo?"
+    },
+    {
+     "q": "D",
+     "t": "Porque ela é cara. A BSE vira um problema de matriz no espaço de transições elétron-buraco, e o tamanho dessa matriz cresce rapidamente com o número de bandas e de pontos k. Na prática, as pessoas incluem só as transições de baixa energia, perto do gap. E é aí que mora o defeito."
+    },
+    {
+     "q": "A",
+     "t": "Que defeito?"
+    },
+    {
+     "q": "D",
+     "t": "Quando você joga fora as transições de alta energia, a parte real da função dielétrica fica subestimada. Pensa nas relações de Kramers-Kronig: a parte real numa dada energia depende da absorção em todas as energias. Se você corta a absorção de alta energia, a parte real em baixa energia fica errada. E, no espectro de perda, isso produz um plásmon que não existe, um pico falso."
+    },
+    {
+     "q": "A",
+     "t": "Um plásmon fantasma."
+    },
+    {
+     "q": "D",
+     "t": "Um plásmon fantasma. E aqui entra o artigo da semana, de Amalie Svaneborg e Kristian Thygesen, da Universidade Técnica da Dinamarca, publicado na Physical Review B. O método se chama BSE mais."
+    },
+    {
+     "q": "A",
+     "t": "E qual é a ideia?"
+    },
+    {
+     "q": "D",
+     "t": "É elegante. Você separa o espaço de transições em duas partes. Numa janela de baixa energia, perto do gap, você resolve a BSE completa, com a atração blindada. Fora dessa janela, você não joga nada fora: trata todas as outras transições no nível da RPA. Depois junta as duas partes numa polarizabilidade, e o acoplamento entre todas as transições é feito pela interação de Coulomb nua, numa equação de Dyson."
+    },
+    {
+     "q": "A",
+     "t": "Então é uma BSE que não esquece a RPA."
+    },
+    {
+     "q": "D",
+     "t": "Gostei. É exatamente isso. Abaixo da fronteira, ele se comporta como a BSE. Acima, converge para a RPA. Os autores testaram em cinco monocamadas: dissulfeto de molibdênio, disseleneto de tungstênio, dissulfeto de tungstênio, ditelureto de molibdênio e disseleneto de molibdênio. E compararam com espectros experimentais de perda de energia."
+    },
+    {
+     "q": "A",
+     "t": "E funcionou?"
+    },
+    {
+     "q": "D",
+     "t": "Funcionou bem. O BSE mais reproduz os picos excitônicos no nível da BSE e os plásmons no nível da RPA, com concordância global bem melhor com o experimento do que qualquer um dos dois sozinho. O plásmon fantasma da BSE fica fortemente reduzido ou some. E tem um resultado prático muito bom: no disseleneto de tungstênio, com só duas bandas de valência e duas de condução dentro da janela da BSE, o espectro já fica bem descrito. Na BSE pura, adicionar bandas só desloca o pico falso de lugar."
+    },
+    {
+     "q": "A",
+     "t": "E o custo?"
+    },
+    {
+     "q": "D",
+     "t": "Parecido com o da BSE. A parte cara, a diagonalização na janela de baixa energia, é a mesma. O extra é calcular uma polarizabilidade da RPA numa grade mais densa, que é barato. E o método já está disponível no código GPAW."
+    },
+    {
+     "q": "A",
+     "t": "Algum porém?"
+    },
+    {
+     "q": "D",
+     "t": "Alguns, e os próprios resultados mostram. Os autores não usaram GW para corrigir o gap; usaram um deslocamento rígido, ajustado para alinhar o primeiro éxciton ao experimento. Então a posição absoluta do espectro não é uma previsão. E alguns erros são herdados da estrutura de bandas: no ditelureto de molibdênio, o plásmon experimental fica perto de quinze elétron-volts, e tanto a RPA quanto o BSE mais colocam esse pico em torno de onze. Ou seja, o BSE mais corrige o que é problema da teoria de resposta, mas não corrige o que vem das bandas."
+    },
+    {
+     "q": "A",
+     "t": "O que eu levo desse artigo para casa?"
+    },
+    {
+     "q": "D",
+     "t": "Que o erro mais grave da BSE na prática não é a física do éxciton, é o truncamento. E que dá para consertar isso de forma barata. Para quem constrói bancos de dados de materiais 2D, ou precisa da função dielétrica completa para outra coisa, como energias de correlação, isso abre uma porta."
+    }
+   ]
+  },
+  {
+   "titulo": "Éxcitons moiré numa armadilha de luz",
+   "artigo": "10.1126/sciadv.aeh1594",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Do cálculo vamos para o laboratório. O segundo artigo é experimental, saiu na Science Advances, e mistura três ideias: moiré, polaritons e um tal de estado ligado no contínuo. Dora, uma de cada vez."
+    },
+    {
+     "q": "D",
+     "t": "Vamos começar pelo moiré. Pega duas monocamadas, coloca uma sobre a outra e gira uma delas por um ângulo pequeno. Ou então usa dois materiais com constantes de rede um pouco diferentes. O padrão de interferência entre as duas redes forma uma super-rede bem maior que a célula original, o padrão moiré. É o mesmo efeito que você vê quando sobrepõe dois tecidos finos ou duas telas."
+    },
+    {
+     "q": "A",
+     "t": "E o que isso faz com os éxcitons?"
+    },
+    {
+     "q": "D",
+     "t": "Dentro de cada célula moiré, o empilhamento local muda de ponto a ponto. Em algumas regiões, a energia do éxciton é mais baixa; em outras, mais alta. Então o éxciton enxerga uma paisagem de potencial periódica, como uma rede de pequenos poços. Em certos regimes, isso funciona como uma rede de pontos quânticos. E éxcitons confinados interagem mais fortemente entre si."
+    },
+    {
+     "q": "A",
+     "t": "E por que isso importa?"
+    },
+    {
+     "q": "D",
+     "t": "Porque interação forte é o que você quer para fazer óptica não linear com pouca luz. Chaves ópticas, moduladores, e, no limite, dispositivos que funcionem com poucos fótons. Agora, entra a segunda ideia: o polariton."
+    },
+    {
+     "q": "A",
+     "t": "Que é meio luz, meio matéria."
+    },
+    {
+     "q": "D",
+     "t": "Isso. Se você coloca o material dentro de uma cavidade óptica, e a troca de energia entre o fóton da cavidade e o éxciton for mais rápida que as perdas dos dois, eles deixam de ser estados separados. Formam estados híbridos, os polaritons. No espectro, isso aparece como um anticruzamento: em vez de uma linha da cavidade cruzando a linha do éxciton, você vê dois ramos que se afastam. A separação entre eles é o desdobramento de Rabi. Quando isso acontece, se diz que o sistema está em acoplamento forte."
+    },
+    {
+     "q": "A",
+     "t": "E a parte matéria do polariton é que dá as interações."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. A parte fóton dá massa efetiva leve e permite controlar o estado com luz. A parte éxciton dá as interações. E aí vem a terceira ideia: a cavidade. Os autores não usaram espelhos tradicionais. Usaram uma placa de cristal fotônico: uma camada de nitreto de silício com uma rede quadrada de furos. Esse tipo de estrutura suporta um modo chamado estado ligado no contínuo, ou BIC, da sigla em inglês."
+    },
+    {
+     "q": "A",
+     "t": "O nome é estranho. Ligado no contínuo?"
+    },
+    {
+     "q": "D",
+     "t": "É estranho mesmo. Normalmente, um modo cuja energia está dentro do contínuo de ondas que escapam para fora da placa vazaria luz e teria vida curta. Mas, por simetria, certos modos não conseguem se acoplar com as ondas que saem. Eles ficam presos, mesmo estando no contínuo. Na prática, isso dá um modo com fator de qualidade muito alto, ou seja, a luz fica muito tempo ali dentro."
+    },
+    {
+     "q": "A",
+     "t": "E o que eles montaram?"
+    },
+    {
+     "q": "D",
+     "t": "Uma heterobicamada de dissulfeto de tungstênio sobre disseleneto de molibdênio, torcida de seis graus e meio, encapsulada em nitreto de boro hexagonal e transferida sobre o cristal fotônico. Na mesma amostra, havia regiões só com a monocamada de disseleneto de molibdênio, que servem de referência. Isso é um ponto forte do desenho experimental: a comparação é feita na mesma cavidade."
+    },
+    {
+     "q": "A",
+     "t": "E o que eles viram?"
+    },
+    {
+     "q": "D",
+     "t": "Primeiro, o acoplamento forte. Na monocamada, o desdobramento de Rabi foi de cerca de dezenove mili-elétron-volts. Na região moiré, apareceram três ramos de polariton, porque dois éxcitons moiré diferentes se acoplam ao mesmo modo, com desdobramentos de cerca de dezessete e oito e meio mili-elétron-volts. Um detalhe interessante: num segundo dispositivo, com ângulo de menos de um grau, eles não viram acoplamento forte, só emissão intensificada."
+    },
+    {
+     "q": "A",
+     "t": "E as não linearidades?"
+    },
+    {
+     "q": "D",
+     "t": "Eles bombearam ressonantemente com pulsos e aumentaram a potência. Os ramos de polariton se deslocam em energia conforme a densidade aumenta, e esses deslocamentos são reversíveis. Depois de normalizar pela densidade estimada de polaritons, a não linearidade efetiva dos polaritons moiré foi até cinco vezes maior que a dos polaritons da monocamada."
+    },
+    {
+     "q": "A",
+     "t": "Cinco vezes é bastante."
+    },
+    {
+     "q": "D",
+     "t": "É. Mas aqui cabem duas ressalvas, que a gente discute no estudo completo. Primeira: como moiré e monocamada estão na mesma cavidade, o experimento mostra bem o ganho do material, mas não isola quanto o BIC em si contribui. Não há comparação com uma cavidade convencional. Segunda: o fator cinco depende de uma calibração da densidade de polaritons que está no material suplementar, e envolve várias estimativas."
+    },
+    {
+     "q": "A",
+     "t": "E o que isso diz para quem faz cálculo?"
+    },
+    {
+     "q": "D",
+     "t": "Diz que a física do confinamento moiré dos éxcitons, que muita gente calcula com primeiros princípios e modelos contínuos, tem uma consequência experimental clara: interações mais fortes. Os parâmetros que se calculam, como a profundidade do potencial moiré e o tamanho do éxciton, deixam de ser curiosidade e viram números que controlam um dispositivo."
+    }
+   ]
+  },
+  {
+   "titulo": "Shift current e twistrônica",
+   "artigo": "10.1088/2053-1583/aec571",
+   "falas": [
+    {
+     "q": "A",
+     "t": "O terceiro artigo continua no moiré, mas muda de assunto. Fala de shift current em dissulfeto de molibdênio torcido. Dora, o que é isso?"
+    },
+    {
+     "q": "D",
+     "t": "Vamos lembrar primeiro como uma célula solar normal funciona. Você tem uma junção p-n. A luz cria pares elétron-buraco, e o campo elétrico interno da junção separa as cargas, gerando corrente. Sem junção, sem separação, sem corrente."
+    },
+    {
+     "q": "A",
+     "t": "Certo."
+    },
+    {
+     "q": "D",
+     "t": "Agora, existe um efeito em que um material homogêneo, sem junção nenhuma, gera corrente contínua quando iluminado. É o efeito fotovoltaico de volume. A condição é que o cristal não tenha centro de inversão, ou seja, que ele não seja igual a si mesmo quando você troca a posição r por menos r."
+    },
+    {
+     "q": "A",
+     "t": "Por que a inversão importa?"
+    },
+    {
+     "q": "D",
+     "t": "Porque a corrente é um vetor. Se o cristal tem simetria de inversão, qualquer corrente num sentido teria uma corrente igual no sentido oposto, e a soma dá zero. Sem inversão, nada impede uma corrente líquida. E essa corrente é uma resposta de segunda ordem ao campo elétrico da luz: proporcional ao quadrado do campo. Por isso entra no mundo da óptica não linear."
+    },
+    {
+     "q": "A",
+     "t": "E a shift current é um tipo desse efeito."
+    },
+    {
+     "q": "D",
+     "t": "Um dos mecanismos. A intuição é a seguinte. Quando o elétron é promovido da banda de valência para a de condução, o centro da sua função de onda, dentro da célula unitária, não fica no mesmo lugar. Ele se desloca um pouco no espaço real. Esse deslocamento é a distância de shift. Cada absorção desloca a carga um pouquinho, sempre no mesmo sentido, e a soma de muitos desses deslocamentos vira uma corrente contínua."
+    },
+    {
+     "q": "A",
+     "t": "E isso depende de quê?"
+    },
+    {
+     "q": "D",
+     "t": "Da geometria das funções de onda. Formalmente, a distância de shift envolve a conexão de Berry das bandas e a fase do elemento de matriz da transição. É uma grandeza geométrica, no mesmo espírito da fase de Berry. Por isso as pessoas dizem que a shift current é a geometria quântica virando corrente."
+    },
+    {
+     "q": "A",
+     "t": "E onde entra a torção?"
+    },
+    {
+     "q": "D",
+     "t": "A torção muda as simetrias. Uma monocamada de dissulfeto de molibdênio já não tem centro de inversão, e tem algumas componentes do tensor de condutividade permitidas. Quando você torce duas ou três camadas, quebra outras simetrias e ativa componentes que antes eram proibidas. Então o ângulo de torção vira um botão para ligar novas direções de corrente."
+    },
+    {
+     "q": "A",
+     "t": "E como eles calcularam isso? Moiré costuma ter muitos átomos."
+    },
+    {
+     "q": "D",
+     "t": "Esse é o ponto do trabalho de Bagaglini, Tresca, Bisti e Profeta, da Universidade de L'Aquila, na 2D Materials. Eles construíram um modelo tight-binding do tipo Slater-Koster, com parâmetros ajustados a cálculos de primeiros princípios e a funções de Wannier. Primeiro validaram o modelo em monocamada, bicamada e tricamada sem torção, comparando a estrutura de bandas e a própria shift current com DFT. Depois usaram o modelo nas células torcidas."
+    },
+    {
+     "q": "A",
+     "t": "E o modelo funcionou bem?"
+    },
+    {
+     "q": "D",
+     "t": "Nas bordas de banda, muito bem. Na shift current, de forma qualitativa: onde o DFT mostra dois picos na faixa do espectro solar, o modelo dá um pico único mais largo, com magnitude comparável. E o pico principal escala aproximadamente com o número de camadas."
+    },
+    {
+     "q": "A",
+     "t": "E o resultado com torção?"
+    },
+    {
+     "q": "D",
+     "t": "A torção liga a componente que eles chamam de y y y, que é zero sem torção. Ela cresce com o ângulo e, no maior ângulo estudado, cerca de vinte e um vírgula oito graus, fica da mesma ordem da componente dominante. A distância de shift dessa componente vai de zero até cerca de um ângstrom. E o padrão de torção importa: numa tricamada com a camada do meio girada, a resposta aumenta; se as camadas de fora giram em sentidos opostos, as componentes novas se cancelam."
+    },
+    {
+     "q": "A",
+     "t": "E as limitações?"
+    },
+    {
+     "q": "D",
+     "t": "A principal é que o resultado central, o crescimento da nova componente com o ângulo, foi obtido só com o modelo. Nos sistemas torcidos, a comparação com DFT foi feita para as bandas, mas não para a shift current. E, como a shift current depende de detalhes das funções de onda, uma verificação direta na menor célula moiré seria importante. Outra coisa: os ângulos estudados são grandes para os padrões da twistrônica, e as camadas não foram relaxadas depois da torção. O regime de ângulos pequenos, com bandas planas e reconstrução da rede, ainda está por explorar."
+    },
+    {
+     "q": "A",
+     "t": "Mas a receita é útil."
+    },
+    {
+     "q": "D",
+     "t": "Muito. Um tight-binding bem parametrizado como ponte entre primeiros princípios e óptica não linear em sistemas grandes. É o tipo de ferramenta que vale ter na caixa."
+    }
+   ]
+  },
+  {
+   "titulo": "Potenciais de aprendizado de máquina para catálise",
+   "artigo": "10.1063/5.0361467",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Agora uma mudança de ares. Saímos da óptica e vamos para catálise, com aprendizado de máquina. Dora, começa pelo básico: o que é um potencial interatômico?"
+    },
+    {
+     "q": "D",
+     "t": "Pensa na energia de um conjunto de átomos como função das posições deles. Isso é a superfície de energia potencial. As forças são o gradiente dessa superfície. Se você conhece essa função, consegue relaxar estruturas, rodar dinâmica molecular, calcular barreiras. O DFT calcula essa energia a partir dos elétrons, mas é caro, e o custo cresce rápido com o número de átomos."
+    },
+    {
+     "q": "A",
+     "t": "E o aprendizado de máquina entra para aprender essa função."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. Um potencial de aprendizado de máquina é treinado com muitos cálculos DFT e aprende a mapear a vizinhança de cada átomo numa contribuição de energia. Depois de treinado, ele é ordens de grandeza mais rápido que o DFT. Nos últimos anos surgiram os modelos universais, treinados em bancos enormes e cobrindo quase a tabela periódica inteira."
+    },
+    {
+     "q": "A",
+     "t": "E como o modelo aprende? Ele olha a molécula inteira de uma vez?"
+    },
+    {
+     "q": "D",
+     "t": "Em geral, não. A maioria dos potenciais modernos parte de uma hipótese de localidade: a energia total é a soma de contribuições de cada átomo, e cada contribuição depende só da vizinhança daquele átomo, dentro de um raio de corte de alguns ângstroms. Os modelos mais recentes usam redes neurais em grafos, em que os átomos são nós, as ligações são arestas, e a informação é trocada entre vizinhos em várias rodadas. Muitos deles são construídos para respeitar as simetrias da física: girar ou transladar o sistema não muda a energia, e as forças giram junto com ele."
+    },
+    {
+     "q": "A",
+     "t": "E os dados de treino vêm de onde?"
+    },
+    {
+     "q": "D",
+     "t": "De bancos enormes de cálculos DFT, com milhões de estruturas: materiais cristalinos, superfícies, moléculas adsorvidas, configurações fora do equilíbrio tiradas de relaxações e de dinâmica. Para catálise, há bancos públicos grandes de energias de adsorção em superfícies, construídos justamente para treinar esse tipo de modelo. Mas repare: o modelo só sabe o que viu. Se o seu problema estiver longe dos dados de treino, as previsões podem piorar sem aviso."
+    },
+    {
+     "q": "A",
+     "t": "Certo. E por que catálise?"
+    },
+    {
+     "q": "D",
+     "t": "Porque em catálise heterogênea uma grandeza central é a energia de adsorção: o quanto uma molécula ou um intermediário se liga à superfície. Ligação fraca demais, a molécula não reage; forte demais, ela não sai. É o princípio de Sabatier. Para triar milhares de superfícies e sítios, você precisa calcular muitas energias de adsorção, e é aí que um potencial rápido faz diferença."
+    },
+    {
+     "q": "A",
+     "t": "Mas tem um porém."
+    },
+    {
+     "q": "D",
+     "t": "Vários, e o artigo da semana, no Journal of Chemical Physics, trata justamente deles. Primeiro, erros de transferência: o modelo foi treinado num tipo de dado e você aplica em outro. Segundo, relaxações anômalas: durante a otimização, o adsorbato migra, a molécula se desfaz ou a superfície se reconstrói, e o resultado não corresponde ao sistema que você queria. Terceiro, a incerteza: você não sabe de antemão se o modelo é bom para o seu problema."
+    },
+    {
+     "q": "A",
+     "t": "E o que eles propõem?"
+    },
+    {
+     "q": "D",
+     "t": "Um fluxo de trabalho para adaptar modelos prontos sem retreinar, sem fazer o chamado ajuste fino. Eles avaliaram dez potenciais, de arquiteturas diferentes, em oito bancos de energias de adsorção, cobrindo metais, óxidos e adsorbatos grandes."
+    },
+    {
+     "q": "A",
+     "t": "E o primeiro passo é?"
+    },
+    {
+     "q": "D",
+     "t": "Filtrar. Identificar as previsões não confiáveis, como as relaxações anômalas, e tirá-las da conta. Só isso já reduz o erro em alguns casos: a raiz do erro quadrático médio cai até cerca de trinta e dois por cento em relação à linha de base com todos os modelos aplicados direto, sem nenhum dado do sistema novo."
+    },
+    {
+     "q": "A",
+     "t": "E depois?"
+    },
+    {
+     "q": "D",
+     "t": "Depois, quando chegam alguns cálculos DFT de referência do sistema novo, você corrige. Eles compararam estratégias de complexidade crescente. A mais simples é subtrair o erro médio, o resíduo médio. Depois vêm combinações lineares dos vários modelos, ensembles, com e sem regularização, e por fim regressão kernel ridge."
+    },
+    {
+     "q": "A",
+     "t": "E qual ganha?"
+    },
+    {
+     "q": "D",
+     "t": "Depende de quantos dados você tem. Com poucos rótulos, as correções menos flexíveis costumam ganhar, porque os métodos mais expressivos sobreajustam. Com mais dados, os ensembles mais flexíveis passam na frente. E nenhum método vence sempre."
+    },
+    {
+     "q": "A",
+     "t": "Isso parece uma conclusão modesta."
+    },
+    {
+     "q": "D",
+     "t": "Parece, mas é honesta e útil. É uma lição clássica de estatística, o compromisso entre viés e variância, aplicada a um problema real de quem usa esses modelos no dia a dia. A mensagem é: um modelo universal não dispensa o julgamento. Você precisa de sinais de confiabilidade na hora da inferência e escolher o método de correção de acordo com o tamanho do seu conjunto de dados."
+    },
+    {
+     "q": "A",
+     "t": "E combina com a tendência que a revista apontou: aprendizado de máquina com mais cuidado do que pressa."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. Menos \"o modelo prevê tudo\" e mais \"quando eu posso confiar no modelo\"."
+    }
+   ]
+  },
+  {
+   "titulo": "Quando parar um Monte Carlo",
+   "artigo": "10.1063/5.0359225",
+   "falas": [
+    {
+     "q": "A",
+     "t": "E a mesma pergunta, quando confiar, aparece no último artigo, do lado da estatística. Monte Carlo quântico de difusão. Dora, o que é isso, em duas frases?"
+    },
+    {
+     "q": "D",
+     "t": "Em duas frases fica difícil, mas vamos lá. O Monte Carlo de difusão, o DMC, é um método estocástico para resolver a equação de Schrödinger de muitos elétrons. Você reescreve a equação em tempo imaginário. Nessa forma, ela vira uma equação de difusão com termos de crescimento e morte. Uma população de configurações dos elétrons, os chamados caminhantes, evolui nesse tempo imaginário, e com o tempo ela converge para o estado fundamental."
+    },
+    {
+     "q": "A",
+     "t": "E por que as pessoas usam isso?"
+    },
+    {
+     "q": "D",
+     "t": "Porque é um dos métodos mais precisos que existem para a energia de correlação, e escala melhor com o tamanho do sistema que os métodos de química quântica de alta precisão. É muito usado como referência para validar funcionais de DFT, por exemplo."
+    },
+    {
+     "q": "A",
+     "t": "E onde está a aproximação? Nada é exato."
+    },
+    {
+     "q": "D",
+     "t": "Para elétrons, que são férmions, a função de onda muda de sinal quando você troca dois deles. Isso cria regiões positivas e negativas, separadas por superfícies onde ela vale zero, os nós. O Monte Carlo de difusão, do jeito que é usado na prática, fixa esses nós a partir de uma função de onda de partida, em geral construída com orbitais de DFT ou Hartree-Fock e um fator que descreve a correlação entre os elétrons. Essa é a aproximação de nós fixos. Dentro dela, o método é variacional: a energia obtida é um limite superior da energia exata."
+    },
+    {
+     "q": "A",
+     "t": "Então a qualidade depende da função de partida."
+    },
+    {
+     "q": "D",
+     "t": "Depende dos nós dela. Mas, comparado com outros métodos, o erro costuma ser pequeno, e é por isso que o DMC é tão usado como referência. Agora, além desse erro sistemático, existe o erro estatístico, que vem do fato de você estar fazendo uma média sobre um número finito de amostras."
+    },
+    {
+     "q": "A",
+     "t": "E sendo estocástico, o resultado vem com barra de erro."
+    },
+    {
+     "q": "D",
+     "t": "Sempre. E aqui está a sutileza. As amostras sucessivas de um Monte Carlo não são independentes, são correlacionadas no tempo. Se você calcula a barra de erro como se fossem independentes, você a subestima. A técnica padrão para corrigir isso é o reblocking: você agrupa as amostras em blocos cada vez maiores, calcula o erro das médias dos blocos e procura um platô. Quando o tamanho do bloco é maior que o tempo de correlação, o erro estimado se estabiliza no valor certo."
+    },
+    {
+     "q": "A",
+     "t": "Certo. E qual é o problema que o artigo, também no Journal of Chemical Physics, levanta?"
+    },
+    {
+     "q": "D",
+     "t": "A parada automática. Imagina que você roda centenas de cálculos sem ninguém olhando, e programa cada um para parar quando a barra de erro ficar abaixo de uma meta. Parece razoável. Mas a estimativa da barra de erro também flutua. E se você para na primeira vez que ela cai abaixo da meta, você está selecionando justamente as flutuações para baixo."
+    },
+    {
+     "q": "A",
+     "t": "Ah, então é um viés de seleção."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. É como parar de jogar moeda assim que dá uma sequência de caras e concluir que a moeda é viciada. Os autores mediram o tamanho do problema com conjuntos de muitos cálculos DMC independentes. Num teste com a molécula de oxigênio, com todos os elétrons, trinta vírgula cinco por cento das paradas ingênuas aconteceram antes da estimativa corrigida pela correlação ter amadurecido. E, em casos extremos, a incerteza saiu subestimada em três ordens de grandeza."
+    },
+    {
+     "q": "A",
+     "t": "Três ordens de grandeza na barra de erro é assustador."
+    },
+    {
+     "q": "D",
+     "t": "É. E a solução deles é uma regra de parada protegida, com três condições. Primeiro, a análise de reblocking precisa passar num teste de validade, ou seja, o platô tem que existir de verdade. Segundo, há uma margem de segurança sobre a meta. Terceiro, a condição tem que se manter enquanto a amostra acumulada cresce mais trinta por cento. Só aí o cálculo para."
+    },
+    {
+     "q": "A",
+     "t": "E isso custa caro?"
+    },
+    {
+     "q": "D",
+     "t": "Moderadamente. Em comparações com cálculos de comprimento fixo equivalentes, eles não viram perda adicional de calibração da incerteza por causa da decisão de parada, e o custo extra ficou em torno de uma vez e meia o comprimento ideal. E a regra está implementada no código CASINO."
+    },
+    {
+     "q": "A",
+     "t": "E vale para fora do DMC?"
+    },
+    {
+     "q": "D",
+     "t": "Vale para qualquer cálculo estocástico com critério de parada automático. Dinâmica molecular, médias térmicas, amostragens com aprendizado de máquina. Sempre que uma máquina decide sozinha que já tem dados suficientes, vale perguntar se ela não está parando numa flutuação de sorte."
+    }
+   ]
+  },
+  {
+   "titulo": "Fechamento",
+   "artigo": null,
+   "falas": [
+    {
+     "q": "A",
+     "t": "Dora, se você tivesse que amarrar os cinco numa ideia só, qual seria?"
+    },
+    {
+     "q": "D",
+     "t": "Eu vejo dois fios. O primeiro é a torção como botão de controle. No artigo dos polaritons, o ângulo de seis graus e meio deu acoplamento forte e o de menos de um grau não deu. No artigo da shift current, o ângulo liga componentes novas da corrente. O ângulo entre camadas deixou de ser curiosidade e virou variável de projeto."
+    },
+    {
+     "q": "A",
+     "t": "E o segundo fio?"
+    },
+    {
+     "q": "D",
+     "t": "Confiança. O BSE mais mostra que o erro mais grave da BSE estava num truncamento escondido. O artigo dos potenciais de aprendizado de máquina mostra que modelos prontos precisam de filtros e de correções escolhidas com cuidado. E o de Monte Carlo mostra que até a barra de erro pode mentir se você parar no momento errado. Em todos eles, a pergunta é a mesma: o que exatamente meu método está deixando de fora?"
+    },
+    {
+     "q": "A",
+     "t": "Uma boa pergunta para levar para o grupo."
+    },
+    {
+     "q": "A",
+     "t": "E para quem está começando na área, o que fica de lição?"
+    },
+    {
+     "q": "D",
+     "t": "Que vale a pena aprender bem os fundamentos, porque eles aparecem em todo lugar. A função dielétrica e as relações de Kramers-Kronig explicam o plásmon fantasma. A simetria de inversão explica por que a shift current existe ou não existe. A ideia de acoplamento forte, que é a mesma de dois osciladores acoplados de um curso básico de mecânica, explica os polaritons. E a estatística de amostras correlacionadas explica a barra de erro do Monte Carlo. Os artigos de fronteira são, muitas vezes, a física básica aplicada com muito cuidado."
+    },
+    {
+     "q": "A",
+     "t": "Bonito. E para quem quiser se aprofundar?"
+    },
+    {
+     "q": "D",
+     "t": "Para quem quiser se aprofundar, três desses artigos têm estudo completo na página: o do BSE mais, o dos polaritons moiré e o da shift current. Lá tem a metodologia em detalhe, os principais números, as limitações e perguntas para discussão."
+    },
+    {
+     "q": "A",
+     "t": "E a revista da semana tem o resto da seleção, com o giro rápido pelos outros quinze artigos."
+    },
+    {
+     "q": "D",
+     "t": "Obrigada por ouvir. Até a próxima semana."
+    },
+    {
+     "q": "A",
+     "t": "Até lá."
+    }
+   ]
+  }
+ ]
+}
