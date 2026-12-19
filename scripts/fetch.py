@@ -160,13 +160,15 @@ def from_crossref(issn, nome, editora, days=10):
     return out
 
 
-def score(art, temas):
+def score(art, temas, experimental=None):
     text = f"{art['title']} {art['abstract']}"
     total, tags = 0, []
     for t in temas:
         if any(re.search(p, text, re.I) for p in t["termos"]):
             total += t["peso"]
             tags.append(t["nome"])
+    if tags and experimental and any(re.search(p, text, re.I) for p in experimental["termos"]):
+        total += experimental["peso"]
     return total, tags
 
 
@@ -216,7 +218,7 @@ def main():
     for a in merged.values():
         if a["date"] < cutoff or any(re.search(p, a["title"], re.I) for p in excluir):
             continue
-        a["score"], a["tags"] = score(a, cfg["temas"])
+        a["score"], a["tags"] = score(a, cfg["temas"], cfg.get("experimental"))
         if a["score"] >= mins.get(a["journal"], minimo):
             keep.append(a)
     keep.sort(key=lambda a: (a["date"], a["score"]), reverse=True)

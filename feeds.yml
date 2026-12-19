@@ -115,7 +115,14 @@ temas:
   - nome: Superfícies e sensores
     peso: 2
     termos: ['adsorption', 'gas sens', 'sensor', 'vacanc', 'adatom', 'surface reactivity']
-  # peso 2: o tema sozinho não basta; precisa vir junto com outro (DFT, 2D, ML, éxcitons...)
+  # peso 2: o tema sozinho não basta; precisa vir junto com outro tema ou com a abordagem (teoria ou experimento)
   - nome: Catálise e energia
     peso: 2
     termos: ['catalys', 'catalyt', 'electrocatal', 'photocatal', 'hydrogen evolution', 'oxygen evolution', 'oxygen reduction', '(?-i:\bHER\b)', '(?-i:\bOER\b)', '(?-i:\bORR\b)', 'CO2 reduction', 'CO₂ reduction', 'nitrogen reduction', 'nitrate reduction', 'water splitting', 'single-atom', 'battery', 'batteries', 'anode', 'cathode', 'Li-ion', 'lithium-ion', 'sodium-ion', 'Na-ion', 'potassium-ion', 'solid electrolyte', 'supercapacitor', 'hydrogen storage', 'fuel cell', 'solar cell', 'photovoltaic', 'thermoelectric', 'energy storage', 'energy conversion']
+
+# Abordagem: soma pontos sem virar tema (não aparece nas estatísticas).
+# Teoria já pontua pelo tema "Métodos DFT"; isto dá o mesmo espaço a
+# trabalhos experimentais nos mesmos temas (síntese, medidas, dispositivos).
+experimental:
+  peso: 1
+  termos: ['synthesi[sz]', 'fabricat', 'exfoliat', 'epitax', 'chemical vapou?r deposition', '\bCVD\b', '\bMBE\b', 'grown', 'we (measure|observe|demonstrate|report)', 'measurements?', 'spectroscop', 'microscop', '\bSTM\b', '\bARPES\b', '\bXPS\b', 'Raman', 'in situ', 'operando', 'prototype', 'devices?\b', 'electrochemical (test|performance)', 'cycling', 'experimental(ly)?']

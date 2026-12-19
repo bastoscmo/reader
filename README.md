@@ -1,6 +1,6 @@
 # reader
 
-Agregador de artigos científicos em materiais computacionais, com uma seleção comentada por semana.
+Agregador de artigos científicos em materiais (teóricos e experimentais), com uma seleção comentada por semana.
 
 Página: https://bastoscmo.github.io/journal-club/ (no site pessoal, repositório `bastoscmo.github.io`). Este repositório guarda os dados e a automação; o endereço antigo `/reader/` redireciona para lá.
 

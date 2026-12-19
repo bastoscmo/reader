@@ -13,7 +13,7 @@ A página fica em https://bastoscmo.github.io/journal-club/ (no site pessoal) e 
    - catálise e materiais para energia (eletrocatálise HER/OER/ORR, redução de CO2 e N2, fotocatálise, baterias, eletrólitos sólidos, células solares, termoelétricos);
    - potenciais de ML, previsão de estruturas, IA para materiais;
    - avanços de método em DFT e primeiros princípios.
-   Prefira trabalhos com cálculo de primeiros princípios ou que tragam método reutilizável. Pré-prints do arXiv podem entrar (no máximo 4 por semana); nesse caso comece o `tema` com "Pré-print ·" e `tema_en` com "Preprint ·". Evite repetir artigos de seleções anteriores (`data/selecoes/`).
+   Teoria e experimento valem igual: um trabalho experimental (síntese, caracterização, espectroscopia, dispositivo, teste eletroquímico) entra se for sobre um desses temas. Busque um equilíbrio entre os dois na semana e prefira trabalhos que tragam resultado novo, comparação entre teoria e experimento ou método reutilizável. Pré-prints do arXiv podem entrar (no máximo 4 por semana); nesse caso comece o `tema` com "Pré-print ·" e `tema_en` com "Preprint ·". Evite repetir artigos de seleções anteriores (`data/selecoes/`).
 4. Para cada artigo, copie o registro de `data/articles.json` (sem `score`) e acrescente:
    - `tema`: rótulo curto (2 a 4 palavras);
    - `quando`: dia sugerido, começando por `Seg`, `Ter`, `Qua`, `Qui` ou `Sex` (ou `Opcional`). Distribua 4 por dia, de segunda a sexta, misturando temas no mesmo dia e deixando os mais longos para a sexta. Não use `Opcional`;
