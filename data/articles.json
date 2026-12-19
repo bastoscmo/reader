@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:42Z",
+ "updated": "2026-12-19T18:58Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -358,7 +358,7 @@
   {
    "nome": "J. Mol. Model.",
    "ok": true,
-   "itens": 20,
+   "itens": 0,
    "via": "rss"
   },
   {
