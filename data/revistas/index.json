@@ -1,5 +1,14 @@
 [
  {
+  "semana": "2026-12-21",
+  "titulo": "21 a 25 de dezembro",
+  "manchete": {
+   "pt": "A semana em que o detalhe decidiu tudo",
+   "en": "The week the details decided everything"
+  },
+  "arquivo": "data/revistas/2026-12-21.json"
+ },
+ {
   "semana": "2026-12-14",
   "titulo": "14 a 18 de dezembro",
   "manchete": {

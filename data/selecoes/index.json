@@ -1,5 +1,11 @@
 [
  {
+  "semana": "2026-12-21",
+  "titulo": "21 a 25 de dezembro",
+  "arquivo": "data/selecoes/2026-12-21.json",
+  "n": 20
+ },
+ {
   "semana": "2026-12-14",
   "titulo": "14 a 18 de dezembro",
   "arquivo": "data/selecoes/2026-12-14.json",
