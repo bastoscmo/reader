@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -24,6 +25,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Espera o build automático do branch (senão ele sobrescreve os áudios)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 20
+          for i in $(seq 1 24); do
+            n=$(gh api "repos/${{ github.repository }}/actions/runs?per_page=20" \
+              -q '[.workflow_runs[]|select(.name=="pages build and deployment" and .status!="completed")]|length' || echo 0)
+            [ "$n" = "0" ] && break
+            echo "build do branch em andamento ($n), aguardando..."; sleep 10
+          done
       - uses: actions/checkout@v4
         with:
           ref: main
