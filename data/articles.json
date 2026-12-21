@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:59Z",
+ "updated": "2026-12-21T17:54Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -124,25 +124,25 @@
   {
    "nome": "Phys. Chem. Chem. Phys.",
    "ok": true,
-   "itens": 57,
+   "itens": 73,
    "via": "crossref"
   },
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 44,
+   "itens": 46,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. A",
    "ok": true,
-   "itens": 86,
+   "itens": 90,
    "via": "crossref"
   },
   {
    "nome": "J. Mater. Chem. C",
    "ok": true,
-   "itens": 48,
+   "itens": 53,
    "via": "crossref"
   },
   {
@@ -154,7 +154,7 @@
   {
    "nome": "Digital Discovery",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "via": "crossref"
   },
   {
@@ -304,7 +304,7 @@
   {
    "nome": "J. Chem. Phys.",
    "ok": true,
-   "itens": 70,
+   "itens": 73,
    "via": "crossref"
   },
   {
@@ -712,6 +712,24 @@
    ]
   },
   {
+   "id": "10.1039/d6tc03121h",
+   "doi": "10.1039/d6tc03121h",
+   "title": "Tuning switchable dielectric and optical properties by mixing at intralayer sites in hybrid Dion–Jacobson lead bromide perovskites",
+   "authors": "Mirosław Mączka, Barbara Popanda, Anna Gągor, Katarzyna Fedoruk-Piskorska and Adam Sieradzki",
+   "abstract": "Mixed-cation engineering in perovskite cages is a promising strategy for tuning dielectric switching and electronic structure of two-dimensional hybrid perovskites.",
+   "journal": "J. Mater. Chem. C",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6tc03121h",
+   "seen": "2026-12-21T17:54Z",
+   "score": 7,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S0009261426004598?dgcid=rss_sd_all",
    "doi": "",
    "title": "First-principles investigation of high capacity and ultralow Mg diffusion barrier in metallic propylenidene monolayers for Mg-ion batteries",
@@ -989,6 +1007,57 @@
    "tags": [
     "ML e IA",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1088/1361-6528/aec889",
+   "doi": "10.1088/1361-6528/aec889",
+   "title": "Tunneling Ta2NiSe5/GeSe heterojunction photodetector with ultralow dark current and high-speed response",
+   "authors": "Yubo Zhang and Yan Shao",
+   "abstract": "Photodetectors are widely used in imaging, communication, and sensing applications, where they convert incident optical signals into electrical signals to enable accurate detection and processing of information. However, the inherent trade-off between response speed and sensitivity, together with the high dark current, severely degrades the overall detection performance, making it difficult to simultaneously achieve fast response, high sensitivity, and low noise in a single device. Therefore, developing photodetectors that can overcome these limitations has become a key research direction in the field of optoelectronics. In this work, we address these challenges by constructing a two-dimensional type-Ⅰ heterojunction and incorporating a tunneling effect, which is proposed to suppresses dark current and facilitate the collection of photogenerated carriers. The fabricated device exhibits a",
+   "journal": "Nanotechnology",
+   "editora": "IOP",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1088/1361-6528/aec889",
+   "seen": "2026-12-21T17:54Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1088/1361-6528/aecc52",
+   "doi": "10.1088/1361-6528/aecc52",
+   "title": "Lead-reduced CsPb1−x Ge x Br3 perovskite nanocrystals with air-stable green emission enabled by 3D-printed clear-resin encapsulation: experiment and first-principles analysis",
+   "authors": "Yang Yue, Saroj Thapa, Hongyang Zhu, Alexei Grigoriev and Peifen Zhu",
+   "abstract": "All-inorganic CsPbBr3 perovskite nanocrystals (NCs) pair bright, narrow-band emission with simple solution processing, yet two problems slow their use in lighting: lead toxicity and the fragility of the emission in air and moisture. This work addresses both. Partially replacing Pb with non-toxic Ge in a room-temperature, ligand-assisted reprecipitation synthesis yields CsPb Ge Br3 NCs with nominal Ge content from = 0 to 0.5, which are then embedded in a transparent ultraviolet-curable resin and shaped into color-conversion layers by low-cost 3D printing. X-ray diffraction shows a single perovskite phase across the whole series, with nearly constant peak positions, which indicates that the incorporated germanium fraction is too small to alter the lattice measurably; a whole-pattern refinement detects no segregated germanium. Transmission electron microscopy reveals nanocubes with mean edg",
+   "journal": "Nanotechnology",
+   "editora": "IOP",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1088/1361-6528/aecc52",
+   "seen": "2026-12-21T17:54Z",
+   "score": 6,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1038/s41563-026-02791-4",
+   "doi": "10.1038/s41563-026-02791-4",
+   "title": "Unlocking rechargeable fluorinated carbon",
+   "authors": "Marc Dubois, Katia Guérin",
+   "abstract": "A solid halide catholyte generates an interhalogen species in situ that weakens carbon–fluorine bonding and facilitates lithium fluoride oxidation, enabling reversible fluorine conversion in a fluorinated graphite cathode.",
+   "journal": "Nat. Mater.",
+   "editora": "Nature",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1038/s41563-026-02791-4",
+   "seen": "2026-12-21T17:54Z",
+   "score": 6,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
    ]
   },
   {
@@ -1584,6 +1653,74 @@
    "tags": [
     "2D",
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Thickness and twist engineering of excitonic responses in symmetry-mismatched WS 2 /CrOCl heterostructures",
+   "authors": "Yu Chen, Xiangzhe Zhang, Haixia Cheng, Xiaoming Zheng, Zhongqiang Hu, Yuehua Wei, Wei Luo, Tianqi Chen, Guozheng Nie, Han Huang, Gang Peng",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-21",
+   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
+   "seen": "2026-12-18T15:00Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp04183c",
+   "doi": "10.1039/d6cp04183c",
+   "title": "Limits of Cross-Valence Transfer in Machine-Learning Models of Ion Migration and Percolation in Battery Materials",
+   "authors": "Ali Jalali and Amir H H Mohammadi",
+   "abstract": "Machine learning for solid-state ion transport has been built almost entirely around lithium, while multivalent cations (Mg2+, Ca2+, Zn2+, Al3+) remain a documented data gap. We test whether a model...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp04183c",
+   "seen": "2026-12-21T17:54Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6dd00352d",
+   "doi": "10.1039/d6dd00352d",
+   "title": "E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts",
+   "authors": "Steven A. Lopez, Andres Camilo Lopez Meza and Leticia Adao Gomes",
+   "abstract": "Photoredox catalysis enables mild visible-light-driven chemical transformations; the rational design of organic photocatalysts is difficult because it requires ground- and excited-state redox potentials challenging to obtain by experiment or quantum...",
+   "journal": "Digital Discovery",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6dd00352d",
+   "seen": "2026-12-21T17:54Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1038/s41563-026-02814-0",
+   "doi": "10.1038/s41563-026-02814-0",
+   "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+   "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei Li, Weiran Zhang, Fu Chen, Xueli Zheng, Chunsheng Wang",
+   "abstract": "Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.",
+   "journal": "Nat. Mater.",
+   "editora": "Nature",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1038/s41563-026-02814-0",
+   "seen": "2026-12-21T17:54Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Catálise e energia"
    ]
   },
   {
@@ -2290,6 +2427,106 @@
    "date": "2026-12-21",
    "url": "https://doi.org/10.1063/5.0362059",
    "seen": "2026-12-21T10:59Z",
+   "score": 4,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp04027f",
+   "doi": "10.1039/d6cp04027f",
+   "title": "Interfacial Al–O bonding-induced Z-scheme charge transfer and photocatalytic water splitting in CeO 2 (111)/AlX (X = As, P) heterostructures",
+   "authors": "Ying Liu, Liang Xu, Wenli Yin, Kai-Wu Luo and Kejun Dong",
+   "abstract": "Interfacial Al–O bonds in CeO 2 (111)/AlX heterostructures induce a strong built-in electric field, steering a Z-scheme charge transfer pathway for efficient and stable photocatalytic overall water splitting.",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp04027f",
+   "seen": "2026-12-21T17:54Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp03607d",
+   "doi": "10.1039/d6cp03607d",
+   "title": "Davydov Splitting Without a Davydov Pair and Highly Mobile Singlet Excitons in Perylene Red Microcrystals",
+   "authors": "Chris Rehhagen, Tolibjon Abdurakhmonov, Magnus Frank, Jonas Surkau, Stefan Lochbrunner and Oliver Kühn",
+   "abstract": "We investigate the excitonic properties of perylene red microcrystals, whose unit cell contain eight molecules, using both experimental and theoretical methods. Only two of the nominal eight Davydov transitions are...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp03607d",
+   "seen": "2026-12-21T17:54Z",
+   "score": 4,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp03657k",
+   "doi": "10.1039/d6cp03657k",
+   "title": "Enhanced hydrogen evolution on ferroelectric In 2 Se 3 monolayers via strain and bending engineering",
+   "authors": "Nan Mu, Ruyu Wang, Yanyu Liu and Wei Zhou",
+   "abstract": "With the intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance. Here, the effects of biaxial strain and bending deformation on the hydrogen evolution reaction...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp03657k",
+   "seen": "2026-12-21T17:54Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6cp03942a",
+   "doi": "10.1039/d6cp03942a",
+   "title": "Structure and Energetics of CoCp2 Intercalation in SnS2 from Density Functional Theory",
+   "authors": "Md Rakib Hossain, Jiahui Liu, Daniel R. Talham and Phillpot R Simon",
+   "abstract": "Intercalation of molecular guests into layered van der Waals hosts is a versatile route to tuning their electronic and magnetic properties. Here, spin-polarized density functional theory with a dispersion correction...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp03942a",
+   "seen": "2026-12-21T17:54Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1039/d6ta08488e",
+   "doi": "10.1039/d6ta08488e",
+   "title": "Rational design of TiO 2 -supported 3d, 4d, and 5d transition-metal single-atom catalysts for selective CO 2 photoreduction",
+   "authors": "Min Zhang and Yuchen Ma",
+   "abstract": "DFT screening of 15 3d–5d transition-metal single atoms on anatase TiO 2 (101) shows that the CO* formation–desorption balance governs CO release or deep hydrogenation. Mn favors CO evolution whereas Ni retains CO* for possible hydrogenation to CH 4 .",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6ta08488e",
+   "seen": "2026-12-21T17:54Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1063/5.0344252",
+   "doi": "10.1063/5.0344252",
+   "title": "Machine-learning-assisted identification of key carotenoid conformers in mixture using Raman signatures",
+   "authors": "Laurens de Boer, Luqman Hakeem, Tsveta Miteva, Hela Friha, Lucas Albouy, Emilie-Laure Zins, Majdi Hochlaf and Roberto Linguerri",
+   "abstract": "Carotenes are valuable naturally occurring molecules with significant potential for the production of useful compounds, including biofuels. However, their high structural flexibility presents a major challenge for both theoretical and experimental spectroscopic characterization, particularly in complex environments, such as aqueous and cellular media. As a benchmark, we present an integrated machine-learning-assisted quantum chemical workflow designed to efficiently explore and classify the conformational landscape of α-carotene, enabling the identification of a reduced set of representative conformers. This strategy significantly lowers the computational cost associated with accurately simulating the spectroscopic signatures of α-carotene in complex media. Starting from an ensemble of 146 conformers within a 0–100 kcal mol−1 energy range, we apply three machine-learning-based clustering",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1063/5.0344252",
+   "seen": "2026-12-21T17:54Z",
    "score": 4,
    "tags": [
     "ML e IA"
@@ -3144,6 +3381,38 @@
    ]
   },
   {
+   "id": "10.1039/d6cp04014d",
+   "doi": "10.1039/d6cp04014d",
+   "title": "Interfacial doping modulated the formation and growth behavior of oxygen vacancy conductive filaments at the Ta/HfO2 interface",
+   "authors": "Dong-Lan Zhang, Jiong Wang, Jing Tang, Cijun Shuai, Yong Du and David Holec",
+   "abstract": "Modulating the resistive switching characteristics of memristors via interface engineering is a key strategy to enable high-performance artificial intelligence devices. However, the atomic/electronic-level influence of interfacial doping on the formation...",
+   "journal": "Phys. Chem. Chem. Phys.",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6cp04014d",
+   "seen": "2026-12-21T17:54Z",
+   "score": 3,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1039/d6tc03545k",
+   "doi": "10.1039/d6tc03545k",
+   "title": "Cation Engineering in Co1-xNixFe2-yMyO4 (M = Al, Cu, Mn) Spinel Ferrite Nanoelectrodes: Unveiling Faradaic-Dominant Pseudocapacitance for High-Performance Supercapacitors",
+   "authors": "Daud A Ansari, Mehraj Ud Din Rather, Sharika Afreen, Anand Somvanshi, Anoop Singh, Sandeep Arya, Wasi Khan and Shahid Husain",
+   "abstract": "The properties of nanostructured bimetallic CoFe2O4 (CFO) synthesized via a straightforward one-pot co-precipitation method are effectively tuned through simultaneous cation substitution at both Co and Fe sites. The impact of...",
+   "journal": "J. Mater. Chem. C",
+   "editora": "RSC",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1039/d6tc03545k",
+   "seen": "2026-12-21T17:54Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001029?dgcid=rss_sd_all",
    "doi": "",
    "title": "Nanoscale atomic Cu Ti coupling at TiO₂/N-graphene interfaces enabling efficient charge management in perovskite solar cells",
@@ -3497,23 +3766,6 @@
    "tags": [
     "Alótropos de carbono",
     "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Thickness and twist engineering of excitonic responses in symmetry-mismatched WS 2 /CrOCl heterostructures",
-   "authors": "Yu Chen, Xiangzhe Zhang, Haixia Cheng, Xiaoming Zheng, Zhongqiang Hu, Yuehua Wei, Wei Luo, Tianqi Chen, Guozheng Nie, Han Huang, Gang Peng",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-19",
-   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603480X?dgcid=rss_sd_all",
-   "seen": "2026-12-18T15:00Z",
-   "score": 5,
-   "tags": [
-    "2D",
-    "Óptica e éxcitons"
    ]
   },
   {
@@ -8651,22 +8903,6 @@
    ]
   },
   {
-   "id": "10.1039/d6nr02632j",
-   "doi": "10.1039/d6nr02632j",
-   "title": "Toward GHz operation of nanoscale VO2 current oscillators",
-   "authors": "Zsigmond Pollner, László Pósa, Tímea Nóra Török, Zoltán Balogh, Ádám Szlávik, Mihály Sebök, Heungsoo Kim, Alberto Piqué, János Volk, Juerg Leuthold, András Halbritter and Miklos Csontos",
-   "abstract": "Oscillating neural networks deliver solutions to complex optimization problems at unprecedented low energy consumption and virtually no software overheads, within a few oscillation periods of the constituting nodes. Due to...",
-   "journal": "Nanoscale",
-   "editora": "RSC",
-   "date": "2026-12-15",
-   "url": "https://doi.org/10.1039/d6nr02632j",
-   "seen": "2026-12-16T03:44Z",
-   "score": 3,
-   "tags": [
-    "ML e IA"
-   ]
-  },
-  {
    "id": "10.1088/2632-2153/aec40f",
    "doi": "10.1088/2632-2153/aec40f",
    "title": "Fast contracted Clebsch–Gordan tensor products for equivariant graph neural networks",
@@ -9013,6 +9249,22 @@
    "date": "2026-12-15",
    "url": "https://doi.org/10.1007/s10853-026-14301-7",
    "seen": "2026-12-19T19:51Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1039/d6nr03238a",
+   "doi": "10.1039/d6nr03238a",
+   "title": "Amorphization of a MOF-derived cobalt catalyst for robust and efficient oxidation of HMF to FDCA",
+   "authors": "Youtao Yao, Haoyue Ma, Tongtong Shou, Yixiao Wang, Xuening Wu, Cheng Chen, Francis Verpoort, Junfei Gu, Yongkun Zhao, Yinsheng Xu and Zongkui Kou",
+   "abstract": "A MOF-derived Co catalyst synthesized via an innovative amorphization strategy enables robust and efficient oxidation of HMF to FDCA.",
+   "journal": "Nanoscale",
+   "editora": "RSC",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1039/d6nr03238a",
+   "seen": "2026-12-21T17:54Z",
    "score": 3,
    "tags": [
     "Catálise e energia"
@@ -10036,9 +10288,9 @@
   {
    "id": "10.1039/d6dd00878j",
    "doi": "10.1039/d6dd00878j",
-   "title": "Mapping Unconventional Chemical Space for Near-Infrared Organic Emitters with Tailored Photophysical Properties",
-   "authors": "R. Nikhitha, Sandhyarani Pal, Pachaiyappan Rajamalli and Anirban Mondal",
-   "abstract": "Near-infrared (NIR) organic emitters are vital for advanced optoelectronic, optical communication, and bioimaging technologies, yet designing molecules that simultaneously achieve long-wavelength emission and controlled excited-state dynamics remains hindered by the...",
+   "title": "Mapping unconventional chemical space for near-infrared organic emitters with tailored photophysical properties",
+   "authors": "Nikhitha R., Sandhyarani Pal, Pachaiyappan Rajamalli and Anirban Mondal",
+   "abstract": "An ML-guided strategy hybridizes photovoltaic NFAs with TADF emitters to screen 1849 molecules. The synthesized lead candidate, NIT-06, achieves 710 nm NIR emission and a 0.18 eV Δ E ST , unlocking unexplored chemical space.",
    "journal": "Digital Discovery",
    "editora": "RSC",
    "date": "2026-12-14",
@@ -10046,7 +10298,7 @@
    "seen": "2026-12-15T05:03Z",
    "score": 3,
    "tags": [
-    "Óptica e éxcitons"
+    "Catálise e energia"
    ]
   },
   {
@@ -10657,6 +10909,24 @@
    ]
   },
   {
+   "id": "10.1039/d6ta07733a",
+   "doi": "10.1039/d6ta07733a",
+   "title": "Esterification-induced grafting strategy for designing hard carbon anode electrodes: ultrafast charging and high-rate performance for sodium-ion batteries",
+   "authors": "Jing Chen, Fei Ning, Chenlong Qiao, Yinfan Yao, Quqing Huang, Liling Liao, Wei Shi, Yingchang Yang, Chaoyi Chen, Gang Xie and Sedat YaŞar",
+   "abstract": "Esterification-induced grafting widens interlayer spacing and tunes graphitic domains in hard carbon. DFT confirms enhanced Na + conductivity, faster diffusion in the low-voltage plateau and accelerated surface adsorption in the sloping region.",
+   "journal": "J. Mater. Chem. A",
+   "editora": "RSC",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1039/d6ta07733a",
+   "seen": "2026-12-21T17:54Z",
+   "score": 6,
+   "tags": [
+    "Métodos DFT",
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "10.1038/s41699-026-00760-8",
    "doi": "10.1038/s41699-026-00760-8",
    "title": "Wafer-scale waveguide-integrated graphene optoelectronic mixers",
@@ -10987,9 +11257,9 @@
   {
    "id": "10.1039/d6tc03134j",
    "doi": "10.1039/d6tc03134j",
-   "title": "Phenyl-modified g-C3N4 nanosheets embedded in urchin-like MoS2 mesoparticles for enhanced photocatalytic H2 evolution",
+   "title": "Phenyl-modified g-C 3 N 4 nanosheets embedded in urchin-like MoS 2 mesoparticles for enhanced photocatalytic H 2 evolution",
    "authors": "Hengwei Qiu, Daqian Li, Yan Chen, Simeng Zhao, Buqiang Zhang, Yongqiang Ji and Lin Zhang",
-   "abstract": "Noble-metal-free MoS2 has emerged as a promising photocatalyst. Nevertheless, the specific surface area of hydrothermally synthesized MoS2 mesoparticles still requires further improvement. Herein, urchin-like MoS2 mesoparticles (UMS-MPs) with a particle...",
+   "abstract": "Template-assisted solvothermal synthesis of urchin-like MoS 2 mesoparticles integrated with phenyl-modified g-C 3 N 4 nanosheets forms type-II heterojunctions with enhanced visible-light H 2 evolution from rapid charge separation.",
    "journal": "J. Mater. Chem. C",
    "editora": "RSC",
    "date": "2026-12-11",
