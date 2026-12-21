@@ -1,5 +1,14 @@
 [
  {
+  "semana": "2026-12-21",
+  "titulo": "Ep. 2 · Geometria, saltos e o diabo nos detalhes",
+  "episodio": 2,
+  "descricao": "Dora e Alex conversam sobre os cinco artigos de destaque da semana de 21 a 25 de dezembro: a geometria quântica por trás da blindagem de Keldysh em 2D, o benzeno saltando sobre grafeno e nitreto de boro, potenciais de fundação em superfícies de óxidos, éxcitons intercamada numa bicamada de liga e o niquelato de lantânio que é ativo sem se reconstruir. Com a física de base explicada em cada bloco.",
+  "duracao": 1659.0,
+  "arquivo": "data/podcast/2026-12-21.json",
+  "audio": "podcast/2026-12-21.mp3"
+ },
+ {
   "semana": "2026-12-14",
   "titulo": "Ep. 1 · Éxcitons, plásmons e a física por trás da torção",
   "episodio": 1,

@@ -8,6 +8,15 @@
   <itunes:category text="Science"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+   <title>Ep. 2 · Geometria, saltos e o diabo nos detalhes</title>
+   <description>Dora e Alex conversam sobre os cinco artigos de destaque da semana de 21 a 25 de dezembro: a geometria quântica por trás da blindagem de Keldysh em 2D, o benzeno saltando sobre grafeno e nitreto de boro, potenciais de fundação em superfícies de óxidos, éxcitons intercamada numa bicamada de liga e o niquelato de lantânio que é ativo sem se reconstruir. Com a física de base explicada em cada bloco.</description>
+   <enclosure url="https://bastoscmo.github.io/reader/podcast/2026-12-21.mp3" length="13273089" type="audio/mpeg"/>
+   <guid isPermaLink="false">journal-club-podcast-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 -0300</pubDate>
+   <link>https://bastoscmo.github.io/journal-club/podcast/#2026-12-21</link>
+   <itunes:duration>1659</itunes:duration>
+  </item>
+  <item>
    <title>Ep. 1 · Éxcitons, plásmons e a física por trás da torção</title>
    <description>Dora e Alex conversam sobre os cinco artigos de destaque da semana de 14 a 18 de dezembro: o BSE+ para éxcitons e plásmons em 2D, polaritons moiré num estado ligado no contínuo, shift current em MoS2 torcido, potenciais de ML para catálise e a parada automática no Monte Carlo de difusão. Com a física de base explicada em cada bloco.</description>
    <enclosure url="https://bastoscmo.github.io/reader/podcast/2026-12-14.mp3" length="13557455" type="audio/mpeg"/>
