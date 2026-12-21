@@ -1,6 +1,159 @@
 {
  "estudos": [
   {
+   "id": "10.48550/arXiv.2612.28770",
+   "slug": "10-48550-arxiv-2612-28770",
+   "arquivo": "10-48550-arxiv-2612-28770.json",
+   "semana": "2026-12-21",
+   "title": "Phonon-dressed polaritons in self-hybridized 2D lead-halide perovskite microcrystal cavities",
+   "authors": "Vincenzo Caligiuri, Lin-Han Li, Jin-Yang Lou, Martina Borreani, Alexander Schleusener, Sudhir K. Saini, Miao-Ling Lin, Ping-Heng Tan, Roman Krahne",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.28770",
+   "tema": "Pré-print · Polaritons",
+   "tema_en": "Preprint · Polaritons",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.28770",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.28720",
+   "slug": "10-48550-arxiv-2612-28720",
+   "arquivo": "10-48550-arxiv-2612-28720.json",
+   "semana": "2026-12-21",
+   "title": "Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials",
+   "authors": "Noah J. Hourigan, Louie Slocombe, Adam P. Motala, Emanuel Bahn, Boyao Liu, Jack Kelsall, Marco Sacchi, Anton Tamt\\\"{o}gl",
+   "journal": "arXiv cond-mat.mes-hall",
+   "url": "https://arxiv.org/abs/2612.28720",
+   "tema": "Pré-print · Moléculas em 2D",
+   "tema_en": "Preprint · Molecules on 2D",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.28720",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.27243",
+   "slug": "10-48550-arxiv-2612-27243",
+   "arquivo": "10-48550-arxiv-2612-27243.json",
+   "semana": "2026-12-21",
+   "title": "Learning the efficiency landscape of perovskite solar cells from fifty thousand published devices",
+   "authors": "Israel C. Ribeiro",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.27243",
+   "tema": "Pré-print · ML e dados",
+   "tema_en": "Preprint · ML and data",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.27243",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.17754",
+   "slug": "10-48550-arxiv-2612-17754",
+   "arquivo": "10-48550-arxiv-2612-17754.json",
+   "semana": "2026-12-21",
+   "title": "Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics",
+   "authors": "Kyle Noordhoek, Christopher Akiki, Armand J. Lannerd, Christopher J. Bartel",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.17754",
+   "tema": "Pré-print · ML para superfícies",
+   "tema_en": "Preprint · ML for surfaces",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.17754",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/tlyq-brfr",
+   "slug": "10-1103-tlyq-brfr",
+   "arquivo": "10-1103-tlyq-brfr.json",
+   "semana": "2026-12-21",
+   "title": "Detecting Exciton Condensation through Charge Transport in Semiconductor Heterostructures",
+   "authors": "Caterina Zerba, Léo Mangeolle, and Michael Knap",
+   "journal": "Phys. Rev. Lett.",
+   "url": "https://doi.org/10.1103/tlyq-brfr",
+   "tema": "Éxcitons · Teoria",
+   "tema_en": "Excitons · Theory",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2606.07752",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/l6z8-4v33",
+   "slug": "10-1103-l6z8-4v33",
+   "arquivo": "10-1103-l6z8-4v33.json",
+   "semana": "2026-12-21",
+   "title": "Layer-selective chirality switch in bilayer graphene intercalated by Janus monolayers",
+   "authors": "Marko Milivojević",
+   "journal": "Phys. Rev. B",
+   "url": "https://doi.org/10.1103/l6z8-4v33",
+   "tema": "2D · Janus e spintrônica",
+   "tema_en": "2D · Janus & spintronics",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2607.06159",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/bp46-97l5",
+   "slug": "10-1103-bp46-97l5",
+   "arquivo": "10-1103-bp46-97l5.json",
+   "semana": "2026-12-21",
+   "title": "Electronic Correlations and Dynamical Screening with Ab Initio Quantum Embedding",
+   "authors": "Chia-Nan Yeh, Francesco Petocchi, Alexander Hampel, Philipp Werner, Olivier Parcollet, Antoine Georges, and Miguel A. Morales",
+   "journal": "Phys. Rev. Lett.",
+   "url": "https://doi.org/10.1103/bp46-97l5",
+   "tema": "Métodos · GW+EDMFT",
+   "tema_en": "Methods · GW+EDMFT",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2603.12336",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1063/5.0349869",
+   "slug": "10-1063-5-0349869",
+   "arquivo": "10-1063-5-0349869.json",
+   "semana": "2026-12-21",
+   "title": "Alloying as a new route to generating interlayer excitons",
+   "authors": "Suvadip Masanta, Chumki Nayak, Premananda Chatterjee, Kashika Khatri, Amartya Sengupta, Atindra Nath Pal, Indrani Bose and Achintya Singha",
+   "journal": "Appl. Phys. Lett.",
+   "url": "https://doi.org/10.1063/5.0349869",
+   "tema": "Éxcitons · Experimento",
+   "tema_en": "Excitons · Experiment",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2503.21607",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1038/s41467-026-80998-4",
+   "slug": "10-1038-s41467-026-80998-4",
+   "arquivo": "10-1038-s41467-026-80998-4.json",
+   "semana": "2026-12-21",
+   "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+   "authors": "Minghao Fan, Conghui Wang, Zhuoya Fang, Junjun Pei, Shenglian Luo, Kai Yin, Jinming Luo",
+   "journal": "Nat. Commun.",
+   "url": "https://doi.org/10.1038/s41467-026-80998-4",
+   "tema": "Fotocatálise · Experimento",
+   "tema_en": "Photocatalysis · Experiment",
+   "fonte": {
+    "tipo": "acesso aberto",
+    "url": "https://doi.org/10.1038/s41467-026-80998-4",
+    "versao": "versão publicada"
+   }
+  },
+  {
    "id": "10.1126/sciadv.aeh1594",
    "slug": "10-1126-sciadv-aeh1594",
    "arquivo": "10-1126-sciadv-aeh1594.json",

@@ -1,0 +1,464 @@
+{
+ "id": "10.48550/arXiv.2612.28770",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.28770",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Microcristais 2D de PEA2PbI4 funcionam como cavidades de si mesmos e mostram, em reflectância a 4 K, desdobramentos finos atribuídos a polaritons vestidos por fônons e a fonoritons.",
+  "em_uma_frase": "Em microcristais de perovskita 2D que são ao mesmo tempo emissor e cavidade, quando o desdobramento entre ramos polaritônicos coincide com a energia de um fônon óptico surge um desdobramento extra de cerca de 10 meV que os autores interpretam como a primeira observação de fonoritons num sistema de material único.",
+  "numeros": [
+   {
+    "valor": "360 meV",
+    "rotulo": "desdobramento de Rabi primário (cavidade × éxciton de borda)"
+   },
+   {
+    "valor": "37 meV",
+    "rotulo": "energia de fônon usada para a réplica vibrônica X1 no cristal de 2,5 µm"
+   },
+   {
+    "valor": "~10 meV",
+    "rotulo": "desdobramento do mínimo de reflectância em ~2,38 eV no cristal de 200 nm"
+   },
+   {
+    "valor": "10,3 meV",
+    "rotulo": "modo Raman mais baixo, usado no hamiltoniano de fonoriton"
+   },
+   {
+    "valor": "4 K",
+    "rotulo": "temperatura das medidas de micro-reflectância, PL e Raman"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Quando um éxciton, isto é, um par elétron-buraco ligado pela interação coulombiana, interage com um modo de cavidade óptica de forma mais rápida do que ambos perdem coerência, os dois deixam de ser estados independentes e se misturam em novos autoestados: os <b>polaritons de éxciton</b>. O sinal experimental clássico é o anticruzamento (avoided crossing) na relação de dispersão E(k): onde a energia do fóton de cavidade cruzaria a do éxciton, aparecem dois ramos, o polariton inferior (LP) e o superior (UP), separados por uma energia chamada <b>desdobramento de Rabi</b>. Os pesos de fóton e de éxciton em cada ramo são dados pelos <b>coeficientes de Hopfield</b>, que mudam continuamente com a dessintonia Δ(k) entre o fóton e o éxciton. O modelo mínimo para isso é um hamiltoniano 2×2 do tipo Jaynes-Cummings (ou de osciladores acoplados), com as energias nuas na diagonal e o acoplamento g fora dela; o desdobramento na ressonância vale 2g.",
+     "As perovskitas de haleto de chumbo bidimensionais, como o (PEA)2PbI4 (PEPI, com PEA = feniletilamônio), são poços quânticos naturais: planos de octaedros PbI6 separados por camadas de cátions orgânicos. O confinamento quântico e o forte contraste dielétrico entre a camada inorgânica e a orgânica levam a energias de ligação excitônica da ordem de centenas de meV, forças de oscilador grandes e índices de refração altos. Essas propriedades tornam o PEPI um candidato natural para acoplamento forte luz-matéria à temperatura ambiente e, de fato, a literatura citada pelos autores reporta desdobramentos de Rabi de várias centenas de meV.",
+     "Um ponto particular desse sistema é a <b>auto-hibridização</b>. Um cristal com faces planas e paralelas funciona por si só como uma cavidade Fabry-Pérot: a luz reflete na face superior e na inferior, e o próprio material que hospeda os éxcitons define os modos fotônicos. Não é preciso espelho de Bragg nem cavidade externa. A consequência é que a dispersão do índice de refração do material, que é fortemente não linear perto do gap, entra diretamente na física da cavidade. Perto da ressonância excitônica, a parte real da permissividade ε(E) cresce, depois muda de sinal e fica negativa numa janela estreita de energia, entre a energia transversal E_T e a longitudinal E_L do éxciton. Por analogia com a banda de Reststrahlen dos fônons ópticos no infravermelho, essa janela tem sido chamada de <b>banda de Reststrahlen excitônica</b>: ali a luz não se propaga no material, a reflectância é alta e a emissão é suprimida.",
+     "O terceiro ingrediente são os fônons. A rede das perovskitas 2D é mole, com modos ópticos de baixa energia (de alguns a algumas dezenas de meV) e acoplamento éxciton-fônon forte. Isso aparece como réplicas de fônon em absorção e fotoluminescência, polarização preferencial da emissão e formação de éxcitons polarônicos; os autores se apoiam em especial na ideia de uma <b>progressão vibrônica polarônica</b> (Dyksik et al., 2023), em que a resposta óptica é moldada por uma série de transições assistidas por fônons. Um <b>fonoriton</b> é a quasipartícula que resulta da mistura coerente de fóton, éxciton e fônon. A condição para ele aparecer é que o desdobramento entre estados polaritônicos case com a energia de um fônon e que os tempos de relaxação permitam acoplamento coerente. Previsões datam dos anos 1980 (há um trabalho de 1985 em CdS citado), Latini, Rubio e colaboradores (2021) calcularam fonoritons em h-BN monocamada numa cavidade, e Kuznetsov et al. (2023) observaram fonoritons numa microcavidade semicondutora projetada, acoplando condensados de polaritons a fônons de GHz gerados externamente."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema que o artigo ataca é duplo. O primeiro é de interpretação espectral: em microcristais de PEPI que se comportam como cavidades, os espectros de reflectância a baixa temperatura mostram mínimos estreitos logo acima da banda de Reststrahlen excitônica (por exemplo em 2,387 eV) que um modelo de um único oscilador de Lorentz, por mais bem ajustado que esteja ao padrão de franjas Fabry-Pérot, não reproduz. A pergunta é de onde vêm esses mínimos: estrutura fina do éxciton de borda, transições assistidas por fônons ou algo mais exótico.",
+     "O segundo é conceitual: demonstrar fonoritons num sistema em que éxcitons, fótons e fônons pertencem ao mesmo material. As realizações anteriores dependiam de arquiteturas sofisticadas com fônons gerados externamente. Um sistema autocontido exigiria, ao mesmo tempo, polaritons com desdobramentos na escala de energia dos fônons ópticos (dezenas de meV ou menos) e acoplamento éxciton-fônon intrínseco forte. As perovskitas 2D têm o segundo naturalmente; o desafio é conseguir o primeiro, ou seja, que dois ramos polaritônicos fiquem separados por uma energia comparável à de um fônon numa região espectral acessível e não bloqueada pela banda de Reststrahlen.",
+     "A relevância vem do fato de que um fonoriton conecta faixas de frequência muito distantes: luz visível e éxcitons (cerca de 2,4 eV, centenas de THz) com vibrações da rede na faixa de THz. Isso abriria a possibilidade de controlar a resposta polaritônica visível manipulando propriedades vibracionais, por pressão, deformação, direção de polarização ou química da camada orgânica, que é exatamente a perspectiva que os autores destacam. Para quem trabalha com cálculos de primeiros princípios de éxcitons e fônons em materiais 2D, o problema também é interessante porque exige combinar descrições que normalmente são tratadas separadamente: resposta dielétrica, estados excitônicos, acoplamento elétron-fônon e eletrodinâmica de cavidade."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de polaritônica, o trabalho reforça a ideia de que cristais lamelares de alta qualidade, sem qualquer espelho, são plataformas completas de acoplamento forte, com desdobramentos de Rabi de centenas de meV medidos diretamente em reflectância. Ao mesmo tempo, ele chama atenção para algo que costuma ser tratado como detalhe: a estrutura fina dos espectros perto da borda excitônica, que carrega informação sobre o acoplamento éxciton-fônon e que pode ser lida como novos estados híbridos e não apenas como ruído ou artefato de ajuste.",
+     "Para a comunidade de perovskitas 2D, o artigo propõe uma ponte entre duas linhas de pesquisa que avançaram em paralelo: a descrição polarônica e vibrônica da resposta óptica (réplicas, progressões, éxcitons polarônicos) e a descrição eletrodinâmica (índice de refração, banda de Reststrahlen excitônica, modos de cavidade). A leitura proposta é que as réplicas vibrônicas não apenas adicionam picos à absorção, mas entram como estados que se hibridizam com a luz confinada no próprio cristal.",
+     "Para quem faz modelagem, há uma lição metodológica útil: o mesmo conjunto de réplicas pode ser introduzido de duas maneiras, como osciladores adicionais na função dielétrica (usada em simulações eletromagnéticas) ou como estados adicionais num hamiltoniano efetivo, e os autores mostram que ambas dão a mesma estrutura fina de dispersão. Isso sugere um caminho prático para conectar cálculos ab initio (por exemplo, energias de fônon e espectros de absorção com acoplamento elétron-fônon) a observáveis de cavidade. Finalmente, se a interpretação de fonoritons se confirmar, o sistema seria uma plataforma simples, de material único e fabricável por solução, para estudar acoplamento visível-THz."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Amostras.</b> O pó de PEA2PbI4 é sintetizado dissolvendo PbI2 numa mistura de HI e H3PO2 (este último para reduzir o I2 formado por oxidação do HI), adicionando acetato de etila e injetando feniletilamina; o pó precipita imediatamente, é agitado por pelo menos 3 h, centrifugado, lavado e seco em vácuo. Os microcristais são então crescidos por recristalização dentro de uma glovebox de N2: o pó é dissolvido em acetonitrila, diluído, e tolueno é adicionado como antissolvente para levar a solução perto da saturação; uma gota de 5 µL é depositada num substrato e a evaporação é desacelerada numa placa de Petri coberta. O resultado são microcristais retangulares com espessura muito homogênea e superfícies muito lisas, que é justamente a condição para que funcionem como cavidades Fabry-Pérot. A caracterização inclui difração de raios X (padrão de reflexões característico da estrutura lamelar), absorção e emissão à temperatura ambiente, PL resolvida no tempo por TCSPC, imagens confocais de PL e, crucialmente, microscopia de força atômica para medir a espessura dos cristais finos (750, 450 e 200 nm).",
+     "<b>Espectroscopia a baixa temperatura.</b> Todas as medidas centrais são feitas a 4 K num criostato de ciclo fechado, em cristais individuais, com um sistema micro-Raman em geometria de retroespalhamento e objetiva 50× de longa distância de trabalho (NA = 0,82). A PL é excitada com laser de He-Cd em 442 nm a 0,3 µW e dispersa por uma rede de 600 linhas/mm. A reflectância usa o mesmo caminho óptico com uma fonte de luz branca no lugar do laser, coletando de um ponto limitado por difração. O Raman ressonante usa o mesmo laser de 442 nm, a 45 µW, rede de 2400 linhas/mm e resolução de 0,52 cm⁻¹, com filtros de Bragg volumétricos para remover linhas de plasma e três filtros notch para suprimir a linha Rayleigh, o que permite acessar modos de baixíssima frequência (o primeiro em cerca de 82 cm⁻¹). Para as medidas resolvidas em polarização, um polarizador linear e uma lâmina de meia onda rotativa no caminho comum giram simultaneamente as polarizações incidente e coletada, em configuração paralela, alinhada às bordas do cristal, que correspondem às direções octaédricas da rede.",
+     "<b>Extração do índice de refração a partir das franjas.</b> Num cristal de 2,5 µm, a reflectância mostra oscilações intensas de 530 a 800 nm que persistem até a borda (~510 nm) sem atenuação significativa. Nos mínimos vale a condição de interferência n(λ_m) = (m + φ)λ_m / 2d, com φ = 0. Como nem a ordem m nem a espessura d são conhecidas a priori, os autores fazem um ajuste global iterativo impondo que os mínimos sejam consecutivos, partindo de n = 1,9 em 780 nm e explorando combinações de ordem mínima m0 e espessura; o resultado é d = 2,5 µm e m0 = 13. Esse conjunto discreto {λ_m, n(λ_m)} é a base de toda a análise seguinte.",
+     "<b>Modelo dielétrico de Cauchy-Lorentz.</b> Longe da borda o índice é descrito por uma expansão de Cauchy n_b(λ) = A + B/λ² + C/λ⁴, que define o fundo ε_b = n_b². A esse fundo soma-se um oscilador de Lorentz em unidades de energia, ε_ex(E) = ξ(E_L² − E_T²)/(E_T² − E² − iΓE), em que E_T é o éxciton transversal (polo), E_L o longitudinal, Γ o amortecimento e ξ um fator adimensional proporcional à força de oscilador. O índice complexo é ñ(E) = √ε_tot(E). O ajuste é feito em etapas para evitar degenerescências: primeiro, todos os parâmetros livres; depois B é fixado em zero (estatisticamente indistinguível de zero e muito correlacionado com A e C); em seguida E_L é fixado por causa de uma forte anticorrelação com a força de oscilador; por fim E_T é fixado e restam A, C, ξ e Γ livres, ajustados por mínimos quadrados não lineares para λ ≥ 490 nm. Os valores finais são A = 1,8719 ± 0,0094, C = (7,115 ± 1,395) × 10⁻³ µm⁴, ξ = 21,65 ± 0,28, Γ = 16,9 meV, E_T = 2,3533 eV e E_L = 2,3591 eV. A matriz de correlação mostra correlação de 0,886 entre ξ e Γ e de −0,897 entre A e C, o que os autores discutem explicitamente.",
+     "<b>Validação eletromagnética.</b> Com o índice reconstruído e a espessura, a reflectância em incidência normal é simulada pelo método da matriz de espalhamento (SMM) e, adicionalmente, por FDTD (Lumerical). Na janela fora de ressonância (550–785 nm) as posições dos mínimos simulados e medidos diferem com erro médio com sinal de 1,3 nm, erro absoluto médio de 7,9 nm e RMSE de 9,7 nm, atribuídos à média angular e espacial de uma medida com abertura numérica finita. Na janela ressonante (510–550 nm) a forma global é reproduzida, incluindo a alta reflectância na banda de Reststrahlen, mas um mínimo em ~519 nm (2,387 eV) não aparece na simulação. Esse resíduo é o ponto de partida para o resto do trabalho.",
+     "<b>Da dispersão dielétrica a E(k) e ao hamiltoniano 2×2.</b> A partir de n(λ), constrói-se k = 2πn/λ e E = hc/λ, obtendo diretamente uma dispersão polaritônica com desdobramento de Rabi de 360 meV. Para explicitar a hibridização, os autores escrevem um hamiltoniano 2×2 com o fóton nu E_b(k) e o éxciton E_T. O ramo fotônico nu sai da equação de Helmholtz no fundo de Cauchy e é implícito: E_b n_b(E_b) = ħck, resolvida numericamente para cada k. O acoplamento g não é ajustado livremente: ele é derivado da própria função dielétrica, desprezando Γ para manter o hamiltoniano hermitiano, expandindo f(E) = E n_b(E) em torno do ponto de dessintonia zero e comparando com a equação característica (E_b − E)(E_T − E) = g². O resultado é g ≈ ½ √[ξ(E_L² − E_T²)/(n_b n_g)], avaliado em E_T, com n_g o índice de grupo do fundo (1,964). Isso dá g = 179,6 meV e um desdobramento de 359,2 meV, consistente com os 360 meV lidos da dispersão. O ponto de dessintonia zero é k0 ≈ 23,4 µm⁻¹, com LP em 2,174 eV e UP em 2,533 eV.",
+     "<b>Réplicas vibrônicas.</b> Para explicar os mínimos residuais, a função dielétrica ganha osciladores adicionais em E_T + Ω_j (e E_L + Ω_j), com pesos inspirados em Franck-Condon. As energias Ω_j não são parâmetros livres: vêm do espectro Raman ressonante, cujos picos foram identificados automaticamente (10,3; 12,6; 17,4; 20,5; 24,2; 29,9; 33,1; 36,9 e 41,0 meV). No texto principal usa-se uma réplica a 37 meV num hamiltoniano 3×3 (fóton, X0, X1, sem acoplamento direto entre éxcitons); no material suplementar usa-se uma versão não hermitiana 4×4 com réplicas a 24,2 e 36,9 meV e larguras complexas, e mostra-se que as dispersões obtidas pelo SMM com a função dielétrica estendida e pelos autovalores do hamiltoniano coincidem. A atribuição às réplicas de fônon é apoiada por argumentos experimentais: os mínimos acompanham o deslocamento de cerca de 3 meV da borda da banda de Reststrahlen entre as duas polarizações lineares ortogonais, como esperado se o oscilador adicional estiver ligado ao éxciton fundamental; e a energia de fônon precisa exceder cerca de 30 meV, a largura da banda de Reststrahlen, para que a transição não seja amortecida.",
+     "<b>Hamiltonianos reduzidos e fonoriton.</b> Para analisar o anticruzamento entre UP e o polariton do meio (MP), os autores projetam o problema numa base reduzida: o UP(0) do modelo 2×2 já hibridizado e a réplica X1. O acoplamento efetivo é G1(k) = g1 C_UP(0)(k), isto é, o acoplamento fóton-réplica ponderado pela amplitude fotônica do polariton superior, o que o torna dependente de k. Comparado ao modelo completo, o modelo efetivo difere no máximo em cerca de 2,4 meV no intervalo 10–25 µm⁻¹. Por fim, para os cristais finos, constroem um hamiltoniano de fonoriton 2×2 na base {|UP, 0 fônon⟩, |MP, 1 fônon⟩}, com a energia do MP deslocada por ħω_R = 10,3 meV (o modo Raman mais baixo) e um acoplamento fenomenológico real Z_R independente de k; o desdobramento no cruzamento é 2|Z_R|. A transferência de momento do fônon é desprezada e a energia do fônon é tratada como não dispersiva."
+    ],
+    "itens": [
+     {
+      "nome": "Material e crescimento",
+      "detalhe": "PEA2PbI4 (PEPI) em microcristais retangulares por recristalização com antissolvente (acetonitrila/tolueno) em glovebox de N2; espessuras de 2,5 µm, 1 µm, 750, 450 e 200 nm (AFM)."
+     },
+     {
+      "nome": "Micro-reflectância e micro-PL",
+      "detalhe": "4 K, criostato de ciclo fechado, objetiva 50× NA 0,82, retroespalhamento; PL com He-Cd 442 nm a 0,3 µW, rede 600 l/mm; reflectância com luz branca; polarização linear paralela girada por lâmina de meia onda."
+     },
+     {
+      "nome": "Raman ressonante",
+      "detalhe": "442 nm, 45 µW, rede 2400 l/mm, resolução 0,52 cm⁻¹, filtros de Bragg e notch; picos entre 10,3 e 41,0 meV identificados automaticamente."
+     },
+     {
+      "nome": "Inversão Fabry-Pérot",
+      "detalhe": "n(λ_m) = mλ_m/2d nos mínimos; ajuste global com mínimos consecutivos; d = 2,5 µm, m0 = 13, partida n = 1,9 em 780 nm."
+     },
+     {
+      "nome": "Modelo de Cauchy-Lorentz",
+      "detalhe": "Ajuste sequencial com B = 0, E_L e E_T fixados; A = 1,8719, C = 7,115×10⁻³ µm⁴, ξ = 21,65, Γ = 16,9 meV, E_T = 2,3533 eV, E_L = 2,3591 eV; λ ≥ 490 nm."
+     },
+     {
+      "nome": "SMM e FDTD",
+      "detalhe": "Simulação da reflectância em incidência normal; fora de ressonância: ME 1,3 nm, MAE 7,9 nm, RMSE 9,7 nm nas posições dos mínimos."
+     },
+     {
+      "nome": "Hamiltonianos efetivos",
+      "detalhe": "2×2 (g = 179,6 meV derivado da função dielétrica), 3×3 com réplica a 37 meV, 4×4 não hermitiano com réplicas a 24,2 e 36,9 meV, 2×2 reduzido com G1(k) = g1 C_UP(0)(k), e 2×2 de fonoriton com ħω_R = 10,3 meV e Z_R fenomenológico."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se apoia diretamente em duas publicações recentes sobre PEPI que introduziram a noção de banda de Reststrahlen excitônica no visível (Pfeufer et al., 2026) e revisitaram a resposta óptica das perovskitas 2D para além do quadro puramente excitônico (Surrente et al., 2026). Ambas discutem como a dispersão dielétrica abrupta perto do gap reorganiza a resposta óptica de lâminas espessas, e a primeira já considerava a estrutura fina do éxciton como possível origem de estruturas adicionais. O presente artigo herda esse enquadramento, confirma a banda de Reststrahlen com dados próprios (inclusive supressão de PL em PEA2PbBr4, com corte em 3,02 eV) e se diferencia ao propor uma origem vibrônica para os mínimos residuais.",
+     "Na linha de polaritons auto-hibridizados, trabalhos anteriores (por exemplo Anantharaman et al., 2024, e Cai et al., 2026) já mostraram desdobramentos de Rabi de centenas de meV em cristais lamelares de perovskita; o valor de 360 meV obtido aqui está alinhado com essa literatura, de modo que a parte de acoplamento fóton-éxciton é essencialmente uma confirmação, bem quantificada, do estado da arte. A contribuição nova está nas camadas seguintes da análise.",
+     "Na linha de fonoritons, a comparação é com a proposta teórica em h-BN de Latini et al. (2021) e com a demonstração em microcavidades de GaAs com fônons de GHz de Kuznetsov et al. (2023). O diferencial reivindicado é que aqui todos os ingredientes vêm do mesmo cristal, e que os fônons envolvidos são ópticos, na faixa de THz, e não acústicos de GHz injetados externamente. Do lado da física de perovskitas, a interpretação se ancora no modelo de progressão vibrônica polarônica de Dyksik et al. (2023) e em trabalhos anteriores do mesmo grupo sobre direcionalidade de fônons e polarização da emissão, que justificam a leitura da sequência de picos Raman como uma progressão.",
+     "Vale situar o trabalho também metodologicamente: a reconstrução do índice de refração a partir de franjas em reflectância é uma técnica clássica de filmes finos, e o uso de hamiltonianos de osciladores acoplados com coeficientes de Hopfield é padrão em polaritônica. O que é menos comum é a derivação explícita do acoplamento g a partir dos parâmetros do oscilador de Lorentz e do índice de grupo do fundo, e a construção em cascata de hamiltonianos reduzidos (polariton com réplica, depois polariton com polariton vestido por fônon)."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O primeiro resultado é que os microcristais de PEPI são cavidades Fabry-Pérot de qualidade excepcional: a reflectância de um cristal de 2,5 µm mostra um número muito grande de franjas de 530 a 800 nm, persistentes até a borda. A partir delas os autores reconstroem uma dispersão n(λ) completa e uma função dielétrica complexa cuja parte real fica negativa numa janela estreita entre E_T = 2,3533 eV e E_L = 2,3591 eV, a banda de Reststrahlen excitônica. A simulação SMM com esse índice reproduz bem as franjas e a alta reflectância na banda; a PL é suprimida nessa região. Medidas de PL polarizada mostram ainda um deslocamento de 2–3 meV entre as direções ortogonais no plano (estrutura fina do éxciton) e uma réplica de PL mais fraca, deslocada cerca de 30 meV para o vermelho (2,316 eV), atribuída a transições assistidas por fônons.",
+     "O segundo resultado é a caracterização do acoplamento forte primário. A dispersão E(k) derivada do índice mostra um desdobramento de Rabi de 360 meV centrado em k0 ≈ 23,4 µm⁻¹. O hamiltoniano 2×2, com g calculado de forma independente a partir dos parâmetros dielétricos (179,6 meV), reproduz esse valor (359,2 meV) e mostra que os dois autovalores coincidem com os dois ramos da dispersão dielétrica real. É uma checagem interna convincente de que a descrição eletromagnética e a descrição em termos de osciladores acoplados contêm a mesma física.",
+     "O terceiro resultado é a explicação dos mínimos residuais por réplicas vibrônicas. Incluindo na função dielétrica osciladores deslocados pelas energias de fônon medidas por Raman ressonante, a simulação SMM passa a reproduzir o mínimo em ~2,39 eV que o modelo de um oscilador não captava. No hamiltoniano 3×3 (fóton, X0 e réplica X1 em E_T + 37 meV) aparece um terceiro ramo, o polariton do meio, essencialmente excitônico, e um anticruzamento adicional entre UP e MP. A separação UP-MP fica entre 8 e 50 meV para k < 20 µm⁻¹, justamente a faixa de energias dos fônons medidos por Raman. A análise de Hopfield mostra o LP passando de fotônico a excitônico (X0), o MP passando de X0 a X1, e o UP indo de caráter vestido por fônon a fotônico, passando por um trecho puramente excitônico. O modelo 4×4 não hermitiano do material suplementar, com réplicas a 24,2 e 36,9 meV, produz dois anticruzamentos secundários em 2,3776 e 2,3902 eV (~521,5 e 518,8 nm), e coincide com a dispersão obtida pelo modelo dielétrico estendido.",
+     "O quarto resultado é a reinterpretação do anticruzamento UP-MP como interação entre um polariton já formado e uma réplica vestida por fônon. O hamiltoniano reduzido com G1(k) = g1 C_UP(0)(k) reproduz os ramos do modelo completo (diferença máxima de ~2,4 meV entre 10 e 25 µm⁻¹ na versão do material suplementar) e explica por que esse anticruzamento ocorre em k bem menor que o da ressonância cavidade-éxciton: o UP(0) pode alcançar a energia da réplica mesmo quando o fóton nu ainda está muito dessintonizado. Os autores chamam esses estados de <b>polaritons vestidos por fônons</b>.",
+     "O quinto resultado, e o mais forte em termos de reivindicação, vem da série de cristais finos. Reduzindo a espessura de 750 para 450 e 200 nm, o modo Fabry-Pérot fundamental se aproxima do éxciton e, no cristal de 200 nm, a reflectância abaixo da borda mostra um único mínimo com forma de linha de Fano, sinal de ressonância forte com o éxciton. O mínimo em torno de 2,38 eV, único nos cristais de 750 e 450 nm (e que se desloca para o vermelho com a espessura), se divide em dois no cristal de 200 nm, com separação de ~10 meV. Os autores modelam isso com um hamiltoniano de fonoriton: o MP deslocado por um quantum do fônon Raman mais baixo (10,3 meV) cruza o UP perto de k_c ≈ 10,5 µm⁻¹ e E_c ≈ 2,38 eV, e um acoplamento Z_R abre o anticruzamento. Para esse cristal, a réplica que gera o MP é tomada em E_T + 17,4 meV (terceiro pico da progressão Raman), justificada pelo estreitamento da banda de Reststrahlen em cristais finos, que deixa de amortecer réplicas de menor energia, e a separação UP-MP calculada coincide com os 10,3 meV do fônon. Um segundo conjunto de cristais de outra síntese mostra a mesma divisão do mínimo em 2,38–2,39 eV.",
+     "O quadro final proposto tem três níveis: um desdobramento de Rabi primário de 360 meV (UP(0)–LP(0), em 23,4 µm⁻¹); um desdobramento secundário com separação mínima de cerca de 10 meV em 10,5 µm⁻¹, entre UP(0) e a réplica X1, que gera os ramos UP e MP; e um desdobramento terciário de cerca de 9 meV entre o UP e o MP vestido por fônon, possível apenas quando a separação UP-MP casa com a energia do fônon. Esse último é o que os autores identificam como fonoriton."
+    ],
+    "itens": [
+     {
+      "nome": "Cavidade auto-hibridizada",
+      "detalhe": "Franjas Fabry-Pérot de 530 a 800 nm num cristal de 2,5 µm; d = 2,5 µm e m0 = 13 do ajuste global; SMM com erro médio de 1,3 nm nas posições dos mínimos."
+     },
+     {
+      "nome": "Banda de Reststrahlen excitônica",
+      "detalhe": "Re ε < 0 entre E_T = 2,3533 eV e E_L = 2,3591 eV; PL suprimida; em PEA2PbBr4 corte de PL em 3,02 eV."
+     },
+     {
+      "nome": "Rabi primário",
+      "detalhe": "360 meV da dispersão; 359,2 meV do hamiltoniano 2×2 com g = 179,6 meV derivado da função dielétrica; k0 ≈ 23,4 µm⁻¹."
+     },
+     {
+      "nome": "Réplicas vibrônicas",
+      "detalhe": "Mínimo em ~2,39 eV reproduzido com osciladores em E_T + 24,2 e + 36,9 meV (Raman); mínimos acompanham o deslocamento de ~3 meV com a polarização."
+     },
+     {
+      "nome": "Polaritons vestidos por fônons",
+      "detalhe": "Hamiltoniano 3×3 gera ramo MP; separação UP-MP de 8–50 meV para k < 20 µm⁻¹; modelo reduzido com G1(k) = g1 C_UP(0)(k)."
+     },
+     {
+      "nome": "Fonoriton",
+      "detalhe": "Cristal de 200 nm: mínimo em ~2,38 eV desdobra em ~10 meV; modelado com MP + 10,3 meV cruzando UP em k ≈ 10,5 µm⁻¹; desdobramento terciário de ~9 meV."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que microcristais de PEPI atuam como cavidades auto-hibridizadas que sustentam uma hierarquia de estados polaritônicos. O acoplamento fóton-éxciton explica a banda de Reststrahlen excitônica e a forma geral da dispersão, mas os mínimos bem definidos na borda só podem ser entendidos ao incluir acoplamento adicional a éxcitons vestidos por fônons e, num passo seguinte, a polaritons vestidos por fônons.",
+     "A abordagem por hamiltonianos efetivos, construída de forma consistente com a função dielétrica extraída do experimento, é apresentada como a ferramenta que torna explícita a interação de três partículas (fótons, éxcitons e fônons) e permite quantificar o caráter de cada ramo via coeficientes de Hopfield. Sob a condição de que a separação entre ramos polaritônicos case com a energia de um fônon óptico, observa-se um desdobramento adicional que os autores atribuem a fonoritons, reivindicado como a primeira observação desse tipo num sistema de cavidade de material único.",
+     "Como perspectiva, eles sugerem que a resposta polaritônica no visível poderia ser ajustada pela engenharia das propriedades vibracionais dos microcristais, por exemplo via pressão, deformação, direcionalidade da polarização ou desenho específico das camadas orgânicas."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A limitação mais importante é que o vetor de onda k não é medido diretamente. Não há reflectância resolvida em ângulo nem imagem de espaço de Fourier; a dispersão E(k) é construída a partir de n(λ) via k = 2πn/λ, e para os pontos do ramo superior o valor de k foi escolhido para ajustar a dispersão do UP. As posições de anticruzamento citadas (23,4; 14,5; 10,5 µm⁻¹) são portanto propriedades dos modelos, não observáveis diretos. A evidência experimental de cada nível da hierarquia são mínimos em espectros de reflectância em incidência quase normal, e a atribuição a estados híbridos específicos depende da cadeia de modelos.",
+     "O desdobramento atribuído ao fonoriton tem cerca de 10 meV, enquanto o amortecimento ajustado do éxciton fundamental é Γ ≈ 16,9 meV. Os hamiltonianos usados para o fonoriton são hermitianos e o acoplamento Z_R é fenomenológico e constante em k, sem uma estimativa microscópica do seu valor a partir da força de acoplamento éxciton-fônon. Falta, portanto, um critério quantitativo de acoplamento forte (desdobramento comparado às larguras dos estados envolvidos), e falta qualquer medida temporal ou de coerência que mostre que a mistura é coerente, que é parte da própria definição de fonoriton dada pelos autores. A transferência de momento do fônon também é desprezada.",
+     "Há alguma flexibilidade na escolha das energias de fônon. O espectro Raman tem nove picos entre 10,3 e 41,0 meV; o texto principal usa 37 meV para o cristal de 2,5 µm, o material suplementar usa 24,2 e 36,9 meV num modelo 4×4 (com rotulagem de X_n deslocada), o cristal de 200 nm usa uma réplica em 17,4 meV e o fonoriton usa 10,3 meV. Cada escolha tem justificativa física (largura da banda de Reststrahlen, coincidência com a separação UP-MP), mas com tantos modos disponíveis e larguras de alguns meV, a coincidência de energias é um argumento mais fraco do que seria com um único modo dominante. Os próprios autores reconhecem que mínimos adicionais também poderiam ser modelados simplesmente com mais réplicas excitônicas, e que o modelo dielétrico não especifica a natureza física dos osciladores adicionais (a estrutura fina do éxciton é uma alternativa citada).",
+     "Há pequenas inconsistências internas a observar: o anticruzamento UP-MP é situado em ~14,5 µm⁻¹ numa passagem e o desdobramento secundário em 10,5 µm⁻¹ no resumo, e o desdobramento terciário aparece como ~10 meV na figura e 9 meV no resumo. Isso não invalida as conclusões, mas sugere cautela ao citar valores. Além disso, todas as medidas são a 4 K e em poucos cristais (embora um segundo lote reproduza a divisão do mínimo), sem dependência com temperatura, que seria um teste natural do envolvimento de fônons (populações e larguras mudam com T). Trata-se de um pré-print, ainda não revisado por pares."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Se a interpretação se sustentar, o trabalho abre uma plataforma muito simples para estudar a mistura de excitações de energias muito diferentes: um cristal crescido por solução, sem espelhos, em que a espessura sintoniza o modo de cavidade em relação ao éxciton e o acoplamento éxciton-fônon intrínseco fornece o terceiro ingrediente. A engenharia da camada orgânica, que muda o espectro de fônons e o acoplamento éxciton-fônon, passaria a ser também uma ferramenta de engenharia polaritônica.",
+     "Para a espectroscopia de perovskitas 2D, a mensagem prática é que estruturas finas perto da borda em espectros de reflectância de cristais espessos ou finos não devem ser interpretadas apenas como estrutura fina excitônica ou ruído: a própria cavidade formada pelo cristal, a banda de Reststrahlen e as réplicas vibrônicas se combinam, e a dependência com espessura e polarização é uma ferramenta diagnóstica poderosa. A espessura, medida por AFM, aparece como parâmetro de controle quase tão importante quanto a composição.",
+     "Para a modelagem teórica e computacional, o artigo aponta várias oportunidades. Energias de fônon, padrões de deslocamento e acoplamentos éxciton-fônon calculados por primeiros princípios poderiam substituir as escolhas baseadas em coincidência de energia, fornecendo pesos de Franck-Condon e valores de Z_R com base microscópica. Uma descrição de BSE com acoplamento a fônons, combinada com eletrodinâmica de lâmina, permitiria testar se as réplicas têm força de oscilador suficiente para os anticruzamentos propostos. Do lado experimental, os testes mais decisivos seriam reflectância resolvida em ângulo para medir E(k) diretamente, dependência com temperatura e experimentos resolvidos no tempo que mostrem coerência na escala do período do fônon.",
+     "Em perspectiva mais ampla, a demonstração de estados que acoplam o visível ao THz em materiais moles e processáveis por solução se conecta a propostas de controle de propriedades de materiais por cavidades e a interfaces entre óptica e vibrações. O trabalho ainda precisa de confirmação independente, mas oferece um sistema concreto e um arcabouço de modelagem claro para essas questões."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Polariton de éxciton",
+    "def": "Estado híbrido luz-matéria formado quando um modo fotônico e um éxciton se acoplam mais rápido do que perdem coerência."
+   },
+   {
+    "termo": "Desdobramento de Rabi",
+    "def": "Separação em energia entre os ramos polaritônicos superior e inferior na ressonância; vale 2g no modelo de dois níveis."
+   },
+   {
+    "termo": "Auto-hibridização",
+    "def": "Acoplamento forte em que o próprio cristal emissor, com faces planas e paralelas, forma a cavidade óptica."
+   },
+   {
+    "termo": "Banda de Reststrahlen excitônica",
+    "def": "Janela entre E_T e E_L em que a parte real da permissividade é negativa; a luz não se propaga e a reflectância é alta."
+   },
+   {
+    "termo": "Coeficientes de Hopfield",
+    "def": "Pesos ao quadrado das componentes fotônica e excitônica (ou de réplicas) num autoestado polaritônico."
+   },
+   {
+    "termo": "Réplica de fônon (vibrônica)",
+    "def": "Transição excitônica deslocada de um ou mais quanta de fônon, resultado do acoplamento éxciton-fônon."
+   },
+   {
+    "termo": "Progressão polarônica",
+    "def": "Série de transições vibrônicas associada a um éxciton polarônico, que molda a resposta óptica de perovskitas 2D."
+   },
+   {
+    "termo": "Fonoriton",
+    "def": "Quasipartícula de mistura coerente de fóton, éxciton e fônon, quando a separação polaritônica casa com a energia do fônon."
+   },
+   {
+    "termo": "Método da matriz de espalhamento (SMM)",
+    "def": "Cálculo da reflectância e transmitância de multicamadas a partir dos índices complexos e espessuras."
+   },
+   {
+    "termo": "Linha de Fano",
+    "def": "Forma de linha assimétrica gerada pela interferência entre uma ressonância discreta e um contínuo ou ressonância larga."
+   }
+  ],
+  "perguntas": [
+   "Sem medida direta de k, até que ponto a dispersão E(k) e as posições dos anticruzamentos são independentes dos modelos usados? Que experimento resolvido em ângulo seria decisivo?",
+   "Um desdobramento de ~10 meV com largura excitônica Γ ≈ 16,9 meV satisfaz um critério razoável de acoplamento forte? Que larguras deveriam ser comparadas no caso do fonoriton?",
+   "Com nove modos Raman entre 10 e 41 meV, como distinguir uma coincidência de energias de uma atribuição física robusta? Quais testes (temperatura, isótopos, cátion orgânico) ajudariam?",
+   "Como cálculos de primeiros princípios (fônons, acoplamento éxciton-fônon, BSE com réplicas) poderiam fornecer os pesos de Franck-Condon e o acoplamento Z_R de forma microscópica?",
+   "A estrutura fina do éxciton de borda é uma explicação alternativa plausível para os mínimos adicionais? O que a dependência com polarização realmente discrimina?",
+   "Que assinatura temporal (por exemplo, oscilações coerentes na frequência do fônon) seria necessária para chamar esses estados de fonoritons sem ambiguidade?"
+  ]
+ },
+ "en": {
+  "subtitulo": "2D PEA2PbI4 microcrystals act as their own cavities and show, in 4 K reflectance, fine splittings attributed to phonon-dressed polaritons and phonoritons.",
+  "em_uma_frase": "In 2D perovskite microcrystals that are simultaneously emitter and cavity, when the splitting between polariton branches matches the energy of an optical phonon an extra splitting of about 10 meV appears, which the authors interpret as the first observation of phonoritons in a single-material system.",
+  "numeros": [
+   {
+    "valor": "360 meV",
+    "rotulo": "primary Rabi splitting (cavity × band-edge exciton)"
+   },
+   {
+    "valor": "37 meV",
+    "rotulo": "phonon energy used for the vibronic replica X1 in the 2.5 µm crystal"
+   },
+   {
+    "valor": "~10 meV",
+    "rotulo": "splitting of the reflectance dip near 2.38 eV in the 200 nm crystal"
+   },
+   {
+    "valor": "10.3 meV",
+    "rotulo": "lowest Raman mode, used in the phonoriton Hamiltonian"
+   },
+   {
+    "valor": "4 K",
+    "rotulo": "temperature of the micro-reflectance, PL and Raman measurements"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "When an exciton, that is, an electron-hole pair bound by the Coulomb interaction, exchanges energy with an optical cavity mode faster than either loses coherence, the two stop being independent states and mix into new eigenstates: <b>exciton polaritons</b>. The classic experimental signature is the avoided crossing in the dispersion E(k): where the cavity photon energy would cross the exciton energy, two branches appear, the lower polariton (LP) and the upper polariton (UP), separated by the <b>Rabi splitting</b>. The photon and exciton weights in each branch are given by the <b>Hopfield coefficients</b>, which vary continuously with the detuning Δ(k) between photon and exciton. The minimal model is a 2×2 Jaynes-Cummings (or coupled-oscillator) Hamiltonian with the bare energies on the diagonal and the coupling g off-diagonal; the splitting at resonance is 2g.",
+     "Two-dimensional lead-halide perovskites such as (PEA)2PbI4 (PEPI, with PEA = phenethylammonium) are natural quantum wells: planes of PbI6 octahedra separated by layers of organic cations. Quantum confinement and the strong dielectric contrast between the inorganic and organic layers lead to exciton binding energies of hundreds of meV, large oscillator strengths and high refractive indices. These properties make PEPI a natural candidate for room-temperature strong light-matter coupling, and the literature cited by the authors indeed reports Rabi splittings of several hundred meV.",
+     "A special feature of this system is <b>self-hybridization</b>. A crystal with flat, parallel faces acts by itself as a Fabry-Pérot cavity: light reflects at the top and bottom faces, and the very material that hosts the excitons defines the photonic modes. No Bragg mirror or external cavity is needed. The consequence is that the dispersion of the material's refractive index, which is strongly nonlinear near the gap, enters the cavity physics directly. Near the exciton resonance, the real part of the permittivity ε(E) rises, then changes sign and becomes negative in a narrow energy window between the transverse energy E_T and the longitudinal energy E_L of the exciton. By analogy with the Reststrahlen band of optical phonons in the infrared, this window has been called the <b>excitonic Reststrahlen band</b>: there, light does not propagate in the material, reflectance is high and emission is suppressed.",
+     "The third ingredient is phonons. The lattice of 2D perovskites is soft, with low-energy optical modes (from a few to a few tens of meV) and strong exciton-phonon coupling. This shows up as phonon replicas in absorption and photoluminescence, preferential emission polarization and the formation of exciton polarons; the authors rely in particular on the idea of a <b>polaron vibronic progression</b> (Dyksik et al., 2023), in which the optical response is shaped by a series of phonon-assisted transitions. A <b>phonoriton</b> is the quasiparticle resulting from the coherent mixing of photon, exciton and phonon. The condition for its appearance is that the splitting between polariton states matches a phonon energy and that relaxation times allow coherent coupling. Predictions date back to the 1980s (a 1985 work on CdS is cited), Latini, Rubio and coworkers (2021) computed phonoritons in monolayer h-BN in a cavity, and Kuznetsov et al. (2023) observed phonoritons in an engineered semiconductor microcavity, coupling polariton condensates to externally generated GHz phonons."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The problem tackled by the paper is twofold. The first is spectral interpretation: in PEPI microcrystals that behave as cavities, low-temperature reflectance spectra show narrow dips just above the excitonic Reststrahlen band (for example at 2.387 eV) that a single-Lorentz-oscillator model, however well it fits the Fabry-Pérot fringe pattern, does not reproduce. The question is where these dips come from: fine structure of the band-edge exciton, phonon-assisted transitions, or something more exotic.",
+     "The second is conceptual: to demonstrate phonoritons in a system in which excitons, photons and phonons all belong to the same material. Earlier realizations relied on sophisticated architectures with externally generated phonons. A self-contained system would require, at the same time, polaritons with splittings on the energy scale of optical phonons (tens of meV or less) and strong intrinsic exciton-phonon coupling. 2D perovskites naturally have the latter; the challenge is the former, namely getting two polariton branches separated by an energy comparable to a phonon in a spectral region that is accessible and not blocked by the Reststrahlen band.",
+     "The relevance lies in the fact that a phonoriton connects very distant frequency ranges: visible light and excitons (about 2.4 eV, hundreds of THz) with lattice vibrations in the THz range. This would open the possibility of controlling the visible polaritonic response by manipulating vibrational properties, through pressure, strain, polarization direction or the chemistry of the organic layer, which is exactly the outlook the authors highlight. For those working on first-principles calculations of excitons and phonons in 2D materials, the problem is also interesting because it requires combining descriptions that are usually treated separately: dielectric response, excitonic states, electron-phonon coupling and cavity electrodynamics."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the polaritonics community, the work reinforces the idea that high-quality layered crystals, without any mirror, are complete strong-coupling platforms, with Rabi splittings of hundreds of meV measured directly in reflectance. At the same time, it draws attention to something usually treated as a detail: the fine structure of the spectra near the excitonic edge, which carries information about exciton-phonon coupling and can be read as new hybrid states rather than merely as noise or fitting artifacts.",
+     "For the 2D perovskite community, the paper proposes a bridge between two lines of research that have advanced in parallel: the polaronic and vibronic description of the optical response (replicas, progressions, exciton polarons) and the electrodynamic description (refractive index, excitonic Reststrahlen band, cavity modes). The proposed reading is that vibronic replicas do not merely add peaks to absorption but enter as states that hybridize with the light confined in the crystal itself.",
+     "For modelers, there is a useful methodological lesson: the same set of replicas can be introduced in two ways, as additional oscillators in the dielectric function (used in electromagnetic simulations) or as additional states in an effective Hamiltonian, and the authors show that both yield the same fine structure of the dispersion. This suggests a practical route to connect ab initio calculations (for example phonon energies and absorption spectra with electron-phonon coupling) to cavity observables. Finally, if the phonoriton interpretation is confirmed, the system would be a simple, single-material, solution-processable platform for studying visible-THz coupling."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Samples.</b> PEA2PbI4 powder is synthesized by dissolving PbI2 in a mixture of HI and H3PO2 (the latter to reduce I2 formed by oxidation of HI), adding ethyl acetate and injecting phenethylamine; the powder precipitates immediately, is stirred for at least 3 h, centrifuged, washed and vacuum-dried. The microcrystals are then grown by recrystallization inside an N2 glovebox: the powder is dissolved in acetonitrile, diluted, and toluene is added as antisolvent to bring the solution close to saturation; a 5 µL drop is deposited on a substrate and evaporation is slowed in a covered Petri dish. The result is rectangular microcrystals with very homogeneous thickness and very smooth surfaces, which is precisely the condition for them to act as Fabry-Pérot cavities. Characterization includes X-ray diffraction (reflection pattern characteristic of the layered structure), room-temperature absorption and emission, time-resolved PL by TCSPC, confocal PL imaging and, crucially, atomic force microscopy to measure the thickness of the thin crystals (750, 450 and 200 nm).",
+     "<b>Low-temperature spectroscopy.</b> All central measurements are performed at 4 K in a closed-cycle cryostat, on individual crystals, with a micro-Raman system in backscattering geometry and a 50× long-working-distance objective (NA = 0.82). PL is excited with a 442 nm He-Cd laser at 0.3 µW and dispersed by a 600 lines/mm grating. Reflectance uses the same optical path with a white-light source in place of the laser, collecting from a diffraction-limited spot. Resonant Raman uses the same 442 nm laser at 45 µW, a 2400 lines/mm grating and 0.52 cm⁻¹ resolution, with volume Bragg grating filters to remove plasma lines and three notch filters to suppress the Rayleigh line, which gives access to very low-frequency modes (the first near 82 cm⁻¹). For polarization-resolved measurements, a linear polarizer and a rotatable half-wave plate in the common path simultaneously rotate the incident and collected polarizations, in parallel configuration, aligned with the crystal edges, which correspond to the octahedral lattice directions.",
+     "<b>Refractive index from the fringes.</b> In a 2.5 µm crystal, reflectance shows strong oscillations from 530 to 800 nm that persist up to the band edge (~510 nm) without significant attenuation. At the minima the interference condition n(λ_m) = (m + φ)λ_m / 2d holds, with φ = 0. Since neither the order m nor the thickness d is known a priori, the authors perform an iterative global fit enforcing that the minima are consecutive, starting from n = 1.9 at 780 nm and exploring combinations of lowest order m0 and thickness; the result is d = 2.5 µm and m0 = 13. This discrete set {λ_m, n(λ_m)} underlies the entire subsequent analysis.",
+     "<b>Cauchy-Lorentz dielectric model.</b> Far from the edge the index is described by a Cauchy expansion n_b(λ) = A + B/λ² + C/λ⁴, which defines the background ε_b = n_b². To this background a Lorentz oscillator in energy units is added, ε_ex(E) = ξ(E_L² − E_T²)/(E_T² − E² − iΓE), where E_T is the transverse exciton (pole), E_L the longitudinal one, Γ the damping and ξ a dimensionless factor proportional to the oscillator strength. The complex index is ñ(E) = √ε_tot(E). The fit is done in stages to avoid degeneracies: first all parameters free; then B is fixed at zero (statistically indistinguishable from zero and strongly correlated with A and C); next E_L is fixed because of a strong anticorrelation with the oscillator strength; finally E_T is fixed, leaving A, C, ξ and Γ free, fitted by nonlinear least squares for λ ≥ 490 nm. The final values are A = 1.8719 ± 0.0094, C = (7.115 ± 1.395) × 10⁻³ µm⁴, ξ = 21.65 ± 0.28, Γ = 16.9 meV, E_T = 2.3533 eV and E_L = 2.3591 eV. The correlation matrix shows a 0.886 correlation between ξ and Γ and −0.897 between A and C, which the authors discuss explicitly.",
+     "<b>Electromagnetic validation.</b> With the reconstructed index and the thickness, normal-incidence reflectance is simulated with the scattering matrix method (SMM) and, additionally, with FDTD (Lumerical). In the off-resonant window (550–785 nm) the positions of simulated and measured minima differ with a mean signed error of 1.3 nm, a mean absolute error of 7.9 nm and an RMSE of 9.7 nm, attributed to angular and spatial averaging in a finite-numerical-aperture measurement. In the resonant window (510–550 nm) the overall shape is reproduced, including the high reflectance in the Reststrahlen band, but a dip at ~519 nm (2.387 eV) does not appear in the simulation. This residual is the starting point for the rest of the work.",
+     "<b>From the dielectric dispersion to E(k) and the 2×2 Hamiltonian.</b> From n(λ) one builds k = 2πn/λ and E = hc/λ, directly obtaining a polariton dispersion with a Rabi splitting of 360 meV. To make the hybridization explicit, the authors write a 2×2 Hamiltonian with the bare photon E_b(k) and the exciton E_T. The bare photonic branch comes from the Helmholtz equation in the Cauchy background and is implicit: E_b n_b(E_b) = ħck, solved numerically at each k. The coupling g is not freely fitted: it is derived from the dielectric function itself, neglecting Γ to keep the Hamiltonian Hermitian, expanding f(E) = E n_b(E) around the zero-detuning point and comparing with the characteristic equation (E_b − E)(E_T − E) = g². The result is g ≈ ½ √[ξ(E_L² − E_T²)/(n_b n_g)], evaluated at E_T, with n_g the background group index (1.964). This gives g = 179.6 meV and a splitting of 359.2 meV, consistent with the 360 meV read from the dispersion. The zero-detuning point is k0 ≈ 23.4 µm⁻¹, with LP at 2.174 eV and UP at 2.533 eV.",
+     "<b>Vibronic replicas.</b> To explain the residual dips, the dielectric function gains additional oscillators at E_T + Ω_j (and E_L + Ω_j), with Franck-Condon-inspired weights. The energies Ω_j are not free parameters: they come from the resonant Raman spectrum, whose peaks were identified automatically (10.3, 12.6, 17.4, 20.5, 24.2, 29.9, 33.1, 36.9 and 41.0 meV). The main text uses a replica at 37 meV in a 3×3 Hamiltonian (photon, X0, X1, with no direct exciton-exciton coupling); the supplementary material uses a non-Hermitian 4×4 version with replicas at 24.2 and 36.9 meV and complex linewidths, and shows that the dispersions obtained by SMM with the extended dielectric function and by the Hamiltonian eigenvalues coincide. The assignment to phonon replicas is supported by experimental arguments: the dips follow the ~3 meV shift of the Reststrahlen band edge between the two orthogonal linear polarizations, as expected if the additional oscillator is tied to the fundamental exciton; and the phonon energy must exceed about 30 meV, the width of the Reststrahlen band, for the transition not to be damped.",
+     "<b>Reduced Hamiltonians and the phonoriton.</b> To analyze the anticrossing between the UP and the middle polariton (MP), the authors project the problem onto a reduced basis: the already hybridized UP(0) of the 2×2 model and the replica X1. The effective coupling is G1(k) = g1 C_UP(0)(k), i.e. the photon-replica coupling weighted by the photonic amplitude of the upper polariton, which makes it k-dependent. Compared with the full model, the effective model differs by at most about 2.4 meV over 10–25 µm⁻¹. Finally, for the thin crystals, they build a 2×2 phonoriton Hamiltonian in the basis {|UP, 0 phonon⟩, |MP, 1 phonon⟩}, with the MP energy shifted by ħω_R = 10.3 meV (the lowest Raman mode) and a real, k-independent phenomenological coupling Z_R; the splitting at the crossing is 2|Z_R|. Phonon momentum transfer is neglected and the phonon energy is treated as dispersionless."
+    ],
+    "itens": [
+     {
+      "nome": "Material and growth",
+      "detalhe": "PEA2PbI4 (PEPI) rectangular microcrystals by antisolvent recrystallization (acetonitrile/toluene) in an N2 glovebox; thicknesses of 2.5 µm, 1 µm, 750, 450 and 200 nm (AFM)."
+     },
+     {
+      "nome": "Micro-reflectance and micro-PL",
+      "detalhe": "4 K, closed-cycle cryostat, 50× NA 0.82 objective, backscattering; PL with He-Cd 442 nm at 0.3 µW, 600 l/mm grating; reflectance with white light; parallel linear polarization rotated by a half-wave plate."
+     },
+     {
+      "nome": "Resonant Raman",
+      "detalhe": "442 nm, 45 µW, 2400 l/mm grating, 0.52 cm⁻¹ resolution, Bragg and notch filters; peaks between 10.3 and 41.0 meV identified automatically."
+     },
+     {
+      "nome": "Fabry-Pérot inversion",
+      "detalhe": "n(λ_m) = mλ_m/2d at the minima; global fit with consecutive minima; d = 2.5 µm, m0 = 13, starting n = 1.9 at 780 nm."
+     },
+     {
+      "nome": "Cauchy-Lorentz model",
+      "detalhe": "Sequential fit with B = 0, E_L and E_T fixed; A = 1.8719, C = 7.115×10⁻³ µm⁴, ξ = 21.65, Γ = 16.9 meV, E_T = 2.3533 eV, E_L = 2.3591 eV; λ ≥ 490 nm."
+     },
+     {
+      "nome": "SMM and FDTD",
+      "detalhe": "Normal-incidence reflectance simulation; off resonance: ME 1.3 nm, MAE 7.9 nm, RMSE 9.7 nm in the dip positions."
+     },
+     {
+      "nome": "Effective Hamiltonians",
+      "detalhe": "2×2 (g = 179.6 meV derived from the dielectric function), 3×3 with a 37 meV replica, non-Hermitian 4×4 with replicas at 24.2 and 36.9 meV, reduced 2×2 with G1(k) = g1 C_UP(0)(k), and 2×2 phonoriton with ħω_R = 10.3 meV and phenomenological Z_R."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work builds directly on two recent publications on PEPI that introduced the notion of a visible-frequency excitonic Reststrahlen band (Pfeufer et al., 2026) and revisited the optical response of 2D perovskites beyond the purely excitonic picture (Surrente et al., 2026). Both discuss how the abrupt dielectric dispersion near the gap reorganizes the optical response of thick slabs, and the former already considered exciton fine structure as a possible origin of additional features. The present paper inherits this framework, confirms the Reststrahlen band with its own data (including PL suppression in PEA2PbBr4, with a cutoff at 3.02 eV) and sets itself apart by proposing a vibronic origin for the residual dips.",
+     "In the line of self-hybridized polaritons, earlier works (for example Anantharaman et al., 2024, and Cai et al., 2026) already showed Rabi splittings of hundreds of meV in layered perovskite crystals; the 360 meV obtained here is in line with that literature, so the photon-exciton coupling part is essentially a well-quantified confirmation of the state of the art. The novel contribution lies in the subsequent layers of the analysis.",
+     "In the phonoriton line, the comparison is with the theoretical proposal in h-BN by Latini et al. (2021) and with the demonstration in GaAs microcavities with GHz phonons by Kuznetsov et al. (2023). The claimed difference is that here all ingredients come from the same crystal, and that the phonons involved are optical, in the THz range, rather than externally injected GHz acoustic phonons. On the perovskite physics side, the interpretation is anchored in the polaron vibronic progression model of Dyksik et al. (2023) and in earlier work by the same group on phonon directionality and emission polarization, which justify reading the sequence of Raman peaks as a progression.",
+     "It is also worth situating the work methodologically: reconstructing the refractive index from reflectance fringes is a classic thin-film technique, and using coupled-oscillator Hamiltonians with Hopfield coefficients is standard in polaritonics. What is less common is the explicit derivation of the coupling g from the Lorentz oscillator parameters and the background group index, and the cascaded construction of reduced Hamiltonians (polariton with replica, then polariton with phonon-dressed polariton)."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The first result is that PEPI microcrystals are exceptionally good Fabry-Pérot cavities: the reflectance of a 2.5 µm crystal shows a very large number of fringes from 530 to 800 nm, persisting up to the band edge. From them the authors reconstruct a complete n(λ) dispersion and a complex dielectric function whose real part becomes negative in a narrow window between E_T = 2.3533 eV and E_L = 2.3591 eV, the excitonic Reststrahlen band. The SMM simulation with this index reproduces the fringes and the high reflectance in the band well; PL is suppressed in this region. Polarized PL also shows a 2–3 meV shift between the orthogonal in-plane directions (exciton fine structure) and a weaker PL replica red-shifted by about 30 meV (2.316 eV), assigned to phonon-assisted transitions.",
+     "The second result is the characterization of the primary strong coupling. The E(k) dispersion derived from the index shows a 360 meV Rabi splitting centered at k0 ≈ 23.4 µm⁻¹. The 2×2 Hamiltonian, with g computed independently from the dielectric parameters (179.6 meV), reproduces this value (359.2 meV) and shows that its two eigenvalues coincide with the two branches of the real dielectric dispersion. This is a convincing internal check that the electromagnetic description and the coupled-oscillator description contain the same physics.",
+     "The third result is the explanation of the residual dips by vibronic replicas. Including in the dielectric function oscillators shifted by the phonon energies measured by resonant Raman, the SMM simulation now reproduces the dip at ~2.39 eV that the single-oscillator model missed. In the 3×3 Hamiltonian (photon, X0 and replica X1 at E_T + 37 meV) a third branch appears, the middle polariton, essentially excitonic, together with an additional anticrossing between UP and MP. The UP-MP separation lies between 8 and 50 meV for k < 20 µm⁻¹, precisely the range of phonon energies measured by Raman. The Hopfield analysis shows the LP going from photonic to excitonic (X0), the MP going from X0 to X1, and the UP going from phonon-dressed to photonic character, passing through a purely excitonic stretch. The non-Hermitian 4×4 model of the supplementary material, with replicas at 24.2 and 36.9 meV, produces two secondary anticrossings at 2.3776 and 2.3902 eV (~521.5 and 518.8 nm) and coincides with the dispersion obtained from the extended dielectric model.",
+     "The fourth result is the reinterpretation of the UP-MP anticrossing as the interaction between an already formed polariton and a phonon-dressed replica. The reduced Hamiltonian with G1(k) = g1 C_UP(0)(k) reproduces the branches of the full model (maximum difference of ~2.4 meV between 10 and 25 µm⁻¹ in the supplementary version) and explains why this anticrossing occurs at much smaller k than the cavity-exciton resonance: UP(0) can reach the replica energy even when the bare photon is still strongly detuned. The authors call these states <b>phonon-dressed polaritons</b>.",
+     "The fifth result, and the strongest in terms of claims, comes from the series of thin crystals. Reducing the thickness from 750 to 450 and 200 nm, the fundamental Fabry-Pérot mode approaches the exciton and, in the 200 nm crystal, the reflectance below the edge shows a single minimum with a Fano line shape, a sign of strong resonance with the exciton. The dip near 2.38 eV, single in the 750 and 450 nm crystals (and red-shifting with decreasing thickness), splits in two in the 200 nm crystal, with a separation of ~10 meV. The authors model this with a phonoriton Hamiltonian: the MP shifted by one quantum of the lowest Raman phonon (10.3 meV) crosses the UP near k_c ≈ 10.5 µm⁻¹ and E_c ≈ 2.38 eV, and a coupling Z_R opens the anticrossing. For this crystal, the replica generating the MP is taken at E_T + 17.4 meV (third peak of the Raman progression), justified by the narrowing of the Reststrahlen band in thin crystals, which no longer damps lower-energy replicas, and the computed UP-MP separation coincides with the 10.3 meV of the phonon. A second set of crystals from a different synthesis shows the same splitting of the dip at 2.38–2.39 eV.",
+     "The final picture has three levels: a primary Rabi splitting of 360 meV (UP(0)–LP(0), at 23.4 µm⁻¹); a secondary splitting with a minimum separation of about 10 meV at 10.5 µm⁻¹, between UP(0) and the replica X1, which generates the UP and MP branches; and a ternary splitting of about 9 meV between the UP and the phonon-dressed MP, possible only when the UP-MP separation matches the phonon energy. The latter is what the authors identify as a phonoriton."
+    ],
+    "itens": [
+     {
+      "nome": "Self-hybridized cavity",
+      "detalhe": "Fabry-Pérot fringes from 530 to 800 nm in a 2.5 µm crystal; d = 2.5 µm and m0 = 13 from the global fit; SMM with 1.3 nm mean error in dip positions."
+     },
+     {
+      "nome": "Excitonic Reststrahlen band",
+      "detalhe": "Re ε < 0 between E_T = 2.3533 eV and E_L = 2.3591 eV; PL suppressed; in PEA2PbBr4 a PL cutoff at 3.02 eV."
+     },
+     {
+      "nome": "Primary Rabi splitting",
+      "detalhe": "360 meV from the dispersion; 359.2 meV from the 2×2 Hamiltonian with g = 179.6 meV derived from the dielectric function; k0 ≈ 23.4 µm⁻¹."
+     },
+     {
+      "nome": "Vibronic replicas",
+      "detalhe": "Dip at ~2.39 eV reproduced with oscillators at E_T + 24.2 and + 36.9 meV (Raman); dips follow the ~3 meV polarization shift."
+     },
+     {
+      "nome": "Phonon-dressed polaritons",
+      "detalhe": "3×3 Hamiltonian yields an MP branch; UP-MP separation of 8–50 meV for k < 20 µm⁻¹; reduced model with G1(k) = g1 C_UP(0)(k)."
+     },
+     {
+      "nome": "Phonoriton",
+      "detalhe": "200 nm crystal: dip near 2.38 eV splits by ~10 meV; modeled with MP + 10.3 meV crossing UP at k ≈ 10.5 µm⁻¹; ternary splitting of ~9 meV."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that PEPI microcrystals act as self-hybridized cavities that sustain a hierarchy of polariton states. Photon-exciton coupling explains the excitonic Reststrahlen band and the overall shape of the dispersion, but the well-defined dips at the edge can only be understood by including additional coupling to phonon-dressed excitons and, in a further step, to phonon-dressed polaritons.",
+     "The effective-Hamiltonian approach, built consistently with the dielectric function extracted from experiment, is presented as the tool that makes the three-particle interaction (photons, excitons and phonons) explicit and allows the character of each branch to be quantified via Hopfield coefficients. Under the condition that the separation between polariton branches matches the energy of an optical phonon, an additional splitting is observed which the authors attribute to phonoritons, claimed as the first such observation in a single-material cavity system.",
+     "As an outlook, they suggest that the visible polaritonic response could be tuned by engineering the vibrational properties of the microcrystals, for example via pressure, strain, polarization directionality or specific design of the organic layers."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The most important limitation is that the wavevector k is not measured directly. There is no angle-resolved reflectance or Fourier-space imaging; the E(k) dispersion is built from n(λ) via k = 2πn/λ, and for the upper-branch points the k value was chosen to fit the UP dispersion. The quoted anticrossing positions (23.4, 14.5, 10.5 µm⁻¹) are therefore model properties, not direct observables. The experimental evidence for each level of the hierarchy consists of dips in near-normal-incidence reflectance spectra, and the assignment to specific hybrid states depends on the chain of models.",
+     "The splitting attributed to the phonoriton is about 10 meV, whereas the fitted damping of the fundamental exciton is Γ ≈ 16.9 meV. The Hamiltonians used for the phonoriton are Hermitian and the coupling Z_R is phenomenological and k-independent, with no microscopic estimate of its value from the exciton-phonon coupling strength. A quantitative strong-coupling criterion (splitting compared with the linewidths of the states involved) is therefore missing, and so is any time-domain or coherence measurement showing that the mixing is coherent, which is part of the very definition of a phonoriton given by the authors. Phonon momentum transfer is also neglected.",
+     "There is some freedom in the choice of phonon energies. The Raman spectrum has nine peaks between 10.3 and 41.0 meV; the main text uses 37 meV for the 2.5 µm crystal, the supplementary material uses 24.2 and 36.9 meV in a 4×4 model (with shifted X_n labeling), the 200 nm crystal uses a replica at 17.4 meV and the phonoriton uses 10.3 meV. Each choice has a physical rationale (width of the Reststrahlen band, coincidence with the UP-MP separation), but with so many modes available and linewidths of a few meV, energy coincidence is a weaker argument than it would be with a single dominant mode. The authors themselves acknowledge that additional dips could also be modeled simply with more excitonic replicas, and that the dielectric model does not specify the physical nature of the additional oscillators (exciton fine structure is a cited alternative).",
+     "There are small internal inconsistencies to note: the UP-MP anticrossing is placed at ~14.5 µm⁻¹ in one passage and the secondary splitting at 10.5 µm⁻¹ in the summary, and the ternary splitting appears as ~10 meV in the figure and 9 meV in the summary. This does not invalidate the conclusions but suggests caution when quoting values. Moreover, all measurements are at 4 K and on few crystals (although a second batch reproduces the dip splitting), without temperature dependence, which would be a natural test of phonon involvement (populations and linewidths change with T). This is a preprint, not yet peer reviewed."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "If the interpretation holds, the work opens a very simple platform for studying the mixing of excitations of very different energies: a solution-grown crystal, without mirrors, in which thickness tunes the cavity mode relative to the exciton and intrinsic exciton-phonon coupling provides the third ingredient. Engineering the organic layer, which changes the phonon spectrum and the exciton-phonon coupling, would also become a tool for polariton engineering.",
+     "For 2D perovskite spectroscopy, the practical message is that fine structures near the edge in reflectance spectra of thick or thin crystals should not be read only as excitonic fine structure or noise: the cavity formed by the crystal itself, the Reststrahlen band and the vibronic replicas combine, and the dependence on thickness and polarization is a powerful diagnostic. Thickness, measured by AFM, emerges as a control parameter almost as important as composition.",
+     "For theoretical and computational modeling, the paper points to several opportunities. Phonon energies, displacement patterns and exciton-phonon couplings computed from first principles could replace choices based on energy coincidence, providing Franck-Condon weights and values of Z_R with a microscopic basis. A BSE description with phonon coupling, combined with slab electrodynamics, would make it possible to test whether the replicas have enough oscillator strength for the proposed anticrossings. On the experimental side, the most decisive tests would be angle-resolved reflectance to measure E(k) directly, temperature dependence, and time-resolved experiments showing coherence on the timescale of the phonon period.",
+     "In a broader perspective, demonstrating states that couple the visible to the THz in soft, solution-processable materials connects to proposals for cavity control of material properties and to interfaces between optics and vibrations. The work still needs independent confirmation, but it offers a concrete system and a clear modeling framework for these questions."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Exciton polariton",
+    "def": "Hybrid light-matter state formed when a photonic mode and an exciton couple faster than they lose coherence."
+   },
+   {
+    "termo": "Rabi splitting",
+    "def": "Energy separation between upper and lower polariton branches at resonance; equals 2g in the two-level model."
+   },
+   {
+    "termo": "Self-hybridization",
+    "def": "Strong coupling in which the emitting crystal itself, with flat parallel faces, forms the optical cavity."
+   },
+   {
+    "termo": "Excitonic Reststrahlen band",
+    "def": "Window between E_T and E_L where the real part of the permittivity is negative; light does not propagate and reflectance is high."
+   },
+   {
+    "termo": "Hopfield coefficients",
+    "def": "Squared weights of the photonic and excitonic (or replica) components in a polariton eigenstate."
+   },
+   {
+    "termo": "Phonon (vibronic) replica",
+    "def": "Excitonic transition shifted by one or more phonon quanta, resulting from exciton-phonon coupling."
+   },
+   {
+    "termo": "Polaron progression",
+    "def": "Series of vibronic transitions associated with an exciton polaron, shaping the optical response of 2D perovskites."
+   },
+   {
+    "termo": "Phonoriton",
+    "def": "Quasiparticle of coherent mixing of photon, exciton and phonon, arising when a polariton splitting matches the phonon energy."
+   },
+   {
+    "termo": "Scattering matrix method (SMM)",
+    "def": "Calculation of reflectance and transmittance of multilayers from complex indices and thicknesses."
+   },
+   {
+    "termo": "Fano line shape",
+    "def": "Asymmetric line shape generated by interference between a discrete resonance and a continuum or broad resonance."
+   }
+  ],
+  "perguntas": [
+   "Without a direct measurement of k, to what extent are the E(k) dispersion and the anticrossing positions independent of the models used? What angle-resolved experiment would be decisive?",
+   "Does a ~10 meV splitting with an excitonic linewidth Γ ≈ 16.9 meV satisfy a reasonable strong-coupling criterion? Which linewidths should be compared in the phonoriton case?",
+   "With nine Raman modes between 10 and 41 meV, how can an energy coincidence be distinguished from a robust physical assignment? Which tests (temperature, isotopes, organic cation) would help?",
+   "How could first-principles calculations (phonons, exciton-phonon coupling, BSE with replicas) provide the Franck-Condon weights and the coupling Z_R microscopically?",
+   "Is band-edge exciton fine structure a plausible alternative explanation for the additional dips? What does the polarization dependence actually discriminate?",
+   "What time-domain signature (for example, coherent oscillations at the phonon frequency) would be needed to call these states phonoritons unambiguously?"
+  ]
+ }
+}

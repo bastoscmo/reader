@@ -1,43 +1,43 @@
 {
- "semana": "2026-12-14",
- "gerado": "2026-12-14",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
  "titulo": {
-  "pt": "Perovskitas no volume, ML na estrutura",
-  "en": "Perovskites in volume, ML in the structure"
+  "pt": "Catálise no feed, éxcitons na seleção",
+  "en": "Catalysis in the feed, excitons in the picks"
  },
  "resumo": {
-  "pt": "O feed da semana foi puxado por perovskitas e células solares, que fazem de óptica e energia os temas com mais artigos. Por baixo do volume, o ML aparece como ferramenta transversal, e os alótropos de carbono seguem pequenos no feed mas fortes na seleção.",
-  "en": "This week's feed was driven by perovskites and solar cells, which make optics and energy the topics with the most papers. Beneath the volume, ML shows up as a cross-cutting tool, and carbon allotropes remain small in the feed but strong among the picks."
+  "pt": "Catálise e energia chegou a quase metade do feed da semana, ainda puxada por perovskitas e células solares. A seleção foi para outro lado: 13 dos 20 escolhidos tocam óptica e éxcitons, e métodos DFT ganharam espaço no feed.",
+  "en": "Catalysis and energy reached almost half of this week's feed, still driven by perovskites and solar cells. The picks went another way: 13 of the 20 touch optics and excitons, and DFT methods gained ground in the feed."
  },
  "leituras": [
   {
    "titulo": {
-    "pt": "Perovskita é a palavra da semana",
-    "en": "Perovskite is the word of the week"
+    "pt": "Quase metade é catálise e energia",
+    "en": "Almost half is catalysis and energy"
    },
    "texto": {
-    "pt": "“Perovskite”, “solar” e “cells” são as palavras mais frequentes nos títulos, e o par óptica + energia é o que mais aparece junto. Boa parte disso é dispositivo e interface; o que interessa ao grupo são os trabalhos com cálculo de gap, éxcitons e defeitos.",
-    "en": "“Perovskite”, “solar” and “cells” are the most frequent words in titles, and optics + energy is the pair that shows up together most often. Much of it is devices and interfaces; what matters to the group are the papers with gap, exciton and defect calculations."
+    "pt": "Catálise e energia aparece em 47% dos 570 artigos da semana, contra 40% na anterior. “Perovskite”, “solar” e “cells” seguem no topo das palavras dos títulos, e “oxygen” e “photocatalytic” entraram na lista.",
+    "en": "Catalysis and energy appears in 47% of the week's 570 papers, versus 40% the week before. “Perovskite”, “solar” and “cells” remain the top title words, and “oxygen” and “photocatalytic” joined the list."
    }
   },
   {
    "titulo": {
-    "pt": "ML deixou de ser tema e virou ferramenta",
-    "en": "ML stopped being a topic and became a tool"
+    "pt": "Éxcitons dominam a seleção",
+    "en": "Excitons dominate the picks"
    },
    "texto": {
-    "pt": "Os artigos de ML aparecem espalhados: junto de catálise, de 2D e de métodos. A conversa mudou de “um modelo novo” para “quando confiar no modelo”, com adaptação de potenciais, filtros de anomalia e incerteza.",
-    "en": "ML papers are spread out: alongside catalysis, 2D and methods. The conversation has moved from “a new model” to “when to trust the model”, with potential adaptation, anomaly filters and uncertainty."
+    "pt": "No feed, óptica e éxcitons caiu de 42% para 35%. Na seleção foi o contrário: 13 dos 20 escolhidos, contra 7 na semana passada. Blindagem em 2D, éxcitons intercamada, condensados e polaritons formaram um bloco coerente.",
+    "en": "In the feed, optics and excitons fell from 42% to 35%. Among the picks it went the other way: 13 of 20, versus 7 last week. 2D screening, interlayer excitons, condensates and polaritons formed a coherent block."
    }
   },
   {
    "titulo": {
-    "pt": "Carbono: pouco volume, muita escolha",
-    "en": "Carbon: low volume, many picks"
+    "pt": "Métodos DFT em alta",
+    "en": "DFT methods on the rise"
    },
    "texto": {
-    "pt": "Alótropos de carbono são só cerca de 3% do feed, mas renderam três escolhidos. É o tipo de tema em que o filtro do grupo pesa mais que a moda do momento.",
-    "en": "Carbon allotropes are only about 3% of the feed, but yielded three picks. It is the kind of topic where the group's filter weighs more than the trend of the moment."
+    "pt": "Métodos DFT passaram de 17% para 23% do feed, e o par 2D + métodos DFT é o terceiro mais comum. O par mais frequente continua sendo catálise com óptica, sinal de fotocatálise e células solares.",
+    "en": "DFT methods went from 17% to 23% of the feed, and 2D + DFT methods is the third most common pair. The most frequent pair is still catalysis with optics, a sign of photocatalysis and solar cells."
    }
   }
  ],
@@ -45,34 +45,34 @@
   {
    "sinal": "forte",
    "titulo": {
-    "pt": "Potenciais universais como infraestrutura",
-    "en": "Universal potentials as infrastructure"
+    "pt": "Geometria quântica no cálculo de éxcitons",
+    "en": "Quantum geometry in exciton calculations"
    },
    "texto": {
-    "pt": "CHGNet e campos de força universais já aparecem como etapa padrão em fluxos de descoberta. O próximo passo provável é tratar a confiabilidade: quando aceitar, corrigir ou recalcular com DFT.",
-    "en": "CHGNet and universal force fields already appear as a standard step in discovery workflows. The likely next step is reliability: when to accept, correct or recompute with DFT."
+    "pt": "A métrica quântica entrou na blindagem de Keldysh, e o empilhamento já é variável de projeto em bicamadas. A tendência é que modelos de éxcitons em 2D passem a carregar a geometria das bandas, não só energias e massas.",
+    "en": "The quantum metric entered Keldysh screening, and stacking is already a design variable in bilayers. 2D exciton models are likely to start carrying band geometry, not just energies and masses."
    }
   },
   {
    "sinal": "medio",
    "titulo": {
-    "pt": "Torção como variável de projeto",
-    "en": "Twist as a design variable"
+    "pt": "Validação de potenciais universais",
+    "en": "Validating universal potentials"
    },
    "texto": {
-    "pt": "Moiré e torção apareceram em óptica não linear, polaritons e transporte de spin na mesma semana. Se continuar, vale acompanhar métodos que escalam para supercélulas grandes, como tight-binding a partir de DFT.",
-    "en": "Moiré and twist showed up in nonlinear optics, polaritons and spin transport in the same week. If it continues, methods that scale to large supercells, such as DFT-based tight-binding, are worth following."
+    "pt": "Pela segunda semana, o tema do ML é confiança: potenciais universais acertam energias de superfície mas erram fases, e modelos de perovskita perdem precisão quando o teste é honesto. Deve crescer a oferta de benchmarks fora do volume.",
+    "en": "For a second week, the ML theme is trust: universal potentials get surface energies right but phases wrong, and perovskite models lose accuracy under honest testing. Expect more benchmarks beyond bulk."
    }
   },
   {
-   "sinal": "medio",
+   "sinal": "fraco",
    "titulo": {
-    "pt": "Catálise guiada por descritores",
-    "en": "Descriptor-driven catalysis"
+    "pt": "Catalisadores medidos em operação",
+    "en": "Catalysts measured in operation"
    },
    "texto": {
-    "pt": "Aglomerados ancorados, redes TM–N4 e ML interpretável apontam para regras gerais em vez de caso a caso. A redução de CO2 e as reações de oxigênio e hidrogênio são os alvos mais citados.",
-    "en": "Anchored clusters, TM–N4 frameworks and interpretable ML point to general rules instead of case by case. CO2 reduction and oxygen and hydrogen reactions are the most cited targets."
+    "pt": "LaNiO3 operando, átomos isolados que migram com o gás e perovskitas sob luz no STM sugerem uma mudança do retrato estático para o material funcionando. Ainda são poucos artigos, mas é um caminho natural para o cálculo acompanhar.",
+    "en": "Operando LaNiO3, single atoms that migrate with gas, and perovskites under light in the STM suggest a shift from the static snapshot to the working material. Still few papers, but a natural path for calculations to follow."
    }
   }
  ]

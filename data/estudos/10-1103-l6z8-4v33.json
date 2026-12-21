@@ -1,0 +1,472 @@
+{
+ "id": "10.1103/l6z8-4v33",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2607.06159",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Uma monocamada Janus intercalada em grafeno bicamada desacopla as folhas e lhes dá Rashba de sinais opostos: a direção da corrente de spin passa a ser escolhida pelo gate.",
+  "em_uma_frase": "Em Gr/WSSe/Gr e Gr/MnSSe/Gr, cada folha de grafeno herda um acoplamento Rashba de sinal oposto e fica energeticamente separada da outra, de modo que a conversão carga-spin (efeito Rashba-Edelstein) tem sinal oposto em cada camada e pode ser selecionada por gate.",
+  "numeros": [
+   {
+    "valor": "≈150 meV",
+    "rotulo": "deslocamento entre os pontos de Dirac das duas camadas em Gr/WSSe/Gr (≈15 meV em Gr/MnSSe/Gr)"
+   },
+   {
+    "valor": "−0,309 / +0,490 meV",
+    "rotulo": "λR ajustado para o grafeno de cima e de baixo em Gr/WSSe/Gr (AA)"
+   },
+   {
+    "valor": "3,2×10⁻³ D/Å²",
+    "rotulo": "momento de dipolo por área (DFT) em Gr/WSSe/Gr; 1,5×10⁻⁵ D/Å² em Gr/MnSSe/Gr"
+   },
+   {
+    "valor": "≈0,15ħ e 0,17ħ",
+    "rotulo": "spin no plano médio |⟨S∥⟩| (topo/base) em Gr/WSSe/Gr; só 0,007ħ e 0,034ħ em Gr/MnSSe/Gr"
+   },
+   {
+    "valor": "0,19 meV/Mn",
+    "rotulo": "custo energético da configuração magnética fora do plano em relação à no plano (MnSSe)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "A spintrônica busca usar o spin do elétron, e não apenas sua carga, como portador de informação. Para isso, um material precisa oferecer pelo menos um de dois ingredientes: acoplamento spin-órbita (SOC) apreciável, que liga o spin ao movimento orbital e permite gerar e manipular spins eletricamente, ou ordem magnética, que quebra a simetria de reversão temporal e polariza os portadores. O grafeno é quase o oposto desse perfil: tem mobilidade altíssima e comprimentos de difusão de spin longos justamente porque o carbono é leve e seu SOC intrínseco é da ordem de dezenas de μeV, além de ser não magnético. Ele transporta spins muito bem, mas não sabe criá-los nem controlá-los sozinho.",
+     "A saída que se consolidou na última década é o <b>efeito de proximidade</b> em heteroestruturas de van der Waals. Ao empilhar grafeno sobre uma camada funcional, por exemplo um dicalcogeneto de metal de transição (TMDC) como WSe2 ou WS2, os estados de Dirac do grafeno passam a sentir, por tunelamento virtual para a camada vizinha, um pouco do SOC forte do metal pesado. O resultado é um grafeno cuja estrutura de bandas continua essencialmente a de Dirac, mas com termos de spin novos de escala meV: SOC intrínseco dependente de sub-rede (que gera o chamado <b>valley-Zeeman</b>, λVZ = (λI^A − λI^B)/2, um desdobramento de spin fora do plano de sinal oposto nos vales K e K′), um potencial alternado Δ entre sub-redes A e B e, principalmente, um termo <b>Rashba</b> λR, que existe sempre que a simetria de espelho horizontal (z → −z) é quebrada. A literatura citada pelo artigo, como os trabalhos de Gmitra e Fabian sobre grafeno/TMDC, estabeleceu esse quadro teórico, que foi confirmado experimentalmente por medidas de conversão carga-spin.",
+     "O termo Rashba é o protagonista aqui. Ele acopla o spin ao momento cristalino de forma que, em cada superfície de energia constante, o spin no plano gira ao redor do ponto K: forma-se uma <b>textura de spin</b> com uma <b>quiralidade</b> (sentido horário ou anti-horário) cujo sinal é dado pelo sinal de λR, que por sua vez reflete a direção do campo elétrico efetivo perpendicular à folha. Quando se aplica uma corrente de carga numa direção, a distribuição de Fermi é deslocada e a média dos spins deixa de ser nula, aparecendo uma acumulação de spin transversal à corrente. Esse é o <b>efeito Rashba-Edelstein</b> (REE), proposto por Edelstein em 1990, e sua eficiência é medida por um coeficiente αREE, cujo sinal acompanha a quiralidade da textura.",
+     "Do lado computacional, o fluxo de trabalho padrão nessa subárea é bem estabelecido: calcula-se a heteroestrutura comensurada em DFT com SOC totalmente relativístico, extraem-se bandas e valores esperados de spin perto de K, ajusta-se um Hamiltoniano tight-binding efetivo de grafeno com simetria apropriada (aqui o modelo C3v de Kochan, Irmer e Fabian) e usa-se esse modelo barato para calcular respostas de transporte, como αREE, via fórmula de Kubo. O artigo segue exatamente essa cadeia DFT → modelo → resposta linear, o que é familiar para quem trabalha com DFT em materiais 2D.",
+     "Por fim, as <b>monocamadas Janus</b> são o ingrediente estrutural. Uma Janus é uma camada do tipo MXY em que os dois planos de calcogênio são diferentes (por exemplo, S de um lado e Se do outro em WSSe). Isso quebra a simetria de espelho horizontal da própria camada, cria um dipolo intrínseco fora do plano e reduz a simetria pontual de D3h para C3v. O WSSe já foi sintetizado experimentalmente, e a família MnXY foi proposta teoricamente como antiferromagnetos semicondutores 2D, sendo MnSSe um antiferromagneto do tipo A, com os dois planos de Mn de momentos opostos."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Gerar corrente de spin no grafeno por proximidade já é algo demonstrado. O passo seguinte, necessário para lógica de spin, é <b>controlar a direção</b> dessa corrente de spin, de preferência eletricamente e de forma reversível. O sinal da acumulação de spin gerada pelo REE é fixado pela quiralidade da textura Rashba, e essa quiralidade, por sua vez, é fixada pela direção do campo elétrico efetivo que o substrato impõe. Num sistema grafeno/TMDC convencional esse sinal é determinado pela geometria do empilhamento e não muda durante a operação do dispositivo.",
+     "Uma proposta anterior, citada no artigo e envolvendo o mesmo autor, foi inverter a direção da corrente de spin invertendo a polarização ferroelétrica fora do plano de In2Se3 em uma heteroestrutura grafeno/In2Se3. Isso funciona, mas exige manipular ativamente o ferroelétrico, com os problemas usuais de campos coercivos, fadiga e histerese. A pergunta do artigo é se é possível obter o mesmo resultado de modo mais direto: construir um sistema em que existam, ao mesmo tempo e de forma permanente, duas texturas de quiralidades opostas, e então escolher eletricamente qual delas participa do transporte.",
+     "Há um obstáculo físico claro para fazer isso num grafeno bicamada. Se as duas folhas estiverem acopladas eletronicamente perto do nível de Fermi, seus estados se misturam e o conceito de “textura de cima” e “textura de baixo” perde sentido; além disso, se a estrutura tiver simetria de espelho horizontal ou simetria PT, as contribuições Rashba das duas folhas se cancelam ou ficam proibidas. Trabalhos anteriores do mesmo grupo mostram exatamente esses casos: grafeno bicamada intercalado por MnS (simetria PT, sem desdobramento de spin sem campo aplicado) e por WSe2 (espelho horizontal presente, apenas textura do tipo Ising fora do plano e pontos de Dirac degenerados que hibridizam). O problema, portanto, é encontrar um espaçador que quebre as simetrias certas e, simultaneamente, separe as duas folhas em energia.",
+     "A relevância é dupla. Do ponto de vista de dispositivos, uma plataforma em que a direção da corrente de spin é escolhida por gate, sem materiais ferroelétricos nem campos magnéticos, simplificaria muito a arquitetura de portas lógicas de spin. Do ponto de vista conceitual, o problema obriga a entender com clareza qual simetria controla qual componente da textura de spin, e o que determina o sinal do Rashba induzido por proximidade, questão que tem resposta microscópica limpa no caso de espaçadores com simetria D3h e que o artigo estende ao caso Janus."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de física computacional de materiais 2D, o artigo é um exemplo bem acabado de <b>engenharia de simetria</b> guiada por primeiros princípios. A ideia central é quase “de papel e lápis”: um espaçador com espelho horizontal quebrado gera campos Rashba de sinais opostos nas duas faces, e um dipolo não compensado separa os cones de Dirac. O mérito do trabalho é mostrar, com DFT e modelo ajustado, que esses dois efeitos aparecem com magnitude útil em materiais concretos, e que a separação dos cones é grande o suficiente para que as duas folhas possam ser tratadas como sistemas independentes.",
+     "O trabalho também ilustra um ponto que costuma ser subestimado: em heteroestruturas Janus, o <b>dipolo de interface</b> não é um artefato a corrigir, mas um parâmetro de projeto. No caso de WSSe, o dipolo intrínseco desloca os pontos de Dirac das duas camadas por cerca de 150 meV em sentidos opostos em relação ao nível de Fermi; é esse deslocamento que impede a hibridização das folhas na janela de energia relevante e torna cada camada endereçável separadamente. Para quem faz DFT, isso reforça a necessidade de correção de dipolo e de tratamento cuidadoso do alinhamento de bandas.",
+     "Do lado da spintrônica, o artigo propõe um mecanismo de inversão de sinal que não depende de nenhum grau de liberdade “ativo” (ferroelétrico, magnetização a ser revertida), mas apenas de qual camada é populada. Isso conecta diretamente com experimentos já existentes de conversão carga-spin em grafeno proximizado com gate, citados na introdução, e oferece um alvo experimental concreto: um dispositivo Gr/WSSe/Gr com gate duplo, em que o sinal do sinal medido de REE deveria se inverter ao trocar a camada dopada.",
+     "Por fim, o tratamento do caso magnético (MnSSe) traz uma lição geral útil: o sinal de αREE é fixado pelo Rashba, não pelo sinal da troca. Isso separa claramente os papéis de SOC e magnetismo na conversão carga-spin em grafeno proximizado e estende o mecanismo a espaçadores ferromagnéticos com magnetização fora do plano, ampliando o espaço de materiais candidatos."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O estudo se apoia em três camadas de modelagem encadeadas. A primeira é DFT das heteroestruturas completas. São consideradas duas supercélulas comensuradas: Gr/WSSe/Gr, com célula 4×4 de grafeno (91 átomos, 32 carbonos em cada folha) sobre WSSe com parâmetro de rede de 3,25 Å, exigindo uma deformação de −0,915% no grafeno; e Gr/MnSSe/Gr, com célula 5×5 de grafeno (136 átomos, 50 carbonos por folha) sobre MnSSe com 4,19 Å, exigindo deformação de +2,195% no grafeno. O parâmetro de rede do grafeno de referência é 2,46 Å. Toda a deformação é colocada no grafeno, preservando a Janus. O empilhamento padrão das duas folhas é AA, e o alinhamento comensurado preserva o plano de espelho vertical, de modo que ambas as heteroestruturas têm simetria C3v, que é a simetria que determina quais termos de spin são permitidos.",
+     "Os cálculos usam Quantum ESPRESSO com ondas planas. Para Gr/WSSe/Gr, a relaxação é feita com PBE e pseudopotenciais ONCV SG15 escalar-relativísticos, cortes de 70 Ry (funções de onda) e 280 Ry (densidade), smearing de Methfessel-Paxton de 1 mRy, malha de pontos k 6×6, correção de van der Waals Grimme-D2, 20 Å de vácuo, e limiares de 10⁻⁴ Ry/bohr para forças e 10⁻⁷ Ry para energia. O cálculo autoconsistente com SOC usa ONCV totalmente relativísticos, mesma malha k e convergência de 10⁻⁸ Ry, e a correção de dipolo é aplicada explicitamente para obter corretamente o deslocamento dos pontos de Dirac. Para Gr/MnSSe/Gr, a relaxação usa PBE com PAW, cortes de 55 e 326 Ry e U de Hubbard de 2,3 eV nos orbitais d do Mn; o cálculo relativístico autoconsistente, porém, usa o funcional de Perdew-Zunger (LDA), com correção de dipolo, mesma malha k e convergência de 10⁻⁸ Ry.",
+     "A questão magnética de MnSSe exige uma escolha explícita. A anisotropia magnetocristalina calculada favorece eixo fácil no plano, mas o autor adota a configuração antiferromagnética tipo A com momentos fora do plano como caso-modelo, motivado pela observação experimental de ordem antiferromagnética fora do plano em MnSe monocamada, contrária às previsões teóricas. Para quantificar o custo dessa escolha, compara as energias totais das duas orientações e encontra 0,19 meV por átomo de Mn a favor da configuração no plano, interpretando essa diferença como quase degenerescência e sugerindo que um substrato adequado poderia estabilizar a orientação fora do plano.",
+     "A segunda camada é o <b>modelo tight-binding efetivo</b>. Como a DFT mostra que perto dos pontos de Dirac as duas folhas são praticamente independentes, cada folha é descrita pelo Hamiltoniano de grafeno com simetria C3v: um termo orbital com potencial químico μ, potencial alternado Δ (on-site μ ± Δ nas sub-redes A e B) e hopping de primeiros vizinhos t; um SOC intrínseco de segundos vizinhos com parâmetros dependentes de sub-rede λI^A e λI^B; e um Rashba de primeiros vizinhos com intensidade λR, construído a partir do produto vetorial entre o vetor de Pauli de spin e o vetor de ligação no plano. Para Gr/MnSSe/Gr acrescenta-se um termo de troca de proximidade com parâmetros ΔA e ΔB nas duas sub-redes, acoplado a sz. Cada folha (topo e base) tem seu próprio conjunto de parâmetros. O hopping grafeno–Janus não entra explicitamente: seus efeitos estão absorvidos nos parâmetros efetivos via tunelamento virtual. O acoplamento entre as folhas de grafeno através da Janus é desprezado no caso AA e tratado à parte no Apêndice B para o empilhamento AB.",
+     "O ajuste dos parâmetros é feito simultaneamente às bandas e aos valores esperados de spin da DFT. Em Gr/WSSe/Gr ajusta-se ao longo de kx em torno de K, numa janela de 0,0015 Å⁻¹. Em Gr/MnSSe/Gr o ajuste é feito ao mesmo tempo em K e K′, ao longo de ky, numa janela de 0,003 Å⁻¹. Esse ajuste em dois vales é um detalhe metodológico importante: a troca de proximidade quebra reversão temporal e afeta K e K′ da mesma forma, enquanto o SOC preserva reversão temporal e troca de sinal entre vales; sem os dois vales, seria impossível separar ΔA, ΔB de λI^A, λI^B. Os parâmetros resultantes (Tabela I) são, para WSSe, λR = −0,309 meV (topo) e +0,490 meV (base), com λI de ~1 meV e sinais opostos nas sub-redes; para MnSSe, λR = −0,018 meV (topo) e +0,105 meV (base) e trocas de cerca de +1,28 meV (topo) e −1,51 meV (base).",
+     "A terceira camada é a <b>resposta linear</b>. A acumulação de spin δSy e a densidade de corrente δJx induzidas por um campo E são calculadas pela fórmula de Kubo na formulação de Smrčka-Středa, separada em termos de superfície de Fermi e de mar de Fermi, a partir dos autoestados do modelo tight-binding de cada folha. A desordem entra fenomenologicamente via um alargamento constante γ = ħ/2τ com τ = 10⁻¹⁰ s, e a temperatura eletrônica é kBT = 0,01 meV. A integração em k é feita numa grade quadrada de lado 0,006 Å⁻¹ ao redor de K e K′, com passo de 5×10⁻⁷ Å⁻¹, o que é muito fino e necessário dadas as escalas de energia sub-meV. A eficiência é definida como αREE = (e vF/ħ) δSy/δJx, uma razão adimensional entre spin e corrente calculados no mesmo formalismo. Como αREE é ímpar em EF − μ, o sinal para elétrons e buracos é oposto, e o artigo compara as duas camadas medindo a dopagem a partir do potencial químico de cada uma.",
+     "Para o empilhamento AB (Apêndice B), o modelo passa a ser uma matriz 2×2 em camadas, com um acoplamento intercamadas Hint conservando spin, contendo tunelamento independente de spin ti, uma parte que preserva reversão temporal τi^SO e uma parte que a quebra τi^ex, por sub-rede, ajustado às lacunas de hibridização visíveis na DFT. Nesse caso αREE é resolvido por camada com operadores projetados P OP, de modo que spin e corrente sejam ambos da mesma folha. Nas janelas de energia em que a hibridização abre gap ou gera singularidades de van Hove, a resposta da camada afetada é omitida."
+    ],
+    "itens": [
+     {
+      "nome": "Código DFT",
+      "detalhe": "Quantum ESPRESSO (ondas planas), SOC com pseudopotenciais totalmente relativísticos, correção de dipolo, Grimme-D2, 20 Å de vácuo, malha k 6×6, smearing Methfessel-Paxton de 1 mRy"
+     },
+     {
+      "nome": "Gr/WSSe/Gr",
+      "detalhe": "PBE + ONCV SG15; 70/280 Ry; supercélula 4×4 de grafeno, 91 átomos; deformação do grafeno −0,915%; a(WSSe) = 3,25 Å"
+     },
+     {
+      "nome": "Gr/MnSSe/Gr",
+      "detalhe": "Relaxação PBE + PAW, 55/326 Ry, U = 2,3 eV no Mn; SCF relativística com Perdew-Zunger (LDA); supercélula 5×5, 136 átomos; deformação +2,195%; a(MnSSe) = 4,19 Å; AFM tipo A com momentos fora do plano (escolha de modelo)"
+     },
+     {
+      "nome": "Modelo efetivo",
+      "detalhe": "Tight-binding de grafeno C3v (Kochan-Irmer-Fabian): t, μ, Δ, λI^A, λI^B, λR, mais troca ΔA, ΔB no caso MnSSe; um conjunto independente por folha"
+     },
+     {
+      "nome": "Ajuste",
+      "detalhe": "Bandas e spins DFT; WSSe: em K ao longo de kx, janela 0,0015 Å⁻¹; MnSSe: K e K′ simultâneos ao longo de ky, janela 0,003 Å⁻¹"
+     },
+     {
+      "nome": "Resposta REE",
+      "detalhe": "Kubo-Smrčka-Středa (superfície + mar de Fermi); γ = ħ/2τ, τ = 10⁻¹⁰ s; kBT = 0,01 meV; grade 0,006 Å⁻¹ em torno de K/K′ com passo 5×10⁻⁷ Å⁻¹; αREE = (e vF/ħ) δSy/δJx"
+     },
+     {
+      "nome": "Empilhamento AB",
+      "detalhe": "Modelo 2×2 em camadas com Hint (ti, τi^SO, τi^ex) e operadores projetados por camada"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O artigo se insere numa linha de trabalhos em que o grafeno bicamada é usado como dois canais de Dirac separados por um espaçador funcional, e a comparação com os casos anteriores é a melhor forma de entender o que é novo. No grafeno bicamada intercalado por MnS, discutido pelo próprio autor, a simetria combinada de inversão e reversão temporal (PT) relaciona as duas folhas e proíbe qualquer desdobramento de spin sem campo elétrico externo; ao aplicar campo, surge um desdobramento não relativístico e o sistema se comporta como um antiferromagneto sintético controlável por gate, com SOC muito fraco. Ali, o protagonista é a troca, não o Rashba.",
+     "No caso de bicamada intercalada por WSe2, também citado, a inversão é quebrada pela monocamada, mas o espelho horizontal sobrevive. Essa simetria só permite textura de spin fora do plano, do tipo Ising, e ainda compensa os dipolos das duas interfaces; com isso, os pontos de Dirac das duas folhas ficam degenerados e as camadas hibridizam já nos pontos de Dirac, formando efetivamente um “bicamada sintético”. Não há Rashba líquido nem separação de camadas.",
+     "A troca de WSe2 por uma Janus é exatamente a modificação mínima que quebra o espelho horizontal. Isso faz duas coisas de uma vez: libera a componente de spin no plano (Rashba) e deixa os dipolos de interface descompensados, separando os cones. O argumento microscópico usado pelo autor, emprestado de David e colaboradores sobre SOC induzido em grafeno/TMDC, é elegante: para um espaçador com simetria D3h, as bandas são pares ou ímpares sob σh, o spin-flip acopla uma banda par a uma ímpar, e λR é proporcional a te·to*. Como os orbitais ímpares trocam de sinal sob z → −z, esse produto e portanto λR trocam de sinal entre a folha de cima e a de baixo, dando λR^t = −λR^b exatamente. A Janus mistura bandas pares e ímpares e quebra a igualdade de módulos, mas preserva a oposição de sinais. Em outras palavras, a quiralidade de cada folha é fixada pelo lado em que o espaçador está; a Janus apenas torna as magnitudes diferentes.",
+     "Em relação às propostas de controle da direção da corrente de spin, o trabalho complementa a abordagem ferroelétrica com grafeno/In2Se3 e as abordagens via ângulo de torção em grafeno/TMDC, que modificam a textura de spin mas não oferecem comutação durante a operação. Aqui o controle é feito por algo trivial do ponto de vista experimental: qual das duas folhas recebe portadores. Vale notar que boa parte do arcabouço (modelo C3v, Kubo-Smrčka-Středa, operadores projetados) vem de trabalhos anteriores do mesmo grupo de pesquisa, de modo que a novidade está na combinação de material e simetria, não na técnica."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O primeiro achado é estrutural-eletrônico: em ambas as heteroestruturas, os estados próximos ao nível de Fermi são de carbono. As densidades de estados projetadas mostram contribuição desprezível dos átomos da Janus perto de EF, e as bandas desdobradas na zona de Brillouin do grafeno mostram apenas os dois cones de Dirac dentro do gap do semicondutor Janus. As bandas resolvidas por camada perto de K revelam que os dois pontos de Dirac ficam em energias diferentes e que os estados próximos a cada um pertencem a uma única folha. O deslocamento é de cerca de 150 meV em Gr/WSSe/Gr e de cerca de 15 meV em Gr/MnSSe/Gr, consistente com os dipolos por área calculados de 3,2×10⁻³ D/Å² e 1,5×10⁻⁵ D/Å², respectivamente. Os cones ainda se cruzam, a cerca de 77 meV (WSSe) e 8 meV (MnSSe) de cada ponto de Dirac, mas no empilhamento AA não há hibridização visível nos cruzamentos, e o tunelamento através da Janus abre no máximo gaps de poucos meV.",
+     "O segundo achado, central para o artigo, é a inversão de sinal do Rashba. Em Gr/WSSe/Gr, λR vale −0,309 meV na folha de cima e +0,490 meV na de baixo; em Gr/MnSSe/Gr, −0,018 meV e +0,105 meV. A diferença de módulo entre as folhas é atribuída aos ambientes químicos distintos (S de um lado, Se do outro). Os demais parâmetros contam a história esperada: em WSSe os λI são da ordem de 1 meV com sinais opostos nas duas sub-redes, configurando um SOC do tipo valley-Zeeman dominante, e o hopping efetivo t fica perto de 2,61 eV; em MnSSe os parâmetros de SOC são muito menores, reflexo do Mn ser bem mais leve que W, e a escala dominante é a troca de proximidade, de cerca de +1,28 meV na folha de cima e −1,51 meV na de baixo. O sinal oposto da troca é explicado pelo caráter de curto alcance da proximidade: cada folha enxerga essencialmente o plano de Mn mais próximo, e os dois planos têm momentos opostos.",
+     "O terceiro achado é a visualização direta das texturas. Nos contornos de energia constante em E − μ = 5 meV em torno de K, cada folha apresenta dois contornos com spins no plano girando em sentidos opostos, como esperado para cones de Dirac com Rashba; comparando topo e base, cada contorno inverte seu sentido de rotação. A magnitude da componente no plano é controlada pela razão entre λR e o desdobramento fora do plano dominante. Em WSSe, onde domina o valley-Zeeman, o spin inclina-se do eixo z por um ângulo arctan(λR/λVZ), dando |⟨S∥⟩| de cerca de 0,15ħ (topo) e 0,17ħ (base). Em MnSSe, a troca domina, o spin fica quase totalmente fora do plano e |⟨S∥⟩| ≈ ħ|λR|/2Δex vale só 0,007ħ e 0,034ħ.",
+     "O quarto achado é o cálculo de αREE em função da dopagem de cada folha. Em ambas as heteroestruturas, as duas folhas têm αREE de sinais opostos para o mesmo tipo de portador, o que confirma a comutação de quiralidade seletiva por camada. A folha de baixo tem |αREE| maior nos dois casos, coerente com seu |λR| maior. Na Figura 6, a escala vertical de αREE é cerca de uma ordem de grandeza maior para WSSe (eixo até ~0,2) do que para MnSSe (eixo até ~0,04). As formas das curvas são distintas e o artigo explica ambas: em WSSe, o potencial alternado e o valley-Zeeman, comparáveis, separam os dois cones com gap de modo que, na janela de baixa dopagem |EF − μ| ≲ Δ + |λI|, o nível de Fermi cruza um único contorno polarizado e αREE forma um platô. Em MnSSe, a troca desloca dois cones quase sem gap por ±Δex, eles se sobrepõem e, para |EF − μ| < Δex, o nível de Fermi cruza dois contornos de spins opostos cujas contribuições se cancelam parcialmente. Um modelo simples de média ponderada pela corrente, em que cada contorno contribui com eficiência ±α0 e corrente proporcional a kF, dá αREE = α0(EF − μ)/Δex dentro da janela e α0Δex/(EF − μ) fora dela, em concordância quantitativa com o cálculo numérico, o que produz os picos agudos em ±Δex.",
+     "O quinto achado separa o papel da troca do papel do Rashba. Embora as folhas de Gr/MnSSe/Gr tenham trocas opostas, isso não é a causa do sinal oposto de αREE. Uma troca fora do plano preserva a simetria de rotação tripla; inverter ΔA e ΔB deixa a dispersão inalterada e inverte apenas Sz. O autor verificou isso recalculando αREE com trocas invertidas: o sinal não muda. Mesmo com troca antiferromagnética dentro da folha (ΔA ≈ −ΔB), o sinal se mantém e o módulo aumenta. Conclusão: a troca controla a magnitude de αREE, o Rashba controla o sinal. Isso implica que espaçadores Janus ferromagnéticos com magnetização fora do plano também devem exibir a comutação.",
+     "O sexto achado é a robustez ao empilhamento. Para AB, em Gr/WSSe/Gr os parâmetros de SOC mudam no máximo 5% e αREE fica praticamente idêntico, com os cruzamentos de bandas a ~77 meV dos pontos de Dirac, longe da janela relevante. Em Gr/MnSSe/Gr com AB, a DFT mostra gaps de hibridização de 2,3 e 4,1 meV nos cruzamentos de bandas de mesmo spin (bandas de spins opostos se cruzam sem gap), com estados no gap igualmente distribuídos nas duas folhas. O acoplamento intercamadas ajustado tem tunelamento muito assimétrico entre sub-redes (tA ≪ tB, explicado pela geometria AB) e o termo de troca intercamadas τA^ex domina a parte dependente de spin, enquanto os termos τ^SO ficam abaixo de 0,06 meV. A repulsão de níveis desloca os pontos de Dirac em ∓0,48 meV. Fora da janela de hibridização (cerca de 8 meV de cada ponto de Dirac), os sinais de αREE continuam opostos e com magnitudes comparáveis às do AA."
+    ],
+    "itens": [
+     {
+      "nome": "Camadas desacopladas",
+      "detalhe": "Pontos de Dirac separados por ≈150 meV (WSSe) e ≈15 meV (MnSSe); estados de cada cone localizados numa única folha (Fig. 2)"
+     },
+     {
+      "nome": "Rashba de sinal oposto",
+      "detalhe": "λR = −0,309/+0,490 meV (WSSe) e −0,018/+0,105 meV (MnSSe), topo/base (Tabela I)"
+     },
+     {
+      "nome": "Quiralidade invertida",
+      "detalhe": "Contornos em E − μ = 5 meV invertem o sentido de rotação entre folhas; |⟨S∥⟩| ≈ 0,15ħ/0,17ħ (WSSe) e 0,007ħ/0,034ħ (MnSSe) (Fig. 5)"
+     },
+     {
+      "nome": "αREE com sinais opostos",
+      "detalhe": "Platô em WSSe; picos em ±Δex em MnSSe, descritos por αREE = α0(EF − μ)/Δex dentro e α0Δex/(EF − μ) fora da janela (Fig. 6)"
+     },
+     {
+      "nome": "Sinal fixado pelo Rashba",
+      "detalhe": "Inverter a troca não muda o sinal de αREE; troca AFM intrafolha aumenta o módulo"
+     },
+     {
+      "nome": "Robustez ao empilhamento AB",
+      "detalhe": "SOC muda ≤5% em WSSe; em MnSSe gaps de 2,3 e 4,1 meV, mas sinais opostos preservados fora da janela de hibridização (Figs. 7 e 8)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O artigo conclui que, tanto em Gr/WSSe/Gr quanto em Gr/MnSSe/Gr, a monocamada Janus funciona como um espaçador que desacopla os estados de baixa energia das duas folhas de grafeno e, ao mesmo tempo, induz em cada uma efeitos de proximidade próprios. A assimetria topo-base da Janus quebra o espelho horizontal do grafeno bicamada AA, gera um dipolo de interface não compensado que desloca os cones para energias diferentes e, sobretudo, produz Rashba de sinais opostos nas duas folhas.",
+     "Como consequência direta, as eficiências de Rashba-Edelstein têm sinais opostos nas duas camadas: uma mesma corrente de carga gera acumulações de spin opostas dependendo de qual folha a conduz. Basta, portanto, controlar por gate qual folha é dopada para escolher a direção da corrente de spin. O efeito sobrevive ao empilhamento AB, com mudanças desprezíveis em WSSe e alterações apenas próximas aos cruzamentos de bandas em MnSSe.",
+     "O autor distingue claramente o status dos dois sistemas: Gr/WSSe/Gr é apresentado como plataforma realista e experimentalmente acessível, já que WSSe foi sintetizado; Gr/MnSSe/Gr é um caso-modelo que demonstra a generalidade do mecanismo na presença simultânea de SOC e troca fora do plano, sustentado pela quase degenerescência das orientações magnéticas (0,19 meV/Mn) e pela possibilidade de reorientação de anisotropia por substratos. A mensagem final é que o grafeno bicamada intercalado por Janus é uma plataforma promissora para dispositivos spintrônicos seletivos por camada e lógica de spin controlada por gate."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A primeira limitação é a escala de energia. Os parâmetros Rashba são de fração de meV, e em MnSSe chegam a dezenas de μeV na folha de cima. O cálculo de REE usa τ = 10⁻¹⁰ s e kBT = 0,01 meV, ou seja, um alargamento de desordem muito pequeno e temperatura efetivamente nula. Em amostras reais, flutuações de potencial (poças de elétrons e buracos) e temperatura finita borram estruturas de poucos meV; os picos agudos de αREE em MnSSe e até a distinção entre platô e regime de dois contornos em WSSe podem não sobreviver. O artigo não apresenta dependência de αREE com τ nem com temperatura, o que seria a primeira pergunta de um experimental.",
+     "A segunda é o tratamento da desordem como alargamento constante γ = ħ/2τ. Essa aproximação não inclui correções de vértice, que em sistemas Rashba podem alterar quantitativamente (e às vezes qualitativamente) respostas de spin. Como o argumento principal é de sinal, isso é menos grave, mas as magnitudes de αREE devem ser lidas como indicativas.",
+     "A terceira diz respeito à DFT. Há uma inconsistência de funcional no caso MnSSe: a relaxação é feita com PBE+U (U = 2,3 eV), mas a autoconsistência relativística usa Perdew-Zunger (LDA), e o texto não esclarece se U é mantido nessa etapa. Como a troca e o SOC de proximidade são sensíveis à posição dos estados d do Mn em relação aos cones de Dirac, seria desejável um teste de sensibilidade a U e ao funcional. Também não há discussão de convergência da malha k 6×6 para parâmetros de escala sub-meV, nem de efeitos de GW ou funcionais híbridos sobre o alinhamento de bandas, que define quão dentro do gap da Janus os cones estão.",
+     "A quarta são as deformações e a comensurabilidade. Em Gr/MnSSe/Gr o grafeno é esticado em 2,195%, uma deformação apreciável que altera o hopping (t ≈ 2,40 eV contra ≈2,61 eV em WSSe) e pode influenciar parâmetros de proximidade. Também só foram estudados alinhamentos comensurados de ângulo zero. Como a literatura mostra que o ângulo de torção altera fortemente o Rashba em grafeno/TMDC (inclusive sua fase, gerando componentes radiais), a robustez da quiralidade oposta para ângulos arbitrários não está demonstrada; o argumento de simetria σh garante o sinal oposto para o espaçador ideal D3h, mas o tamanho e a orientação da textura podem mudar com a torção.",
+     "A quinta é a magnetização de MnSSe. O próprio artigo reconhece que a orientação fora do plano não é o estado fundamental calculado; ela é adotada como modelo. Com magnetização no plano, a troca introduziria componentes de spin no plano que competem diretamente com a textura Rashba, e a conclusão de que a troca não afeta o sinal de αREE não foi testada nesse cenário. Além disso, o modelo do caso AA despreza o acoplamento entre folhas, e o caso AB mostra que, quando os cones estão a apenas ~15 meV, a hibridização afeta justamente a janela de dopagem baixa.",
+     "Por fim, a proposta de dispositivo é qualitativa. Não há modelagem eletrostática do gate duplo: como dopar seletivamente uma folha sem dopar a outra, dada a blindagem parcial de uma monocamada Janus semicondutora; que campo de deslocamento é necessário; e como o próprio campo de gate altera o dipolo e possivelmente λR. A medida experimental de REE em geometrias de válvula de spin não local também mistura contribuições das duas folhas, e o artigo não discute como separar os sinais na prática."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para a comunidade de materiais 2D, o artigo oferece uma regra de projeto simples e transferível: um espaçador com espelho horizontal quebrado entre duas folhas de Dirac gera quiralidades Rashba opostas nas duas faces, enquanto o dipolo intrínseco separa as folhas em energia. Isso abre um espaço de triagem computacional natural: percorrer a família de Janus semicondutoras (MoSSe, WSeTe, e outras) buscando maximizar simultaneamente |λR|, a razão λR/λVZ que controla a fração de spin no plano e o deslocamento entre pontos de Dirac, que garante independência das folhas. Uma triagem desse tipo, possivelmente acelerada por aprendizado de máquina sobre descritores de dipolo e SOC, seria uma continuação direta e útil.",
+     "Do ponto de vista experimental, Gr/WSSe/Gr é um alvo concreto. A previsão testável é a inversão de sinal da conversão carga-spin ao trocar, por gates superior e inferior, a folha dopada. Isso daria uma prova direta da conexão entre sinal de λR e quiralidade, algo que hoje é inferido de forma indireta. O artigo também sugere uma forma de estimar quando o efeito é robusto: o deslocamento entre cones precisa exceder com folga o alargamento de desordem e os gaps de hibridização intercamadas.",
+     "Conceitualmente, a separação “Rashba fixa o sinal, troca fixa a magnitude” em αREE é útil para além deste sistema. Ela orienta a interpretação de medidas de REE em grafeno proximizado por magnetos e sugere que materiais magnéticos com magnetização fora do plano podem ser usados para amplificar a eficiência sem destruir o controle de sinal. Ao mesmo tempo, deixa em aberto a pergunta do caso no plano, que é o mais comum em vários magnetos 2D.",
+     "Metodologicamente, o trabalho reforça o valor do pipeline DFT → tight-binding de simetria → Kubo para spintrônica de proximidade, incluindo boas práticas como ajustar spins além de bandas, ajustar K e K′ simultaneamente quando há troca, aplicar correção de dipolo e usar operadores projetados por camada quando há hibridização. Para o futuro, os passos naturais são incluir torção, desordem realista com correções de vértice, temperatura finita e modelagem eletrostática do gate, e então verificar se a assinatura de sinal oposto sobrevive em condições de dispositivo."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Monocamada Janus",
+    "def": "Camada MXY com calcogênios diferentes nas duas faces, que quebra o espelho horizontal e tem dipolo intrínseco fora do plano."
+   },
+   {
+    "termo": "Efeito de proximidade",
+    "def": "Indução de propriedades (SOC, troca) num material por uma camada vizinha, via tunelamento virtual, sem destruir sua estrutura de bandas."
+   },
+   {
+    "termo": "Rashba SOC (λR)",
+    "def": "Acoplamento spin-órbita permitido pela quebra de z → −z; gera textura de spin no plano cuja quiralidade segue o sinal de λR."
+   },
+   {
+    "termo": "Valley-Zeeman (λVZ)",
+    "def": "Desdobramento de spin fora do plano, de sinal oposto em K e K′, dado por (λI^A − λI^B)/2."
+   },
+   {
+    "termo": "Quiralidade da textura de spin",
+    "def": "Sentido (horário/anti-horário) em que o spin no plano gira ao longo de um contorno de energia constante."
+   },
+   {
+    "termo": "Efeito Rashba-Edelstein (REE)",
+    "def": "Acumulação de spin transversal gerada por uma corrente de carga num sistema com Rashba; eficiência αREE."
+   },
+   {
+    "termo": "Formulação de Smrčka-Středa",
+    "def": "Separação da resposta de Kubo em termos de superfície de Fermi e de mar de Fermi."
+   },
+   {
+    "termo": "Antiferromagneto tipo A",
+    "def": "Ordem com planos ferromagnéticos acoplados antiparalelamente; em MnSSe, os dois planos de Mn têm momentos opostos."
+   },
+   {
+    "termo": "Simetria PT",
+    "def": "Combinação de inversão e reversão temporal; quando presente, impede desdobramento de spin das bandas."
+   },
+   {
+    "termo": "Correção de dipolo",
+    "def": "Correção em supercélulas com vácuo que remove o campo espúrio gerado por um dipolo líquido entre imagens periódicas."
+   }
+  ],
+  "perguntas": [
+   "Quanto alargamento de desordem (ou temperatura) seria necessário para apagar os picos de αREE em Gr/MnSSe/Gr e o platô em Gr/WSSe/Gr? Qual seria um teste numérico mínimo?",
+   "O argumento λR^t = −λR^b vale exatamente para espaçadores D3h; em que condições a mistura de bandas pares e ímpares numa Janus poderia, em princípio, fazer os dois λR terem o mesmo sinal?",
+   "Como modelar o gate duplo de forma realista: é possível dopar uma folha sem dopar a outra através de uma monocamada semicondutora, e como o campo de deslocamento altera λR e o dipolo?",
+   "Usar PBE+U para relaxar e Perdew-Zunger para a SCF relativística no caso MnSSe é aceitável? Que testes de sensibilidade (U, funcional, malha k) vocês exigiriam para parâmetros de escala sub-meV?",
+   "Se a magnetização de MnSSe estiver no plano (estado fundamental calculado), a conclusão de que a troca não altera o sinal de αREE continua válida?",
+   "Que critério de triagem computacional (dipolo, |λR|, λR/λVZ, gap da Janus) vocês usariam para escolher o melhor espaçador Janus para esse mecanismo?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A Janus monolayer intercalated in bilayer graphene decouples the two sheets and gives them opposite-sign Rashba fields, so the spin-current direction is selected by the gate.",
+  "em_uma_frase": "In Gr/WSSe/Gr and Gr/MnSSe/Gr, each graphene sheet inherits a Rashba coupling of opposite sign and is energetically separated from the other, so charge-to-spin conversion (Rashba-Edelstein effect) has opposite signs in the two layers and can be selected by gating.",
+  "numeros": [
+   {
+    "valor": "≈150 meV",
+    "rotulo": "offset between the Dirac points of the two layers in Gr/WSSe/Gr (≈15 meV in Gr/MnSSe/Gr)"
+   },
+   {
+    "valor": "−0.309 / +0.490 meV",
+    "rotulo": "fitted λR for the top and bottom graphene in Gr/WSSe/Gr (AA)"
+   },
+   {
+    "valor": "3.2×10⁻³ D/Å²",
+    "rotulo": "DFT dipole moment per area in Gr/WSSe/Gr; 1.5×10⁻⁵ D/Å² in Gr/MnSSe/Gr"
+   },
+   {
+    "valor": "≈0.15ħ and 0.17ħ",
+    "rotulo": "average in-plane spin |⟨S∥⟩| (top/bottom) in Gr/WSSe/Gr; only 0.007ħ and 0.034ħ in Gr/MnSSe/Gr"
+   },
+   {
+    "valor": "0.19 meV/Mn",
+    "rotulo": "energy cost of the out-of-plane magnetic configuration relative to in-plane (MnSSe)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Spintronics aims to use the electron spin, and not only its charge, as an information carrier. To do so, a material must offer at least one of two ingredients: sizable spin-orbit coupling (SOC), which ties spin to orbital motion and allows spins to be generated and manipulated electrically, or magnetic order, which breaks time-reversal symmetry and polarizes the carriers. Graphene is almost the opposite of this profile: it has extremely high mobility and long spin diffusion lengths precisely because carbon is light and its intrinsic SOC is of the order of tens of μeV, and it is nonmagnetic. It transports spins very well, but cannot create or control them on its own.",
+     "The route that has become established over the past decade is the <b>proximity effect</b> in van der Waals heterostructures. By stacking graphene on a functional layer, for instance a transition-metal dichalcogenide (TMDC) such as WSe2 or WS2, the graphene Dirac states feel, through virtual tunneling into the neighboring layer, some of the strong SOC of the heavy metal. The result is a graphene whose band structure remains essentially Dirac-like, but with new meV-scale spin terms: a sublattice-dependent intrinsic SOC (which produces the so-called <b>valley-Zeeman</b> term, λVZ = (λI^A − λI^B)/2, an out-of-plane spin splitting of opposite sign in the K and K′ valleys), a staggered potential Δ between sublattices A and B and, most importantly, a <b>Rashba</b> term λR, which appears whenever horizontal mirror symmetry (z → −z) is broken. The literature cited by the paper, such as the work by Gmitra and Fabian on graphene/TMDC, established this theoretical picture, which was confirmed experimentally by charge-to-spin conversion measurements.",
+     "The Rashba term is the protagonist here. It couples spin to crystal momentum so that, on each constant-energy contour, the in-plane spin winds around the K point: a <b>spin texture</b> forms with a <b>chirality</b> (clockwise or counterclockwise) whose sign is set by the sign of λR, which in turn reflects the direction of the effective electric field perpendicular to the sheet. When a charge current is applied along one direction, the Fermi distribution shifts and the average spin no longer vanishes, so a spin accumulation transverse to the current appears. This is the <b>Rashba-Edelstein effect</b> (REE), proposed by Edelstein in 1990, and its efficiency is quantified by a coefficient αREE whose sign follows the chirality of the texture.",
+     "On the computational side, the standard workflow in this subfield is well established: the commensurate heterostructure is computed with fully relativistic DFT, bands and spin expectation values near K are extracted, an effective graphene tight-binding Hamiltonian with the appropriate symmetry is fitted (here the C3v model of Kochan, Irmer and Fabian), and this inexpensive model is used to compute transport responses such as αREE via the Kubo formula. The paper follows exactly this DFT → model → linear-response chain, which will be familiar to anyone doing DFT on 2D materials.",
+     "Finally, <b>Janus monolayers</b> are the structural ingredient. A Janus layer is an MXY layer in which the two chalcogen planes differ (for instance, S on one side and Se on the other in WSSe). This breaks the horizontal mirror symmetry of the layer itself, creates an intrinsic out-of-plane dipole and lowers the point symmetry from D3h to C3v. WSSe has already been synthesized experimentally, and the MnXY family has been proposed theoretically as 2D antiferromagnetic semiconductors, MnSSe being a type-A antiferromagnet with the two Mn planes carrying opposite moments."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Generating spin currents in graphene by proximity has already been demonstrated. The next step, needed for spin logic, is to <b>control the direction</b> of that spin current, preferably electrically and reversibly. The sign of the REE spin accumulation is fixed by the chirality of the Rashba texture, and this chirality is fixed by the direction of the effective electric field imposed by the substrate. In a conventional graphene/TMDC system this sign is set by the stacking geometry and does not change during device operation.",
+     "An earlier proposal, cited in the paper and involving the same author, was to reverse the spin-current direction by switching the out-of-plane ferroelectric polarization of In2Se3 in a graphene/In2Se3 heterostructure. This works, but it requires actively manipulating the ferroelectric, with the usual issues of coercive fields, fatigue and hysteresis. The question of the paper is whether the same result can be obtained more directly: build a system in which two textures of opposite chirality exist simultaneously and permanently, and then electrically select which of them takes part in transport.",
+     "There is a clear physical obstacle to doing this in bilayer graphene. If the two sheets are electronically coupled near the Fermi level, their states mix and the notions of a “top texture” and a “bottom texture” lose meaning; moreover, if the structure has horizontal mirror symmetry or PT symmetry, the Rashba contributions of the two sheets cancel or are forbidden. Earlier works by the same group show exactly these cases: bilayer graphene intercalated by MnS (PT symmetry, no spin splitting without an applied field) and by WSe2 (horizontal mirror present, only out-of-plane Ising-type texture and degenerate Dirac points that hybridize). The problem, therefore, is to find a spacer that breaks the right symmetries and, at the same time, separates the two sheets in energy.",
+     "The relevance is twofold. From the device standpoint, a platform in which the spin-current direction is chosen by a gate, without ferroelectrics or magnetic fields, would greatly simplify the architecture of spin logic gates. From a conceptual standpoint, the problem forces a clear understanding of which symmetry controls which component of the spin texture, and of what determines the sign of the proximity-induced Rashba coupling, a question that has a clean microscopic answer for spacers with D3h symmetry and which the paper extends to the Janus case."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the computational 2D-materials community, the paper is a polished example of first-principles-guided <b>symmetry engineering</b>. The central idea is almost a pen-and-paper one: a spacer with broken horizontal mirror generates opposite-sign Rashba fields on its two faces, and an uncompensated dipole separates the Dirac cones. The merit of the work is to show, with DFT and a fitted model, that both effects appear with useful magnitude in concrete materials, and that the cone separation is large enough for the two sheets to be treated as independent systems.",
+     "The work also illustrates an often underestimated point: in Janus heterostructures, the <b>interfacial dipole</b> is not an artifact to be corrected but a design parameter. In the WSSe case, the intrinsic dipole shifts the Dirac points of the two layers by about 150 meV in opposite directions relative to the Fermi level; it is this shift that prevents hybridization of the sheets in the relevant energy window and makes each layer separately addressable. For DFT practitioners, this reinforces the need for a dipole correction and careful treatment of band alignment.",
+     "On the spintronics side, the paper proposes a sign-reversal mechanism that relies on no “active” degree of freedom (a ferroelectric, a magnetization to be reversed), but only on which layer is populated. This connects directly to existing experiments on gate-tunable charge-to-spin conversion in proximitized graphene, cited in the introduction, and offers a concrete experimental target: a dual-gated Gr/WSSe/Gr device in which the sign of the measured REE signal should reverse when the doped layer is switched.",
+     "Finally, the treatment of the magnetic case (MnSSe) carries a useful general lesson: the sign of αREE is fixed by Rashba, not by the sign of the exchange. This cleanly separates the roles of SOC and magnetism in charge-to-spin conversion in proximitized graphene and extends the mechanism to ferromagnetic spacers with out-of-plane magnetization, enlarging the space of candidate materials."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The study rests on three chained layers of modeling. The first is DFT of the full heterostructures. Two commensurate supercells are considered: Gr/WSSe/Gr, with a 4×4 graphene cell (91 atoms, 32 carbons per sheet) on WSSe with a lattice parameter of 3.25 Å, requiring a −0.915% strain in graphene; and Gr/MnSSe/Gr, with a 5×5 graphene cell (136 atoms, 50 carbons per sheet) on MnSSe with 4.19 Å, requiring a +2.195% strain in graphene. The reference graphene lattice parameter is 2.46 Å. All strain is placed in graphene, leaving the Janus layer intact. The default stacking of the two sheets is AA, and the commensurate alignment preserves the vertical mirror plane, so both heterostructures have C3v symmetry, which is the symmetry that determines which spin terms are allowed.",
+     "The calculations use Quantum ESPRESSO with plane waves. For Gr/WSSe/Gr, relaxation is done with PBE and scalar-relativistic SG15 ONCV pseudopotentials, cutoffs of 70 Ry (wave functions) and 280 Ry (density), Methfessel-Paxton smearing of 1 mRy, a 6×6 k-point mesh, Grimme-D2 van der Waals correction, 20 Å of vacuum, and thresholds of 10⁻⁴ Ry/bohr for forces and 10⁻⁷ Ry for energy. The self-consistent calculation with SOC uses fully relativistic ONCV pseudopotentials, the same k mesh and a 10⁻⁸ Ry convergence, and the dipole correction is applied explicitly to obtain the Dirac-point offset correctly. For Gr/MnSSe/Gr, relaxation uses PBE with PAW, cutoffs of 55 and 326 Ry and a Hubbard U of 2.3 eV on the Mn d orbitals; the relativistic self-consistent calculation, however, uses the Perdew-Zunger (LDA) functional, with dipole correction, the same k mesh and 10⁻⁸ Ry convergence.",
+     "The magnetic question in MnSSe requires an explicit choice. The computed magnetocrystalline anisotropy favors an in-plane easy axis, but the author adopts the type-A antiferromagnetic configuration with out-of-plane moments as a model case, motivated by the experimental observation of out-of-plane antiferromagnetic order in monolayer MnSe, contrary to theoretical predictions. To quantify the cost of this choice, the total energies of both orientations are compared, giving 0.19 meV per Mn atom in favor of the in-plane configuration; this is interpreted as near-degeneracy, and it is suggested that a suitable substrate could stabilize the out-of-plane orientation.",
+     "The second layer is the <b>effective tight-binding model</b>. Since DFT shows that near the Dirac points the two sheets are practically independent, each sheet is described by the C3v graphene Hamiltonian: an orbital term with chemical potential μ, staggered potential Δ (on-site μ ± Δ on sublattices A and B) and nearest-neighbor hopping t; a next-nearest-neighbor intrinsic SOC with sublattice-dependent parameters λI^A and λI^B; and a nearest-neighbor Rashba term of strength λR, built from the cross product of the spin Pauli vector and the in-plane bond vector. For Gr/MnSSe/Gr a proximity exchange term with parameters ΔA and ΔB on the two sublattices, coupled to sz, is added. Each sheet (top and bottom) has its own parameter set. Graphene–Janus hopping is not included explicitly: its effects are absorbed into the effective parameters via virtual tunneling. The coupling between the graphene sheets through the Janus layer is neglected for AA and treated separately in Appendix B for AB stacking.",
+     "The parameters are fitted simultaneously to the DFT bands and spin expectation values. In Gr/WSSe/Gr the fit is along kx around K, within a 0.0015 Å⁻¹ window. In Gr/MnSSe/Gr it is performed at K and K′ simultaneously, along ky, within a 0.003 Å⁻¹ window. This two-valley fit is an important methodological detail: proximity exchange breaks time reversal and affects K and K′ in the same way, whereas SOC preserves time reversal and changes sign between valleys; without both valleys it would be impossible to disentangle ΔA, ΔB from λI^A, λI^B. The resulting parameters (Table I) are, for WSSe, λR = −0.309 meV (top) and +0.490 meV (bottom), with λI of ~1 meV and opposite signs on the two sublattices; for MnSSe, λR = −0.018 meV (top) and +0.105 meV (bottom), and exchange values of about +1.28 meV (top) and −1.51 meV (bottom).",
+     "The third layer is <b>linear response</b>. The spin accumulation δSy and current density δJx induced by a field E are computed with the Kubo formula in the Smrčka-Středa formulation, split into Fermi-surface and Fermi-sea terms, from the eigenstates of each sheet's tight-binding model. Disorder enters phenomenologically through a constant broadening γ = ħ/2τ with τ = 10⁻¹⁰ s, and the electronic temperature is kBT = 0.01 meV. The k integration is done on a square grid of side 0.006 Å⁻¹ around K and K′, with a step of 5×10⁻⁷ Å⁻¹, which is very fine and necessary given the sub-meV energy scales. The efficiency is defined as αREE = (e vF/ħ) δSy/δJx, a dimensionless ratio between spin and current computed within the same formalism. Since αREE is odd in EF − μ, the sign for electrons and holes is opposite, and the paper compares the two layers by measuring doping from each layer's own chemical potential.",
+     "For AB stacking (Appendix B), the model becomes a 2×2 matrix in layer space, with a spin-conserving interlayer coupling Hint containing a spin-independent tunneling ti, a time-reversal-preserving part τi^SO and a time-reversal-breaking part τi^ex, per sublattice, fitted to the hybridization gaps visible in DFT. In this case αREE is resolved by layer using projected operators P O P, so that both spin and current belong to the same sheet. In energy windows where hybridization opens a gap or produces van Hove singularities, the response of the affected layer is omitted."
+    ],
+    "itens": [
+     {
+      "nome": "DFT code",
+      "detalhe": "Quantum ESPRESSO (plane waves), SOC with fully relativistic pseudopotentials, dipole correction, Grimme-D2, 20 Å vacuum, 6×6 k mesh, 1 mRy Methfessel-Paxton smearing"
+     },
+     {
+      "nome": "Gr/WSSe/Gr",
+      "detalhe": "PBE + ONCV SG15; 70/280 Ry; 4×4 graphene supercell, 91 atoms; graphene strain −0.915%; a(WSSe) = 3.25 Å"
+     },
+     {
+      "nome": "Gr/MnSSe/Gr",
+      "detalhe": "PBE + PAW relaxation, 55/326 Ry, U = 2.3 eV on Mn; relativistic SCF with Perdew-Zunger (LDA); 5×5 supercell, 136 atoms; strain +2.195%; a(MnSSe) = 4.19 Å; type-A AFM with out-of-plane moments (model choice)"
+     },
+     {
+      "nome": "Effective model",
+      "detalhe": "C3v graphene tight-binding (Kochan-Irmer-Fabian): t, μ, Δ, λI^A, λI^B, λR, plus exchange ΔA, ΔB for MnSSe; an independent set per sheet"
+     },
+     {
+      "nome": "Fitting",
+      "detalhe": "DFT bands and spins; WSSe: at K along kx, 0.0015 Å⁻¹ window; MnSSe: K and K′ simultaneously along ky, 0.003 Å⁻¹ window"
+     },
+     {
+      "nome": "REE response",
+      "detalhe": "Kubo-Smrčka-Středa (Fermi surface + Fermi sea); γ = ħ/2τ, τ = 10⁻¹⁰ s; kBT = 0.01 meV; 0.006 Å⁻¹ grid around K/K′ with 5×10⁻⁷ Å⁻¹ step; αREE = (e vF/ħ) δSy/δJx"
+     },
+     {
+      "nome": "AB stacking",
+      "detalhe": "2×2 layer model with Hint (ti, τi^SO, τi^ex) and layer-projected operators"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The paper belongs to a line of work in which bilayer graphene is used as two Dirac channels separated by a functional spacer, and comparison with earlier cases is the best way to see what is new. In bilayer graphene intercalated by MnS, discussed in earlier work by the same author, the combined inversion and time-reversal symmetry (PT) relates the two sheets and forbids any spin splitting without an external electric field; when a field is applied, a nonrelativistic splitting appears and the system behaves as a gate-tunable synthetic antiferromagnet with very weak SOC. There, the protagonist is exchange, not Rashba.",
+     "In the case of bilayer graphene intercalated by WSe2, also cited, inversion is broken by the monolayer but the horizontal mirror survives. This symmetry allows only an out-of-plane, Ising-type spin texture and also compensates the dipoles of the two interfaces; consequently, the Dirac points of the two sheets remain degenerate and the layers hybridize already at the Dirac points, effectively forming a “synthetic bilayer”. There is neither net Rashba nor layer separation.",
+     "Replacing WSe2 by a Janus layer is exactly the minimal modification that breaks the horizontal mirror. It does two things at once: it unlocks the in-plane spin component (Rashba) and leaves the interfacial dipoles uncompensated, separating the cones. The microscopic argument used by the author, borrowed from David and coworkers on induced SOC in graphene/TMDC, is elegant: for a spacer with D3h symmetry, the bands are even or odd under σh, the spin flip couples an even band to an odd one, and λR is proportional to te·to*. Because odd orbitals change sign under z → −z, this product, and therefore λR, changes sign between the top and bottom sheets, giving λR^t = −λR^b exactly. The Janus layer mixes even and odd bands and breaks the equality of magnitudes, but preserves the sign reversal. In other words, the chirality of each sheet is fixed by the side on which the spacer sits; the Janus layer only makes the magnitudes different.",
+     "Relative to proposals for controlling the spin-current direction, the work complements the ferroelectric approach with graphene/In2Se3 and the twist-angle approaches in graphene/TMDC, which modify the spin texture but do not offer switching during operation. Here control is achieved by something experimentally trivial: which of the two sheets receives carriers. It is worth noting that much of the framework (C3v model, Kubo-Smrčka-Středa, projected operators) comes from earlier work by the same research group, so the novelty lies in the combination of material and symmetry, not in the technique."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The first finding is structural-electronic: in both heterostructures, the states near the Fermi level are carbon states. The projected densities of states show negligible contribution from Janus atoms near EF, and the bands unfolded onto the graphene Brillouin zone show only the two Dirac cones inside the gap of the Janus semiconductor. The layer-resolved bands near K reveal that the two Dirac points lie at different energies and that the states near each belong to a single sheet. The offset is about 150 meV in Gr/WSSe/Gr and about 15 meV in Gr/MnSSe/Gr, consistent with the computed dipoles per area of 3.2×10⁻³ D/Å² and 1.5×10⁻⁵ D/Å², respectively. The cones still cross, about 77 meV (WSSe) and 8 meV (MnSSe) away from each Dirac point, but in AA stacking no hybridization is visible at the crossings, and tunneling through the Janus layer opens gaps of at most a few meV.",
+     "The second finding, central to the paper, is the sign reversal of Rashba. In Gr/WSSe/Gr, λR is −0.309 meV in the top sheet and +0.490 meV in the bottom one; in Gr/MnSSe/Gr, −0.018 meV and +0.105 meV. The difference in magnitude between the sheets is attributed to the distinct chemical environments (S on one side, Se on the other). The other parameters tell the expected story: in WSSe the λI are of the order of 1 meV with opposite signs on the two sublattices, giving a dominant valley-Zeeman SOC, and the effective hopping t is close to 2.61 eV; in MnSSe the SOC parameters are much smaller, reflecting that Mn is much lighter than W, and the dominant scale is the proximity exchange, about +1.28 meV in the top sheet and −1.51 meV in the bottom one. The opposite sign of the exchange is explained by the short-range character of proximity: each sheet essentially sees the nearest Mn plane, and the two planes have opposite moments.",
+     "The third finding is the direct visualization of the textures. On the constant-energy contours at E − μ = 5 meV around K, each sheet shows two contours whose in-plane spins wind in opposite directions, as expected for Rashba-split Dirac cones; comparing top and bottom, each contour reverses its sense of rotation. The magnitude of the in-plane component is controlled by the ratio of λR to the dominant out-of-plane splitting. In WSSe, where valley-Zeeman dominates, the spin tilts away from the z axis by an angle arctan(λR/λVZ), giving |⟨S∥⟩| of about 0.15ħ (top) and 0.17ħ (bottom). In MnSSe, exchange dominates, the spin is almost fully out of plane, and |⟨S∥⟩| ≈ ħ|λR|/2Δex is only 0.007ħ and 0.034ħ.",
+     "The fourth finding is the calculation of αREE as a function of each sheet's doping. In both heterostructures, the two sheets have αREE of opposite sign for the same carrier type, confirming the layer-selective chirality switch. The bottom sheet has the larger |αREE| in both cases, consistent with its larger |λR|. In Figure 6, the vertical αREE scale is about an order of magnitude larger for WSSe (axis up to ~0.2) than for MnSSe (axis up to ~0.04). The curve shapes differ and the paper explains both: in WSSe, the comparable staggered potential and valley-Zeeman SOC separate the two gapped cones so that, in the low-doping window |EF − μ| ≲ Δ + |λI|, the Fermi level crosses a single spin-polarized contour and αREE forms a plateau. In MnSSe, exchange shifts two nearly gapless cones by ±Δex, they overlap and, for |EF − μ| < Δex, the Fermi level crosses two contours of opposite spin whose contributions partially cancel. A simple current-weighted average model, in which each contour contributes an efficiency ±α0 and a current proportional to kF, gives αREE = α0(EF − μ)/Δex inside the window and α0Δex/(EF − μ) outside it, in quantitative agreement with the numerical calculation, which produces the sharp peaks at ±Δex.",
+     "The fifth finding disentangles the role of exchange from that of Rashba. Although the sheets in Gr/MnSSe/Gr have opposite exchange, this is not the cause of the opposite sign of αREE. An out-of-plane exchange preserves threefold rotational symmetry; reversing ΔA and ΔB leaves the dispersion unchanged and reverses only Sz. The author verified this by recomputing αREE with reversed exchange: the sign does not change. Even with antiferromagnetic exchange within a sheet (ΔA ≈ −ΔB), the sign is preserved and the magnitude increases. Conclusion: exchange controls the magnitude of αREE, Rashba controls its sign. This implies that ferromagnetic Janus spacers with out-of-plane magnetization should also show the switch.",
+     "The sixth finding is robustness to stacking. For AB, in Gr/WSSe/Gr the SOC parameters change by at most 5% and αREE is practically identical, with band crossings at ~77 meV from the Dirac points, far from the relevant window. In AB Gr/MnSSe/Gr, DFT shows hybridization gaps of 2.3 and 4.1 meV at crossings of same-spin bands (opposite-spin bands cross without a gap), with states at the gap equally distributed over both sheets. The fitted interlayer coupling has very sublattice-asymmetric tunneling (tA ≪ tB, explained by the AB geometry), the interlayer exchange term τA^ex dominates the spin-dependent part, and the τ^SO terms stay below 0.06 meV. Level repulsion shifts the Dirac points by ∓0.48 meV. Outside the hybridization window (about 8 meV from each Dirac point), the signs of αREE remain opposite, with magnitudes comparable to AA."
+    ],
+    "itens": [
+     {
+      "nome": "Decoupled layers",
+      "detalhe": "Dirac points separated by ≈150 meV (WSSe) and ≈15 meV (MnSSe); states of each cone localized in a single sheet (Fig. 2)"
+     },
+     {
+      "nome": "Opposite-sign Rashba",
+      "detalhe": "λR = −0.309/+0.490 meV (WSSe) and −0.018/+0.105 meV (MnSSe), top/bottom (Table I)"
+     },
+     {
+      "nome": "Reversed chirality",
+      "detalhe": "Contours at E − μ = 5 meV reverse their winding between sheets; |⟨S∥⟩| ≈ 0.15ħ/0.17ħ (WSSe) and 0.007ħ/0.034ħ (MnSSe) (Fig. 5)"
+     },
+     {
+      "nome": "Opposite-sign αREE",
+      "detalhe": "Plateau in WSSe; peaks at ±Δex in MnSSe, described by αREE = α0(EF − μ)/Δex inside and α0Δex/(EF − μ) outside the window (Fig. 6)"
+     },
+     {
+      "nome": "Sign set by Rashba",
+      "detalhe": "Reversing exchange does not change the sign of αREE; intralayer AFM exchange increases its magnitude"
+     },
+     {
+      "nome": "Robust to AB stacking",
+      "detalhe": "SOC changes ≤5% in WSSe; in MnSSe gaps of 2.3 and 4.1 meV, but opposite signs preserved outside the hybridization window (Figs. 7 and 8)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The paper concludes that, in both Gr/WSSe/Gr and Gr/MnSSe/Gr, the Janus monolayer acts as a spacer that decouples the low-energy states of the two graphene sheets while inducing proximity effects in each. The top-bottom asymmetry of the Janus layer breaks the horizontal mirror of AA bilayer graphene, generates an uncompensated interfacial dipole that shifts the cones to different energies and, above all, produces opposite-sign Rashba coupling in the two sheets.",
+     "As a direct consequence, the Rashba-Edelstein efficiencies have opposite signs in the two layers: the same charge current generates opposite spin accumulations depending on which sheet carries it. It therefore suffices to control by gating which sheet is doped in order to choose the spin-current direction. The effect survives AB stacking, with negligible changes in WSSe and modifications only near the band crossings in MnSSe.",
+     "The author clearly distinguishes the status of the two systems: Gr/WSSe/Gr is presented as a realistic, experimentally accessible platform, since WSSe has been synthesized; Gr/MnSSe/Gr is a model case demonstrating the generality of the mechanism in the simultaneous presence of SOC and out-of-plane exchange, supported by the near-degeneracy of the magnetic orientations (0.19 meV/Mn) and the possibility of substrate-induced anisotropy reorientation. The final message is that Janus-intercalated bilayer graphene is a promising platform for layer-selective spintronic devices and gate-tunable spin logic."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The first limitation is the energy scale. The Rashba parameters are fractions of a meV, and in MnSSe they reach tens of μeV in the top sheet. The REE calculation uses τ = 10⁻¹⁰ s and kBT = 0.01 meV, i.e., a very small disorder broadening and effectively zero temperature. In real samples, potential fluctuations (electron-hole puddles) and finite temperature smear structures of a few meV; the sharp αREE peaks in MnSSe and even the distinction between the plateau and the two-contour regime in WSSe may not survive. The paper presents no dependence of αREE on τ or on temperature, which would be an experimentalist's first question.",
+     "The second is the treatment of disorder as a constant broadening γ = ħ/2τ. This approximation does not include vertex corrections, which in Rashba systems can change spin responses quantitatively (and sometimes qualitatively). Since the main argument concerns the sign, this is less severe, but the αREE magnitudes should be read as indicative.",
+     "The third concerns DFT. There is a functional inconsistency in the MnSSe case: relaxation is done with PBE+U (U = 2.3 eV), but the relativistic self-consistency uses Perdew-Zunger (LDA), and the text does not clarify whether U is kept at this stage. Because proximity exchange and SOC are sensitive to the position of the Mn d states relative to the Dirac cones, a sensitivity test with respect to U and the functional would be desirable. There is also no discussion of convergence of the 6×6 k mesh for sub-meV parameters, nor of GW or hybrid-functional effects on band alignment, which determines how deep inside the Janus gap the cones lie.",
+     "The fourth concerns strain and commensurability. In Gr/MnSSe/Gr graphene is stretched by 2.195%, a sizable strain that changes the hopping (t ≈ 2.40 eV versus ≈2.61 eV in WSSe) and may influence proximity parameters. Only zero-angle commensurate alignments were studied. Since the literature shows that twist angle strongly alters Rashba in graphene/TMDC (including its phase, producing radial components), the robustness of the opposite chirality at arbitrary angles is not demonstrated; the σh symmetry argument guarantees the opposite sign for the ideal D3h spacer, but the size and orientation of the texture may change with twist.",
+     "The fifth is the MnSSe magnetization. The paper itself acknowledges that the out-of-plane orientation is not the computed ground state; it is adopted as a model. With in-plane magnetization, exchange would introduce in-plane spin components that compete directly with the Rashba texture, and the conclusion that exchange does not affect the sign of αREE has not been tested in that scenario. Moreover, the AA model neglects coupling between the sheets, and the AB case shows that, when the cones are only ~15 meV apart, hybridization affects precisely the low-doping window.",
+     "Finally, the device proposal is qualitative. There is no electrostatic modeling of the dual gate: how to dope one sheet selectively without doping the other, given the partial screening by a semiconducting Janus monolayer; what displacement field is needed; and how the gate field itself alters the dipole and possibly λR. Experimental REE measurements in nonlocal spin-valve geometries would also mix contributions from both sheets, and the paper does not discuss how to separate the signals in practice."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For the 2D-materials community, the paper offers a simple and transferable design rule: a spacer with broken horizontal mirror between two Dirac sheets produces opposite Rashba chiralities on its two faces, while the intrinsic dipole separates the sheets in energy. This opens a natural computational screening space: scanning the family of semiconducting Janus layers (MoSSe, WSeTe and others) to simultaneously maximize |λR|, the ratio λR/λVZ that controls the in-plane spin fraction, and the Dirac-point offset that guarantees independence of the sheets. Such a screening, possibly accelerated by machine learning on dipole and SOC descriptors, would be a direct and useful continuation.",
+     "From the experimental standpoint, Gr/WSSe/Gr is a concrete target. The testable prediction is the sign reversal of charge-to-spin conversion when the doped sheet is switched using top and bottom gates. This would provide direct proof of the connection between the sign of λR and the chirality, something currently inferred indirectly. The paper also suggests a way to estimate when the effect is robust: the cone offset must comfortably exceed both the disorder broadening and the interlayer hybridization gaps.",
+     "Conceptually, the separation “Rashba sets the sign, exchange sets the magnitude” for αREE is useful beyond this system. It guides the interpretation of REE measurements in graphene proximitized by magnets and suggests that magnetic materials with out-of-plane magnetization could be used to enhance efficiency without destroying sign control. At the same time, it leaves open the in-plane case, which is the most common one in many 2D magnets.",
+     "Methodologically, the work reinforces the value of the DFT → symmetry-based tight-binding → Kubo pipeline for proximity spintronics, including good practices such as fitting spins in addition to bands, fitting K and K′ simultaneously when exchange is present, applying a dipole correction and using layer-projected operators when hybridization occurs. Looking ahead, the natural steps are to include twist, realistic disorder with vertex corrections, finite temperature and electrostatic modeling of the gate, and then check whether the opposite-sign signature survives under device conditions."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Janus monolayer",
+    "def": "An MXY layer with different chalcogens on its two faces, which breaks the horizontal mirror and has an intrinsic out-of-plane dipole."
+   },
+   {
+    "termo": "Proximity effect",
+    "def": "Induction of properties (SOC, exchange) in a material by a neighboring layer, via virtual tunneling, without destroying its band structure."
+   },
+   {
+    "termo": "Rashba SOC (λR)",
+    "def": "Spin-orbit coupling allowed by broken z → −z symmetry; it produces an in-plane spin texture whose chirality follows the sign of λR."
+   },
+   {
+    "termo": "Valley-Zeeman (λVZ)",
+    "def": "Out-of-plane spin splitting of opposite sign at K and K′, given by (λI^A − λI^B)/2."
+   },
+   {
+    "termo": "Spin-texture chirality",
+    "def": "The sense (clockwise/counterclockwise) in which the in-plane spin winds along a constant-energy contour."
+   },
+   {
+    "termo": "Rashba-Edelstein effect (REE)",
+    "def": "Transverse spin accumulation generated by a charge current in a system with Rashba SOC; efficiency αREE."
+   },
+   {
+    "termo": "Smrčka-Středa formulation",
+    "def": "Splitting of the Kubo response into Fermi-surface and Fermi-sea terms."
+   },
+   {
+    "termo": "Type-A antiferromagnet",
+    "def": "Order with ferromagnetic planes coupled antiparallel; in MnSSe, the two Mn planes carry opposite moments."
+   },
+   {
+    "termo": "PT symmetry",
+    "def": "Combined inversion and time reversal; when present, it forbids spin splitting of the bands."
+   },
+   {
+    "termo": "Dipole correction",
+    "def": "A correction in slab supercells that removes the spurious field created by a net dipole between periodic images."
+   }
+  ],
+  "perguntas": [
+   "How much disorder broadening (or temperature) would be needed to wash out the αREE peaks in Gr/MnSSe/Gr and the plateau in Gr/WSSe/Gr? What would be a minimal numerical test?",
+   "The argument λR^t = −λR^b holds exactly for D3h spacers; under what conditions could the mixing of even and odd bands in a Janus layer, in principle, give both λR the same sign?",
+   "How should the dual gate be modeled realistically: can one sheet be doped without doping the other through a semiconducting monolayer, and how does the displacement field change λR and the dipole?",
+   "Is using PBE+U for relaxation and Perdew-Zunger for the relativistic SCF acceptable in the MnSSe case? Which sensitivity tests (U, functional, k mesh) would you require for sub-meV parameters?",
+   "If the MnSSe magnetization lies in plane (the computed ground state), does the conclusion that exchange does not change the sign of αREE still hold?",
+   "Which computational screening criterion (dipole, |λR|, λR/λVZ, Janus gap) would you use to choose the best Janus spacer for this mechanism?"
+  ]
+ }
+}

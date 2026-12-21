@@ -1,0 +1,500 @@
+{
+ "id": "10.1103/bp46-97l5",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2603.12336",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Uma implementação eficiente e totalmente autoconsistente de GW+EDMFT corrige o excesso de blindagem do cRPA e descreve, sem U ajustável, o isolante de Mott SrMnO3 e o metal correlacionado LaNiO3.",
+  "em_uma_frase": "Quando a função de Green e a interação blindada são determinadas de forma autoconsistente em GW+EDMFT, a interação local efetiva deixa de ser subestimada, o SrMnO3 paramagnético sai isolante como no experimento e a renormalização de massa do LaNiO3 concorda com ARPES.",
+  "numeros": [
+   {
+    "valor": "Z⁻¹ ≃ 3,2",
+    "rotulo": "inverso do peso de quasipartícula no k_F do bolsão de elétrons do LaNiO3 (ARPES: m*/m_b ≃ 3,3)"
+   },
+   {
+    "valor": "U(0) ≃ 3–5 eV",
+    "rotulo": "interação local efetiva autoconsistente em frequência zero para o SrMnO3"
+   },
+   {
+    "valor": "U(0) ≃ 9–10 eV",
+    "rotulo": "interação local efetiva para os orbitais Ni-e_g do LaNiO3 (DFT+DMFT costuma usar 7–8 eV)"
+   },
+   {
+    "valor": "Z ≃ 0,47",
+    "rotulo": "peso de quasipartícula do SrVO3 no teste complementar (Z⁻¹ ≃ 2,1; experimento m*/m_b ≃ 2)"
+   },
+   {
+    "valor": "β = 15 eV⁻¹",
+    "rotulo": "temperatura inversa usada em todos os cálculos, com malha k de 10 × 10 × 10"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "A teoria do funcional da densidade (DFT) é o cavalo de batalha da física computacional de materiais porque oferece um compromisso excelente entre custo e precisão para propriedades do estado fundamental. Seu ponto fraco conhecido aparece em materiais com elétrons d ou f localizados, como óxidos de metais de transição: os funcionais aproximados (LDA, GGA como o PBE) tratam a repulsão elétron-elétron de forma média e tendem a deslocalizar demais esses elétrons. O resultado típico é prever metais onde há isolantes de Mott, subestimar massas efetivas e posicionar errado os níveis d em relação aos estados p do oxigênio. Além disso, a DFT não foi feita para dar espectros de excitação; as bandas de Kohn-Sham são apenas um ponto de partida.",
+     "Para ir além, a área desenvolveu duas famílias complementares de métodos de muitos corpos. A primeira é a <b>aproximação GW</b> de Hedin, em que a autoenergia Σ é aproximada pelo produto da função de Green G pela interação coulombiana blindada W. GW captura muito bem a blindagem de longo alcance e as correções não locais, sendo o padrão para gaps de semicondutores e para a física de éxcitons via equação de Bethe-Salpeter, algo familiar a quem trabalha com materiais 2D. Mas, por ser perturbativa (em W), GW não descreve a física de Mott: ela não consegue abrir um gap apenas pela forte repulsão local em um sistema semipreenchido.",
+     "A segunda família é a <b>teoria de campo médio dinâmico (DMFT)</b>, que mapeia o problema da rede em um problema de impureza quântica embebido em um banho autoconsistente. A DMFT trata de modo não perturbativo as correlações locais e captura a transição de Mott, as bandas de Hubbard e a renormalização de quasipartículas. Sua versão estendida, a <b>EDMFT</b>, inclui também a parte local das flutuações de carga, isto é, uma interação de impureza dependente da frequência U(ω), de modo que a blindagem local passa a ser tratada no mesmo nível que a autoenergia local.",
+     "A ideia de combinar as duas famílias chama-se <b>embedding quântico</b>: dentro do espaço de Hilbert completo B do material, separa-se um subespaço C de orbitais correlacionados (tipicamente funções de Wannier d do metal), tratado de forma não perturbativa, enquanto o restante B\\C atua como ambiente tratado de forma perturbativa. O exemplo mais difundido é DFT+DMFT, em que um U estático é aplicado apenas a C. A combinação GW+EDMFT, proposta no início dos anos 2000 por Sun e Kotliar e por Biermann, Aryasetiawan e Georges, é a versão mais ambiciosa: substitui a DFT por GW no espaço completo e substitui DMFT por EDMFT, de modo que tanto G quanto W são tratados autoconsistentemente.",
+     "Formalmente, o artigo se apoia no funcional de Almbladh, que escreve a energia livre em termos de G e W. Todos os efeitos de muitos corpos ficam num funcional de correlação Ψ[G, W]. Em GW+EDMFT, Ψ é aproximado como a soma do diagrama GW no espaço B completo, menos um termo de dupla contagem, mais o funcional EDMFT do subespaço C. As derivadas funcionais dão a autoenergia (Σ = δΨ/δG) e a polarização (Π = −2δΨ/δW). A vantagem dessa formulação é que a dupla contagem tem uma definição diagramática precisa: é o próprio diagrama GW avaliado com as funções locais projetadas em C."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Implementar embedding quântico a partir de primeiros princípios esbarra em três problemas, que os autores enunciam com clareza. O primeiro é como obter a interação efetiva do subespaço C. A interação coulombiana nua é enorme, mas é blindada por transições eletrônicas que envolvem todo o espaço de Hilbert. O procedimento padrão é o <b>RPA restrito (cRPA)</b>: calcula-se a polarização RPA a partir das bandas DFT e remove-se dela as transições internas a C, obtendo-se um U(ω) que ainda inclui a blindagem por transições dentro de B e entre B e C.",
+     "O problema é que o cRPA é conhecido por <b>sobreblindar</b> (overscreening), como mostrado em trabalhos anteriores citados pelos autores (Amadon e colaboradores, Shinaoka e colaboradores, Honerkamp e colaboradores, van Loon e colaboradores). A razão é simples e bem ilustrada na Fig. 1 do artigo: o cRPA usa a estrutura eletrônica DFT, na qual os estados de C estão mal descritos. Num isolante de Mott, por exemplo, a DFT coloca os estados d na energia de Fermi, enquanto na realidade eles estão divididos em bandas de Hubbard inferior e superior, afastadas do nível de Fermi. Transições entre C e B (as do tipo 1 na figura) ficam então com energia de excitação pequena demais, e sua contribuição à polarização é superestimada. Mais blindagem significa U menor, e um U menor pode ser insuficiente para abrir o gap de Mott.",
+     "O segundo problema é a <b>dupla contagem</b> (DC). Quando se adiciona uma correção de muitos corpos em C sobre uma descrição que já contém parte dessa correlação (seja a DFT, seja GW), é preciso subtrair a parte contada duas vezes. Em DFT+DMFT isso não tem definição única, pois a DFT não é uma teoria diagramática, e escolhas diferentes alteram, por exemplo, a separação entre os níveis O-2p e d do metal em óxidos, uma das grandezas mais sensíveis em óxidos de metais de transição.",
+     "O terceiro problema é a <b>autoconsistência</b>: um embedding coerente exige que a descrição perturbativa do espaço B seja atualizada em resposta às correções de muitos corpos vindas de C. Em DFT+DMFT isso corresponde à autoconsistência de carga. Em GW+EDMFT significa recalcular G e W no espaço completo após cada correção local, o que envolve grandezas de dois corpos dependentes de frequência no espaço inteiro, algo extremamente caro.",
+     "Por causa desse custo, a literatura de GW+EDMFT para materiais reais vinha usando esquemas simplificados: GW de quasipartícula combinado com DMFT e U estático de cRPA, versões one-shot com U(ω) e esquemas multi-tier, nos quais os estados de alta energia ficam num G0W0 único. Implementações totalmente autoconsistentes estavam praticamente restritas a modelos, com uma exceção muito recente (Kang e colaboradores, 2025) aplicada a NiO e SrVO3. Ou seja, as consequências físicas da autoconsistência completa em materiais reais permaneciam pouco exploradas, e uma pergunta central ficava em aberto: a autoconsistência corrige ou não a sobreblindagem do cRPA de forma controlada?"
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "A relevância está em transformar uma teoria elegante em ferramenta prática. Em DFT+DMFT o parâmetro U é frequentemente um ajuste, escolhido dentro de uma faixa da literatura ou calculado com cRPA e depois corrigido à mão. Isso compromete o caráter preditivo: a mesma física pode ser reproduzida com valores de U diferentes, e prever um material novo fica arriscado. Um método em que U(ω) sai da própria autoconsistência, sem parâmetro livre e com dupla contagem bem definida, é um passo concreto em direção a uma teoria de estrutura eletrônica realmente ab initio para materiais correlacionados.",
+     "Do ponto de vista da física, o trabalho também mostra que a blindagem não é uma propriedade fixa do material, determinada apenas pela estrutura de bandas de partida: ela depende do estado eletrônico. A mesma maquinaria descreve um isolante de Mott, onde as flutuações de carga locais são fortemente suprimidas, e um metal covalente, onde elas são aumentadas pela correlação. Isso tem consequências diretas para qualquer modelagem que use interações blindadas, incluindo a de materiais 2D e heteroestruturas, em que se costuma tratar a blindagem dielétrica como algo calculável uma única vez a partir de RPA sobre bandas DFT.",
+     "Há ainda um ganho técnico relevante para o público de física computacional: a viabilidade do método depende da compressão de funções de correlação de dois corpos por <b>ISDF</b> (interpolative separable density fitting), a mesma família de técnicas que vem tornando GW autoconsistente com dependência em frequência completa acessível a sistemas maiores. A mensagem é que avanços algorítmicos em GW se propagam diretamente para métodos de embedding.",
+     "Por fim, os materiais escolhidos não são casuais. SrMnO3 é um isolante cujo estado paramagnético multi-tier GW+EDMFT anteriores não conseguiam reproduzir, e LaNiO3 pertence à família dos niquelatos, de interesse intenso por causa da supercondutividade em niquelatos em camadas e da física de transferência de carga negativa. Mostrar acordo quantitativo nesses dois extremos é um teste exigente."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O ponto de partida é um conjunto de orbitais de Bloch de Kohn-Sham φ_i^k(r) que geram o espaço de Hilbert completo B, onde k varre a primeira zona de Brillouin e i é o índice de banda. Esses orbitais são construídos com o Quantum ESPRESSO. O subespaço correlacionado C é definido por um projetor C^k_ia sobre funções de Wannier maximamente localizadas (MLWFs) w_a(r), obtidas com o Wannier90 e centradas na célula de origem. Aqui está a primeira escolha física importante: o que exatamente entra em C (quantos orbitais e com que janela de energia) define quão localizados são os orbitais e, portanto, o tamanho das correções locais.",
+     "A peça que torna o método viável é a base auxiliar para grandezas de dois corpos. Em vez de usar diretamente os produtos de pares de orbitais ρ_ij^(k,k−q)(r) = φ_i^k*(r) φ_j^(k−q)(r), que crescem quadraticamente com o número de bandas, os autores usam o <b>ISDF</b>: cada produto é aproximado por seus valores em um conjunto de pontos de interpolação r_μ multiplicados por funções auxiliares ζ_μ^q(r). O número de pontos de interpolação (o posto ISDF) controla a precisão. No nível de dois corpos, a ligação entre B e C é feita por um segundo projetor B^q_abμ, que expande os produtos de pares de funções de Wannier nessa mesma base auxiliar. Com isso, polarizações e interações blindadas podem ser trocadas entre o espaço completo e o espaço local sem reconstruir bases.",
+     "As equações centrais são as duas equações de Dyson, escritas no eixo de frequências de Matsubara (ω_n fermiônicas e Ω_n bosônicas, à temperatura inversa β): G^(−1) = G0^(−1) − Σ para a função de Green e W^(−1) = V^(−1) − Π para a interação blindada, em que G0 é a função de Green não interagente e V a interação coulombiana nua. Em GW+EDMFT, a autoenergia é Σ^k = Σ_GW^k + C^k [Σ̃_imp − Σ̃_DC] C^k†, e a polarização é Π^q = Π_GW^q + B^q† [Π̃_imp − Π̃_DC] B^q. O til indica grandezas na base de Wannier de C. Ou seja, a parte GW é calculada no espaço inteiro, e a impureza contribui com uma correção local que é \"desprojetada\" (upfolded) para o espaço completo.",
+     "Os termos GW, Σ_GW e Π_GW, são avaliados com um algoritmo de escala cúbica dentro do formalismo ISDF, desenvolvido anteriormente por Yeh e Morales. Os termos de dupla contagem são exatamente os diagramas GW avaliados com as funções locais projetadas: Σ̃_DC = −G̃_loc W̃_loc e Π̃_DC = G̃_loc G̃_loc, com G̃_loc obtido pela soma em k de C^k† G^k C^k e W̃_loc pela soma em q de B^q W^q B^q†. Esta é a vantagem conceitual sobre DFT+DMFT: a dupla contagem não é uma fórmula empírica, mas a subtração do diagrama local que a EDMFT já contém de forma exata.",
+     "O problema de impureza da EDMFT é definido por dois campos de Weiss: um fermiônico, G̃^(−1) = G̃_loc^(−1) + Σ̃_imp, e um bosônico, Ũ^(−1) = W̃_loc^(−1) + Π̃_imp. O campo bosônico Ũ(iΩ_n) é justamente a interação de impureza dependente de frequência, determinada de forma autoconsistente e não por cRPA. A impureza é resolvida com um solver de Monte Carlo quântico de tempo contínuo, numericamente exato, que dá Σ̃_imp e Π̃_imp. As correções Σ̃_imp − Σ̃_DC e Π̃_imp − Π̃_DC são então levadas ao espaço B pelos projetores, G e W são atualizados pelas equações de Dyson e o ciclo se repete até que G̃_loc = G̃_imp e W̃_loc = W̃_imp, ou seja, até que a impureza reproduza as grandezas locais da rede tanto no canal fermiônico quanto no bosônico.",
+     "Os parâmetros numéricos são comuns a todos os cálculos: malha k de 10 × 10 × 10 e β = 15 eV⁻¹. Ambos os compostos são tratados na estrutura cúbica ideal (para o LaNiO3 isso ignora as rotações octaédricas modestas da fase R-3c real). O laço de GW+EDMFT é iniciado de uma solução GW autoconsistente (scGW) já convergida. Como os cálculos são feitos no eixo imaginário, as funções espectrais em frequência real são obtidas por continuação analítica com o método de máxima entropia (MaxEnt).",
+     "A escolha do subespaço C é tratada com cuidado. Para o SrMnO3, há duas escolhas construídas a partir de uma variedade isolada de baixa energia na janela [−2, 4] eV, de caráter predominantemente Mn-3d: apenas os orbitais Mn-t2g (C3) ou a camada 3d completa (C5). Um terceiro cálculo usa um subespaço t2g de três orbitais extraído de uma base maior, W14, mais localizada e atômica, como em algumas implementações estáticas de DMFT. Para o LaNiO3, C são os cinco orbitais Ni-3d contidos em W14, construída numa janela maior, [−8, 5] eV. Para comparar cálculos com Cs diferentes, todos os espectros são projetados numa mesma base de 14 orbitais W14, com caráter 3d do metal e O-2p.",
+     "Para analisar a blindagem, os autores comparam a interação de cRPA calculada a partir da DFT com a interação local efetiva U^(GW+EDMFT) convergida. No LaNiO3, o forte emaranhamento d–p dificulta definir quais excitações partícula-buraco pertencem ao espaço Ni-d; por isso usam o procedimento de cRPA espectral para excluir apenas os canais de blindagem Ni-d (U^cRPA_(d∈W14)), e mostram como referência auxiliar a variante que exclui toda a blindagem dentro de Ni-d+O-p (U^cRPA_W14). Também comparam a interação totalmente blindada local W_loc obtida em G0W0, scGW e GW+EDMFT, e as polarizações locais perturbativa (scGW) e de impureza (EDMFT).",
+     "Um teste complementar, no material suplementar de fim de texto, aplica o mesmo protocolo ao SrVO3 cúbico, metal moderadamente correlacionado d¹ que é a referência canônica de métodos tipo DMFT, com C formado pela camada V-3d completa, construída a partir de uma janela de fronteira como no C5 do SrMnO3. O material suplementar (não incluído no texto analisado aqui) também traz convergência com o posto ISDF e custo computacional do laço."
+    ],
+    "itens": [
+     {
+      "nome": "Base de partida",
+      "detalhe": "Orbitais de Kohn-Sham do Quantum ESPRESSO gerando o espaço completo B; funcional PBE como referência de bandas."
+     },
+     {
+      "nome": "Subespaço correlacionado",
+      "detalhe": "MLWFs com Wannier90. SrMnO3: C3 (Mn-t2g) e C5 (Mn-3d) de janela [−2, 4] eV, e t2g extraído de W14. LaNiO3: Ni-3d dentro de W14 (janela [−8, 5] eV). SrVO3: V-3d de janela de fronteira."
+     },
+     {
+      "nome": "Compressão de dois corpos",
+      "detalhe": "ISDF: produtos de pares de orbitais interpolados em pontos r_μ com funções auxiliares ζ_μ^q(r); projetor B^q liga a base de Wannier de produtos à base auxiliar."
+     },
+     {
+      "nome": "Parte não local",
+      "detalhe": "GW totalmente autoconsistente em G e W, com dependência em frequência completa, algoritmo de escala cúbica no formalismo ISDF."
+     },
+     {
+      "nome": "Parte local",
+      "detalhe": "EDMFT com campos de Weiss fermiônico e bosônico; interação de impureza Ũ(iΩ_n) autoconsistente; solver CT-QMC numericamente exato."
+     },
+     {
+      "nome": "Dupla contagem",
+      "detalhe": "Diagramas GW locais: Σ̃_DC = −G̃_loc W̃_loc e Π̃_DC = G̃_loc G̃_loc."
+     },
+     {
+      "nome": "Parâmetros numéricos",
+      "detalhe": "Malha k 10 × 10 × 10, β = 15 eV⁻¹, estruturas cúbicas ideais, laço iniciado de scGW convergido."
+     },
+     {
+      "nome": "Análise espectral",
+      "detalhe": "Continuação analítica por MaxEnt; espectros projetados na base comum W14; comparação com PES, XAS e ARPES da literatura."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "GW+EDMFT nasceu como proposta teórica em 2002–2003 e, por quase duas décadas, sua versão totalmente autoconsistente foi explorada essencialmente em modelos de rede (trabalhos de Ayral, Werner, Biermann, Hansmann, Sakuma e colaboradores). Para materiais reais, as aplicações usaram atalhos: QSGW combinado com DMFT e U estático de cRPA (Tomczak; Choi e colaboradores), esquemas one-shot com U(ω) (Tomczak, Casula, Miyake, Biermann) e esquemas multi-tier (Nilsson e colaboradores; Mushkaev e colaboradores), nos quais diferentes camadas de energia recebem tratamentos diferentes e os estados de alta energia ficam em G0W0.",
+     "O ponto fraco desses atalhos é que a blindagem de alta energia vem de uma estrutura eletrônica de partida não corrigida. O próprio artigo registra que cálculos multi-tier anteriores não obtinham o SrMnO3 isolante na fase paramagnética: o G0 da DFT tem estados d no nível de Fermi, o W0 resultante é blindado demais e a correlação local não basta para abrir o gap. O trabalho aqui posiciona-se, portanto, como a versão em que a autoconsistência completa remove esse viés de partida.",
+     "O artigo não é o único a fazer GW+EDMFT totalmente autoconsistente em materiais: Kang, Semon, Melnick, Han, Mo, Lee, Kotliar e Choi (2025) relataram implementação aplicada a NiO e SrVO3. Os autores comparam com esse trabalho no caso do SrVO3, encontrando valores de peso de quasipartícula semelhantes (0,47 contra 0,53, com construções de orbitais diferentes). A contribuição distintiva aqui é a eficiência obtida via ISDF, a análise detalhada da interação efetiva frente ao cRPA e a escolha de dois materiais que testam regimes opostos.",
+     "Em relação a DFT+DMFT, o trabalho conversa diretamente com os valores empíricos de U e J usados na literatura. Para o SrMnO3, o U(0) autoconsistente cai na faixa usada antes; para o LaNiO3, sai maior. Isso coloca o método como uma forma de justificar (ou questionar) escolhas de parâmetros que, até agora, eram feitas com base em experiência e ajuste.",
+     "Por fim, o trabalho se insere numa linha de desenvolvimento algorítmico dos mesmos autores em GW autoconsistente com ISDF e escala cúbica e em solvers de impureza de Monte Carlo quântico de tempo contínuo, de modo que o avanço é tanto físico quanto de infraestrutura computacional."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O primeiro e mais marcante resultado é que o GW+EDMFT autoconsistente converge, para o SrMnO3 paramagnético, para um <b>estado isolante de Mott</b>, enquanto o scGW sozinho dá uma solução metálica. A diferença em relação a cálculos multi-tier anteriores, que falhavam em obter o isolante, é atribuída ao tratamento autoconsistente da blindagem: com os estados d deslocados para as bandas de Hubbard, as transições do tipo C–B passam a ter energias maiores, a polarização diminui e a interação efetiva cresce o suficiente para sustentar o gap. Os espectros locais Mn-3d são comparados com fotoemissão (PES, para ω < 0) e absorção de raios X (XAS, para ω > 0) e reproduzem bem o gap e a forma geral do espectro. Os autores ressalvam que a intensidade experimental do pico em torno de −5,5 eV pode depender do procedimento de separação da contribuição Mn-3d usado nos dados.",
+     "O segundo achado é a <b>robustez em relação à escolha de C</b>. Para o SrMnO3, os cálculos com C3 (t2g) e C5 (3d completa) dão espectros muito próximos, o que é esperado porque os orbitais e_g estão praticamente vazios. Mais significativo: um cálculo com subespaço t2g extraído da base W14, mais atômica, também concorda com os outros e com o experimento. Esse terceiro cálculo é análogo aos esquemas multi-tier anteriores na definição da impureza e no tratamento do oxigênio, com a diferença crucial de que a autoenergia EDMFT é levada ao espaço completo e esse espaço é tratado em scGW. Para o LaNiO3, a comparação entre C2 (Ni-e_g) e C5 (Ni-3d) também mostra pouca sensibilidade. Os autores insistem, porém, que essa insensibilidade é dependente do material, e que uma escolha fisicamente motivada deve incluir todas as MLWFs com preenchimento fracionário.",
+     "O terceiro achado é a <b>renormalização de massa no LaNiO3</b>. Em comparação com o PBE, o GW+EDMFT estreita substancialmente a dispersão de quasipartícula de baixa energia, que segue de perto a dispersão ARPES ocupada no corte Γ–X do bolsão de elétrons. No vetor de Fermi desse bolsão, o inverso do peso de quasipartícula é Z⁻¹ ≃ 3,2, em acordo com o aumento de massa m*/m_b ≃ 3,3 medido por ARPES (Eguchi e colaboradores). Perto do ponto M o acordo é um pouco pior, o que os autores atribuem a correlações não locais ausentes e a efeitos estruturais não capturados pela estrutura cúbica.",
+     "O quarto achado, central para a mensagem do artigo, é sobre a <b>interação efetiva</b>. Em baixa frequência, o U autoconsistente é sistematicamente maior que o U^cRPA calculado a partir da DFT, tanto para Mn-t2g quanto para Ni-e_g. Isso é a assinatura direta da sobreblindagem do cRPA: quando a autoenergia modifica a estrutura eletrônica de baixa energia, seja pelo aumento do desdobramento d–p subestimado pela DFT (efeito da autoenergia GW não local), seja pela abertura do gap de Mott, processos de blindagem ficam suprimidos e U aumenta. Além disso, fora da região de baixa frequência, U depende menos da frequência do que U^cRPA.",
+     "Quantitativamente, para o SrMnO3 obtém-se U(0) ≃ 3–5 eV, consistente com os valores U = 2,5–5 eV e J = 0,5–0,7 eV usados em estudos anteriores. Para o LaNiO3, U(0) ≃ 9–10 eV, acima dos U = 7–8 eV de estudos DFT+DMFT anteriores, enquanto J ≃ 0,7–1 eV é comparável ao J = 1 eV usado. Curiosamente, o cRPA só se aproxima de U(0) quando se remove toda a blindagem dentro de Ni-d+O-p, ou seja, U^cRPA_W14(0) ≃ U(0); os autores alertam que essa prescrição é inconsistente com um modelo de baixa energia só com orbitais Ni-d e que a coincidência não deve ser generalizada.",
+     "O quinto achado é sobre as <b>polarizações locais</b>, que revelam um contraste dependente do estado. No SrMnO3, a polarização perturbativa scGW tem comportamento fortemente metálico, enquanto a polarização de impureza EDMFT é menor por várias ordens de grandeza, refletindo a supressão das flutuações de carga locais no isolante de Mott. No LaNiO3, a diferença é moderada, mas a polarização EDMFT é maior que a perturbativa: a correlação aumenta as flutuações de carga locais. Ou seja, correções de vértice locais remodelam a blindagem em sentidos opostos nos dois regimes.",
+     "O sexto achado diz respeito à <b>interação totalmente blindada local W_loc</b>. Tanto W em G0W0 quanto U^cRPA têm forte dependência em frequência; a autoconsistência, seja em scGW, seja em GW+EDMFT, enfraquece essa dependência. Em baixa frequência, W^scGW é maior que W^G0W0, efeito mais pronunciado no LaNiO3 metálico, o que indica que o scGW subestima a blindagem de baixa energia em metais correlacionados, em linha com sua conhecida tendência a superestimar gaps de semicondutores. Com a correção EDMFT, no LaNiO3, W interpola suavemente entre o comportamento de alta energia do scGW e o de baixa energia do G0W0, com cruzamento em torno de 5 a 10 eV. No SrMnO3, ao contrário, o W de GW+EDMFT difere drasticamente de qualquer resultado perturbativo: G0W0 e scGW subestimam fortemente a interação blindada numa ampla faixa de frequências, e o W de GW+EDMFT se aproxima de U por baixo. Daí duas conclusões dos autores: métodos perturbativos subestimam sistematicamente a interação blindada em isolantes de Mott, e nesse regime o W totalmente blindado fica próximo da interação local efetiva U, pois a polarização de impureza é muito suprimida.",
+     "Por fim, o teste com SrVO3 reproduz os principais traços experimentais de um metal moderadamente correlacionado. O scGW já estreita as bandas t2g em relação ao PBE, mas o fundo da banda ocupada em Γ fica fundo demais; as correções EDMFT estreitam ainda mais e a banda de quasipartícula ocupada passa a seguir o ARPES ao longo de Γ–X. O peso de quasipartícula é Z ≃ 0,47, quase independente do momento ao longo de Γ–X, e Z⁻¹ ≃ 2,1 é consistente com m*/m_b ≃ 2. No espectro local, o GW+EDMFT reproduz o pico de quasipartícula e a forma da PES até cerca de −1 eV; abaixo de −1,5 eV há só peso espectral fraco e largo, e não um pico pronunciado em −1,5 eV, mas os autores lembram que parte dessa intensidade experimental é extrínseca, ligada a vacâncias de oxigênio. No lado desocupado, aparece a estrutura de duas corcovas do XAS: pico t2g em ≃ 0,5 eV e uma feição larga em 2–3 eV. A função espectral de W_loc tem um polo em ≃ 1,9 eV, uma excitação coletiva de carga dos elétrons t2g, que coloca uma réplica plasmônica do pico de quasipartícula em ≃ 2,4 eV; os autores concluem que tanto esse satélite plasmônico quanto o início da variedade e_g contribuem para a feição observada."
+    ],
+    "itens": [
+     {
+      "nome": "SrMnO3 sai isolante de Mott",
+      "detalhe": "GW+EDMFT converge para isolante paramagnético; scGW dá metal; espectros Mn-3d concordam com PES/XAS (Fig. 2)."
+     },
+     {
+      "nome": "Insensibilidade à escolha de C",
+      "detalhe": "C3, C5 e t2g extraído de W14 concordam entre si e com o experimento no SrMnO3; C2 e C5 concordam no LaNiO3. Insensibilidade é dependente do material."
+     },
+     {
+      "nome": "Massa efetiva do LaNiO3",
+      "detalhe": "Z⁻¹ ≃ 3,2 no k_F do bolsão em Γ, contra m*/m_b ≃ 3,3 do ARPES; acordo pior perto de M (Fig. 3)."
+     },
+     {
+      "nome": "Fim da sobreblindagem",
+      "detalhe": "U autoconsistente maior que U^cRPA em baixa frequência e menos dependente da frequência; U(0) ≃ 3–5 eV (SrMnO3) e ≃ 9–10 eV (LaNiO3) (Fig. 4)."
+     },
+     {
+      "nome": "Polarização local dependente do estado",
+      "detalhe": "Π_EDMFT várias ordens de grandeza menor que Π_scGW no SrMnO3; maior que a perturbativa no LaNiO3 (insets da Fig. 4)."
+     },
+     {
+      "nome": "W_loc em isolantes de Mott",
+      "detalhe": "G0W0 e scGW subestimam W no SrMnO3; o W de GW+EDMFT se aproxima de U por baixo. No LaNiO3, cruzamento entre scGW e G0W0 em 5–10 eV."
+     },
+     {
+      "nome": "Teste SrVO3",
+      "detalhe": "Z ≃ 0,47 (Z⁻¹ ≃ 2,1 contra m*/m_b ≃ 2); polo de W_loc em ≃ 1,9 eV e satélite plasmônico em ≃ 2,4 eV (Fig. 5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que o GW+EDMFT totalmente autoconsistente, tornado eficiente pela compressão ISDF das funções de dois corpos, fornece uma descrição precisa, por embedding quântico, das correlações e da blindagem em materiais reais, com dupla contagem bem definida e interação de impureza determinada de forma autoconsistente.",
+     "Nos dois materiais principais, a autoconsistência estabiliza a solução isolante de Mott do SrMnO3 cúbico, em bom acordo com fotoemissão, e as correções EDMFT locais dão, no LaNiO3, um aumento de massa de quasipartícula consistente com ARPES. No isolante, as flutuações de carga são fortemente suprimidas por correções de vértice não perturbativas, o que resulta numa interação local efetiva substancialmente maior e menos estruturada em frequência do que a prevista pelo cRPA. No metal, as flutuações de carga são, ao contrário, aumentadas pela correlação. A mensagem geral é que correções de vértice locais remodelam a blindagem de forma dependente do estado eletrônico.",
+     "Os autores delimitam explicitamente o regime de validade: o método é apresentado como prático e confiável para materiais em que as correlações não locais além de GW permanecem fracas. Como perspectiva, apontam sistemas em que a interação entre blindagem, covalência e correlação forte governa transições metal-isolante, comportamento de não líquido de Fermi e outros fenômenos de muitos corpos."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A limitação mais explícita é a própria hipótese do método: a EDMFT é local, e correlações não locais além de GW ficam de fora. Os autores reconhecem isso no regime de validade e ao discutir o desacordo próximo ao ponto M no LaNiO3. Para materiais com fortes flutuações de spin ou de carga não locais, como os próprios niquelatos próximos de instabilidades, ou sistemas quase bidimensionais, extensões de cluster ou diagramáticas seriam necessárias.",
+     "As estruturas foram tratadas como cúbicas ideais. Para o SrMnO3 isso corresponde à fase de alta temperatura, mas para o LaNiO3 ignora as rotações octaédricas da fase R-3c, que afetam larguras de banda e, portanto, a renormalização. O artigo menciona efeitos estruturais como possível causa das discrepâncias perto de M. Além disso, só a fase paramagnética é considerada; a ordem antiferromagnética do tipo G do SrMnO3 abaixo de ~260 K não entra.",
+     "A comparação com experimento passa por várias etapas que introduzem incerteza: continuação analítica por MaxEnt (que suaviza feições e pode deslocar satélites), uso de XAS como proxy para a parte desocupada da densidade de estados d, e separação da contribuição Mn-3d nos dados de fotoemissão. A comparação de massa efetiva usa 1/Z no k_F sem considerar a dependência em momento da autoenergia, como os próprios autores notam, de modo que o acordo 3,2 contra 3,3 não deve ser superinterpretado. Os dados ARPES foram digitalizados da literatura.",
+     "A temperatura de simulação (β = 15 eV⁻¹) é a mesma para todos os compostos e é ditada pelo custo do solver de Monte Carlo; efeitos de temperatura não são explorados. Também não há, no texto principal, uma discussão quantitativa do custo computacional ou da convergência com o posto ISDF, que ficam no material suplementar; para quem quer avaliar aplicabilidade a células maiores (superfícies, heteroestruturas, sistemas 2D com muitas bandas), esse é um ponto crucial a verificar.",
+     "O papel da escolha de C não desaparece. Os testes mostram insensibilidade para estes materiais, mas os autores frisam que isso não é universal. No LaNiO3, o forte emaranhamento d–p já torna ambígua a definição do cRPA, e a coincidência entre U(0) autoconsistente e o cRPA que remove toda a blindagem d+p é explicitamente desaconselhada como regra. Por fim, o número de materiais é pequeno (dois principais e um teste), todos perovskitas cúbicas; a generalidade das conclusões sobre a blindagem dependente do estado ainda precisa ser verificada em outras classes."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "A implicação mais direta é que o U de cRPA a partir de DFT não deve ser tomado como a interação \"certa\" para modelos de baixa energia em materiais correlacionados, especialmente em isolantes de Mott, onde a sobreblindagem é mais severa. Quem usa DFT+DMFT ou DFT+U com U de cRPA deve ter em mente que o valor tende a ser subestimado em baixa frequência, e que a prática de aumentar U empiricamente tem agora uma justificativa microscópica.",
+     "Para a comunidade de GW, o trabalho reforça duas lições conhecidas e acrescenta uma nova. As conhecidas: o scGW tende a subestimar a blindagem de baixa energia (e a superestimar gaps), e o ponto de partida importa em G0W0. A nova: num isolante de Mott, nenhum nível perturbativo, nem G0W0 nem scGW, chega perto do W correto em ampla faixa de frequências; correções de vértice locais não perturbativas são indispensáveis. Isso é relevante, por exemplo, para quem calcula espectros de perda de energia ou plasmons em óxidos correlacionados.",
+     "Para quem trabalha com blindagem dielétrica em materiais 2D e éxcitons, a lição conceitual é que a blindagem depende do estado eletrônico e pode ser modificada pela própria correlação. Em materiais 2D com elétrons d (dicalcogenetos de metais de transição magnéticos ou com bandas planas, por exemplo), a abordagem usual de calcular W uma vez em RPA sobre DFT pode embutir o mesmo viés de sobreblindagem discutido aqui.",
+     "Do ponto de vista algorítmico, o resultado mostra que técnicas de compressão como o ISDF são o que separa uma teoria formalmente correta de uma ferramenta utilizável. Espera-se que o mesmo tipo de infraestrutura permita aplicar GW+EDMFT autoconsistente a compostos com mais átomos, e que versões com correções não locais (por exemplo, por clusters ou diagramas além da impureza) sejam o próximo passo.",
+     "Por fim, o artigo oferece um banco de comparação útil: valores de U(0), J, pesos de quasipartícula e posições de satélites para três perovskitas de referência. Para grupos que fazem DFT+DMFT, isso serve de calibração; para grupos que desenvolvem ML para materiais correlacionados, aponta que grandezas como U não são propriedades fixas que se possam rotular a partir da estrutura DFT, mas dependem do estado eletrônico autoconsistente."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Embedding quântico",
+    "def": "Estratégia que trata um subespaço de orbitais correlacionados com método de muitos corpos não perturbativo e o restante do material de forma perturbativa ou de campo médio."
+   },
+   {
+    "termo": "GW",
+    "def": "Aproximação de Hedin em que a autoenergia é o produto da função de Green G pela interação blindada W; descreve blindagem e correlação não local."
+   },
+   {
+    "termo": "EDMFT",
+    "def": "Teoria de campo médio dinâmico estendida: além da autoenergia local, trata autoconsistentemente a polarização local, com interação de impureza dependente da frequência U(ω)."
+   },
+   {
+    "termo": "cRPA",
+    "def": "RPA restrito: calcula a interação efetiva de um subespaço removendo da polarização RPA as transições internas a ele; usa as bandas DFT."
+   },
+   {
+    "termo": "Sobreblindagem (overscreening)",
+    "def": "Superestimação da polarização, e portanto subestimação de U, por usar uma estrutura eletrônica de partida em que os estados correlacionados estão no lugar errado."
+   },
+   {
+    "termo": "Dupla contagem",
+    "def": "Termo subtraído para não contar duas vezes a correlação já incluída na parte perturbativa; em GW+EDMFT é o diagrama GW local."
+   },
+   {
+    "termo": "ISDF",
+    "def": "Interpolative separable density fitting: aproxima produtos de pares de orbitais por valores em pontos de interpolação vezes funções auxiliares, comprimindo grandezas de dois corpos."
+   },
+   {
+    "termo": "Peso de quasipartícula Z",
+    "def": "Fração de peso espectral no pico coerente; 1/Z estima o aumento de massa m*/m_b quando a autoenergia depende pouco do momento."
+   },
+   {
+    "termo": "MaxEnt",
+    "def": "Método de máxima entropia para continuação analítica de funções de Matsubara para o eixo de frequências reais."
+   },
+   {
+    "termo": "Funcional de Almbladh",
+    "def": "Formulação da energia livre como funcional de G e W; suas derivadas dão Σ e Π e garantem aproximações conservativas."
+   }
+  ],
+  "perguntas": [
+   "O artigo mostra que U^cRPA é sistematicamente menor que o U autoconsistente em baixa frequência. Em que tipos de material (metais simples, semicondutores, isolantes de Mott) espera-se que a diferença seja grande ou desprezível, e por quê?",
+   "Se scGW tende a subestimar a blindagem de baixa energia e G0W0 depende do ponto de partida, qual é a interpretação física de o W do LaNiO3 em GW+EDMFT interpolar entre os dois?",
+   "A insensibilidade à escolha do subespaço C foi verificada para SrMnO3 e LaNiO3. Que critério prático vocês usariam para escolher C num material novo, por exemplo um TMD magnético 2D?",
+   "O acordo Z⁻¹ ≃ 3,2 contra m*/m_b ≃ 3,3 ignora a dependência em momento da autoenergia e as rotações octaédricas. Quão robusta é essa comparação?",
+   "Que obstáculos (custo do solver, número de bandas, temperatura) limitariam aplicar esse GW+EDMFT a heteroestruturas ou superfícies com dezenas de átomos?",
+   "Faz sentido usar o U(0) obtido aqui como parâmetro em DFT+DMFT ou DFT+U? O que se perde ao descartar a dependência em frequência?"
+  ]
+ },
+ "en": {
+  "subtitulo": "An efficient, fully self-consistent GW+EDMFT implementation cures the overscreening of cRPA and describes, with no adjustable U, the Mott insulator SrMnO3 and the correlated metal LaNiO3.",
+  "em_uma_frase": "When both the Green's function and the screened interaction are determined self-consistently in GW+EDMFT, the effective local interaction is no longer underestimated, paramagnetic SrMnO3 comes out insulating as in experiment, and the mass renormalization of LaNiO3 agrees with ARPES.",
+  "numeros": [
+   {
+    "valor": "Z⁻¹ ≃ 3.2",
+    "rotulo": "inverse quasiparticle weight at k_F of the LaNiO3 electron pocket (ARPES: m*/m_b ≃ 3.3)"
+   },
+   {
+    "valor": "U(0) ≃ 3–5 eV",
+    "rotulo": "self-consistent effective local interaction at zero frequency for SrMnO3"
+   },
+   {
+    "valor": "U(0) ≃ 9–10 eV",
+    "rotulo": "effective local interaction for the Ni-e_g orbitals of LaNiO3 (DFT+DMFT usually takes 7–8 eV)"
+   },
+   {
+    "valor": "Z ≃ 0.47",
+    "rotulo": "quasiparticle weight of SrVO3 in the complementary benchmark (Z⁻¹ ≃ 2.1; experiment m*/m_b ≃ 2)"
+   },
+   {
+    "valor": "β = 15 eV⁻¹",
+    "rotulo": "inverse temperature used in all calculations, with a 10 × 10 × 10 k-mesh"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Density functional theory (DFT) is the workhorse of computational materials physics because it offers an excellent compromise between cost and accuracy for ground-state properties. Its well-known weak spot shows up in materials with localized d or f electrons, such as transition-metal oxides: approximate functionals (LDA, or GGAs such as PBE) treat electron-electron repulsion in an averaged way and tend to over-delocalize these electrons. The typical outcome is predicting metals where there are Mott insulators, underestimating effective masses, and misplacing the d levels relative to the oxygen p states. Moreover, DFT was not designed to give excitation spectra; Kohn-Sham bands are only a starting point.",
+     "To go beyond it, the field developed two complementary families of many-body methods. The first is Hedin's <b>GW approximation</b>, in which the self-energy Σ is approximated by the product of the Green's function G and the screened Coulomb interaction W. GW captures long-range screening and nonlocal corrections very well, and is the standard for semiconductor gaps and, via the Bethe-Salpeter equation, for exciton physics, something familiar to anyone working on 2D materials. But because it is perturbative (in W), GW cannot describe Mott physics: it cannot open a gap purely from strong local repulsion in a half-filled system.",
+     "The second family is <b>dynamical mean-field theory (DMFT)</b>, which maps the lattice problem onto a quantum impurity problem embedded in a self-consistent bath. DMFT treats local correlations non-perturbatively and captures the Mott transition, Hubbard bands and quasiparticle renormalization. Its extended version, <b>EDMFT</b>, also includes the local part of charge fluctuations, that is, a frequency-dependent impurity interaction U(ω), so that local screening is treated on the same footing as the local self-energy.",
+     "The idea of combining the two families is called <b>quantum embedding</b>: within the full Hilbert space B of the material, one isolates a subspace C of correlated orbitals (typically metal d Wannier functions), treated non-perturbatively, while the remainder B\\C acts as an environment treated perturbatively. The most widespread example is DFT+DMFT, where a static U is applied only to C. The GW+EDMFT combination, proposed in the early 2000s by Sun and Kotliar and by Biermann, Aryasetiawan and Georges, is the most ambitious version: it replaces DFT by GW in the full space and DMFT by EDMFT, so that both G and W are treated self-consistently.",
+     "Formally, the paper relies on the Almbladh functional, which writes the free energy in terms of G and W. All many-body effects sit in a correlation functional Ψ[G, W]. In GW+EDMFT, Ψ is approximated as the GW diagram over the full space B, minus a double-counting term, plus the EDMFT functional of subspace C. The functional derivatives give the self-energy (Σ = δΨ/δG) and the polarization (Π = −2δΨ/δW). The advantage of this formulation is that double counting has a precise diagrammatic definition: it is the GW diagram itself evaluated with the local functions projected onto C."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Implementing quantum embedding from first principles runs into three problems, which the authors state clearly. The first is how to obtain the effective interaction of subspace C. The bare Coulomb interaction is huge but is screened by electronic transitions involving the whole Hilbert space. The standard procedure is the <b>constrained RPA (cRPA)</b>: one computes the RPA polarization from DFT bands and removes from it the transitions internal to C, obtaining a U(ω) that still includes screening by transitions within B and between B and C.",
+     "The problem is that cRPA is known to <b>overscreen</b>, as shown in earlier work cited by the authors (Amadon and coworkers, Shinaoka and coworkers, Honerkamp and coworkers, van Loon and coworkers). The reason is simple and well illustrated in Fig. 1 of the paper: cRPA uses the DFT electronic structure, in which the C states are poorly described. In a Mott insulator, for instance, DFT puts the d states at the Fermi energy, whereas in reality they are split into lower and upper Hubbard bands away from the Fermi level. Transitions between C and B (type 1 in the figure) then have too small an excitation energy, and their contribution to the polarization is overestimated. More screening means smaller U, and a smaller U may be insufficient to open the Mott gap.",
+     "The second problem is <b>double counting</b> (DC). When a many-body correction in C is added on top of a description that already contains part of that correlation (be it DFT or GW), the doubly counted part must be subtracted. In DFT+DMFT this has no unique definition, because DFT is not a diagrammatic theory, and different choices change, for example, the separation between the O-2p and metal-d levels in oxides, one of the most sensitive quantities in transition-metal oxides.",
+     "The third problem is <b>self-consistency</b>: a coherent embedding requires that the perturbative description of space B be updated in response to the many-body corrections coming from C. In DFT+DMFT this corresponds to charge self-consistency. In GW+EDMFT it means recomputing G and W in the full space after each local correction, which involves frequency-dependent two-particle quantities over the whole space, something extremely expensive.",
+     "Because of this cost, the GW+EDMFT literature on real materials had relied on simplified schemes: quasiparticle GW combined with DMFT and a static cRPA U, one-shot versions with U(ω), and multi-tier schemes in which high-energy states are kept at a single-shot G0W0 level. Fully self-consistent implementations were practically restricted to models, with one very recent exception (Kang and coworkers, 2025) applied to NiO and SrVO3. In other words, the physical consequences of full self-consistency in real materials remained largely unexplored, and a central question stayed open: does self-consistency cure cRPA overscreening in a controlled way?"
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The relevance lies in turning an elegant theory into a practical tool. In DFT+DMFT the parameter U is often a fit, chosen within a literature range or computed with cRPA and then corrected by hand. This compromises predictive power: the same physics can be reproduced with different values of U, and predicting a new material becomes risky. A method in which U(ω) emerges from self-consistency itself, with no free parameter and with a well-defined double counting, is a concrete step towards a genuinely ab initio electronic-structure theory for correlated materials.",
+     "From a physics standpoint, the work also shows that screening is not a fixed property of the material determined only by the starting band structure: it depends on the electronic state. The same machinery describes a Mott insulator, where local charge fluctuations are strongly suppressed, and a covalent metal, where they are enhanced by correlation. This has direct consequences for any modeling based on screened interactions, including that of 2D materials and heterostructures, where dielectric screening is usually treated as something computable once from RPA on top of DFT bands.",
+     "There is also a technical gain relevant to computational physicists: the feasibility of the method rests on compressing two-particle correlation functions with <b>ISDF</b> (interpolative separable density fitting), the same family of techniques that has been making self-consistent GW with full frequency dependence accessible to larger systems. The message is that algorithmic advances in GW propagate directly to embedding methods.",
+     "Finally, the chosen materials are not accidental. SrMnO3 is an insulator whose paramagnetic state previous multi-tier GW+EDMFT calculations could not reproduce, and LaNiO3 belongs to the nickelate family, of intense interest because of superconductivity in layered nickelates and the physics of negative charge transfer. Showing quantitative agreement at these two extremes is a demanding test."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The starting point is a set of Kohn-Sham Bloch orbitals φ_i^k(r) that span the full Hilbert space B, where k runs over the first Brillouin zone and i is the band index. These orbitals are built with Quantum ESPRESSO. The correlated subspace C is defined by a projector C^k_ia onto maximally localized Wannier functions (MLWFs) w_a(r), obtained with Wannier90 and centered in the home unit cell. Here lies the first important physical choice: what exactly goes into C (how many orbitals and from which energy window) defines how localized the orbitals are and hence the size of the local corrections.",
+     "The piece that makes the method feasible is the auxiliary basis for two-particle quantities. Rather than directly using orbital pair products ρ_ij^(k,k−q)(r) = φ_i^k*(r) φ_j^(k−q)(r), which grow quadratically with the number of bands, the authors use <b>ISDF</b>: each product is approximated by its values at a set of interpolation points r_μ multiplied by auxiliary functions ζ_μ^q(r). The number of interpolation points (the ISDF rank) controls the accuracy. At the two-particle level, the link between B and C is a second projector B^q_abμ, which expands Wannier pair products in this same auxiliary basis. Polarizations and screened interactions can thus be exchanged between the full and the local space without rebuilding bases.",
+     "The central equations are the two Dyson equations, written on the Matsubara frequency axis (fermionic ω_n and bosonic Ω_n, at inverse temperature β): G^(−1) = G0^(−1) − Σ for the Green's function and W^(−1) = V^(−1) − Π for the screened interaction, where G0 is the non-interacting Green's function and V the bare Coulomb interaction. In GW+EDMFT, the self-energy is Σ^k = Σ_GW^k + C^k [Σ̃_imp − Σ̃_DC] C^k†, and the polarization is Π^q = Π_GW^q + B^q† [Π̃_imp − Π̃_DC] B^q. The tilde denotes quantities in the Wannier basis of C. That is, the GW part is computed in the whole space, and the impurity contributes a local correction that is upfolded to the full space.",
+     "The GW terms, Σ_GW and Π_GW, are evaluated with a cubic-scaling algorithm within the ISDF formalism, developed earlier by Yeh and Morales. The double-counting terms are exactly the GW diagrams evaluated with the projected local functions: Σ̃_DC = −G̃_loc W̃_loc and Π̃_DC = G̃_loc G̃_loc, with G̃_loc obtained by summing C^k† G^k C^k over k and W̃_loc by summing B^q W^q B^q† over q. This is the conceptual advantage over DFT+DMFT: double counting is not an empirical formula but the subtraction of the local diagram that EDMFT already contains exactly.",
+     "The EDMFT impurity problem is defined by two Weiss fields: a fermionic one, G̃^(−1) = G̃_loc^(−1) + Σ̃_imp, and a bosonic one, Ũ^(−1) = W̃_loc^(−1) + Π̃_imp. The bosonic field Ũ(iΩ_n) is precisely the frequency-dependent impurity interaction, determined self-consistently rather than by cRPA. The impurity is solved with a numerically exact continuous-time quantum Monte Carlo solver, which yields Σ̃_imp and Π̃_imp. The corrections Σ̃_imp − Σ̃_DC and Π̃_imp − Π̃_DC are then brought to space B by the projectors, G and W are updated through the Dyson equations, and the cycle repeats until G̃_loc = G̃_imp and W̃_loc = W̃_imp, that is, until the impurity reproduces the local lattice quantities in both the fermionic and the bosonic channel.",
+     "Numerical parameters are common to all calculations: a 10 × 10 × 10 k-mesh and β = 15 eV⁻¹. Both compounds are treated in their ideal cubic structure (for LaNiO3 this neglects the modest octahedral rotations of the actual R-3c phase). The GW+EDMFT loop is started from an already converged self-consistent GW (scGW) solution. Since the calculations are on the imaginary axis, real-frequency spectral functions are obtained by analytic continuation with the maximum entropy method (MaxEnt).",
+     "The choice of subspace C is handled carefully. For SrMnO3, there are two choices built from an isolated low-energy manifold in the [−2, 4] eV window, of predominantly Mn-3d character: only the Mn-t2g orbitals (C3) or the full 3d shell (C5). A third calculation uses a three-orbital t2g subspace extracted from a larger basis, W14, which is more localized and atomic-like, as in some static DMFT implementations. For LaNiO3, C consists of the five Ni-3d orbitals contained in W14, built from a larger window, [−8, 5] eV. To compare calculations with different C, all spectra are projected onto the same 14-orbital basis W14, with metal-3d and O-2p character.",
+     "To analyze screening, the authors compare the cRPA interaction computed from DFT with the converged effective local interaction U^(GW+EDMFT). In LaNiO3, the strong d–p entanglement makes it hard to define which particle-hole excitations belong to the Ni-d space; they therefore use the spectral cRPA procedure to exclude only Ni-d screening channels (U^cRPA_(d∈W14)), and show as an auxiliary reference the variant that excludes all screening within Ni-d+O-p (U^cRPA_W14). They also compare the fully screened local interaction W_loc obtained in G0W0, scGW and GW+EDMFT, and the perturbative (scGW) and impurity (EDMFT) local polarizations.",
+     "A complementary test, in the end matter, applies the same protocol to cubic SrVO3, a moderately correlated d¹ metal that is the canonical benchmark for DMFT-type methods, with C formed by the full V-3d shell, built from a frontier window as in the C5 setup for SrMnO3. The supplemental material (not included in the text analyzed here) also covers convergence with the ISDF rank and the computational cost of the loop."
+    ],
+    "itens": [
+     {
+      "nome": "Starting basis",
+      "detalhe": "Kohn-Sham orbitals from Quantum ESPRESSO spanning the full space B; PBE as the band reference."
+     },
+     {
+      "nome": "Correlated subspace",
+      "detalhe": "MLWFs via Wannier90. SrMnO3: C3 (Mn-t2g) and C5 (Mn-3d) from the [−2, 4] eV window, and t2g extracted from W14. LaNiO3: Ni-3d within W14 ([−8, 5] eV window). SrVO3: V-3d from a frontier window."
+     },
+     {
+      "nome": "Two-particle compression",
+      "detalhe": "ISDF: orbital pair products interpolated at points r_μ with auxiliary functions ζ_μ^q(r); projector B^q links the Wannier product basis to the auxiliary basis."
+     },
+     {
+      "nome": "Nonlocal part",
+      "detalhe": "GW fully self-consistent in G and W, with full frequency dependence, cubic-scaling algorithm in the ISDF formalism."
+     },
+     {
+      "nome": "Local part",
+      "detalhe": "EDMFT with fermionic and bosonic Weiss fields; self-consistent impurity interaction Ũ(iΩ_n); numerically exact CT-QMC solver."
+     },
+     {
+      "nome": "Double counting",
+      "detalhe": "Local GW diagrams: Σ̃_DC = −G̃_loc W̃_loc and Π̃_DC = G̃_loc G̃_loc."
+     },
+     {
+      "nome": "Numerical parameters",
+      "detalhe": "10 × 10 × 10 k-mesh, β = 15 eV⁻¹, ideal cubic structures, loop initialized from converged scGW."
+     },
+     {
+      "nome": "Spectral analysis",
+      "detalhe": "MaxEnt analytic continuation; spectra projected onto the common W14 basis; comparison with PES, XAS and ARPES from the literature."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "GW+EDMFT was born as a theoretical proposal in 2002–2003 and, for nearly two decades, its fully self-consistent version was explored essentially in lattice models (work by Ayral, Werner, Biermann, Hansmann, Sakuma and coworkers). For real materials, applications used shortcuts: QSGW combined with DMFT and a static cRPA U (Tomczak; Choi and coworkers), one-shot schemes with U(ω) (Tomczak, Casula, Miyake, Biermann), and multi-tier schemes (Nilsson and coworkers; Mushkaev and coworkers), in which different energy tiers receive different treatments and high-energy states are kept at G0W0.",
+     "The weak point of these shortcuts is that high-energy screening comes from an uncorrected starting electronic structure. The paper itself notes that earlier multi-tier calculations did not obtain insulating SrMnO3 in the paramagnetic phase: the DFT G0 has d states at the Fermi level, the resulting W0 is overscreened, and local correlation is not enough to open the gap. The present work thus positions itself as the version in which full self-consistency removes this starting-point bias.",
+     "This paper is not the only fully self-consistent GW+EDMFT for materials: Kang, Semon, Melnick, Han, Mo, Lee, Kotliar and Choi (2025) reported an implementation applied to NiO and SrVO3. The authors compare with that work for SrVO3 and find similar quasiparticle weights (0.47 versus 0.53, with different orbital constructions). The distinctive contribution here is the efficiency gained via ISDF, the detailed analysis of the effective interaction against cRPA, and the choice of two materials testing opposite regimes.",
+     "With respect to DFT+DMFT, the work speaks directly to the empirical U and J values used in the literature. For SrMnO3 the self-consistent U(0) falls within the previously used range; for LaNiO3 it comes out larger. This positions the method as a way to justify (or question) parameter choices that so far have been made based on experience and fitting.",
+     "Finally, the work fits into a line of algorithmic development by the same authors on self-consistent GW with ISDF and cubic scaling and on continuous-time quantum Monte Carlo impurity solvers, so the advance is as much about computational infrastructure as about physics."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The first and most striking result is that self-consistent GW+EDMFT converges, for paramagnetic SrMnO3, to a <b>Mott-insulating state</b>, whereas scGW alone gives a metallic solution. The difference from earlier multi-tier calculations, which failed to obtain the insulator, is attributed to the self-consistent treatment of screening: with the d states shifted into the Hubbard bands, C–B type transitions acquire larger energies, the polarization decreases, and the effective interaction grows enough to sustain the gap. The local Mn-3d spectra are compared with photoemission (PES, for ω < 0) and X-ray absorption (XAS, for ω > 0) and reproduce the gap and the overall spectral shape well. The authors caution that the experimental intensity of the peak around −5.5 eV may depend on the procedure used to separate the Mn-3d contribution in the data.",
+     "The second finding is <b>robustness with respect to the choice of C</b>. For SrMnO3, calculations with C3 (t2g) and C5 (full 3d) give very similar spectra, which is expected since the e_g orbitals are nearly empty. More significantly, a calculation with a t2g subspace extracted from the more atomic W14 basis also agrees with the others and with experiment. This third calculation is analogous to earlier multi-tier schemes in the definition of the impurity and the treatment of oxygen, with the crucial difference that the EDMFT self-energy is upfolded to the full space and that space is treated at the scGW level. For LaNiO3, the comparison between C2 (Ni-e_g) and C5 (Ni-3d) also shows little sensitivity. The authors stress, however, that this insensitivity is material-dependent, and that a physically motivated choice should include all MLWFs with fractional filling.",
+     "The third finding is the <b>mass renormalization in LaNiO3</b>. Compared to PBE, GW+EDMFT substantially narrows the low-energy quasiparticle dispersion, which closely follows the occupied ARPES dispersion along the Γ–X cut of the electron pocket. At the Fermi wave vector of this pocket, the inverse quasiparticle weight is Z⁻¹ ≃ 3.2, in agreement with the mass enhancement m*/m_b ≃ 3.3 measured by ARPES (Eguchi and coworkers). Near the M point the agreement is somewhat worse, which the authors attribute to missing nonlocal correlations and structural effects not captured by the cubic structure.",
+     "The fourth finding, central to the paper's message, concerns the <b>effective interaction</b>. At low frequency, the self-consistent U is systematically larger than U^cRPA computed from DFT, for both Mn-t2g and Ni-e_g. This is the direct signature of cRPA overscreening: when the self-energy modifies the low-energy electronic structure, whether through the enhancement of the DFT-underestimated d–p splitting (an effect of the nonlocal GW self-energy) or through the opening of the Mott gap, screening processes are suppressed and U increases. Moreover, away from the low-frequency region, U depends less on frequency than U^cRPA.",
+     "Quantitatively, for SrMnO3 one obtains U(0) ≃ 3–5 eV, consistent with the values U = 2.5–5 eV and J = 0.5–0.7 eV used in earlier studies. For LaNiO3, U(0) ≃ 9–10 eV, above the U = 7–8 eV of earlier DFT+DMFT studies, while J ≃ 0.7–1 eV is comparable to the J = 1 eV used there. Interestingly, cRPA approaches U(0) only when all screening within Ni-d+O-p is removed, i.e., U^cRPA_W14(0) ≃ U(0); the authors warn that this prescription is inconsistent with a low-energy model containing only Ni-d orbitals and that the coincidence should not be generalized.",
+     "The fifth finding concerns the <b>local polarizations</b>, which reveal a state-dependent contrast. In SrMnO3, the perturbative scGW polarization behaves in a strongly metallic way, whereas the EDMFT impurity polarization is smaller by several orders of magnitude, reflecting the suppression of local charge fluctuations in the Mott insulator. In LaNiO3 the difference is moderate, but the EDMFT polarization is larger than the perturbative one: correlation enhances local charge fluctuations. In other words, local vertex corrections reshape screening in opposite directions in the two regimes.",
+     "The sixth finding concerns the <b>fully screened local interaction W_loc</b>. Both the G0W0 W and U^cRPA are strongly frequency-dependent; self-consistency, whether in scGW or GW+EDMFT, weakens this dependence. At low frequency, W^scGW is larger than W^G0W0, an effect more pronounced in metallic LaNiO3, indicating that scGW underestimates low-energy screening in correlated metals, in line with its known tendency to overestimate semiconductor gaps. With the EDMFT correction, in LaNiO3, W smoothly interpolates between the high-energy behavior of scGW and the low-energy behavior of G0W0, with a crossover around 5 to 10 eV. In SrMnO3, by contrast, the GW+EDMFT W differs dramatically from any perturbative result: G0W0 and scGW severely underestimate the screened interaction over a broad frequency range, and the GW+EDMFT W approaches U from below. Hence the authors' two conclusions: perturbative methods systematically underestimate the screened interaction in Mott insulators, and in that regime the fully screened W remains close to the effective local interaction U, because the impurity polarization is strongly suppressed.",
+     "Finally, the SrVO3 test reproduces the main experimental features of a moderately correlated metal. scGW already narrows the t2g bands with respect to PBE, but the occupied band bottom at Γ remains too deep; the EDMFT corrections narrow it further and the occupied quasiparticle band then follows ARPES along Γ–X. The quasiparticle weight is Z ≃ 0.47, nearly momentum-independent along Γ–X, and Z⁻¹ ≃ 2.1 is consistent with m*/m_b ≃ 2. In the local spectrum, GW+EDMFT reproduces the quasiparticle peak and the PES lineshape down to about −1 eV; below −1.5 eV there is only weak, broad spectral weight rather than a pronounced peak at −1.5 eV, but the authors recall that part of this experimental intensity is extrinsic, linked to oxygen vacancies. On the unoccupied side, the two-hump structure of XAS appears: a t2g peak at ≃ 0.5 eV and a broad feature at 2–3 eV. The spectral function of W_loc has a pole at ≃ 1.9 eV, a collective charge excitation of the t2g electrons, which places a plasmonic replica of the quasiparticle peak at ≃ 2.4 eV; the authors conclude that both this plasmonic satellite and the onset of the e_g manifold contribute to the observed feature."
+    ],
+    "itens": [
+     {
+      "nome": "SrMnO3 comes out a Mott insulator",
+      "detalhe": "GW+EDMFT converges to a paramagnetic insulator; scGW gives a metal; Mn-3d spectra agree with PES/XAS (Fig. 2)."
+     },
+     {
+      "nome": "Insensitivity to the choice of C",
+      "detalhe": "C3, C5 and t2g extracted from W14 agree with one another and with experiment for SrMnO3; C2 and C5 agree for LaNiO3. Insensitivity is material-dependent."
+     },
+     {
+      "nome": "Effective mass of LaNiO3",
+      "detalhe": "Z⁻¹ ≃ 3.2 at k_F of the pocket near Γ, versus ARPES m*/m_b ≃ 3.3; worse agreement near M (Fig. 3)."
+     },
+     {
+      "nome": "End of overscreening",
+      "detalhe": "Self-consistent U larger than U^cRPA at low frequency and less frequency-dependent; U(0) ≃ 3–5 eV (SrMnO3) and ≃ 9–10 eV (LaNiO3) (Fig. 4)."
+     },
+     {
+      "nome": "State-dependent local polarization",
+      "detalhe": "Π_EDMFT several orders of magnitude smaller than Π_scGW in SrMnO3; larger than the perturbative one in LaNiO3 (insets of Fig. 4)."
+     },
+     {
+      "nome": "W_loc in Mott insulators",
+      "detalhe": "G0W0 and scGW underestimate W in SrMnO3; the GW+EDMFT W approaches U from below. In LaNiO3, crossover between scGW and G0W0 at 5–10 eV."
+     },
+     {
+      "nome": "SrVO3 benchmark",
+      "detalhe": "Z ≃ 0.47 (Z⁻¹ ≃ 2.1 versus m*/m_b ≃ 2); W_loc pole at ≃ 1.9 eV and plasmonic satellite at ≃ 2.4 eV (Fig. 5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that fully self-consistent GW+EDMFT, made efficient by ISDF compression of two-particle functions, provides an accurate quantum-embedding description of correlations and screening in real materials, with a well-defined double counting and a self-consistently determined impurity interaction.",
+     "In the two main materials, self-consistency stabilizes the Mott-insulating solution of cubic SrMnO3, in good agreement with photoemission, and local EDMFT corrections give, in LaNiO3, a quasiparticle mass enhancement consistent with ARPES. In the insulator, charge fluctuations are strongly suppressed by non-perturbative vertex corrections, resulting in an effective local interaction that is substantially larger and less structured in frequency than predicted by cRPA. In the metal, charge fluctuations are instead enhanced by correlation. The overall message is that local vertex corrections reshape screening in a way that depends on the electronic state.",
+     "The authors explicitly delimit the regime of validity: the method is presented as practical and reliable for materials in which nonlocal correlations beyond GW remain weak. As an outlook, they point to systems where the interplay of screening, covalency and strong correlation governs metal-insulator transitions, non-Fermi-liquid behavior and other many-body phenomena."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The most explicit limitation is the method's own assumption: EDMFT is local, and nonlocal correlations beyond GW are left out. The authors acknowledge this in the regime of validity and when discussing the disagreement near the M point in LaNiO3. For materials with strong nonlocal spin or charge fluctuations, such as nickelates themselves close to instabilities, or quasi-two-dimensional systems, cluster or diagrammatic extensions would be needed.",
+     "The structures were treated as ideal cubic. For SrMnO3 this corresponds to the high-temperature phase, but for LaNiO3 it neglects the octahedral rotations of the R-3c phase, which affect bandwidths and thus the renormalization. The paper mentions structural effects as a possible cause of the discrepancies near M. Moreover, only the paramagnetic phase is considered; the G-type antiferromagnetic order of SrMnO3 below ~260 K is not included.",
+     "The comparison with experiment goes through several steps that introduce uncertainty: MaxEnt analytic continuation (which smooths features and can shift satellites), use of XAS as a proxy for the unoccupied part of the d density of states, and separation of the Mn-3d contribution in the photoemission data. The effective-mass comparison uses 1/Z at k_F without accounting for the momentum dependence of the self-energy, as the authors themselves note, so the 3.2 versus 3.3 agreement should not be overinterpreted. The ARPES data were digitized from the literature.",
+     "The simulation temperature (β = 15 eV⁻¹) is the same for all compounds and is dictated by the cost of the Monte Carlo solver; temperature effects are not explored. Nor is there, in the main text, a quantitative discussion of computational cost or convergence with the ISDF rank, which are left to the supplemental material; for anyone wishing to assess applicability to larger cells (surfaces, heterostructures, 2D systems with many bands), this is a crucial point to check.",
+     "The role of the choice of C does not disappear. The tests show insensitivity for these materials, but the authors stress that this is not universal. In LaNiO3, strong d–p entanglement already makes the cRPA definition ambiguous, and the coincidence between the self-consistent U(0) and the cRPA that removes all d+p screening is explicitly discouraged as a rule. Finally, the number of materials is small (two main ones and one benchmark), all cubic perovskites; the generality of the conclusions about state-dependent screening still needs to be checked in other classes."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "The most direct implication is that the cRPA U from DFT should not be taken as the \"right\" interaction for low-energy models of correlated materials, especially in Mott insulators, where overscreening is most severe. Those using DFT+DMFT or DFT+U with a cRPA U should keep in mind that the value tends to be underestimated at low frequency, and that the practice of increasing U empirically now has a microscopic justification.",
+     "For the GW community, the work reinforces two known lessons and adds a new one. The known ones: scGW tends to underestimate low-energy screening (and overestimate gaps), and the starting point matters in G0W0. The new one: in a Mott insulator, no perturbative level, neither G0W0 nor scGW, comes close to the correct W over a broad frequency range; non-perturbative local vertex corrections are indispensable. This is relevant, for instance, for anyone computing energy-loss spectra or plasmons in correlated oxides.",
+     "For those working on dielectric screening in 2D materials and excitons, the conceptual lesson is that screening depends on the electronic state and can be modified by correlation itself. In 2D materials with d electrons (magnetic or flat-band transition-metal dichalcogenides, for example), the usual approach of computing W once in RPA on top of DFT may carry the same overscreening bias discussed here.",
+     "Algorithmically, the result shows that compression techniques such as ISDF are what separates a formally correct theory from a usable tool. One can expect the same kind of infrastructure to allow applying self-consistent GW+EDMFT to compounds with more atoms, and versions with nonlocal corrections (for example through clusters or diagrams beyond the impurity) to be the next step.",
+     "Finally, the paper provides a useful comparison set: values of U(0), J, quasiparticle weights and satellite positions for three reference perovskites. For groups doing DFT+DMFT, this serves as calibration; for groups developing ML for correlated materials, it points out that quantities such as U are not fixed properties that can be labeled from the DFT structure, but depend on the self-consistent electronic state."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Quantum embedding",
+    "def": "Strategy that treats a subspace of correlated orbitals with a non-perturbative many-body method and the rest of the material perturbatively or at mean-field level."
+   },
+   {
+    "termo": "GW",
+    "def": "Hedin's approximation in which the self-energy is the product of the Green's function G and the screened interaction W; describes screening and nonlocal correlation."
+   },
+   {
+    "termo": "EDMFT",
+    "def": "Extended dynamical mean-field theory: besides the local self-energy, it treats the local polarization self-consistently, with a frequency-dependent impurity interaction U(ω)."
+   },
+   {
+    "termo": "cRPA",
+    "def": "Constrained RPA: computes the effective interaction of a subspace by removing from the RPA polarization the transitions internal to it; uses DFT bands."
+   },
+   {
+    "termo": "Overscreening",
+    "def": "Overestimation of the polarization, and hence underestimation of U, caused by a starting electronic structure in which correlated states are in the wrong place."
+   },
+   {
+    "termo": "Double counting",
+    "def": "Term subtracted to avoid counting twice the correlation already included in the perturbative part; in GW+EDMFT it is the local GW diagram."
+   },
+   {
+    "termo": "ISDF",
+    "def": "Interpolative separable density fitting: approximates orbital pair products by values at interpolation points times auxiliary functions, compressing two-particle quantities."
+   },
+   {
+    "termo": "Quasiparticle weight Z",
+    "def": "Fraction of spectral weight in the coherent peak; 1/Z estimates the mass enhancement m*/m_b when the self-energy depends weakly on momentum."
+   },
+   {
+    "termo": "MaxEnt",
+    "def": "Maximum entropy method for analytic continuation of Matsubara functions to the real-frequency axis."
+   },
+   {
+    "termo": "Almbladh functional",
+    "def": "Formulation of the free energy as a functional of G and W; its derivatives give Σ and Π and ensure conserving approximations."
+   }
+  ],
+  "perguntas": [
+   "The paper shows that U^cRPA is systematically smaller than the self-consistent U at low frequency. In which kinds of materials (simple metals, semiconductors, Mott insulators) would you expect the difference to be large or negligible, and why?",
+   "If scGW tends to underestimate low-energy screening and G0W0 depends on the starting point, what is the physical interpretation of the LaNiO3 W in GW+EDMFT interpolating between the two?",
+   "Insensitivity to the choice of subspace C was verified for SrMnO3 and LaNiO3. What practical criterion would you use to choose C in a new material, for example a magnetic 2D TMD?",
+   "The Z⁻¹ ≃ 3.2 versus m*/m_b ≃ 3.3 agreement ignores the momentum dependence of the self-energy and the octahedral rotations. How robust is this comparison?",
+   "Which obstacles (solver cost, number of bands, temperature) would limit applying this GW+EDMFT to heterostructures or surfaces with dozens of atoms?",
+   "Does it make sense to use the U(0) obtained here as a parameter in DFT+DMFT or DFT+U? What is lost by discarding the frequency dependence?"
+  ]
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "id": "10.48550/arXiv.2612.17754",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.17754",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Potenciais fundacionais MACE treinados só em bulk acertam energias de superfície de óxidos, mas erram por centenas de meV onde a superfície muda de terminação.",
+  "em_uma_frase": "Erros pequenos de energia de superfície (~10 meV/Å²) viram erros grandes no potencial químico de transição entre terminações (medianas de 0,29 a 0,44 eV), porque a construção do diagrama de fases divide o erro pela diferença de densidade de oxigênio entre as superfícies.",
+  "numeros": [
+   {
+    "valor": "1.353.096",
+    "rotulo": "configurações de superfície (passos de relaxação DFT do OC22) avaliadas após filtragem"
+   },
+   {
+    "valor": "~10 meV/Å²",
+    "rotulo": "ordem do erro absoluto médio em γ estático, frente a γ médio DFT de 100 meV/Å²"
+   },
+   {
+    "valor": "0,29–0,44 eV",
+    "rotulo": "erro absoluto mediano em μ_O^crit (MACE-OMat-0 a MACE-MP-0), em 18.386 transições"
+   },
+   {
+    "valor": "134–203 K",
+    "rotulo": "erro mediano na temperatura de transição a p_O2 = 10⁻⁹ atm"
+   },
+   {
+    "valor": "78% / 89%",
+    "rotulo": "reconstruções corretamente ordenadas / estado fundamental identificado (MACE-OMat-0, estático)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Superfícies e interfaces controlam boa parte do desempenho de materiais em catálise, microeletrônica e armazenamento de energia. Entre os sólidos inorgânicos, os óxidos metálicos ocupam lugar central nessas aplicações, mas são notoriamente difíceis de modelar: sua superfície tende a se reconstruir e a trocar oxigênio com o ambiente, de modo que a estrutura realmente exposta depende da temperatura e da pressão parcial de oxigênio. Uma superfície não é definida apenas pela faceta (os índices de Miller do plano de corte); em sistemas multicomponentes, o ponto exato em que o cristal é cortado determina quais espécies ficam expostas, a chamada <b>terminação</b> (por exemplo, rica em O ou rica em cátion). Faceta e terminação juntas definem a superfície.",
+     "A grandeza termodinâmica que organiza esse problema é a <b>energia de superfície</b> γ, o custo energético por unidade de área de criar a superfície a partir do bulk. Para superfícies estequiométricas, ela coincide com a <b>energia de clivagem</b>, γ_cleavage = (E_slab − N·E_bulk)/(2A), em que o fator 2 vem das duas faces de uma placa simétrica. Quando a placa tem excesso ou deficiência de oxigênio em relação ao bulk, é preciso uma descrição grand-canônica: γ(T, p_O2) = [E_slab − N·E_bulk − ΔN_O·μ_O(T, p_O2)]/(2A). Essa é a <b>termodinâmica ab initio</b> de Reuter e Scheffler, que liga energias totais a 0 K a condições de temperatura e pressão por meio do potencial químico do oxigênio, μ_O. Sob a hipótese de gás ideal, μ_O = μ_O(T, p°) + (1/2)·RT·ln(p_O2/p°), e a parte dependente de T é tirada de tabelas termoquímicas experimentais.",
+     "Uma consequência geométrica elegante dessa formulação é que, para cada superfície, γ é uma reta em função de μ_O: γ(μ_O) = Γ_O·μ_O + γ_cleavage, em que a inclinação Γ_O = −ΔN_O/(2A) é a densidade superficial de oxigênio em excesso. O <b>diagrama de fases de superfície</b> é simplesmente o envelope inferior desse conjunto de retas: em cada μ_O, a superfície estável é a de menor γ, e as transições entre terminações acontecem nos cruzamentos das retas. O exemplo canônico é o RuO2(110), com as terminações O_cus (rica em O), O_bridge (estequiométrica) e Ru (deficiente em O); no cálculo ilustrado pelo artigo, a terminação O_bridge é estável entre μ_O = −2 e −0,7 eV e a O_cus acima de −0,7 eV.",
+     "Calcular esses diagramas com DFT funciona bem para sistemas bem definidos, mas exige saber de antemão quais superfícies vale a pena calcular. O espaço configuracional (facetas de alto índice, terminações, reconstruções) cresce rapidamente, e a escolha costuma depender de intuição química, que pode deixar escapar estados fundamentais não óbvios. É aqui que entram os <b>potenciais interatômicos de aprendizado de máquina</b> (MLIPs): modelos que aprendem a relação entre estrutura e energias/forças DFT, com custo que escala linearmente com o número de átomos. Nos últimos anos surgiram os <b>potenciais fundacionais</b> (FPs, foundation potentials), treinados em grandes bases de cálculos de bulk que cobrem quase toda a tabela periódica, como MPTraj (trajetórias de relaxação do Materials Project), Alexandria (Alex), OMat24 e MatPES. A família MACE, uma arquitetura de passagem de mensagens equivariante de ordem superior, tem versões treinadas em cada uma dessas bases.",
+     "Um conceito importante para entender o artigo é o <b>amolecimento</b> (softening) desses potenciais: modelos treinados predominantemente em estruturas próximas do equilíbrio tendem a subestimar energias e curvaturas fora do equilíbrio, porque raramente viram configurações de alta energia. Superfícies são, por definição, ambientes fora da distribuição de treino de um modelo treinado em bulk: átomos subcoordenados, simetria quebrada e, no caso dos óxidos, campos eletrostáticos que podem divergir em superfícies polares."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A pergunta do artigo é direta: um potencial fundacional treinado apenas em estruturas de bulk consegue, sem nenhum ajuste (<b>zero-shot</b>), prever a termodinâmica de superfícies de óxidos com qualidade suficiente para substituir ou guiar cálculos DFT? A pergunta é relevante porque esses potenciais já estão sendo usados para triagem em larga escala, e a tentação de aplicá-los a superfícies é grande: uma relaxação de placa com FP custa uma fração ínfima da relaxação DFT.",
+     "Benchmarks anteriores trataram o problema de forma limitada. Focassio e colaboradores avaliaram os primeiros FPs (MACE-MP-0, CHGNet e M3GNet, todos treinados em MPTraj) em 1.497 superfícies de metais elementares, com previsões estáticas sobre estruturas relaxadas por DFT, e encontraram subestimação sistemática das energias de clivagem, com RMSE da ordem de 30 meV/Å². Mehdizadeh e Schindler ampliaram para 19 FPs e 36.718 superfícies de sistemas metálicos unários, binários e ternários, mas restritos a índice de Miller máximo 1; também observaram subestimação generalizada e concluíram que a diversidade dos dados de treino pesa mais que diferenças sutis de arquitetura, com os modelos treinados em OMat24 entre os melhores.",
+     "Ambos os estudos olham para metais e para energias de clivagem estáticas. Os autores argumentam que óxidos são um teste muito mais duro. Em metais, a forte blindagem eletrônica suaviza perturbações eletrostáticas na superfície, produzindo uma superfície de energia potencial (PES) mais suave. Em óxidos iônicos, o empilhamento de planos carregados pode levar a um potencial eletrostático divergente (o problema das superfícies polares, classificado por Tasker), compensado por reconstruções e mudanças de estequiometria; a PES fica mais 'rugosa'. Como a maioria dos FPs usa apenas coordenadas atômicas e interações de alcance finito, capturar essa eletrostática de longo alcance é um ponto em aberto.",
+     "Há ainda um problema conceitual: a estabilidade de uma superfície de óxido sob condições reais não depende de γ isolado, mas de energias relativas entre superfícies concorrentes de diferentes estequiometrias, que trocam oxigênio com o ambiente. Um modelo pode ter erro médio baixo em γ e ainda assim errar o diagrama de fases, se o erro relativo entre duas terminações for amplificado pela matemática do cruzamento de retas. Avaliar isso exige ir além do erro médio absoluto, e é esse o passo que o artigo dá."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para quem faz física computacional de materiais, a questão prática é como usar FPs em fluxos de trabalho de superfícies: como pré-triagem barata antes do DFT, como substituto do DFT em relaxações, ou como ferramenta para prever diretamente condições experimentais (temperatura e pressão de O2 em que uma terminação aparece). O artigo oferece uma resposta quantitativa e diferenciada para cada um desses usos, apoiada em um conjunto de dados de escala raramente vista em benchmarks de superfície: cerca de 2.500 composições de óxidos, 12.500 terminações e 1,35 milhão de configurações.",
+     "A contribuição mais útil talvez seja a explicitação da sensibilidade matemática do diagrama de fases. O erro no ponto de transição é Δμ_O^crit = (Δγ_cleavage,DFT − Δγ_cleavage,FP)/ΔΓ_O: o erro na diferença de energias de clivagem entre as duas superfícies dividido pela diferença de suas densidades de oxigênio. Quando duas terminações têm Γ_O parecidos, as retas são quase paralelas, e um erro minúsculo em Δγ desloca muito o cruzamento. Essa observação vale para qualquer método aproximado, inclusive para comparações entre funcionais DFT, e dá um critério claro de quanta precisão é necessária.",
+     "O trabalho também traduz o erro em μ_O para grandezas experimentais. Como μ_O depende de ln p_O2, um erro de algumas centenas de meV vira erros de ordens de grandeza em pressão; como depende aproximadamente de forma linear de T, o mesmo erro vira um deslocamento de algumas centenas de kelvin. Esse tipo de tradução é exatamente o que um experimentalista quer saber antes de confiar numa previsão computacional para escolher condições de crescimento ou de pré-tratamento de um catalisador.",
+     "Por fim, o estudo isola o efeito dos dados de treino mantendo a arquitetura fixa (três modelos MACE treinados em MPTraj, MPTraj+Alex e OMat24), o que permite atribuir as diferenças de desempenho à natureza dos dados: estruturas próximas ao equilíbrio versus configurações fora do equilíbrio geradas por perturbações e dinâmica molecular. Isso orienta diretamente a construção das próximas bases de treinamento."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Formalismo termodinâmico.</b> Os autores seguem a abordagem de Reuter e Scheffler. A energia de clivagem é γ_cleavage = (E_slab − N·E_bulk)/(2A), com placas simétricas. Para superfícies não estequiométricas, γ(T, p_O2) = [E_slab − N·E_bulk − ΔN_O·μ_O]/(2A), desprezando contribuições entrópicas das fases sólidas frente às do gás. O potencial químico do oxigênio é μ_O(T, p_O2) = μ_O(T, p°) + (1/2)RT·ln(p_O2/p°), com μ_O(T, p°) = (1/2)E_O2 + Δμ_O(T, p°), em que E_O2 é a energia a 0 K da molécula e Δμ_O vem das tabelas termoquímicas de Barin a p° = 1 bar. Salvo indicação, as energias de superfície são reportadas a T = 0 K e p_O2 = 1 bar.",
+     "<b>Representação geométrica e métrica de erro.</b> Reescrevendo γ como reta, γ(μ_O) = Γ_O·μ_O + γ_cleavage, com Γ_O = −ΔN_O/(2A). Igualando as retas de duas superfícies obtém-se μ_O^crit = −Δγ_cleavage/ΔΓ_O. O erro de transição do FP é então Δμ_O^crit = μ_O,FP^crit − μ_O,DFT^crit = (Δγ_cleavage,DFT − Δγ_cleavage,FP)/ΔΓ_O. Note-se que ΔΓ_O é a mesma para FP e DFT, pois depende só da composição das placas; todo o erro está no numerador, e a divisão por ΔΓ_O o amplifica quando as superfícies têm densidades de oxigênio próximas.",
+     "<b>Tradução para T e p_O2.</b> A T fixa, Δμ_O^crit = (1/2)RT·ln(p_O2,FP/p_O2,DFT), de modo que a razão de pressões é exp(2Δμ_O^crit/RT): o erro cresce exponencialmente. A p_O2 fixa, o erro corresponde a um deslocamento de temperatura ΔT, obtido integrando ∂μ_O/∂T; os autores aproximam essa derivada pela entropia parcial molar do oxigênio, obtida como inclinação de um ajuste linear aos dados de Barin, s_O(1 bar) = −1,276 meV/K na convenção do artigo, corrigida para outras pressões pela relação de gás ideal. Daí ΔT ≈ Δμ_O^crit/(−s_O). Para a análise final usam p_O2 = 10⁻⁹ atm e T = 1000 K, valores coerentes com condições típicas de ultra-alto vácuo.",
+     "<b>Compatibilidade de energias.</b> Um cuidado central é que pseudopotenciais, correções de Hubbard U e funcionais diferentes introduzem deslocamentos de energia incompatíveis, que os FPs herdam de seus dados de treino. As energias absolutas de MACE-OMat-0 (OMat24) não são comparáveis às de MACE-MP-0 e MACE-MPA-0 (MPTraj/Alex). Por isso todas as comparações são feitas em grandezas relativas (como γ) ou em energias absolutas calculadas de modo compatível, e cada FP usa a referência de μ_O disponibilizada pelo repositório correspondente (OMat ou Materials Project).",
+     "<b>Curadoria dos dados.</b> As configurações de placa e as energias E_slab vêm do conjunto Open Catalyst 2022 (OC22), das trajetórias de relaxação S2EF e IS2RE. Foram mantidas apenas superfícies limpas, sem adsorbatos, cortadas de 3.399 estruturas de bulk com identificador válido no Materials Project. Isso dá 2.768 composições, 8.971 facetas com índice de Miller máximo até 3, 14.286 terminações e 1.560.779 configurações com energia DFT. Para garantir compatibilidade de E_bulk com E_slab, os autores recalcularam os 3.399 bulks com VASP/PAW, PBE, corte de 520 eV, pseudopotenciais PBE PAW versão 5.4, critérios de 10⁻⁶ eV (eletrônico) e 0,03 eV/Å (iônico), malha k centrada em Γ e U de Hubbard nos metais de transição nos valores padronizados do Materials Project adotados pelo OC22. Convergiram 3.239 bulks; os 160 restantes e suas placas foram descartados. Essas configurações são compatíveis com as do OMat, o que permite comparar energias absolutas de MACE-OMat-0 com DFT.",
+     "<b>Referência de bulk e filtros.</b> Em vez de reorientar a célula de bulk para cada faceta (recomendação de Sun e Ceder para evitar divergência espúria de γ com a espessura), os autores usam uma referência única por material, após verificar em uma amostra aleatória que o efeito é desprezível nas espessuras usadas. Aplicam ainda um protocolo de filtragem em várias etapas: descartam trajetórias cujo último quadro tenha alguma força acima de 0,05 eV/Å (limiar do OC22), depois removem passos com γ anômalo por um Z-score modificado (Z = 5,0) sobre todo o conjunto e por um filtro de mediana móvel dentro de cada trajetória (janela de 3 passos, limiar de 50 meV/Å²). Os autores especulam que esses pontos correspondem a quadros com convergência SCF ruim. O conjunto final tem 2.489 composições, 8.010 facetas, 12.581 terminações e 1.353.096 configurações. Como nenhum dos três MACE viu dados do OC22, o teste é genuinamente zero-shot.",
+     "<b>Pipeline estático.</b> Cada FP calcula a energia de cada um dos 1.353.096 passos das trajetórias DFT de placa e dos 3.239 bulks relaxados por DFT; γ é então calculado passo a passo. Isso mede a qualidade da energia ao longo do caminho de relaxação 'verdadeiro', sem que o FP mova os átomos.",
+     "<b>Forças em função da profundidade.</b> Nas placas finais relaxadas por DFT com pelo menos 10 Å de espessura (9.913 placas, 2.314 composições de bulk, 664.558 átomos nos primeiros 5 Å de cada face), os autores calculam o erro médio de força por átomo na norma L2, agrupando átomos em fatias de 0,25 Å de profundidade, definida como a distância ao longo da normal até o átomo mais externo. Em paralelo medem a coordenação cátion–oxigênio de primeiros vizinhos, com raio de corte de 1,4 vez a menor distância M–O do bulk de origem, normalizada pela coordenação média do mesmo elemento no bulk.",
+     "<b>Pipelines de relaxação.</b> Placas são relaxadas com parâmetros de rede fixos e bulks com todos os graus de liberdade, até força máxima abaixo de 0,03 eV/Å, com limite de 1.500 passos iônicos. As relaxações de placa partem de dois estados: a placa recém-cortada, não relaxada ('initial', 13.023 terminações após descartes) ou a geometria de equilíbrio DFT ('final', 13.007 terminações). γ é calculado com bulks relaxados pelo próprio FP e comparado ao γ DFT de equilíbrio. Os γ obtidos a partir do estado 'initial' são os usados para montar os diagramas de fases, imitando o uso realista em que o bulk é conhecido e a placa não.",
+     "<b>Reconstruções estequiométricas.</b> Para isolar o efeito da geometria local sem mudança de composição, os autores usam as reconstruções não polares e estequiométricas da superfície (001) de perovskitas obtidas por busca evolutiva ab initio por Mochizuki e colaboradores: quatro geometrias (troca de cátions, checker, stripe e zigzag) para KNbO3, KTaO3, BaZrO3, BaTiO3, SrTiO3 (Pm-3m) e CaTiO3, NaTaO3, YAlO3, LaGaO3 (Pbnm). O LaAlO3 foi excluído por falta de bulk Pbnm no Materials Project, restando nove sistemas. Aqui, como ΔN_O = 0, a estabilidade se reduz a comparar energias de clivagem. No material suplementar, os autores ainda constroem 81 interfaces coerentes entre perovskitas cúbicas (65 convergidas em DFT) para testar o papel da subcoordenação."
+    ],
+    "itens": [
+     {
+      "nome": "Modelos avaliados",
+      "detalhe": "MACE-MP-0 (MPTraj), MACE-MPA-0 (MPTraj + subconjunto de Alexandria), MACE-OMat-0 (OMat24); mesma arquitetura, dados de treino distintos"
+     },
+     {
+      "nome": "Dados de referência",
+      "detalhe": "OC22 (trajetórias S2EF e IS2RE), apenas placas limpas; índice de Miller até 3; 1.353.096 configurações após filtragem"
+     },
+     {
+      "nome": "DFT do bulk",
+      "detalhe": "VASP/PAW, PBE, 520 eV, PAW PBE v5.4, 10⁻⁶ eV / 0,03 eV/Å, Hubbard U do Materials Project; 3.239 de 3.399 bulks convergidos"
+     },
+     {
+      "nome": "Filtros de qualidade",
+      "detalhe": "força final ≤ 0,05 eV/Å; Z-score modificado (Z = 5,0); mediana móvel (janela 3, limiar 50 meV/Å²)"
+     },
+     {
+      "nome": "Relaxações com FP",
+      "detalhe": "força máxima < 0,03 eV/Å, até 1.500 passos; rede fixa nas placas; partida do estado não relaxado ('initial') ou do equilíbrio DFT ('final')"
+     },
+     {
+      "nome": "Termodinâmica",
+      "detalhe": "Reuter–Scheffler; μ_O de tabelas de Barin; s_O(1 bar) = −1,276 meV/K; mapeamento para p_O2 = 10⁻⁹ atm e T = 1000 K"
+     },
+     {
+      "nome": "Análise de forças",
+      "detalhe": "erro L2 médio por átomo em fatias de 0,25 Å até 5 Å; coordenação M–O com corte de 1,4× a menor ligação do bulk"
+     },
+     {
+      "nome": "Reconstruções",
+      "detalhe": "quatro reconstruções (001) estequiométricas em nove perovskitas (Mochizuki et al.); 65 interfaces coerentes no suplemento"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se insere numa sequência rápida de avaliações de potenciais universais fora do bulk. Os dois estudos anteriores citados pelos autores, de Focassio et al. e de Mehdizadeh e Schindler, consolidaram duas observações: FPs subestimam sistematicamente energias de clivagem e a diversidade dos dados de treino importa mais que a arquitetura. Mehdizadeh e Schindler mostraram, por exemplo, que o mesmo modelo eSEN-30M treinado em MPTraj em vez de OMat24 tem erro percentual mediano cerca de cinco vezes maior. Focassio et al. mostraram também que um ajuste fino com dados mais variados (incluindo superfícies) reduz o RMSE do MACE-MP-0 em 37%.",
+     "O presente artigo avança em três direções relativamente a esses trabalhos. Primeiro, muda a classe de materiais, de metais para óxidos, nos quais a eletrostática e a não estequiometria tornam o problema mais difícil. Segundo, vai além da avaliação estática sobre geometrias DFT e testa o uso realista do FP como motor de relaxação. Terceiro, avalia a grandeza que de fato interessa para prever o que se observa: as fronteiras do diagrama de fases de superfície, e não apenas γ individual.",
+     "A escolha de fixar a família MACE é deliberada: como os benchmarks anteriores indicaram que a arquitetura pesa menos que os dados, os autores preferem controlar a arquitetura e variar só os dados. Isso torna as conclusões sobre MPTraj versus Alex versus OMat24 mais limpas, ao custo de não dizer nada sobre modelos mais recentes ou maiores (por exemplo, UMA ou eSEN), nem sobre potenciais com eletrostática explícita, que o próprio artigo cita como linha de pesquisa ativa.",
+     "Vale notar também a continuidade com trabalhos anteriores do mesmo grupo sobre aceleração da previsão de superfícies inorgânicas com MLIPs, e o uso do OC22, construído para eletrocatalisadores óxidos, como fonte de referência independente: nenhum dos modelos foi treinado nele. Finalmente, o uso das reconstruções de Mochizuki et al. conecta o benchmark a um problema clássico de ciência de superfícies, o de ordenar reconstruções quase degeneradas, tema em que a busca estrutural com DFT é especialmente cara."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Previsões estáticas: erros pequenos e hierarquia clara.</b> Avaliando γ em cada passo das trajetórias DFT, os três modelos atingem erros absolutos médios da ordem de 10 meV/Å², pequenos frente ao γ médio (100 meV/Å²) e mediano (87 meV/Å²) do conjunto. MACE-MP-0 tem a distribuição mais larga e majoritariamente negativa, ou seja, subestima γ. MACE-MPA-0 reduz o MAE em 31% e diminui o viés. MACE-OMat-0 tem a distribuição mais estreita e um leve viés positivo. Os autores ligam isso ao amolecimento: MPTraj contém sobretudo estados de baixa energia e totalmente coordenados; Alex acrescenta muito mais dados, ainda próximos do equilíbrio; OMat24 inclui configurações fora do equilíbrio geradas por 'rattling' e dinâmica molecular. Como OMat24 e OC22 têm energias compatíveis, compara-se também o erro absoluto de MACE-OMat-0: 8 meV/átomo em E_slab contra 5 meV/átomo em E_bulk, o que indica que o erro residual em γ não vem de um erro sistemático em E_slab.",
+     "<b>Forças pioram perto da superfície, em correlação com a subcoordenação.</b> Nas placas DFT finais, os três FPs têm erros de força bem maiores perto da interface sólido/vácuo do que no interior. A coordenação cátion–oxigênio cai a 52% da do bulk na camada mais externa e se recupera assintoticamente para perto de 100% além de 4,5 Å. Nos primeiros 2 Å, onde a coordenação está abaixo de cerca de 85% da do bulk, os erros de força ficam num patamar elevado; depois, diminuem com a profundidade, e continuam diminuindo até 5 Å mesmo quando a coordenação já é de bulk. A diferença entre MACE-OMat-0 e MACE-MP-0 é muito maior na superfície que no interior, sugerindo que os dados fora do equilíbrio ajudam justamente onde há subcoordenação. Mesmo na fatia mais profunda, o erro médio de força é várias vezes o critério de convergência do OC22: as geometrias de equilíbrio DFT não são mínimos da PES do FP.",
+     "<b>Relaxações: mínimos diferentes, energias ainda razoáveis.</b> Relaxando a partir da placa recém-cortada (13.023 terminações), os três modelos subestimam γ em média, e os MAEs crescem cerca de 56–63% em relação às previsões estáticas, mantendo a hierarquia MP < MPA < OMat. Para MACE-OMat-0, MAE e MedAE de γ ficam em torno de 7–12% do γ médio (104 meV/Å²) e mediano (88 meV/Å²) DFT. As espessuras das placas relaxadas diferem das DFT com erro percentual absoluto mediano de cerca de 1,5% para todos os modelos, e os deslocamentos quadráticos médios dos átomos próximos à superfície são mais de duas vezes os dos átomos de interior. Partindo do estado 'initial' ou do equilíbrio DFT ('final'), MACE-OMat-0 chega a γ quase idênticos, com distribuição de diferenças estreita e centrada em zero: o FP converge de forma robusta para o seu próprio mínimo, que não é o mínimo DFT, e esse mínimo tem energia de superfície mais baixa.",
+     "<b>Diagramas de fases: o erro explode.</b> Em 18.386 transições entre superfícies concorrentes do OC22, os erros em μ_O^crit são ordens de grandeza maiores que os erros em γ e se espalham muito além da janela fisicamente relevante de μ_O, de cerca de 2 eV. A hierarquia entre os modelos se mantém, mas as melhorias são incrementais. As distribuições são centradas em zero, isto é, o viés de subestimação de γ não desloca sistematicamente as transições para um lado, sinal de algum cancelamento de erros. O resumo do artigo descreve esses erros como da ordem de 1 eV; os erros absolutos medianos reportados vão de 0,29 eV (MACE-OMat-0) a 0,44 eV (MACE-MP-0).",
+     "<b>A culpa é da geometria das retas.</b> Separando as transições de MACE-OMat-0 em |ΔΓ_O| baixo (≤ 0,028 O/Å²) e alto (> 0,028 O/Å²), com cerca de 9.200 pares em cada grupo, os pares quase paralelos têm |Δμ_O^crit| mediano 2,6 vezes maior, apesar de terem erro mediano na diferença de energias de clivagem 0,62 vez menor. Ou seja, o modelo erra menos o numerador e ainda assim erra mais o cruzamento, porque divide por um número pequeno. A cauda longa de erros extremos vem desses pares, mas mesmo o grupo de |ΔΓ_O| alto tem erros relevantes frente à janela de ~2 eV.",
+     "<b>Tradução experimental.</b> As medianas de 0,29–0,44 eV correspondem a erros de 134 a 203 K na temperatura de transição a p_O2 = 10⁻⁹ atm, e a razões de pressão p_FP/p_DFT entre 8,4×10² e 2,7×10⁴ a 1000 K. Como pressões residuais de oxidante em UHV vão de ~10⁻¹¹ a ~10⁻⁸ atm, uma janela de cerca de três ordens de grandeza, a razão mediana de MACE-OMat-0 fica pouco abaixo dessa janela, enquanto as de MACE-MPA-0 e MACE-MP-0 a excedem. Já os erros de temperatura representam ~15–23% da faixa típica de 300–1200 K. Os autores frisam que isso não significa que o FP seja mais preciso em T do que em p: é o mesmo erro em μ_O, visto através de uma relação linear ou exponencial.",
+     "<b>Reconstruções estequiométricas: ordenação preservada.</b> Quando a composição é fixa, a situação muda. Nas previsões estáticas, MACE-OMat-0 ordena corretamente 78% das reconstruções e identifica o estado fundamental DFT em 89% dos sistemas. Após relaxação com o FP, os γ caem sistematicamente, mas 67% das reconstruções continuam corretamente ordenadas e 67% dos estados fundamentais são identificados. Os erros são quase sempre trocas entre pares quase degenerados, como as geometrias zigzag e stripe do CaTiO3. Em 65 interfaces coerentes entre perovskitas, onde todos os átomos de fronteira permanecem totalmente coordenados, o viés de subestimação praticamente desaparece, e a distribuição de resíduos fica centrada em zero, reforçando a subcoordenação na interface sólido/vácuo como a origem do viés."
+    ],
+    "itens": [
+     {
+      "nome": "γ estático",
+      "detalhe": "MAE ~10 meV/Å² frente a γ médio de 100 meV/Å²; MPA reduz o MAE em 31% vs. MP; OMat é o mais preciso, com leve sobrestimação (Fig. 2)"
+     },
+     {
+      "nome": "E_slab vs. E_bulk (OMat)",
+      "detalhe": "MAE de 8 meV/átomo nas placas contra 5 meV/átomo no bulk (SI Fig. 5)"
+     },
+     {
+      "nome": "Forças vs. profundidade",
+      "detalhe": "coordenação M–O cai a 52% na superfície; erros em patamar nos primeiros 2 Å; ainda várias vezes o critério do OC22 a 5 Å (Fig. 3)"
+     },
+     {
+      "nome": "γ relaxado",
+      "detalhe": "MAEs 56–63% maiores que no estático; subestimação média; OMat com erros de ~7–12% do γ médio de 104 meV/Å² (Fig. 4)"
+     },
+     {
+      "nome": "Robustez da relaxação",
+      "detalhe": "partir do estado não relaxado ou do equilíbrio DFT leva ao mesmo γ no FP: o FP tem seu próprio mínimo (Fig. 5)"
+     },
+     {
+      "nome": "Transições",
+      "detalhe": "18.386 transições; MedAE em μ_O^crit de 0,29 a 0,44 eV; distribuições centradas em zero (Figs. 6–7)"
+     },
+     {
+      "nome": "Efeito de ΔΓ_O",
+      "detalhe": "|ΔΓ_O| ≤ 0,028 O/Å²: erro mediano em μ_O^crit 2,6× maior, com erro em Δγ 0,62× menor (Fig. 6b,c)"
+     },
+     {
+      "nome": "Condições experimentais",
+      "detalhe": "ΔT mediano de 134–203 K a 10⁻⁹ atm; razão de pressões de 8,4×10² a 2,7×10⁴ a 1000 K (Fig. 7)"
+     },
+     {
+      "nome": "Reconstruções",
+      "detalhe": "estático: 78% ordenadas, 89% estados fundamentais; relaxado: 67% e 67% (Fig. 8)"
+     },
+     {
+      "nome": "Interfaces",
+      "detalhe": "65 interfaces coerentes: resíduos centrados em zero, sem o viés das superfícies (SI Fig. 7)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que potenciais fundacionais treinados apenas em bulk generalizam bem para energias de superfície de óxidos em avaliações estáticas, com erros absolutos pequenos frente aos valores típicos de γ. Usados como motores de relaxação, esses modelos levam a mínimos diferentes dos do DFT e subestimam sistematicamente γ, mas os erros absolutos continuam moderados. A natureza dos dados de treino domina: MACE-OMat-0, treinado com configurações de bulk fora do equilíbrio, é consistentemente o melhor, e o ganho é maior justamente nos átomos subcoordenados da superfície.",
+     "A mensagem principal, porém, é que erros médios baixos em γ não garantem diagramas de fases corretos. A diferença de densidade superficial de oxigênio entre terminações concorrentes amplifica mesmo erros modestos de energia relativa, gerando erros grandes no potencial químico de transição. Há algum cancelamento de erros, já que as distribuições são centradas em zero, mas ao traduzir para temperatura e pressão os desvios são significativos, sobretudo em pressão, por causa da dependência exponencial.",
+     "Quando a composição é fixa, como na ordenação de reconstruções estequiométricas, os FPs preservam bem a ordem de energias DFT. A recomendação dos autores é usá-los como ferramentas baratas de triagem para encontrar estruturas de baixa energia antes do refinamento DFT, e não como preditores diretos de condições experimentais de transição. Para atingir a precisão necessária para guiar experimentos, provavelmente será preciso incluir explicitamente configurações de superfície nos grandes conjuntos de treino ou fazer ajuste fino em subconjuntos de superfícies."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>Escopo de modelos.</b> Apenas a família MACE é avaliada, e em suas versões de primeira geração (MP-0, MPA-0, OMat-0). A justificativa, de que a arquitetura pesa menos que os dados, vem de benchmarks em metais e energias de clivagem estáticas; não está demonstrado que ela se mantém para diagramas de fases de óxidos, onde a eletrostática de longo alcance pode favorecer arquiteturas com cargas explícitas. Modelos maiores treinados em OMat24, ou modelos com tratamento de carga, poderiam se comportar de forma diferente.",
+     "<b>A referência é o DFT, e um DFT específico.</b> Todo o benchmark mede concordância com PBE(+U) nas configurações do OC22. Erros de PBE+U em energias de superfície de óxidos, na energia da molécula de O2 e na escolha de U não são discutidos; um FP 'perfeito' reproduziria esses mesmos erros. A sensibilidade a ΔΓ_O demonstrada no artigo, aliás, aplica-se igualmente à diferença entre funcionais, o que sugere que diagramas de fases DFT também têm incertezas comparáveis. Seria interessante quantificar isso para colocar os erros dos FPs em perspectiva.",
+     "<b>Escolhas de curadoria.</b> O filtro estatístico (Z-score modificado e mediana móvel) remove quadros cuja energia DFT destoa, sob a hipótese, declarada como especulação pelos autores, de que são passos com convergência SCF ruim. Sem os registros eletrônicos, não é possível excluir que alguns desses pontos sejam fisicamente reais e difíceis. Também se usa uma única referência de bulk por material, sem reorientação; os autores verificam a irrelevância em uma amostra aleatória, não no conjunto inteiro. Além disso, as placas do OC22 são relaxadas com rede fixa e a espessura limitada, sem análise de convergência por espessura dentro do benchmark.",
+     "<b>Termodinâmica simplificada.</b> Ignoram-se contribuições vibracionais e configuracionais das fases sólidas; só o oxigênio entra como reservatório (os cátions não têm potencial químico variável), e as energias de superfície são reportadas a 0 K e 1 bar. A conversão de Δμ em ΔT usa uma entropia linearizada a partir de um ajuste. São aproximações padrão, mas significam que os erros 'experimentais' são estimativas de ordem de grandeza.",
+     "<b>Inconsistências pontuais no texto.</b> O resumo fala em erros de transição da ordem de ~1 eV, enquanto as medianas reportadas são de 0,29–0,44 eV; a afirmação parece referir-se à largura das distribuições, não à mediana. O texto da seção de reconstruções atribui o ranking DFT a uma referência de revisão diferente da fonte das estruturas, e um parágrafo da seção de relaxação remete aos erros de força da Fig. 2a quando estes estão na Fig. 3a. São detalhes de redação de pré-print, mas convém lê-los com atenção. O conjunto de reconstruções é pequeno (nove sistemas, quatro geometrias cada), então porcentagens como 67% e 89% têm incerteza estatística grande.",
+     "<b>O que falta testar.</b> Ajuste fino em superfícies, que os autores recomendam mas não executam; potenciais com eletrostática explícita; superfícies com adsorbatos (presentes no OC22, mas excluídas aqui); e o impacto em grandezas derivadas, como formas de Wulff de nanopartículas, que dependem de γ relativo entre facetas."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para o uso cotidiano, o artigo dá uma regra prática: FPs atuais são bons para triagem de superfícies a composição fixa, por exemplo, para enumerar facetas e reconstruções e descartar candidatos de alta energia antes do DFT, mas não devem ser usados sozinhos para prever em que temperatura ou pressão de O2 uma terminação dá lugar a outra. Nesse segundo caso, as estruturas candidatas encontradas com o FP devem ser re-relaxadas e recalculadas com DFT, já que a geometria de equilíbrio do FP difere da DFT e o erro concentra-se justamente nas primeiras camadas.",
+     "Para quem desenvolve modelos, o recado é que a métrica relevante não é o MAE em γ, mas o erro em diferenças de energia entre superfícies de composições diferentes, ponderado pela sensibilidade 1/ΔΓ_O. Benchmarks futuros de superfícies poderiam adotar Δμ_O^crit como métrica padrão. A evidência de que configurações de bulk fora do equilíbrio melhoram justamente os átomos subcoordenados, e de que o viés desaparece em interfaces totalmente coordenadas, aponta para a inclusão explícita de placas e superfícies nos dados de treino, ou para ajuste fino dirigido, como o caminho mais promissor.",
+     "Há também uma lição de método, aplicável fora do aprendizado de máquina: em qualquer comparação de diagramas de fases de superfície, inclusive entre funcionais DFT ou entre DFT e experimento, os pares de terminações com densidades de oxigênio próximas são os mais frágeis. Relatar ΔΓ_O ao lado de cada fronteira prevista seria uma boa prática para comunicar incerteza.",
+     "Para grupos que trabalham com materiais 2D, heteroestruturas e interfaces de óxidos, o resultado sobre interfaces coerentes é encorajador: quando a coordenação é preservada, o viés some e as energias interfaciais de MACE-OMat-0 ficam centradas no DFT. Isso sugere que FPs podem ser bastante úteis para triagem de interfaces e heteroestruturas, enquanto superfícies livres, com sua subcoordenação, continuam sendo o caso difícil."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Potencial fundacional (FP)",
+    "def": "MLIP treinado em grandes bases de cálculos DFT de bulk que cobrem quase toda a tabela periódica, usado sem reajuste em sistemas novos."
+   },
+   {
+    "termo": "Zero-shot",
+    "def": "Aplicação de um modelo a um tipo de sistema que não aparece em seus dados de treino, sem ajuste fino."
+   },
+   {
+    "termo": "Energia de clivagem",
+    "def": "Custo por unidade de área de separar o cristal ao longo de um plano: (E_slab − N·E_bulk)/(2A) para placa simétrica."
+   },
+   {
+    "termo": "Energia de superfície grand-canônica",
+    "def": "γ que inclui o termo −ΔN_O·μ_O para placas com excesso ou falta de oxigênio, dependente de T e p_O2."
+   },
+   {
+    "termo": "Γ_O",
+    "def": "Densidade superficial de oxigênio em excesso, −ΔN_O/(2A); é a inclinação da reta γ(μ_O)."
+   },
+   {
+    "termo": "μ_O^crit",
+    "def": "Potencial químico de oxigênio em que duas superfícies têm o mesmo γ, isto é, a fronteira de fase entre elas."
+   },
+   {
+    "termo": "Terminação",
+    "def": "Conjunto de espécies expostas quando o cristal é cortado em determinada posição; junto com a faceta, define a superfície."
+   },
+   {
+    "termo": "Amolecimento (softening)",
+    "def": "Tendência de MLIPs treinados perto do equilíbrio a subestimar energias e curvaturas de configurações fora do equilíbrio."
+   },
+   {
+    "termo": "OC22",
+    "def": "Open Catalyst 2022: conjunto de trajetórias de relaxação DFT de superfícies de óxidos, com e sem adsorbatos."
+   },
+   {
+    "termo": "Reconstrução estequiométrica",
+    "def": "Rearranjo atômico da superfície que não altera a composição em relação ao bulk, de modo que a estabilidade depende só de γ_cleavage."
+   }
+  ],
+  "perguntas": [
+   "Se o erro em μ_O^crit escala com 1/ΔΓ_O para qualquer método aproximado, quão confiáveis são os próprios diagramas de fases PBE+U para pares de terminações quase paralelas?",
+   "O FP converge de forma robusta para um mínimo diferente do DFT. Que estratégia híbrida (pré-relaxação com FP seguida de DFT) daria o melhor custo-benefício, e como medir se o mínimo do FP está na bacia certa?",
+   "A ausência de viés nas interfaces coerentes basta para atribuir o erro à subcoordenação, ou a eletrostática de superfícies polares também contribui? Como separar os dois efeitos?",
+   "Que conteúdo mínimo de superfícies em um conjunto de treino (ou em um ajuste fino) seria necessário para levar o MedAE em μ_O^crit bem abaixo de 0,29 eV?",
+   "As medianas escondem a cauda: para orientar um experimento, que fração das transições deveria estar abaixo de qual erro? Como reportar essa incerteza ao usuário de um diagrama de fases gerado com FP?",
+   "Em que problemas comuns da área (interfaces, heteroestruturas 2D, defeitos de superfície) a conclusão 'bom para ranking a composição fixa' é suficiente para adotar FPs como primeira etapa?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Bulk-trained MACE foundation potentials get oxide surface energies right, but miss by hundreds of meV where the surface switches termination.",
+  "em_uma_frase": "Small surface-energy errors (~10 meV/Å²) become large errors in the transition chemical potential between terminations (medians of 0.29 to 0.44 eV), because building the phase diagram divides the error by the difference in oxygen density between surfaces.",
+  "numeros": [
+   {
+    "valor": "1,353,096",
+    "rotulo": "surface configurations (OC22 DFT relaxation steps) evaluated after filtering"
+   },
+   {
+    "valor": "~10 meV/Å²",
+    "rotulo": "order of the mean absolute error in static γ, versus a mean DFT γ of 100 meV/Å²"
+   },
+   {
+    "valor": "0.29–0.44 eV",
+    "rotulo": "median absolute error in μ_O^crit (MACE-OMat-0 to MACE-MP-0) over 18,386 transitions"
+   },
+   {
+    "valor": "134–203 K",
+    "rotulo": "median error in transition temperature at p_O2 = 10⁻⁹ atm"
+   },
+   {
+    "valor": "78% / 89%",
+    "rotulo": "reconstructions correctly ranked / ground state identified (MACE-OMat-0, static)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Surfaces and interfaces control much of the performance of materials in catalysis, microelectronics and energy storage. Among inorganic solids, metal oxides are central to these applications, but they are notoriously hard to model: their surfaces tend to reconstruct and to exchange oxygen with the environment, so the structure actually exposed depends on temperature and oxygen partial pressure. A surface is not defined by the facet alone (the Miller indices of the cleavage plane); in multicomponent systems, the exact position at which the crystal is cut determines which species are exposed, the so-called <b>termination</b> (for example, O-rich or cation-rich). Facet and termination together define the surface.",
+     "The thermodynamic quantity that organizes this problem is the <b>surface energy</b> γ, the energy cost per unit area of creating the surface from the bulk. For stoichiometric surfaces it coincides with the <b>cleavage energy</b>, γ_cleavage = (E_slab − N·E_bulk)/(2A), where the factor 2 accounts for the two faces of a symmetric slab. When the slab has an excess or deficiency of oxygen relative to the bulk, a grand-canonical description is required: γ(T, p_O2) = [E_slab − N·E_bulk − ΔN_O·μ_O(T, p_O2)]/(2A). This is the <b>ab initio thermodynamics</b> of Reuter and Scheffler, which links 0 K total energies to temperature and pressure through the oxygen chemical potential μ_O. Under the ideal-gas assumption, μ_O = μ_O(T, p°) + (1/2)·RT·ln(p_O2/p°), and the T-dependent part is taken from experimental thermochemical tables.",
+     "An elegant geometric consequence of this formulation is that, for each surface, γ is a straight line in μ_O: γ(μ_O) = Γ_O·μ_O + γ_cleavage, where the slope Γ_O = −ΔN_O/(2A) is the excess surface oxygen density. The <b>surface phase diagram</b> is simply the lower envelope of this set of lines: at each μ_O the stable surface is the one with the lowest γ, and transitions between terminations occur where lines cross. The canonical example is RuO2(110), with the O_cus (O-rich), O_bridge (stoichiometric) and Ru (O-deficient) terminations; in the calculation illustrated in the paper, the O_bridge termination is stable between μ_O = −2 and −0.7 eV and O_cus above −0.7 eV.",
+     "Computing such diagrams with DFT works well for well-defined systems, but it requires knowing in advance which surfaces are worth computing. The configurational space (high-index facets, terminations, reconstructions) grows quickly, and the choice usually rests on chemical intuition, which can miss non-obvious ground states. This is where <b>machine-learning interatomic potentials</b> (MLIPs) come in: models that learn the relation between structure and DFT energies/forces, with a cost that scales linearly with the number of atoms. In recent years <b>foundation potentials</b> (FPs) have emerged, trained on large databases of bulk calculations covering nearly the whole periodic table, such as MPTraj (Materials Project relaxation trajectories), Alexandria (Alex), OMat24 and MatPES. The MACE family, a higher-order equivariant message-passing architecture, has versions trained on each of these databases.",
+     "A concept that is important for understanding the paper is the <b>softening</b> of these potentials: models trained predominantly on near-equilibrium structures tend to underestimate energies and curvatures away from equilibrium, because they rarely saw high-energy configurations. Surfaces are, by definition, out-of-distribution environments for a bulk-trained model: undercoordinated atoms, broken symmetry and, in the case of oxides, electrostatic fields that can diverge at polar surfaces."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The paper's question is direct: can a foundation potential trained only on bulk structures predict, without any adjustment (<b>zero-shot</b>), the thermodynamics of oxide surfaces with enough quality to replace or guide DFT calculations? The question matters because these potentials are already being used for large-scale screening, and the temptation to apply them to surfaces is strong: a slab relaxation with an FP costs a tiny fraction of a DFT relaxation.",
+     "Earlier benchmarks addressed the problem in a limited way. Focassio and co-workers evaluated early FPs (MACE-MP-0, CHGNet and M3GNet, all trained on MPTraj) on 1,497 elemental metal surfaces, using static predictions on DFT-relaxed structures, and found systematic underestimation of cleavage energies, with RMSEs of about 30 meV/Å². Mehdizadeh and Schindler extended this to 19 FPs and 36,718 surfaces of unary, binary and ternary metallic systems, but limited to a maximum Miller index of 1; they also observed widespread underprediction and concluded that training-data diversity matters more than subtle architectural differences, with OMat24-trained models among the best.",
+     "Both studies look at metals and at static cleavage energies. The authors argue that oxides are a much harder test. In metals, strong electronic screening smooths electrostatic perturbations at the surface, yielding a smoother potential energy surface (PES). In ionic oxides, stacking of charged planes can lead to a diverging electrostatic potential (the polar-surface problem classified by Tasker), compensated by reconstructions and changes in stoichiometry; the PES becomes more 'rugged'. Since most FPs use only atomic coordinates and finite-range interactions, capturing this long-range electrostatics is an open issue.",
+     "There is also a conceptual problem: the stability of an oxide surface under realistic conditions does not depend on γ in isolation, but on relative energies among competing surfaces of different stoichiometry, which exchange oxygen with the environment. A model can have a low mean error in γ and still get the phase diagram wrong if the relative error between two terminations is amplified by the mathematics of line crossings. Assessing this requires going beyond the mean absolute error, and that is the step the paper takes."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For computational materials physicists, the practical question is how to use FPs in surface workflows: as cheap pre-screening before DFT, as a DFT substitute in relaxations, or as a tool to directly predict experimental conditions (temperature and O2 pressure at which a termination appears). The paper provides a quantitative and nuanced answer for each of these uses, based on a dataset of a scale rarely seen in surface benchmarks: about 2,500 oxide compositions, 12,500 terminations and 1.35 million configurations.",
+     "Perhaps the most useful contribution is making explicit the mathematical sensitivity of the phase diagram. The error in the transition point is Δμ_O^crit = (Δγ_cleavage,DFT − Δγ_cleavage,FP)/ΔΓ_O: the error in the cleavage-energy difference between the two surfaces divided by the difference in their oxygen densities. When two terminations have similar Γ_O the lines are nearly parallel, and a tiny error in Δγ shifts the crossing considerably. This observation holds for any approximate method, including comparisons between DFT functionals, and gives a clear criterion for how much accuracy is needed.",
+     "The work also translates the μ_O error into experimental quantities. Since μ_O depends on ln p_O2, an error of a few hundred meV becomes an error of orders of magnitude in pressure; since it depends approximately linearly on T, the same error becomes a shift of a few hundred kelvin. This kind of translation is exactly what an experimentalist wants to know before trusting a computational prediction to choose growth conditions or a catalyst pretreatment.",
+     "Finally, the study isolates the effect of training data by keeping the architecture fixed (three MACE models trained on MPTraj, MPTraj+Alex and OMat24), which allows performance differences to be attributed to the nature of the data: near-equilibrium structures versus off-equilibrium configurations generated by perturbations and molecular dynamics. This directly informs the construction of the next training databases."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Thermodynamic formalism.</b> The authors follow the Reuter–Scheffler approach. The cleavage energy is γ_cleavage = (E_slab − N·E_bulk)/(2A), with symmetric slabs. For non-stoichiometric surfaces, γ(T, p_O2) = [E_slab − N·E_bulk − ΔN_O·μ_O]/(2A), neglecting entropic contributions of the solid phases compared with the gas. The oxygen chemical potential is μ_O(T, p_O2) = μ_O(T, p°) + (1/2)RT·ln(p_O2/p°), with μ_O(T, p°) = (1/2)E_O2 + Δμ_O(T, p°), where E_O2 is the 0 K energy of the molecule and Δμ_O comes from Barin's thermochemical tables at p° = 1 bar. Unless stated otherwise, surface energies are reported at T = 0 K and p_O2 = 1 bar.",
+     "<b>Geometric representation and error metric.</b> Rewriting γ as a line, γ(μ_O) = Γ_O·μ_O + γ_cleavage, with Γ_O = −ΔN_O/(2A). Equating the lines of two surfaces gives μ_O^crit = −Δγ_cleavage/ΔΓ_O. The FP transition error is then Δμ_O^crit = μ_O,FP^crit − μ_O,DFT^crit = (Δγ_cleavage,DFT − Δγ_cleavage,FP)/ΔΓ_O. Note that ΔΓ_O is the same for FP and DFT, since it depends only on slab composition; the entire error sits in the numerator, and division by ΔΓ_O amplifies it when the surfaces have similar oxygen densities.",
+     "<b>Translation to T and p_O2.</b> At fixed T, Δμ_O^crit = (1/2)RT·ln(p_O2,FP/p_O2,DFT), so the pressure ratio is exp(2Δμ_O^crit/RT): the error grows exponentially. At fixed p_O2, the error corresponds to a temperature shift ΔT, obtained by integrating ∂μ_O/∂T; the authors approximate this derivative by the partial molar entropy of oxygen, obtained as the slope of a linear fit to Barin's data, s_O(1 bar) = −1.276 meV/K in the paper's convention, corrected for other pressures via the ideal-gas relation. Hence ΔT ≈ Δμ_O^crit/(−s_O). For the final analysis they use p_O2 = 10⁻⁹ atm and T = 1000 K, values consistent with typical ultra-high-vacuum conditions.",
+     "<b>Energy compatibility.</b> A central concern is that different pseudopotentials, Hubbard U corrections and functionals introduce incompatible energy offsets, which FPs inherit from their training data. Absolute energies from MACE-OMat-0 (OMat24) are not comparable with those from MACE-MP-0 and MACE-MPA-0 (MPTraj/Alex). All comparisons are therefore made on relative quantities (such as γ) or on compatibly computed absolute energies, and each FP uses the μ_O reference provided by the corresponding repository (OMat or Materials Project).",
+     "<b>Data curation.</b> Slab configurations and E_slab come from the Open Catalyst 2022 (OC22) dataset, from the S2EF and IS2RE relaxation trajectories. Only clean, adsorbate-free surfaces were kept, cleaved from 3,399 bulk structures with a valid Materials Project ID. This gives 2,768 compositions, 8,971 facets with maximum Miller index up to 3, 14,286 terminations and 1,560,779 configurations with DFT energies. To ensure that E_bulk is compatible with E_slab, the authors recomputed the 3,399 bulks with VASP/PAW, PBE, a 520 eV cutoff, version 5.4 PBE PAW pseudopotentials, criteria of 10⁻⁶ eV (electronic) and 0.03 eV/Å (ionic), a Γ-centered k-mesh, and Hubbard U on transition metals at the standardized Materials Project values adopted by OC22. 3,239 bulks converged; the remaining 160 and their slabs were discarded. These settings are compatible with those of OMat, which allows absolute MACE-OMat-0 energies to be compared with DFT.",
+     "<b>Bulk reference and filters.</b> Rather than reorienting the bulk cell for each facet (Sun and Ceder's recommendation to avoid spurious divergence of γ with thickness), the authors use a single reference per material, after checking on a random sample that the effect is negligible at the thicknesses used. They also apply a multi-stage filtering protocol: they discard trajectories whose last frame has any force above 0.05 eV/Å (the OC22 threshold), then remove steps with anomalous γ via a modified Z-score (Z = 5.0) over the whole dataset and a rolling-median filter within each trajectory (window of 3 steps, threshold of 50 meV/Å²). The authors speculate that these points correspond to frames with poor SCF convergence. The final set has 2,489 compositions, 8,010 facets, 12,581 terminations and 1,353,096 configurations. Since none of the three MACE models saw OC22 data, the test is genuinely zero-shot.",
+     "<b>Static pipeline.</b> Each FP computes the energy of every one of the 1,353,096 steps of the DFT slab trajectories and of the 3,239 DFT-relaxed bulks; γ is then computed step by step. This measures energy quality along the 'true' relaxation path, without the FP moving any atoms.",
+     "<b>Forces versus depth.</b> On final DFT-relaxed slabs at least 10 Å thick (9,913 slabs, 2,314 bulk compositions, 664,558 atoms within the first 5 Å of each face), the authors compute the mean per-atom L2 force error, grouping atoms into 0.25 Å depth bins, where depth is the distance along the normal to the outermost atom. In parallel they measure first-neighbor cation–oxygen coordination, with a cutoff of 1.4 times the shortest M–O distance in the parent bulk, normalized by the mean coordination of the same element in the bulk.",
+     "<b>Relaxation pipelines.</b> Slabs are relaxed with fixed lattice parameters and bulks with all degrees of freedom, until the maximum force is below 0.03 eV/Å, with a limit of 1,500 ionic steps. Slab relaxations start from two states: the freshly cleaved, unrelaxed slab ('initial', 13,023 terminations after exclusions) or the DFT equilibrium geometry ('final', 13,007 terminations). γ is computed with bulks relaxed by the FP itself and compared with the equilibrium DFT γ. The γ values obtained from the 'initial' state are those used to build the phase diagrams, mimicking the realistic use case in which the bulk is known and the slab is not.",
+     "<b>Stoichiometric reconstructions.</b> To isolate the effect of local geometry without a change in composition, the authors use the nonpolar, stoichiometric (001) perovskite reconstructions obtained by ab initio evolutionary search by Mochizuki and co-workers: four geometries (cation exchange, checker, stripe and zigzag) for KNbO3, KTaO3, BaZrO3, BaTiO3, SrTiO3 (Pm-3m) and CaTiO3, NaTaO3, YAlO3, LaGaO3 (Pbnm). LaAlO3 was excluded because no Pbnm bulk was available in the Materials Project, leaving nine systems. Here, since ΔN_O = 0, stability reduces to comparing cleavage energies. In the supplementary material, the authors also build 81 coherent interfaces between cubic perovskites (65 converged with DFT) to test the role of undercoordination."
+    ],
+    "itens": [
+     {
+      "nome": "Models evaluated",
+      "detalhe": "MACE-MP-0 (MPTraj), MACE-MPA-0 (MPTraj + Alexandria subset), MACE-OMat-0 (OMat24); same architecture, different training data"
+     },
+     {
+      "nome": "Reference data",
+      "detalhe": "OC22 (S2EF and IS2RE trajectories), clean slabs only; Miller index up to 3; 1,353,096 configurations after filtering"
+     },
+     {
+      "nome": "Bulk DFT",
+      "detalhe": "VASP/PAW, PBE, 520 eV, PAW PBE v5.4, 10⁻⁶ eV / 0.03 eV/Å, Materials Project Hubbard U; 3,239 of 3,399 bulks converged"
+     },
+     {
+      "nome": "Quality filters",
+      "detalhe": "final force ≤ 0.05 eV/Å; modified Z-score (Z = 5.0); rolling median (window 3, threshold 50 meV/Å²)"
+     },
+     {
+      "nome": "FP relaxations",
+      "detalhe": "max force < 0.03 eV/Å, up to 1,500 steps; fixed lattice for slabs; starting from the unrelaxed ('initial') or DFT equilibrium ('final') state"
+     },
+     {
+      "nome": "Thermodynamics",
+      "detalhe": "Reuter–Scheffler; μ_O from Barin's tables; s_O(1 bar) = −1.276 meV/K; mapping at p_O2 = 10⁻⁹ atm and T = 1000 K"
+     },
+     {
+      "nome": "Force analysis",
+      "detalhe": "mean per-atom L2 error in 0.25 Å bins up to 5 Å; M–O coordination with a cutoff of 1.4× the shortest bulk bond"
+     },
+     {
+      "nome": "Reconstructions",
+      "detalhe": "four stoichiometric (001) reconstructions in nine perovskites (Mochizuki et al.); 65 coherent interfaces in the SI"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work belongs to a rapid sequence of evaluations of universal potentials beyond the bulk. The two earlier studies cited by the authors, by Focassio et al. and by Mehdizadeh and Schindler, established two observations: FPs systematically underestimate cleavage energies, and training-data diversity matters more than architecture. Mehdizadeh and Schindler showed, for example, that the same eSEN-30M model trained on MPTraj instead of OMat24 has a median percentage error about five times larger. Focassio et al. also showed that fine-tuning on more varied data (including surfaces) reduces the RMSE of MACE-MP-0 by 37%.",
+     "The present paper advances in three directions relative to those works. First, it changes the class of materials, from metals to oxides, where electrostatics and non-stoichiometry make the problem harder. Second, it goes beyond static evaluation on DFT geometries and tests the realistic use of the FP as a relaxation engine. Third, it evaluates the quantity that actually matters for predicting what is observed: the boundaries of the surface phase diagram, not just individual γ.",
+     "Fixing the MACE family is deliberate: since earlier benchmarks indicated that architecture matters less than data, the authors prefer to control the architecture and vary only the data. This makes the conclusions about MPTraj versus Alex versus OMat24 cleaner, at the cost of saying nothing about more recent or larger models (for example UMA or eSEN), nor about potentials with explicit electrostatics, which the paper itself cites as an active line of research.",
+     "Also worth noting is the continuity with earlier work by the same group on accelerating the prediction of inorganic surfaces with MLIPs, and the use of OC22, built for oxide electrocatalysts, as an independent reference source: none of the models was trained on it. Finally, using the Mochizuki et al. reconstructions connects the benchmark to a classic surface-science problem, ranking nearly degenerate reconstructions, a topic in which DFT structure search is especially expensive."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>Static predictions: small errors and a clear hierarchy.</b> Evaluating γ at every step of the DFT trajectories, the three models reach mean absolute errors on the order of 10 meV/Å², small compared with the mean (100 meV/Å²) and median (87 meV/Å²) γ of the dataset. MACE-MP-0 has the broadest, mostly negative distribution, i.e., it underestimates γ. MACE-MPA-0 reduces the MAE by 31% and shrinks the bias. MACE-OMat-0 has the narrowest distribution and a slight positive bias. The authors link this to softening: MPTraj contains mostly low-energy, fully coordinated states; Alex adds far more data, still near equilibrium; OMat24 includes off-equilibrium configurations generated by rattling and molecular dynamics. Since OMat24 and OC22 have compatible energies, the absolute error of MACE-OMat-0 is also compared: 8 meV/atom on E_slab versus 5 meV/atom on E_bulk, indicating that the residual γ error does not come from a systematic error in E_slab.",
+     "<b>Forces worsen near the surface, in correlation with undercoordination.</b> On the final DFT slabs, all three FPs have much larger force errors near the solid/vacuum interface than in the interior. Cation–oxygen coordination drops to 52% of the bulk value at the outermost layer and recovers asymptotically to near 100% beyond 4.5 Å. In the first 2 Å, where coordination is below about 85% of the bulk value, force errors sit on an elevated plateau; beyond that they decrease with depth, and keep decreasing up to 5 Å even once coordination is bulk-like. The gap between MACE-OMat-0 and MACE-MP-0 is much larger at the surface than in the interior, suggesting that off-equilibrium data help precisely where there is undercoordination. Even in the deepest bin, the mean force error is several times the OC22 convergence criterion: DFT equilibrium geometries are not minima of the FP PES.",
+     "<b>Relaxations: different minima, still reasonable energies.</b> Relaxing from the freshly cleaved slab (13,023 terminations), all three models underestimate γ on average, and MAEs grow by about 56–63% relative to static predictions, preserving the MP < MPA < OMat hierarchy. For MACE-OMat-0, the γ MAE and MedAE remain around 7–12% of the mean (104 meV/Å²) and median (88 meV/Å²) DFT γ. Relaxed slab thicknesses differ from DFT with a median absolute percentage error of about 1.5% for all models, and root-mean-square displacements of near-surface atoms are more than twice those of interior atoms. Starting from the 'initial' state or from the DFT equilibrium ('final'), MACE-OMat-0 reaches nearly identical γ, with a narrow, zero-centered difference distribution: the FP converges robustly to its own minimum, which is not the DFT minimum, and that minimum has a lower surface energy.",
+     "<b>Phase diagrams: the error blows up.</b> Over 18,386 transitions between competing OC22 surfaces, errors in μ_O^crit are orders of magnitude larger than errors in γ and spread far beyond the physically relevant μ_O window of about 2 eV. The hierarchy between models persists, but improvements are incremental. The distributions are zero-centered, i.e., the γ underprediction bias does not systematically shift transitions in one direction, a sign of some error cancellation. The paper's abstract describes these errors as on the order of 1 eV; the reported median absolute errors range from 0.29 eV (MACE-OMat-0) to 0.44 eV (MACE-MP-0).",
+     "<b>The geometry of the lines is to blame.</b> Splitting MACE-OMat-0 transitions into low (≤ 0.028 O/Å²) and high (> 0.028 O/Å²) |ΔΓ_O|, with about 9,200 pairs in each group, nearly parallel pairs have a 2.6 times larger median |Δμ_O^crit|, despite having a 0.62 times smaller median error in the cleavage-energy difference. In other words, the model gets the numerator more right yet gets the crossing more wrong, because it divides by a small number. The long tail of extreme errors comes from these pairs, but even the high-|ΔΓ_O| group shows errors that are significant relative to the ~2 eV window.",
+     "<b>Experimental translation.</b> The medians of 0.29–0.44 eV correspond to errors of 134 to 203 K in transition temperature at p_O2 = 10⁻⁹ atm, and to pressure ratios p_FP/p_DFT between 8.4×10² and 2.7×10⁴ at 1000 K. Since background oxidant pressures in UHV range from ~10⁻¹¹ to ~10⁻⁸ atm, a window of about three orders of magnitude, the median ratio for MACE-OMat-0 falls slightly below this window, whereas those for MACE-MPA-0 and MACE-MP-0 exceed it. The temperature errors, in turn, represent ~15–23% of the typical 300–1200 K range. The authors stress that this does not mean the FP is more accurate in T than in p: it is the same μ_O error seen through a linear or an exponential relation.",
+     "<b>Stoichiometric reconstructions: ranking preserved.</b> When composition is fixed, the picture changes. In static predictions, MACE-OMat-0 correctly ranks 78% of the reconstructions and identifies the DFT ground state in 89% of systems. After FP relaxation, γ values drop systematically, but 67% of reconstructions remain correctly ranked and 67% of ground states are identified. Errors are almost always swaps between nearly degenerate pairs, such as the zigzag and stripe geometries of CaTiO3. In 65 coherent perovskite interfaces, where all boundary atoms remain fully coordinated, the underprediction bias essentially disappears and the residual distribution is zero-centered, reinforcing undercoordination at the solid/vacuum interface as the origin of the bias."
+    ],
+    "itens": [
+     {
+      "nome": "Static γ",
+      "detalhe": "MAE ~10 meV/Å² versus a mean γ of 100 meV/Å²; MPA cuts the MAE by 31% vs. MP; OMat is the most accurate, with slight overprediction (Fig. 2)"
+     },
+     {
+      "nome": "E_slab vs. E_bulk (OMat)",
+      "detalhe": "MAE of 8 meV/atom on slabs versus 5 meV/atom on bulk (SI Fig. 5)"
+     },
+     {
+      "nome": "Forces vs. depth",
+      "detalhe": "M–O coordination drops to 52% at the surface; errors plateau in the first 2 Å; still several times the OC22 criterion at 5 Å (Fig. 3)"
+     },
+     {
+      "nome": "Relaxed γ",
+      "detalhe": "MAEs 56–63% larger than static; average underprediction; OMat errors ~7–12% of the mean γ of 104 meV/Å² (Fig. 4)"
+     },
+     {
+      "nome": "Relaxation robustness",
+      "detalhe": "starting from the unrelaxed state or the DFT equilibrium gives the same FP γ: the FP has its own minimum (Fig. 5)"
+     },
+     {
+      "nome": "Transitions",
+      "detalhe": "18,386 transitions; MedAE in μ_O^crit of 0.29 to 0.44 eV; zero-centered distributions (Figs. 6–7)"
+     },
+     {
+      "nome": "Effect of ΔΓ_O",
+      "detalhe": "|ΔΓ_O| ≤ 0.028 O/Å²: 2.6× larger median μ_O^crit error with a 0.62× smaller Δγ error (Fig. 6b,c)"
+     },
+     {
+      "nome": "Experimental conditions",
+      "detalhe": "median ΔT of 134–203 K at 10⁻⁹ atm; pressure ratio from 8.4×10² to 2.7×10⁴ at 1000 K (Fig. 7)"
+     },
+     {
+      "nome": "Reconstructions",
+      "detalhe": "static: 78% ranked, 89% ground states; relaxed: 67% and 67% (Fig. 8)"
+     },
+     {
+      "nome": "Interfaces",
+      "detalhe": "65 coherent interfaces: zero-centered residuals, without the surface bias (SI Fig. 7)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that foundation potentials trained only on bulk data generalize well to oxide surface energies in static evaluations, with small absolute errors relative to typical γ values. Used as relaxation engines, these models reach minima different from DFT and systematically underestimate γ, but absolute errors remain moderate. The nature of the training data dominates: MACE-OMat-0, trained with off-equilibrium bulk configurations, is consistently the best, and the gain is largest precisely for the undercoordinated surface atoms.",
+     "The main message, however, is that low mean errors in γ do not guarantee correct phase diagrams. The difference in surface oxygen density between competing terminations amplifies even modest relative-energy errors, producing large errors in the transition chemical potential. There is some error cancellation, since the distributions are zero-centered, but when translated into temperature and pressure the deviations are significant, especially in pressure because of the exponential dependence.",
+     "When composition is fixed, as in ranking stoichiometric reconstructions, FPs preserve the DFT energy ordering well. The authors recommend using them as cheap screening tools to find low-energy structures before DFT refinement, not as direct predictors of experimental transition conditions. Reaching the accuracy needed to guide experiments will likely require explicitly including surface configurations in large training sets or fine-tuning on surface subsets."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>Model scope.</b> Only the MACE family is evaluated, and in its first-generation versions (MP-0, MPA-0, OMat-0). The justification, that architecture matters less than data, comes from benchmarks on metals and static cleavage energies; it is not shown to hold for oxide phase diagrams, where long-range electrostatics might favor architectures with explicit charges. Larger OMat24-trained models, or models with charge treatment, could behave differently.",
+     "<b>The reference is DFT, and a specific DFT.</b> The whole benchmark measures agreement with PBE(+U) on OC22 configurations. PBE+U errors in oxide surface energies, in the O2 molecule energy and in the choice of U are not discussed; a 'perfect' FP would reproduce these same errors. The ΔΓ_O sensitivity demonstrated in the paper applies equally to differences between functionals, which suggests that DFT phase diagrams themselves carry comparable uncertainties. Quantifying this would put FP errors into perspective.",
+     "<b>Curation choices.</b> The statistical filter (modified Z-score and rolling median) removes frames whose DFT energy is anomalous, under the hypothesis, stated as speculation by the authors, that they are steps with poor SCF convergence. Without electronic logs, one cannot exclude that some of these points are physically real and hard. A single bulk reference per material is also used, without reorientation; the authors check its irrelevance on a random sample, not on the whole set. In addition, OC22 slabs are relaxed with fixed lattices and limited thickness, without a thickness-convergence analysis within the benchmark.",
+     "<b>Simplified thermodynamics.</b> Vibrational and configurational contributions of the solid phases are neglected; only oxygen acts as a reservoir (cations have no variable chemical potential), and surface energies are reported at 0 K and 1 bar. The conversion of Δμ into ΔT uses an entropy linearized from a fit. These are standard approximations, but they mean that the 'experimental' errors are order-of-magnitude estimates.",
+     "<b>Minor inconsistencies in the text.</b> The abstract mentions transition errors on the order of ~1 eV, while the reported medians are 0.29–0.44 eV; the statement seems to refer to the width of the distributions rather than the median. The reconstruction section attributes the DFT ranking to a review reference different from the source of the structures, and a paragraph in the relaxation section refers to the force errors of Fig. 2a when they are in Fig. 3a. These are preprint wording details, but they are worth reading carefully. The reconstruction set is small (nine systems, four geometries each), so percentages such as 67% and 89% carry large statistical uncertainty.",
+     "<b>What remains to be tested.</b> Fine-tuning on surfaces, which the authors recommend but do not carry out; potentials with explicit electrostatics; surfaces with adsorbates (present in OC22 but excluded here); and the impact on derived quantities such as nanoparticle Wulff shapes, which depend on relative γ between facets."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For everyday use, the paper gives a practical rule: current FPs are good for screening surfaces at fixed composition, for example to enumerate facets and reconstructions and discard high-energy candidates before DFT, but they should not be used alone to predict at which temperature or O2 pressure one termination gives way to another. In the latter case, candidate structures found with the FP should be re-relaxed and recomputed with DFT, since the FP equilibrium geometry differs from DFT and the error is concentrated precisely in the outermost layers.",
+     "For model developers, the message is that the relevant metric is not the MAE in γ, but the error in energy differences between surfaces of different composition, weighted by the 1/ΔΓ_O sensitivity. Future surface benchmarks could adopt Δμ_O^crit as a standard metric. The evidence that off-equilibrium bulk configurations improve precisely the undercoordinated atoms, and that the bias disappears at fully coordinated interfaces, points to explicitly including slabs and surfaces in training data, or to targeted fine-tuning, as the most promising route.",
+     "There is also a methodological lesson that applies beyond machine learning: in any comparison of surface phase diagrams, including between DFT functionals or between DFT and experiment, pairs of terminations with similar oxygen densities are the most fragile. Reporting ΔΓ_O alongside each predicted boundary would be good practice for communicating uncertainty.",
+     "For groups working on 2D materials, heterostructures and oxide interfaces, the result on coherent interfaces is encouraging: when coordination is preserved, the bias vanishes and MACE-OMat-0 interfacial energies are centered on DFT. This suggests that FPs can be quite useful for screening interfaces and heterostructures, while free surfaces, with their undercoordination, remain the hard case."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Foundation potential (FP)",
+    "def": "MLIP trained on large databases of bulk DFT calculations covering nearly the whole periodic table, used without retraining on new systems."
+   },
+   {
+    "termo": "Zero-shot",
+    "def": "Applying a model to a type of system absent from its training data, without fine-tuning."
+   },
+   {
+    "termo": "Cleavage energy",
+    "def": "Cost per unit area of separating the crystal along a plane: (E_slab − N·E_bulk)/(2A) for a symmetric slab."
+   },
+   {
+    "termo": "Grand-canonical surface energy",
+    "def": "γ including the −ΔN_O·μ_O term for slabs with excess or missing oxygen, dependent on T and p_O2."
+   },
+   {
+    "termo": "Γ_O",
+    "def": "Excess surface oxygen density, −ΔN_O/(2A); the slope of the γ(μ_O) line."
+   },
+   {
+    "termo": "μ_O^crit",
+    "def": "Oxygen chemical potential at which two surfaces have the same γ, i.e., the phase boundary between them."
+   },
+   {
+    "termo": "Termination",
+    "def": "Set of species exposed when the crystal is cut at a given position; together with the facet, it defines the surface."
+   },
+   {
+    "termo": "Softening",
+    "def": "Tendency of MLIPs trained near equilibrium to underestimate energies and curvatures of off-equilibrium configurations."
+   },
+   {
+    "termo": "OC22",
+    "def": "Open Catalyst 2022: a dataset of DFT relaxation trajectories of oxide surfaces, with and without adsorbates."
+   },
+   {
+    "termo": "Stoichiometric reconstruction",
+    "def": "Atomic rearrangement of the surface that does not change composition relative to the bulk, so stability depends only on γ_cleavage."
+   }
+  ],
+  "perguntas": [
+   "If the error in μ_O^crit scales as 1/ΔΓ_O for any approximate method, how reliable are PBE+U phase diagrams themselves for nearly parallel termination pairs?",
+   "The FP converges robustly to a minimum different from DFT. Which hybrid strategy (FP pre-relaxation followed by DFT) would give the best cost–benefit, and how can we tell whether the FP minimum lies in the right basin?",
+   "Is the absence of bias at coherent interfaces enough to attribute the error to undercoordination, or does the electrostatics of polar surfaces also contribute? How could the two effects be separated?",
+   "What minimum amount of surface data in a training set (or fine-tuning set) would be needed to bring the MedAE in μ_O^crit well below 0.29 eV?",
+   "Medians hide the tail: to guide an experiment, what fraction of transitions should fall below which error? How should this uncertainty be reported to users of an FP-generated phase diagram?",
+   "In which common problems in the field (interfaces, 2D heterostructures, surface defects) is the conclusion 'good for ranking at fixed composition' sufficient to adopt FPs as a first step?"
+  ]
+ }
+}

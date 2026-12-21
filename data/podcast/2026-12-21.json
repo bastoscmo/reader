@@ -1,0 +1,832 @@
+{
+ "semana": "2026-12-21",
+ "episodio": 2,
+ "titulo": "Ep. 2 · Geometria, saltos e o diabo nos detalhes",
+ "descricao": "Dora e Alex conversam sobre os cinco artigos de destaque da semana de 21 a 25 de dezembro: a geometria quântica por trás da blindagem de Keldysh em 2D, o benzeno saltando sobre grafeno e nitreto de boro, potenciais de fundação em superfícies de óxidos, éxcitons intercamada numa bicamada de liga e o niquelato de lantânio que é ativo sem se reconstruir. Com a física de base explicada em cada bloco.",
+ "gerado": "2026-12-21",
+ "velocidade": 1.0,
+ "apresentadores": {
+  "D": {
+   "nome": "Dora",
+   "voz": "pf_dora"
+  },
+  "A": {
+   "nome": "Alex",
+   "voz": "pm_alex"
+  }
+ },
+ "blocos": [
+  {
+   "titulo": "Abertura",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Olá, bem-vindos ao podcast do Journal club. Eu sou o Alex."
+    },
+    {
+     "q": "D",
+     "t": "E eu sou a Dora. Este é o episódio dois, sobre a semana de vinte e um a vinte e cinco de dezembro."
+    },
+    {
+     "q": "A",
+     "t": "Semana de fim de ano, mas a literatura não tirou férias. A gente escolheu cinco artigos de destaque, e hoje vai conversar sobre eles com calma, explicando a física de base de cada um."
+    },
+    {
+     "q": "D",
+     "t": "E, olhando os cinco juntos, apareceu um fio condutor curioso. Em todos eles, um detalhe que parecia pequeno acaba decidindo o resultado."
+    },
+    {
+     "q": "A",
+     "t": "Tipo o quê?"
+    },
+    {
+     "q": "D",
+     "t": "Tipo a geometria das funções de onda decidindo o tamanho de um éxciton. Ou um erro de dez mili-elétron-volts por ângstrom quadrado virando uma fase errada de superfície. Ou duas superfícies com a mesma barreira de energia, mas com moléculas andando de jeitos completamente diferentes."
+    },
+    {
+     "q": "A",
+     "t": "Então o tema do episódio é: o diabo mora nos detalhes."
+    },
+    {
+     "q": "D",
+     "t": "Pode ser isso. Vamos ao roteiro. Primeiro, um artigo teórico sobre blindagem dielétrica em materiais bidimensionais e geometria quântica."
+    },
+    {
+     "q": "A",
+     "t": "Depois, um experimento muito bonito com benzeno se difundindo sobre grafeno e nitreto de boro."
+    },
+    {
+     "q": "D",
+     "t": "Em seguida, um teste em grande escala de potenciais de aprendizado de máquina em superfícies de óxidos."
+    },
+    {
+     "q": "A",
+     "t": "Depois, éxcitons intercamada numa bicamada de liga, sem precisar empilhar dois materiais diferentes."
+    },
+    {
+     "q": "D",
+     "t": "E fechamos com eletrocatálise: um niquelato de lantânio que é ativo para evolução de oxigênio sem precisar se desmontar."
+    },
+    {
+     "q": "A",
+     "t": "Lembrando que tudo o que a gente comenta aqui vem dos resumos e, quando disponível, do texto completo dos artigos. E que os estudos completos de alguns deles estão na página do Journal club."
+    },
+    {
+     "q": "D",
+     "t": "Vamos lá."
+    }
+   ]
+  },
+  {
+   "titulo": "A blindagem em 2D tem geometria",
+   "artigo": "10.1103/p4ww-g8mb",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Dora, o primeiro artigo fala do comprimento de Keldysh. Antes de tudo: por que a blindagem é diferente num material bidimensional?"
+    },
+    {
+     "q": "D",
+     "t": "Pensa num material tridimensional comum, um semicondutor volumoso. Se você coloca duas cargas lá dentro, o campo elétrico entre elas passa pelo material inteiro. O material se polariza e enfraquece a interação. A gente resume isso numa constante dielétrica: a força fica dividida por um número, e pronto."
+    },
+    {
+     "q": "A",
+     "t": "E num material de uma camada só?"
+    },
+    {
+     "q": "D",
+     "t": "Aí as linhas de campo saem do material. Boa parte delas passa pelo vácuo, ou pelo substrato, acima e abaixo da folha. Então a blindagem não é mais uma simples divisão por uma constante. Ela depende da distância entre as cargas."
+    },
+    {
+     "q": "A",
+     "t": "Depende como?"
+    },
+    {
+     "q": "D",
+     "t": "A distâncias curtas, a folha blinda bem, porque as linhas de campo ainda passam por dentro dela. A distâncias longas, as linhas escapam para fora, e a interação volta a parecer a de cargas no vácuo, muito mais forte do que num sólido volumoso. O potencial de Keldysh descreve justamente essa transição, e ele tem um parâmetro só: o comprimento de blindagem."
+    },
+    {
+     "q": "A",
+     "t": "Que é o tal comprimento de Keldysh."
+    },
+    {
+     "q": "D",
+     "t": "Isso. Ele diz a escala de distância em que a blindagem muda de regime. E esse número entra em quase tudo o que se calcula sobre éxcitons em 2D: energia de ligação, raio, tríons, efeitos de muitos corpos."
+    },
+    {
+     "q": "A",
+     "t": "E de onde ele costuma vir?"
+    },
+    {
+     "q": "D",
+     "t": "Na prática, ou ele é ajustado a experimentos, ou é extraído de cálculos da polarizabilidade da camada. Funciona, mas é um número sem muita interpretação física. E é aí que o artigo entra."
+    },
+    {
+     "q": "A",
+     "t": "O que eles mostram?"
+    },
+    {
+     "q": "D",
+     "t": "Que a parte intrínseca, de longo comprimento de onda, dessa blindagem é governada pela métrica quântica das bandas, pesada pelo inverso do gap direto."
+    },
+    {
+     "q": "A",
+     "t": "Vamos com calma. O que é métrica quântica?"
+    },
+    {
+     "q": "D",
+     "t": "Olha, normalmente a gente pensa na estrutura de bandas como energias em função do vetor de onda. Mas cada estado também tem uma função de onda, e essa função de onda muda quando você anda no espaço recíproco. A métrica quântica mede quanto ela muda. É uma espécie de distância entre estados vizinhos."
+    },
+    {
+     "q": "A",
+     "t": "Então duas bandas podem ter exatamente as mesmas energias, mas métricas diferentes."
+    },
+    {
+     "q": "D",
+     "t": "Exato. E a ideia do artigo é que a polarizabilidade, a resposta do material a um campo elétrico, depende das duas coisas: da diferença de energia entre as bandas, que é o gap, e de quanto as funções de onda se misturam quando o campo é aplicado, que é a métrica."
+    },
+    {
+     "q": "A",
+     "t": "Faz sentido. Se as funções de onda quase não mudam, o campo tem pouco com que trabalhar."
+    },
+    {
+     "q": "D",
+     "t": "É uma boa intuição. E tem uma consequência imediata: como a métrica é um tensor, ela pode ser diferente em direções diferentes. Então a blindagem é, em geral, anisotrópica."
+    },
+    {
+     "q": "A",
+     "t": "E como eles testam isso?"
+    },
+    {
+     "q": "D",
+     "t": "Primeiro num modelo de Dirac massivo, que é o modelo mais simples de um semicondutor com gap em duas dimensões. Lá o resultado sai analítico, dá para escrever tudo com lápis e papel. Depois eles vão para cálculos de primeiros princípios em dois materiais conhecidos: nitreto de boro hexagonal e dissulfeto de molibdênio monocamada."
+    },
+    {
+     "q": "A",
+     "t": "E o que aparece?"
+    },
+    {
+     "q": "D",
+     "t": "Que o peso desse canal geométrico muda muito de material para material. Em alguns casos ele domina a blindagem perto das bordas de banda, em outros é menos importante. E isso afeta diretamente energias de ligação e raios dos éxcitons."
+    },
+    {
+     "q": "A",
+     "t": "E a parte da topologia? Na revista a gente escreveu que a topologia impõe um tamanho mínimo ao éxciton."
+    },
+    {
+     "q": "D",
+     "t": "Essa é a parte mais elegante. Existe uma desigualdade matemática entre a métrica quântica e a curvatura de Berry. Resumindo: a métrica não pode ser menor do que a curvatura, em certo sentido."
+    },
+    {
+     "q": "A",
+     "t": "E a curvatura de Berry, integrada sobre a zona de Brillouin, dá o número de Chern."
+    },
+    {
+     "q": "D",
+     "t": "Isso. O número de Chern é um inteiro que diz se as bandas ocupadas são topologicamente triviais ou não. Então, se o isolante tem número de Chern diferente de zero, a métrica não pode ser arbitrariamente pequena."
+    },
+    {
+     "q": "A",
+     "t": "E se a métrica tem um piso, a blindagem também tem."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. E, num material com simetria de rotação de três vezes ou mais, isso vira um limite inferior para o comprimento de blindagem e, portanto, para o tamanho do éxciton. Eles ilustram isso com um modelo de isolante de Chern, comparando com o caso trivial."
+    },
+    {
+     "q": "A",
+     "t": "Então, num isolante topológico desse tipo, o éxciton não pode ser arbitrariamente compacto."
+    },
+    {
+     "q": "D",
+     "t": "É essa a mensagem. A topologia das bandas ocupadas deixa uma marca nas excitações ópticas."
+    },
+    {
+     "q": "A",
+     "t": "Para quem faz cálculo de éxcitons, qual é a lição prática?"
+    },
+    {
+     "q": "D",
+     "t": "Eu diria duas coisas. Primeiro: o comprimento de Keldysh não é um parâmetro qualquer para ser ajustado. Ele tem um conteúdo físico, e dá para estimá-lo olhando a geometria das bandas. Segundo: se o seu material tem bandas com métrica grande, ou anisotrópica, talvez seja preciso ir além do potencial de Keldysh isotrópico."
+    },
+    {
+     "q": "A",
+     "t": "E isso conversa com o terceiro artigo do episódio, o das ligas."
+    },
+    {
+     "q": "D",
+     "t": "Conversa, e também com um artigo do giro sobre condensação de éxcitons. É uma semana em que os éxcitons apareceram por todos os lados."
+    },
+    {
+     "q": "A",
+     "t": "Só uma observação para os ouvintes: esse artigo não tinha texto completo aberto, então o que a gente comentou vem do resumo."
+    },
+    {
+     "q": "D",
+     "t": "Bem lembrado. Por isso também não demos números."
+    }
+   ]
+  },
+  {
+   "titulo": "Benzeno: mesmo degrau, passos diferentes",
+   "artigo": "10.48550/arXiv.2612.28720",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Segundo artigo. Aqui é um trabalho que junta experimento e teoria, sobre como uma molécula de benzeno anda sobre uma superfície."
+    },
+    {
+     "q": "D",
+     "t": "E é um tema que parece simples, mas não é. Como uma molécula se move numa superfície decide coisas como catálise, crescimento de filmes, automontagem molecular e sensores."
+    },
+    {
+     "q": "A",
+     "t": "E como se mede isso normalmente?"
+    },
+    {
+     "q": "D",
+     "t": "Em geral, com um coeficiente de difusão médio. Você mede quanto a molécula se espalha em certo tempo e tira um número. O problema é que esse número esconde o mecanismo. Ela desliza de forma contínua? Dá saltos curtos? Dá saltos longos? Fica presa e escapa?"
+    },
+    {
+     "q": "A",
+     "t": "E aqui eles usam uma técnica que eu acho fascinante: espectroscopia de spin-eco de hélio."
+    },
+    {
+     "q": "D",
+     "t": "É linda. A ideia é mandar um feixe de átomos de hélio-três sobre a superfície. Esses átomos têm spin nuclear, e o spin funciona como um relógio. Antes e depois de bater na superfície, os átomos passam por campos magnéticos que fazem o spin girar."
+    },
+    {
+     "q": "A",
+     "t": "E se a superfície mudou entre a chegada e a saída do átomo..."
+    },
+    {
+     "q": "D",
+     "t": "...o relógio fica descompassado, e o sinal perde coerência. Medindo essa perda em função do tempo e da transferência de momento paralela à superfície, você consegue a correlação das posições das moléculas no tempo e no espaço. Em escala de picossegundos e de ângstroms."
+    },
+    {
+     "q": "A",
+     "t": "Então dá para ver o tipo de passo, e não só a velocidade."
+    },
+    {
+     "q": "D",
+     "t": "Exato. Se a molécula salta entre sítios, a taxa de perda de coerência oscila com a transferência de momento, porque ela reflete a rede de sítios. Se o movimento é contínuo, a curva é suave, parabólica."
+    },
+    {
+     "q": "A",
+     "t": "E qual é o sistema?"
+    },
+    {
+     "q": "D",
+     "t": "Benzeno sobre grafeno e sobre nitreto de boro hexagonal, os dois crescidos sobre níquel um um um. E eles comparam com benzeno sobre grafite."
+    },
+    {
+     "q": "A",
+     "t": "O que acontece no grafite?"
+    },
+    {
+     "q": "D",
+     "t": "No grafite, o benzeno se move de forma contínua, browniana. Quase como se patinasse. Já nas duas folhas sobre níquel, mesmo formando a mesma camada molecular, com a mesma superestrutura, o movimento vira difusão por saltos ativados termicamente."
+    },
+    {
+     "q": "A",
+     "t": "E as barreiras?"
+    },
+    {
+     "q": "D",
+     "t": "Aí vem a parte interessante. No nitreto de boro sobre níquel, a energia de ativação medida é de vinte e nove milielétron-volts, mais ou menos três. E o cálculo de teoria do funcional da densidade com van der Waals dá uma barreira também perto de vinte e nove, num caminho em que a molécula gira uns trinta graus enquanto passa de um sítio ao outro."
+    },
+    {
+     "q": "A",
+     "t": "Concordância bonita."
+    },
+    {
+     "q": "D",
+     "t": "Muito. E no grafeno sobre níquel, em cobertura baixa, a energia de ativação é de vinte e sete, mais ou menos quatro. Ou seja, praticamente igual."
+    },
+    {
+     "q": "A",
+     "t": "Mesmo degrau. E os passos?"
+    },
+    {
+     "q": "D",
+     "t": "Diferentes. No grafeno dominam os saltos para o vizinho mais próximo, com alguns saltos mais longos. E aparecem correlações coletivas: quando a cobertura aumenta, a energia de ativação aparente sobe até cinquenta e nove milielétron-volts. Isso é efeito de repulsão entre as moléculas."
+    },
+    {
+     "q": "A",
+     "t": "Uma molécula atrapalha a outra."
+    },
+    {
+     "q": "D",
+     "t": "Isso. Já no nitreto de boro o padrão é outro. Os saltos para o segundo vizinho praticamente somem, e uns trinta e quatro por cento dos saltos vão direto para o terceiro vizinho. Um movimento anisotrópico, com direções preferidas. E ainda aparece um componente de movimento confinado, que pode ser algo fora do plano."
+    },
+    {
+     "q": "A",
+     "t": "Como explicar que a barreira é igual e a dinâmica é diferente?"
+    },
+    {
+     "q": "D",
+     "t": "A barreira é só o ponto mais alto do caminho. A dinâmica depende também da forma da paisagem de energia, de quais caminhos estão disponíveis, e do atrito: de quanta energia a molécula troca com a superfície enquanto se move."
+    },
+    {
+     "q": "A",
+     "t": "E é aí que entra o Green-Kubo."
+    },
+    {
+     "q": "D",
+     "t": "Exato. Eles treinaram um potencial de aprendizado de máquina a partir de cálculos de primeiros princípios e fizeram dinâmica molecular. Depois calcularam o coeficiente de atrito pela fórmula de Green-Kubo, que relaciona o atrito com a autocorrelação temporal das forças laterais na molécula."
+    },
+    {
+     "q": "A",
+     "t": "Explica isso de um jeito intuitivo."
+    },
+    {
+     "q": "D",
+     "t": "Pensa assim: se a força que a superfície faz na molécula flutua muito e essas flutuações duram bastante tempo, a molécula perde energia com facilidade. Isso é atrito alto. O teorema de flutuação e dissipação liga as duas coisas."
+    },
+    {
+     "q": "A",
+     "t": "E o resultado?"
+    },
+    {
+     "q": "D",
+     "t": "O atrito fica cerca de uma ordem de grandeza maior nas folhas sobre níquel do que nas folhas livres. Ou seja, o metal por baixo, que nem toca a molécula, participa da dissipação."
+    },
+    {
+     "q": "A",
+     "t": "Isso é curioso. Uma monocamada de grafeno no meio, e o níquel ainda manda."
+    },
+    {
+     "q": "D",
+     "t": "É a mensagem principal. Grafeno e nitreto de boro sobre metal não são só uma folha; são um sistema acoplado. Para quem modela adsorção em materiais 2D, fica o alerta: a barreira não conta a história toda, e o substrato que sustenta a monocamada também entra na conta."
+    },
+    {
+     "q": "A",
+     "t": "E tem um detalhe de honestidade que vale citar."
+    },
+    {
+     "q": "D",
+     "t": "Tem. O próprio artigo traz uma pequena inconsistência entre o texto principal e o material suplementar sobre em que ponto o valor do grafeno foi medido. O estudo completo na página registra isso em vez de escolher uma das versões."
+    }
+   ]
+  },
+  {
+   "titulo": "O modelo acerta a energia e erra a fase",
+   "artigo": "10.48550/arXiv.2612.17754",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Terceiro artigo, e aqui a gente entra no aprendizado de máquina. Dora, o que são potenciais de fundação?"
+    },
+    {
+     "q": "D",
+     "t": "São potenciais interatômicos treinados com bancos de dados enormes de cálculos de primeiros princípios, cobrindo boa parte da tabela periódica. A promessa é que você pega o modelo pronto, sem treinar nada, e calcula energias e forças com precisão perto da teoria do funcional da densidade, a um custo muito menor."
+    },
+    {
+     "q": "A",
+     "t": "E o problema?"
+    },
+    {
+     "q": "D",
+     "t": "Quase todos são treinados com materiais volumosos, cristais periódicos. A pergunta é: eles funcionam em superfícies sem treino adicional? Na superfície, os átomos perdem vizinhos, mudam de coordenação, as ligações ficam diferentes."
+    },
+    {
+     "q": "A",
+     "t": "Aqui eles fizeram o teste com a família MACE."
+    },
+    {
+     "q": "D",
+     "t": "Fizeram, e em grande escala. Cerca de dois mil e quinhentos óxidos diferentes, cerca de doze mil e quinhentas terminações de superfície e um milhão e trezentas e cinquenta mil configurações. Três modelos da mesma arquitetura, treinados com conjuntos de dados diferentes."
+    },
+    {
+     "q": "A",
+     "t": "E a primeira notícia é boa."
+    },
+    {
+     "q": "D",
+     "t": "É boa. A energia de superfície estática, calculada nas estruturas da teoria do funcional da densidade, sai com erro absoluto médio da ordem de dez milielétron-volts por ângstrom quadrado. Para comparação, as energias de superfície típicas ficam por volta de cem nessa unidade."
+    },
+    {
+     "q": "A",
+     "t": "Então um erro de uns dez por cento."
+    },
+    {
+     "q": "D",
+     "t": "Por aí. E o modelo treinado com o maior conjunto de dados é o mais preciso. Quando eles deixam o próprio potencial relaxar a superfície, o erro aumenta e a energia tende a sair subestimada. Mas ainda é um erro médio pequeno."
+    },
+    {
+     "q": "A",
+     "t": "E eles olham onde, na placa, o modelo erra mais?"
+    },
+    {
+     "q": "D",
+     "t": "Olham, e é um detalhe bonito. Eles medem o erro nas forças em função da profundidade. Na superfície, a coordenação dos metais com oxigênio cai para cerca de metade do que é no volume. E os erros de força ficam maiores justamente nos primeiros dois ângstroms, a região que o modelo nunca viu no treino."
+    },
+    {
+     "q": "A",
+     "t": "Faz sentido. É a parte mais diferente do material volumoso."
+    },
+    {
+     "q": "D",
+     "t": "E tem outro resultado curioso: não importa se você começa a relaxação a partir da estrutura não relaxada ou da estrutura de equilíbrio da teoria do funcional da densidade. O potencial chega à mesma energia. Ou seja, o modelo tem o seu próprio mínimo, um pouco deslocado do mínimo de referência."
+    },
+    {
+     "q": "A",
+     "t": "Então não é um problema de otimização, é da paisagem de energia do modelo."
+    },
+    {
+     "q": "D",
+     "t": "Exato. A superfície de energia do modelo é um pouco mais macia que a de referência."
+    },
+    {
+     "q": "A",
+     "t": "Até aqui, tudo bem. Onde é que o detalhe vira problema?"
+    },
+    {
+     "q": "D",
+     "t": "Na termodinâmica. Para saber qual superfície é estável em certas condições de temperatura e pressão de oxigênio, você compara terminações com composições diferentes. Uma tem mais oxigênio, outra tem menos."
+    },
+    {
+     "q": "A",
+     "t": "E aí entra o potencial químico do oxigênio."
+    },
+    {
+     "q": "D",
+     "t": "Isso. A energia livre de cada superfície depende do potencial químico do oxigênio, com uma inclinação dada pelo excesso de oxigênio. O ponto onde duas retas se cruzam é o potencial químico de transição: abaixo dele vence uma terminação, acima, a outra."
+    },
+    {
+     "q": "A",
+     "t": "E o erro?"
+    },
+    {
+     "q": "D",
+     "t": "O erro no ponto de cruzamento é o erro na diferença de energias dividido pela diferença de inclinações. Se as duas superfícies têm densidades de oxigênio parecidas, a diferença de inclinações é pequena, e você está dividindo por um número pequeno."
+    },
+    {
+     "q": "A",
+     "t": "E um erro pequeno vira um erro grande."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. O resumo fala em erros da ordem de um elétron-volt no potencial químico de transição. No texto completo, os erros medianos ficam entre três e quatro décimos de elétron-volt, dependendo do modelo, com uma cauda que chega mais longe. E isso se traduz em temperaturas de transição erradas por mais de cem kelvin."
+    },
+    {
+     "q": "A",
+     "t": "Isso muda um diagrama de fases inteiro."
+    },
+    {
+     "q": "D",
+     "t": "Muda. E tem um ponto sutil: eles mostram que, quando as densidades de oxigênio são parecidas, o erro na diferença de energia até diminui, mas o erro no potencial químico cresce, porque a divisão amplifica."
+    },
+    {
+     "q": "A",
+     "t": "E as reconstruções?"
+    },
+    {
+     "q": "D",
+     "t": "Essa é a boa notícia final. Quando você compara reconstruções com a mesma composição, não há divisão por diferença de inclinações. E aí o modelo preserva bem a ordem da teoria do funcional da densidade. No caso estático, setenta e oito por cento das reconstruções saem na ordem certa, e oitenta e nove por cento dos estados fundamentais são identificados corretamente."
+    },
+    {
+     "q": "A",
+     "t": "Então a lição prática é?"
+    },
+    {
+     "q": "D",
+     "t": "Use os potenciais de fundação para triar, para explorar, para gerar candidatos. Mas, quando o resultado depende de comparar composições diferentes, como num diagrama de fases de superfície, confirme com a teoria do funcional da densidade."
+    },
+    {
+     "q": "A",
+     "t": "Isso conversa com o primeiro episódio, em que a gente falou de potenciais para catálise."
+    },
+    {
+     "q": "D",
+     "t": "E com um artigo do giro desta semana, sobre o banco de dados de perovskitas, em que a precisão dos modelos cai bastante quando o teste é feito de forma honesta, separando os dados por artigo. A conversa sobre aprendizado de máquina está mudando: menos sobre se o modelo é bom, e mais sobre para que ele é bom."
+    },
+    {
+     "q": "A",
+     "t": "Gostei dessa frase."
+    },
+    {
+     "q": "D",
+     "t": "Ela está na revista também."
+    }
+   ]
+  },
+  {
+   "titulo": "Éxcitons intercamada sem empilhar dois materiais",
+   "artigo": "10.1063/5.0349869",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Quarto artigo, de novo com éxcitons, mas agora do lado experimental. Dora, o que é um éxciton intercamada?"
+    },
+    {
+     "q": "D",
+     "t": "Lembra que um éxciton é um par elétron-buraco ligado pela atração coulombiana. Num éxciton intercamada, o elétron fica numa camada e o buraco fica na camada vizinha."
+    },
+    {
+     "q": "A",
+     "t": "E por que isso é interessante?"
+    },
+    {
+     "q": "D",
+     "t": "Porque, como as cargas estão separadas na vertical, o éxciton tem um momento de dipolo permanente apontando para fora do plano. Isso faz com que ele viva mais tempo, porque elétron e buraco se sobrepõem menos, e com que dê para controlar a energia dele com um campo elétrico externo."
+    },
+    {
+     "q": "A",
+     "t": "E como se costuma fazer isso?"
+    },
+    {
+     "q": "D",
+     "t": "Empilhando dois materiais diferentes, por exemplo dissulfeto de molibdênio sobre disseleneto de tungstênio. Se as bandas estão alinhadas de um jeito chamado tipo dois, o mínimo da banda de condução fica numa camada e o máximo da banda de valência fica na outra. Aí o elétron vai para um lado e o buraco para o outro."
+    },
+    {
+     "q": "A",
+     "t": "Mas empilhar dá trabalho."
+    },
+    {
+     "q": "D",
+     "t": "Dá. Tem a questão do ângulo de torção, da limpeza da interface, de bolhas. E aqui o grupo propõe outro caminho: sintetizar uma bicamada de uma liga, de tungstênio com enxofre e selênio misturados, por deposição química a vapor."
+    },
+    {
+     "q": "A",
+     "t": "E onde está a assimetria? As duas camadas são da mesma liga."
+    },
+    {
+     "q": "D",
+     "t": "Essa é a pergunta certa. A ideia é que a distribuição aleatória dos calcogênios, enxofre e selênio, cria uma assimetria entre as camadas e um campo elétrico interno vertical."
+    },
+    {
+     "q": "A",
+     "t": "E como eles enxergam esse campo?"
+    },
+    {
+     "q": "D",
+     "t": "Com microscopia de força piezoelétrica. Você aplica uma tensão com a ponta do microscópio e mede quanto o material se deforma. Se existe uma polarização vertical, aparece um laço em forma de borboleta na amplitude e uma inversão de fase de uns cento e oitenta graus. E foi isso que eles viram, com o substrato sem resposta."
+    },
+    {
+     "q": "A",
+     "t": "Então o campo existe."
+    },
+    {
+     "q": "D",
+     "t": "Existe. E ele desloca as bandas das duas camadas, uma para cima e outra para baixo, criando um alinhamento equivalente ao tipo dois. Resultado: aparece um pico de emissão de éxciton intercamada à temperatura ambiente, em um vírgula setenta e um elétron-volt, cerca de cento e setenta milielétron-volts abaixo do éxciton principal da camada."
+    },
+    {
+     "q": "A",
+     "t": "E como saber que esse pico é mesmo intercamada?"
+    },
+    {
+     "q": "D",
+     "t": "Pelas assinaturas de dipolo. Quando a potência de excitação aumenta, o pico se desloca para energias maiores, uns dez milielétron-volts. Isso é a repulsão entre dipolos alinhados. E, com um eletrodo de porta, a energia do pico muda linearmente com a tensão aplicada."
+    },
+    {
+     "q": "A",
+     "t": "Agora vem a parte da polarização circular."
+    },
+    {
+     "q": "D",
+     "t": "Vem. Nos dicalcogenetos de metais de transição, a luz circular de uma helicidade excita preferencialmente um vale, e a luz de outra helicidade excita o outro vale. Então, se você excita com luz circular e a emissão sai com a mesma helicidade, isso é sinal de que o éxciton guardou a informação de vale e de spin."
+    },
+    {
+     "q": "A",
+     "t": "E o éxciton principal faz isso bem."
+    },
+    {
+     "q": "D",
+     "t": "Muito bem. A baixa temperatura, o grau de polarização chega a setenta e sete por cento. Mas o éxciton intercamada faz o contrário: a polarização dele é negativa, perto de menos dez por cento à temperatura ambiente. Ele emite mais com a helicidade oposta."
+    },
+    {
+     "q": "A",
+     "t": "E ainda por cima o valor absoluto cresce com a temperatura."
+    },
+    {
+     "q": "D",
+     "t": "O que é contraintuitivo, porque normalmente a temperatura apaga a polarização. Para explicar, eles usam um modelo simples de bicamada, com acoplamento entre spin, vale e camada, o mesmo tipo de modelo que se usa em bicamadas de dicalcogenetos."
+    },
+    {
+     "q": "A",
+     "t": "E o modelo diz o quê?"
+    },
+    {
+     "q": "D",
+     "t": "Que, com os parâmetros ajustados aos dados, a polarização de vale é pequena e a contribuição dominante vem do spin. É o spin, e não o vale, que manda no sinal da polarização."
+    },
+    {
+     "q": "A",
+     "t": "E por que a temperatura aumentaria a polarização?"
+    },
+    {
+     "q": "D",
+     "t": "O modelo fenomenológico deles sugere que há estados escuros, que não emitem luz, um pouco abaixo dos estados claros, com uma separação de uns vinte milielétron-volts. Com a temperatura, mais éxcitons ocupam os estados claros e a emissão cresce. Como isso se combina com o sinal da polarização é algo que o artigo trata com um ajuste aos dados, não como prova."
+    },
+    {
+     "q": "A",
+     "t": "Uma hipótese boa para testar com cálculo."
+    },
+    {
+     "q": "D",
+     "t": "Muito boa. Dá para calcular as energias de estados claros e escuros numa bicamada com campo vertical e ver se a ordem bate."
+    },
+    {
+     "q": "A",
+     "t": "Para quem faz teoria, o que esse sistema oferece?"
+    },
+    {
+     "q": "D",
+     "t": "Um laboratório barato para éxcitons intercamada. A composição da liga vira um botão para ajustar o alinhamento das bandas. E fica uma pergunta muito boa para cálculo: como exatamente a desordem química de uma liga aleatória gera um campo elétrico vertical? O estudo completo discute isso nas limitações, junto com possíveis artefatos da microscopia piezoelétrica."
+    },
+    {
+     "q": "A",
+     "t": "E isso liga com o primeiro artigo."
+    },
+    {
+     "q": "D",
+     "t": "Liga. A blindagem que define a energia de ligação desses éxcitons é exatamente o assunto do Keldysh."
+    }
+   ]
+  },
+  {
+   "titulo": "O LaNiO3 que não precisa se desmontar",
+   "artigo": "10.1002/adfm.80326",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Último artigo de destaque, e saímos dos éxcitons para a eletrocatálise. O material é o niquelato de lantânio, uma perovskita de lantânio, níquel e oxigênio."
+    },
+    {
+     "q": "D",
+     "t": "E a reação é a evolução de oxigênio, a metade da quebra da água que produz oxigênio. É a metade difícil, lenta, que precisa de quatro elétrons e quatro prótons. Por isso ela costuma limitar eletrolisadores e baterias de metal-ar."
+    },
+    {
+     "q": "A",
+     "t": "E como se procura um bom catalisador para isso?"
+    },
+    {
+     "q": "D",
+     "t": "Uma ideia clássica é o princípio de Sabatier: o catalisador não pode ligar os intermediários nem forte demais, nem fraco demais. Forte demais, os produtos não saem; fraco demais, os reagentes nem se prendem. Nos óxidos, a força dessa ligação depende muito do estado de oxidação do metal e de como os orbitais dele se misturam com os do oxigênio."
+    },
+    {
+     "q": "A",
+     "t": "E é por isso que o estado de oxidação do níquel importa tanto aqui."
+    },
+    {
+     "q": "D",
+     "t": "Exatamente. Níquel três mais e níquel dois mais têm ocupações diferentes dos orbitais d, e isso muda a ligação com os intermediários da reação."
+    },
+    {
+     "q": "A",
+     "t": "E por que esse material é interessante?"
+    },
+    {
+     "q": "D",
+     "t": "Porque os niquelatos estão entre os óxidos mais ativos para essa reação em meio alcalino. Mas existe uma confusão na literatura sobre de onde vem a atividade."
+    },
+    {
+     "q": "A",
+     "t": "Qual confusão?"
+    },
+    {
+     "q": "D",
+     "t": "Na síntese, o níquel no estado três mais é instável. Ele tende a reduzir para dois mais, e aparecem fases secundárias com níquel dois mais. E essas fases também são ativas. Então, quando você mede um catalisador impuro, não sabe direito o que está medindo."
+    },
+    {
+     "q": "A",
+     "t": "E tem uma segunda discussão, sobre reconstrução da superfície."
+    },
+    {
+     "q": "D",
+     "t": "Tem. Muitos óxidos, durante a evolução de oxigênio, se reconstroem: a superfície vira um oxi-hidróxido amorfo, e esse novo material é que seria o catalisador de verdade. Virou quase um consenso que atividade alta vem junto com reconstrução extensa."
+    },
+    {
+     "q": "A",
+     "t": "E esse artigo questiona isso."
+    },
+    {
+     "q": "D",
+     "t": "Questiona. Primeiro, eles desenvolvem uma síntese assistida por citrato, escalável até gramas, que produz nanopartículas de fase única. Com absorção de raios X, difração de nêutrons e termogravimetria, eles confirmam níquel três mais, estequiometria completa de oxigênio e boa reprodutibilidade entre lotes."
+    },
+    {
+     "q": "A",
+     "t": "Ou seja, um material limpo para fazer a pergunta certa."
+    },
+    {
+     "q": "D",
+     "t": "Isso. Aí eles medem a atividade. A inclinação de Tafel é de quarenta e cinco milivolts por década."
+    },
+    {
+     "q": "A",
+     "t": "Explica o que é a inclinação de Tafel."
+    },
+    {
+     "q": "D",
+     "t": "É quanto você precisa aumentar o sobrepotencial para multiplicar a corrente por dez. Quanto menor, mais rápido a corrente cresce com o potencial aplicado. E o valor da inclinação também dá pistas sobre qual etapa da reação limita a velocidade."
+    },
+    {
+     "q": "A",
+     "t": "E a pergunta principal: o material se reconstrói?"
+    },
+    {
+     "q": "D",
+     "t": "Eles olham com várias técnicas: absorção de raios X moles e duros, difração em condições de operação e diagramas de Pourbaix calculados de primeiros princípios."
+    },
+    {
+     "q": "A",
+     "t": "Diagrama de Pourbaix: estabilidade em função do potencial e do pH."
+    },
+    {
+     "q": "D",
+     "t": "Exato. Ele mostra qual fase é termodinamicamente estável em cada condição. E o resultado é que o niquelato se mantém estável estrutural e eletronicamente durante a reação. Há pequenas transformações quando ele entra em contato com o eletrólito, mas nada da reconstrução extensa que se esperava."
+    },
+    {
+     "q": "A",
+     "t": "Então atividade alta sem desmontar."
+    },
+    {
+     "q": "D",
+     "t": "É a conclusão. Atividade alta com adaptação limitada da superfície. E eles propõem que o estado de oxidação e a estrutura do precursor definem o caminho de ativação."
+    },
+    {
+     "q": "A",
+     "t": "Para quem modela catálise, por que isso importa?"
+    },
+    {
+     "q": "D",
+     "t": "Porque, se a superfície se reconstrói completamente, modelar a perovskita ideal tem pouco sentido. Você estaria calculando o material errado. Aqui, ao contrário, a estrutura medida é próxima da estrutura nominal. É um sistema limpo para comparar teoria e experimento."
+    },
+    {
+     "q": "A",
+     "t": "E o texto completo não estava aberto."
+    },
+    {
+     "q": "D",
+     "t": "Não estava, então tudo vem do resumo. Por isso também não tem estudo completo desse artigo na página."
+    },
+    {
+     "q": "A",
+     "t": "Na revista, esse artigo conversa com dois do giro, sobre átomos isolados."
+    },
+    {
+     "q": "D",
+     "t": "Sim. Num deles, átomos de ferro, cobalto e níquel em nitreto de carbono grafítico ficam presos entre as camadas e sobem para a superfície quando os gases chegam. No outro, paládio sobre uma monocamada Janus serve para evolução e redução de oxigênio. Nos dois, o catalisador deixa de ser um retrato estático."
+    }
+   ]
+  },
+  {
+   "titulo": "Fechamento",
+   "falas": [
+    {
+     "q": "A",
+     "t": "Dora, vamos amarrar. O que fica desta semana?"
+    },
+    {
+     "q": "D",
+     "t": "Para mim, três fios. O primeiro é a geometria além da energia. A métrica quântica define a blindagem dos éxcitons, a simetria do empilhamento define spin e bandas em bicamadas, e a assimetria das camadas Janus regula sítios catalíticos."
+    },
+    {
+     "q": "A",
+     "t": "O segundo é a validação honesta."
+    },
+    {
+     "q": "D",
+     "t": "Isso. Potenciais universais acertam energias e erram fases de superfície. Modelos treinados no banco de dados de perovskitas perdem precisão quando o teste é feito separando artigos. A pergunta não é se o modelo é bom, mas para quê."
+    },
+    {
+     "q": "A",
+     "t": "E o terceiro?"
+    },
+    {
+     "q": "D",
+     "t": "As condições de operação. O niquelato medido durante a reação, a perovskita olhada no microscópio de tunelamento sob luz, as baterias de estado sólido aquecidas, os átomos que migram quando o gás chega. A área está trocando o retrato estático pelo material funcionando."
+    },
+    {
+     "q": "A",
+     "t": "E, nas estatísticas do feed, catálise e energia chegou a quase metade dos artigos da semana."
+    },
+    {
+     "q": "D",
+     "t": "Mas a seleção foi para o outro lado: treze dos vinte escolhidos tocam óptica e éxcitons."
+    },
+    {
+     "q": "A",
+     "t": "Na página do Journal club tem a revista da semana, com o giro pelos outros quinze artigos, e a página de tendências."
+    },
+    {
+     "q": "D",
+     "t": "E os estudos completos dos artigos que tinham texto aberto, incluindo três dos cinco de hoje: o benzeno, os potenciais de fundação em superfícies e os éxcitons na liga."
+    },
+    {
+     "q": "A",
+     "t": "Lembrando que este podcast é gerado com inteligência artificial, a partir dos resumos e dos textos dos artigos. Sempre vale ir ao original."
+    },
+    {
+     "q": "D",
+     "t": "Obrigada por ouvir, e boas festas."
+    },
+    {
+     "q": "A",
+     "t": "Boas festas, e até a próxima semana."
+    }
+   ]
+  }
+ ]
+}

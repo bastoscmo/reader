@@ -1,472 +1,473 @@
 {
- "semana": "2026-12-14",
- "titulo": "14 a 18 de dezembro",
- "gerado": "2026-12-14",
+ "semana": "2026-12-21",
+ "titulo": "21 a 25 de dezembro",
+ "gerado": "2026-12-21",
+ "edicao": 2,
+ "capa": {
+  "arte": "rede"
+ },
  "manchete": {
-  "pt": "A semana em que éxcitons e plásmons fizeram as pazes",
-  "en": "The week excitons and plasmons made peace"
+  "pt": "A semana em que o detalhe decidiu tudo",
+  "en": "The week the details decided everything"
  },
  "abertura": {
-  "pt": "Um método novo une éxcitons e plásmons no mesmo espectro, a torção de bicamadas vira botão de controle para corrente óptica e os potenciais de ML ganham um manual de uso em catálise. No giro rápido, grafinos, Janus, sensores 2D e baterias.",
-  "en": "A new method brings excitons and plasmons into one spectrum, bilayer twist becomes a control knob for optical current and ML potentials get a user manual for catalysis. In the quick tour: graphynes, Janus layers, 2D sensors and batteries."
+  "pt": "A geometria das bandas define o tamanho do éxciton, erros pequenos de ML viram fases erradas de superfície, o benzeno escolhe caminhos diferentes sobre grafeno e h-BN, e o LaNiO3 mostra que um bom catalisador não precisa se desmontar. No giro, spin em 2D, polaritons dentro do próprio material e átomos isolados que se movem.",
+  "en": "Band geometry sets exciton size, small ML errors turn into wrong surface phases, benzene picks different paths on graphene and h-BN, and LaNiO3 shows a good catalyst need not fall apart. In the quick tour: spin in 2D, polaritons inside the material itself, and single atoms that move."
  },
  "top": [
   {
-   "id": "10.1103/y1ns-h3ct",
-   "chapeu": {
-    "pt": "Métodos · Éxcitons",
-    "en": "Methods · Excitons"
-   },
-   "titulo": {
-    "pt": "Éxcitons e plásmons, enfim no mesmo cálculo",
-    "en": "Excitons and plasmons, finally in one calculation"
-   },
-   "linha_fina": {
-    "pt": "O BSE+ conserta o pico de plásmon falso que aparece quando a equação de Bethe-Salpeter corta as transições de alta energia.",
-    "en": "BSE+ fixes the spurious plasmon peak that appears when the Bethe-Salpeter equation drops high-energy transitions."
-   },
-   "materia": {
-    "pt": [
-     "Quem já calculou espectros com a equação de Bethe-Salpeter conhece o dilema: os éxcitons saem bem, mas o custo obriga a incluir só as transições elétron-buraco de baixa energia. O preço aparece na parte real da função dielétrica, que fica subestimada, e no espectro de perda de energia (EELS), que ganha um plásmon que não existe.",
-     "O BSE+ resolve isso com uma ideia simples. Um subespaço de baixa energia, onde a atração elétron-buraco blindada é mantida, fica embutido no espaço completo de transições do RPA. Todas as transições se acoplam pela interação de Coulomb nua, numa equação de Dyson de dois pontos.",
-     "Neste trabalho o método é detalhado, estendido para materiais 2D e testado em monocamadas de dicalcogenetos de metais de transição. O resultado guarda os éxcitons do BSE em baixa energia, reproduz os plásmons do RPA em alta energia e suprime o pico falso, com concordância bem melhor com EELS experimental.",
-     "O detalhe prático: o BSE+ converge mais rápido que o BSE em relação ao tamanho da base elétron-buraco, a custo parecido, e já está no GPAW."
-    ],
-    "en": [
-     "Anyone who has computed spectra with the Bethe-Salpeter equation knows the dilemma: excitons come out well, but the cost forces you to keep only low-energy electron-hole transitions. The price shows up in the real part of the dielectric function, which is underestimated, and in the energy-loss spectrum (EELS), which gains a plasmon that does not exist.",
-     "BSE+ solves this with a simple idea. A low-energy subspace, where the screened electron-hole attraction is kept, is embedded in the full RPA transition space. All transitions couple through the bare Coulomb interaction in a two-point Dyson equation.",
-     "This paper details the method, extends it to 2D materials and tests it on transition-metal dichalcogenide monolayers. It keeps the BSE excitons at low energy, reproduces the RPA plasmons at high energy and suppresses the spurious peak, with much better agreement with experimental EELS.",
-     "The practical part: BSE+ converges faster than BSE with respect to the electron-hole basis, at similar cost, and is already in GPAW."
-    ]
-   },
-   "ficha": {
-    "metodo": {
-     "pt": "BSE + RPA (BSE+), GPAW",
-     "en": "BSE + RPA (BSE+), GPAW"
-    },
-    "sistema": {
-     "pt": "Monocamadas de TMDs",
-     "en": "TMD monolayers"
-    }
-   },
-   "conexoes": [
-    "10.1126/sciadv.aeh1594",
-    "10.1088/2053-1583/aec571"
-   ],
-   "arte": "espectro",
-   "destaque": {
-    "pt": "Os éxcitons mantêm a forma em baixa energia, e os plásmons voltam a aparecer onde devem.",
-    "en": "Excitons keep their shape at low energy, and plasmons show up where they should."
-   }
-  },
-  {
-   "id": "10.1088/2053-1583/aec571",
-   "chapeu": {
-    "pt": "2D · Óptica não linear",
-    "en": "2D · Nonlinear optics"
-   },
-   "titulo": {
-    "pt": "Girar a bicamada para ganhar corrente",
-    "en": "Twist the bilayer, get more current"
-   },
-   "linha_fina": {
-    "pt": "Em MoS2 torcido, o ângulo libera componentes da shift current proibidas no material alinhado.",
-    "en": "In twisted MoS2, the angle unlocks shift-current components that are forbidden in the aligned material."
-   },
-   "materia": {
-    "pt": [
-     "A shift current é a parte do efeito fotovoltaico de volume que nasce da geometria das funções de onda: não precisa de junção p–n e pode ser grande em materiais de baixa dimensão. O problema é calcular isso em supercélulas moiré, grandes demais para DFT.",
-     "Os autores constroem um modelo tight-binding de Slater–Koster parametrizado por primeiros princípios e comparam com DFT e interpolação de Wannier em MoS2 de uma, duas e três camadas. O modelo reproduz as bandas perto das bordas e as principais feições espectrais da condutividade.",
-     "Com isso, eles vão para bicamadas e tricamadas torcidas. A torção quebra simetrias e ativa componentes do tensor de condutividade que eram proibidas, criando novas fotocorrentes no plano. A análise da distância de deslocamento liga diretamente a mudança nas funções de onda ao aumento da resposta não linear.",
-     "Vale tanto pelo resultado quanto pela receita: um TB bem parametrizado como ponte para óptica não linear em sistemas moiré."
-    ],
-    "en": [
-     "Shift current is the part of the bulk photovoltaic effect that comes from the geometry of wavefunctions: it needs no p–n junction and can be large in low-dimensional materials. The problem is computing it in moiré supercells, which are too large for DFT.",
-     "The authors build a Slater–Koster tight-binding model parametrized from first principles and compare it with DFT and Wannier interpolation for mono-, bi- and trilayer MoS2. The model reproduces the bands near the edges and the main spectral features of the conductivity.",
-     "With that, they move on to twisted bilayers and trilayers. Twisting breaks symmetries and activates conductivity tensor components that were forbidden, creating new in-plane photocurrents. The shift-distance analysis links the change in wavefunctions directly to the larger nonlinear response.",
-     "Worth reading for the result and the recipe: a well-parametrized TB as a bridge to nonlinear optics in moiré systems."
-    ]
-   },
-   "ficha": {
-    "metodo": {
-     "pt": "TB Slater–Koster a partir de DFT, Wannier",
-     "en": "Slater–Koster TB from DFT, Wannier"
-    },
-    "sistema": {
-     "pt": "MoS2 em camadas e moiré torcido",
-     "en": "Layered and twisted moiré MoS2"
-    }
-   },
-   "conexoes": [
-    "10.1103/y1ns-h3ct",
-    "10.1126/sciadv.aeh1594"
-   ],
-   "arte": "torcao",
-   "destaque": {
-    "pt": "A torção quebra simetrias e libera componentes da corrente que antes eram proibidas.",
-    "en": "Twisting breaks symmetries and unlocks current components that used to be forbidden."
-   }
-  },
-  {
-   "id": "10.1063/5.0361467",
-   "chapeu": {
-    "pt": "ML · Catálise",
-    "en": "ML · Catalysis"
-   },
-   "titulo": {
-    "pt": "Potenciais de ML prontos para usar, com bula",
-    "en": "Off-the-shelf ML potentials, with instructions"
-   },
-   "linha_fina": {
-    "pt": "Dez MLIPs, oito bancos de adsorção e uma regra prática: com poucos dados, correções simples vencem.",
-    "en": "Ten MLIPs, eight adsorption benchmarks and one rule of thumb: with little data, simple corrections win."
-   },
-   "materia": {
-    "pt": [
-     "Potenciais interatômicos de ML prometem acelerar a busca por catalisadores, mas na prática esbarram em erros de transferência, relaxações anômalas e incerteza sobre o quanto confiar no modelo para um problema novo.",
-     "O trabalho testa dez MLIPs de arquiteturas diferentes em oito bancos de energias de adsorção, de metais e óxidos a adsorbatos grandes. Só filtrar as previsões anômalas já reduz o erro em até cerca de 32% em alguns casos.",
-     "Para adaptar a um conjunto novo sem retreinar, eles comparam correção pelo resíduo médio, ensembles lineares e regularizados e regressão kernel ridge. Com poucos rótulos, as correções menos flexíveis costumam ganhar; com mais dados, os ensembles expressivos passam na frente. Nenhum método vence sempre.",
-     "A mensagem final é útil para quem usa MLIPs no dia a dia: adaptar bem exige sinais de confiabilidade no momento da inferência e escolher o método de acordo com quantos dados se tem."
-    ],
-    "en": [
-     "ML interatomic potentials promise to speed up the search for catalysts, but in practice they run into transfer errors, anomalous relaxations and uncertainty about how far to trust a model on a new problem.",
-     "The paper tests ten MLIPs of different architectures on eight adsorption-energy benchmarks, from metals and oxides to large adsorbates. Simply filtering anomalous predictions cuts the error by up to about 32% in some cases.",
-     "To adapt to a new dataset without retraining, they compare mean-residual correction, linear and regularized ensembles and kernel ridge regression. With few labels, low-flexibility corrections usually win; with more data, expressive ensembles take over. No method always wins.",
-     "The take-home is useful for everyday MLIP users: good adaptation needs reliability signals at inference time and a method chosen for how much data you have."
-    ]
-   },
-   "ficha": {
-    "metodo": {
-     "pt": "10 MLIPs, ensembles, kernel ridge",
-     "en": "10 MLIPs, ensembles, kernel ridge"
-    },
-    "sistema": {
-     "pt": "Energias de adsorção (8 bancos)",
-     "en": "Adsorption energies (8 benchmarks)"
-    }
-   },
-   "conexoes": [
-    "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
-    "10.1103/fnym-1ypn"
-   ],
-   "arte": "rede",
-   "destaque": {
-    "pt": "Com poucos dados, a correção mais simples costuma ser a mais segura.",
-    "en": "With little data, the simplest correction is usually the safest."
-   }
-  },
-  {
-   "id": "10.1126/sciadv.aeh1594",
-   "chapeu": {
-    "pt": "Óptica · Moiré",
-    "en": "Optics · Moiré"
-   },
-   "titulo": {
-    "pt": "Pontos quânticos de moiré dentro de uma armadilha de luz",
-    "en": "Moiré quantum dots inside a light trap"
-   },
-   "linha_fina": {
-    "pt": "Éxcitons moiré acoplados a um modo BIC atingem acoplamento forte e não linearidades maiores que em monocamada.",
-    "en": "Moiré excitons coupled to a BIC mode reach strong coupling and larger nonlinearities than a monolayer."
-   },
-   "materia": {
-    "pt": [
-     "Nas heteroestruturas de van der Waals, a torção ou o descasamento de rede transforma a banda dos éxcitons numa rede equivalente de pontos quânticos. Isso torna os éxcitons moiré candidatos naturais a interações ópticas fortes com poucos fótons.",
-     "Do lado da fotônica, os estados ligados no contínuo (BIC) oferecem modos com fator de qualidade altíssimo. Os autores juntam as duas coisas numa arquitetura litográfica compacta e observam o regime de acoplamento forte luz-matéria.",
-     "Sob excitação ressonante, aparecem deslocamentos de energia dependentes da densidade, reversíveis e maiores que numa monocamada, sinal claro de não linearidade mais forte.",
-     "É um trabalho experimental, mas conversa direto com cálculos de éxcitons em 2D: mostra para onde vão as aplicações (chaves e moduladores de baixa potência) e por que a física do confinamento moiré importa."
-    ],
-    "en": [
-     "In van der Waals heterostructures, twist or lattice mismatch turns the exciton band into an equivalent lattice of quantum dots. That makes moiré excitons natural candidates for strong optical interactions with few photons.",
-     "On the photonics side, bound states in the continuum (BIC) offer modes with very high quality factors. The authors combine the two in a compact lithographic architecture and observe the strong light-matter coupling regime.",
-     "Under resonant excitation, they see density-dependent energy shifts that are reversible and larger than in a monolayer, a clear sign of stronger nonlinearity.",
-     "It is an experimental paper, but it speaks directly to 2D exciton calculations: it shows where applications are heading (low-power switches and modulators) and why moiré confinement physics matters."
-    ]
-   },
-   "ficha": {
-    "metodo": {
-     "pt": "Experimento: polaritons com modos BIC",
-     "en": "Experiment: polaritons with BIC modes"
-    },
-    "sistema": {
-     "pt": "Heteroestruturas moiré de TMDs",
-     "en": "TMD moiré heterostructures"
-    }
-   },
-   "conexoes": [
-    "10.1103/y1ns-h3ct",
-    "10.1088/2053-1583/aec571"
-   ],
+   "id": "10.1103/p4ww-g8mb",
    "arte": "luz",
-   "destaque": {
-    "pt": "Uma rede de pontos quânticos feita só de geometria, presa numa armadilha de luz.",
-    "en": "A lattice of quantum dots made of geometry alone, held in a light trap."
-   }
-  },
-  {
-   "id": "10.1063/5.0359225",
    "chapeu": {
-    "pt": "Métodos · Estatística",
-    "en": "Methods · Statistics"
+    "pt": "Teoria · Éxcitons",
+    "en": "Theory · Excitons"
    },
    "titulo": {
-    "pt": "Quando parar a simulação sem se enganar",
-    "en": "When to stop a simulation without fooling yourself"
+    "pt": "A blindagem em 2D tem geometria",
+    "en": "2D screening has a geometry"
    },
    "linha_fina": {
-    "pt": "Parar o Monte Carlo de difusão assim que o erro cai abaixo da meta escolhe flutuações para baixo. Há um jeito seguro.",
-    "en": "Stopping diffusion Monte Carlo as soon as the error drops below target picks downward fluctuations. There is a safe way."
+    "pt": "O comprimento de Keldysh, usado como parâmetro em quase todo cálculo de éxciton em 2D, sai da métrica quântica das bandas, e a topologia impõe um tamanho mínimo ao éxciton.",
+    "en": "The Keldysh length, a parameter in almost every 2D exciton calculation, comes from the quantum metric of the bands, and topology sets a minimum exciton size."
    },
    "materia": {
     "pt": [
-     "Parar um cálculo automaticamente quando o erro estatístico atinge a meta parece óbvio, sobretudo em fluxos de alto desempenho. O problema é que o primeiro momento em que a estimativa cai abaixo da meta tende a ser uma flutuação para baixo.",
-     "Usando conjuntos de cálculos DMC independentes, os autores medem o tamanho do problema: num teste com O2, cerca de 30% das paradas ingênuas acontecem antes da estimativa corrigida por correlação amadurecer, e em casos extremos a incerteza sai subestimada em três ordens de grandeza.",
-     "A solução é uma regra de parada protegida: a análise de reblocking precisa passar num teste de validade, há uma margem de segurança sobre a meta e a condição tem que se manter enquanto a amostra cresce mais 30%. O custo extra é moderado, cerca de 1,5 vez o comprimento ideal.",
-     "Está implementado no CASINO, mas a lição vale para qualquer cálculo estocástico com critério de parada, inclusive dinâmica molecular e amostragens com ML."
+     "Em materiais 2D, a atração entre elétron e buraco costuma ser descrita pelo potencial de Keldysh, que depende de um único comprimento de blindagem. Esse número entra em modelos de éxcitons, tríons e muitos corpos, mas em geral é ajustado ou tirado de cálculos dielétricos sem uma leitura física clara.",
+     "Os autores mostram que a parte intrínseca de longo comprimento de onda dessa blindagem é governada pela métrica quântica entre bandas, pesada pelo inverso do gap direto. Em outras palavras, depende de como as funções de onda mudam no espaço k, e não só das energias. Por isso a blindagem é, em geral, anisotrópica.",
+     "Num modelo de Dirac massivo o resultado sai analítico. Em seguida, diagnósticos de primeiros princípios em hBN e MoS2 monocamada mostram que o peso desse canal geométrico muda muito de material para material, afetando energias de ligação e raios dos éxcitons, sobretudo perto das bordas de banda.",
+     "Há ainda um resultado elegante: pela desigualdade entre métrica e curvatura, a topologia impõe um limite inferior ao comprimento de blindagem e, portanto, ao tamanho do éxciton em isolantes com rotação C3 ou maior. O limite depende do número de Chern das bandas ocupadas, e separa éxcitons de isolantes de Chern e triviais."
     ],
     "en": [
-     "Automatically stopping a calculation when the statistical error reaches the target sounds obvious, especially in high-throughput workflows. The problem is that the first moment the estimate drops below target tends to be a downward fluctuation.",
-     "Using ensembles of independent DMC runs, the authors measure the size of the problem: in an O2 test, about 30% of naive stops happen before the correlation-corrected estimate has matured, and in extreme cases the uncertainty is underestimated by three orders of magnitude.",
-     "The fix is a guarded stopping rule: the reblocking analysis must pass a validity check, there is a safety margin on the target, and the condition must hold while the sample grows by another 30%. The extra cost is moderate, about 1.5 times the ideal length.",
-     "It is implemented in CASINO, but the lesson applies to any stochastic calculation with a stopping rule, including molecular dynamics and ML-driven sampling."
+     "In 2D materials the electron-hole attraction is usually described by the Keldysh potential, which depends on a single screening length. This number enters exciton, trion and many-body models, but it is generally fitted or taken from dielectric calculations without a clear physical reading.",
+     "The authors show that the intrinsic long-wavelength part of this screening is governed by the interband quantum metric weighted by the inverse direct gap. In other words, it depends on how wavefunctions change across k-space, not just on energies. That is why the screening is generically anisotropic.",
+     "In a massive Dirac model the result is analytical. Then first-principles diagnostics in monolayer hBN and MoS2 show that the weight of this geometric channel varies strongly between materials, affecting exciton binding energies and radii, especially near band edges.",
+     "There is also an elegant result: through the metric-curvature inequality, topology sets a lower bound on the screening length and hence on exciton size in insulators with C3 or higher rotation symmetry. The bound depends on the Chern number of the occupied bands and separates excitons in Chern and trivial insulators."
     ]
+   },
+   "destaque": {
+    "pt": "O tamanho do éxciton passa a ter um piso ditado pela topologia.",
+    "en": "Exciton size gets a floor set by topology."
    },
    "ficha": {
     "metodo": {
-     "pt": "DMC, reblocking, regra de parada",
-     "en": "DMC, reblocking, stopping rule"
+     "pt": "Modelo de Dirac, métrica quântica, DFT",
+     "en": "Dirac model, quantum metric, DFT"
     },
     "sistema": {
-     "pt": "O2 e átomos de teste",
-     "en": "O2 and test atoms"
+     "pt": "hBN e MoS2 monocamada; modelo Qi-Wu-Zhang",
+     "en": "Monolayer hBN and MoS2; Qi-Wu-Zhang model"
     }
    },
    "conexoes": [
-    "10.1063/5.0361467"
-   ],
+    "10.1063/5.0349869",
+    "10.1103/tlyq-brfr"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.28720",
    "arte": "passeio",
+   "chapeu": {
+    "pt": "Experimento + teoria · Moléculas em 2D",
+    "en": "Experiment + theory · Molecules on 2D"
+   },
+   "titulo": {
+    "pt": "Benzeno: mesmo degrau, passos diferentes",
+    "en": "Benzene: same barrier, different steps"
+   },
+   "linha_fina": {
+    "pt": "Sobre grafeno e h-BN apoiados em níquel, o benzeno salta em vez de deslizar, e cada material tem seu jeito de saltar.",
+    "en": "On nickel-supported graphene and h-BN, benzene hops instead of gliding, and each material has its own way of hopping."
+   },
+   "materia": {
+    "pt": [
+     "Como uma molécula anda sobre uma superfície decide catálise, automontagem e sensores, mas o mecanismo costuma ser inferido de um coeficiente de difusão médio. Aqui o grupo olha o movimento em escala atômica, com espectroscopia de spin-eco de hélio, que mede correlações no tempo e no espaço.",
+     "O sistema é o benzeno sobre grafeno/Ni(111) e h-BN/Ni(111). Em grafite, o benzeno se move de forma browniana contínua. Nas duas superfícies apoiadas, mesmo formando a mesma camada molecular comensurada, o movimento vira difusão por saltos ativados termicamente.",
+     "O detalhe mais interessante: as barreiras de ativação são quase iguais, mas a dinâmica não. No grafeno dominam saltos curtos e correlações coletivas, ligadas à repulsão entre moléculas. No h-BN o movimento é anisotrópico, com saltos longos e um componente de movimento confinado.",
+     "Cálculos de DFT com van der Waals e Green-Kubo mostram que o níquel por baixo pesa bastante no atrito molecular. Para quem modela adsorção em 2D, fica o recado: a barreira não conta a história toda, e o substrato que sustenta a monocamada também participa."
+    ],
+    "en": [
+     "How a molecule moves on a surface shapes catalysis, self-assembly and sensing, but the mechanism is usually inferred from an average diffusion coefficient. Here the group looks at motion on the atomic scale with helium spin-echo spectroscopy, which measures correlations in time and space.",
+     "The system is benzene on graphene/Ni(111) and h-BN/Ni(111). On graphite, benzene moves by continuous Brownian motion. On both supported surfaces, even though it forms the same commensurate molecular layer, motion becomes thermally activated jump diffusion.",
+     "The most interesting detail: activation barriers are nearly identical, but the dynamics are not. On graphene, short hops and collective correlations dominate, linked to repulsion between molecules. On h-BN the motion is anisotropic, with long jumps and an extra confined-motion component.",
+     "Van der Waals DFT and Green-Kubo calculations show that the nickel underneath strongly affects molecular friction. For anyone modeling adsorption on 2D materials, the message is clear: the barrier does not tell the whole story, and the substrate under the monolayer also plays a part."
+    ]
+   },
    "destaque": {
-    "pt": "A primeira vez que o erro cai abaixo da meta costuma ser sorte, não convergência.",
-    "en": "The first time the error drops below target is usually luck, not convergence."
-   }
+    "pt": "Barreiras iguais, dinâmicas diferentes: o caminho importa tanto quanto o degrau.",
+    "en": "Equal barriers, different dynamics: the path matters as much as the step."
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "Spin-eco de hélio, vdW-DFT, Green-Kubo",
+     "en": "Helium spin-echo, vdW-DFT, Green-Kubo"
+    },
+    "sistema": {
+     "pt": "Benzeno em grafeno/Ni(111) e h-BN/Ni(111)",
+     "en": "Benzene on graphene/Ni(111) and h-BN/Ni(111)"
+    }
+   },
+   "conexoes": [
+    "10.1063/5.0365403",
+    "10.48550/arXiv.2612.17754"
+   ]
+  },
+  {
+   "id": "10.48550/arXiv.2612.17754",
+   "arte": "cristal",
+   "chapeu": {
+    "pt": "ML · Superfícies",
+    "en": "ML · Surfaces"
+   },
+   "titulo": {
+    "pt": "O modelo acerta a energia e erra a fase",
+    "en": "The model gets the energy right and the phase wrong"
+   },
+   "linha_fina": {
+    "pt": "Potenciais universais treinados em volume descrevem bem energias de superfície de óxidos, mas erros pequenos explodem quando é preciso escolher qual superfície é estável.",
+    "en": "Universal potentials trained on bulk describe oxide surface energies well, but small errors blow up when choosing which surface is stable."
+   },
+   "materia": {
+    "pt": [
+     "Os potenciais universais, ou de fundação, prometem precisão perto do DFT a uma fração do custo. Mas quase todos são treinados em materiais volumosos, e não estava claro quanto transferem para superfícies sem treino adicional. O grupo fez o teste em grande escala com a família MACE.",
+     "Foram cerca de 2.500 composições de óxidos, 12.500 terminações e 1,35 milhão de configurações de superfície. A energia de superfície estática sai muito boa, com erro médio da ordem de 10 meV/Å². Ao relaxar estruturas fora do equilíbrio, o modelo subestima as energias, mas o erro médio continua baixo.",
+     "O problema aparece na termodinâmica. Escolher a superfície mais estável depende de comparar terminações com composições diferentes, e a matemática amplifica erros pequenos: o potencial químico de transição entre superfícies concorrentes erra por cerca de 1 eV, o que distorce temperaturas e pressões de oxigênio previstas.",
+     "Já para ordenar reconstruções de mesma composição, os modelos preservam a ordem do DFT com alta fidelidade. A lição é prática: usar esses potenciais para triar estruturas faz sentido, mas diagramas de fase de superfície ainda pedem DFT na etapa final."
+    ],
+    "en": [
+     "Universal, or foundation, potentials promise near-DFT accuracy at a fraction of the cost. But almost all are trained on bulk materials, and it was unclear how well they transfer to surfaces without extra training. The group ran a large-scale test with the MACE family.",
+     "It covered about 2,500 oxide compositions, 12,500 terminations and 1.35 million surface configurations. Static surface energies come out very well, with a mean error of order 10 meV/Å². When relaxing off-equilibrium structures the model underestimates energies, but the mean error stays low.",
+     "The problem shows up in thermodynamics. Choosing the most stable surface means comparing terminations of different compositions, and the math amplifies small errors: the transition chemical potential between competing surfaces is off by about 1 eV, which distorts predicted temperatures and oxygen pressures.",
+     "For ranking reconstructions at fixed composition, though, the models preserve the DFT order with high fidelity. The practical lesson: using these potentials to screen structures makes sense, but surface phase diagrams still need DFT at the final step."
+    ]
+   },
+   "destaque": {
+    "pt": "Dez meV por ângstrom quadrado viram um elétron-volt no potencial químico.",
+    "en": "Ten meV per square ångström become one electron-volt in chemical potential."
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "Potenciais MACE vs. DFT",
+     "en": "MACE potentials vs. DFT"
+    },
+    "sistema": {
+     "pt": "Superfícies de ~2.500 óxidos",
+     "en": "Surfaces of ~2,500 oxides"
+    }
+   },
+   "conexoes": [
+    "10.1038/s43588-026-01106-6",
+    "10.48550/arXiv.2612.27243"
+   ]
+  },
+  {
+   "id": "10.1063/5.0349869",
+   "arte": "moire",
+   "chapeu": {
+    "pt": "Experimento · Éxcitons",
+    "en": "Experiment · Excitons"
+   },
+   "titulo": {
+    "pt": "Éxcitons intercamada sem empilhar dois materiais",
+    "en": "Interlayer excitons without stacking two materials"
+   },
+   "linha_fina": {
+    "pt": "Uma bicamada da liga WS2xSe2(1−x) tem um campo elétrico interno que separa elétron e buraco entre as camadas, à temperatura ambiente.",
+    "en": "A WS2xSe2(1−x) alloy bilayer has a built-in electric field that separates electron and hole across layers at room temperature."
+   },
+   "materia": {
+    "pt": [
+     "Éxcitons intercamada, com elétron numa camada e buraco na outra, costumam exigir heterobicamadas de dois materiais diferentes com alinhamento de bandas tipo II. Este trabalho experimental propõe outro caminho: sintetizar uma bicamada de liga, WS2xSe2(1−x), em que a própria desordem química cria a assimetria.",
+     "Com microscopia de força piezoelétrica, os autores detectam um campo elétrico interno apontando para fora do plano. Esse campo desloca as bandas das duas camadas e produz um alinhamento equivalente ao tipo II, o que favorece a formação de éxcitons intercamada já à temperatura ambiente.",
+     "A fotoluminescência com luz circularmente polarizada traz uma surpresa: o grau de polarização circular desses éxcitons é negativo e cresce com a temperatura. Um modelo teórico simples, baseado no acoplamento entre spin, vale e camada típico de bicamadas de TMDs, explica as principais observações.",
+     "Com os parâmetros ajustados aos dados, a contribuição dominante para a polarização vem do spin e não do vale. Para quem calcula éxcitons em 2D, é um sistema novo e barato de produzir, em que a composição da liga vira um botão para controlar o alinhamento."
+    ],
+    "en": [
+     "Interlayer excitons, with the electron in one layer and the hole in the other, usually require heterobilayers of two different materials with type-II band alignment. This experimental work proposes another route: synthesizing an alloy bilayer, WS2xSe2(1−x), where chemical disorder itself creates the asymmetry.",
+     "Using piezoresponse force microscopy, the authors detect a built-in out-of-plane electric field. This field shifts the bands of the two layers and produces a type-II-like alignment, which favors forming interlayer excitons at room temperature.",
+     "Photoluminescence with circularly polarized light brings a surprise: the degree of circular polarization of these excitons is negative and grows with temperature. A simple theoretical model, based on the spin-valley-layer coupling typical of TMD bilayers, explains the main observations.",
+     "With parameters fitted to the data, the dominant contribution to the polarization comes from spin rather than valley. For those computing 2D excitons, it is a new and cheap system, where the alloy composition becomes a knob for band alignment."
+    ]
+   },
+   "destaque": {
+    "pt": "A liga faz sozinha o papel de uma heteroestrutura.",
+    "en": "The alloy plays the role of a heterostructure by itself."
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "PFM, fotoluminescência polarizada, modelo",
+     "en": "PFM, polarized photoluminescence, model"
+    },
+    "sistema": {
+     "pt": "Bicamada da liga WS2xSe2(1−x)",
+     "en": "WS2xSe2(1−x) alloy bilayer"
+    }
+   },
+   "conexoes": [
+    "10.1103/p4ww-g8mb",
+    "10.1103/tlyq-brfr"
+   ]
+  },
+  {
+   "id": "10.1002/adfm.80326",
+   "arte": "ions",
+   "chapeu": {
+    "pt": "Experimento · Eletrocatálise",
+    "en": "Experiment · Electrocatalysis"
+   },
+   "titulo": {
+    "pt": "O LaNiO3 que não precisa se desmontar",
+    "en": "The LaNiO3 that does not need to fall apart"
+   },
+   "linha_fina": {
+    "pt": "Com uma síntese que garante fase pura e Ni3+, o catalisador mostra alta atividade para OER com pouca reconstrução da superfície.",
+    "en": "With a synthesis that guarantees phase purity and Ni3+, the catalyst shows high OER activity with little surface reconstruction."
+   },
+   "materia": {
+    "pt": [
+     "O LaNiO3 é um catalisador promissor para a evolução de oxigênio, mas é difícil saber de onde vem sua atividade: durante a síntese o Ni3+ é instável e surgem fases secundárias com Ni2+, elas mesmas ativas, que embaralham a relação entre estrutura e desempenho.",
+     "Os autores desenvolvem uma síntese assistida por citrato, escalável até gramas, que produz nanopartículas de fase única. Absorção de raios X, difração de nêutrons e termogravimetria confirmam Ni3+ com estequiometria completa de oxigênio, poucas impurezas e boa reprodutibilidade entre lotes.",
+     "Nas medidas eletroquímicas, a inclinação de Tafel é de 45 mV por década. Absorção de raios X moles, absorção de raios X duros e difração operando, junto com diagramas de Pourbaix calculados ab initio, mostram que o material se mantém estrutural e eletronicamente estável durante a reação, com transformações pequenas ao contato com o eletrólito.",
+     "A conclusão vai contra uma ideia comum na área: atividade alta não exige autorreconstrução extensa da superfície. O estado de oxidação e a estrutura do precursor definem o caminho de ativação. Para quem modela OER, é um sistema limpo para comparar cálculo e experimento."
+    ],
+    "en": [
+     "LaNiO3 is a promising oxygen-evolution catalyst, but it is hard to know where its activity comes from: during synthesis Ni3+ is unstable and secondary phases with Ni2+, themselves active, appear and blur the link between structure and performance.",
+     "The authors develop a citrate-assisted synthesis, scalable to grams, that yields single-phase nanoparticles. X-ray absorption, neutron diffraction and thermogravimetry confirm Ni3+ with full oxygen stoichiometry, few impurities and good batch-to-batch reproducibility.",
+     "Electrochemically, the Tafel slope is 45 mV per decade. Soft X-ray absorption, operando hard X-ray absorption and diffraction, together with ab initio Pourbaix diagrams, show the material stays structurally and electronically stable during the reaction, with small changes on contact with the electrolyte.",
+     "The conclusion goes against a common idea in the field: high activity does not require extensive surface self-reconstruction. The oxidation state and structure of the precursor set the activation pathway. For OER modelers, it is a clean system to compare theory and experiment."
+    ]
+   },
+   "destaque": {
+    "pt": "Atividade alta com adaptação limitada, e não com reconstrução extensa.",
+    "en": "High activity through limited adaptation, not extensive reconstruction."
+   },
+   "ficha": {
+    "metodo": {
+     "pt": "Síntese por citrato, XAS operando, Pourbaix ab initio",
+     "en": "Citrate synthesis, operando XAS, ab initio Pourbaix"
+    },
+    "sistema": {
+     "pt": "Nanopartículas de LaNiO3",
+     "en": "LaNiO3 nanoparticles"
+    }
+   },
+   "conexoes": [
+    "10.1039/d6cp04279a",
+    "10.1063/5.0365403"
+   ]
   }
  ],
  "giro": [
   {
    "tema": {
-    "pt": "2D e alótropos de carbono",
-    "en": "2D & carbon allotropes"
+    "pt": "2D, spin e topologia",
+    "en": "2D, spin & topology"
    },
    "arte": "favo",
    "texto": {
     "pt": [
-     "A família Janus ganha dois capítulos. Nas monocamadas MNSi2XY, trocar os metais (Ga, In) e os calcogênios (S, Se, Te) de cada lado cria um material que acumula funções: atividade fotocatalítica, alta mobilidade, resposta piezoelétrica e desdobramento Rashba. Já no VSSe o foco é o magnetismo: DFT e Monte Carlo mostram como a dopagem de portadores ajusta o ferromagnetismo, com vistas a spintrônica e valetrônica.",
-     "No carbono, os δ-grafinos propõem hexágonos ligados por cadeias duplas de carbono e analisam estrutura, bandas e magnetismo. E nas heteroestruturas de grafino torcidas, o ângulo controla o transporte dependente de spin, com uma filtragem que depende da paridade e inversão da polarização.",
-     "A tendência: cada nova monocamada já chega com uma aplicação em mente, e a assimetria (Janus) ou a torção são as ferramentas preferidas para criar propriedades."
+     "No WS2 3R, de 2 a 4 camadas, um trabalho experimental junta SHG e nano-ARPES: o topo da banda de valência em Γ sobe de −1,40 para −1,11 eV com a espessura, enquanto a separação em K fica perto de 0,42 eV. DFT híbrido separa o que é spin-órbita do que é acoplamento entre camadas.",
+     "Do lado teórico, 513 bicamadas da família BiXY mostram gaps que vão de semicondutor a quase sem gap e texturas de spin ajustáveis pelo empilhamento e pelo halogênio. No grafeno bicamada, intercalar monocamadas Janus (WSSe ou MnSSe) dá sinais opostos ao Rashba de cada camada, e o gate escolhe a direção da corrente de spin. E uma folha de AlB7, um borofeno dopado, junta anéis nodais de Dirac e supercondutividade com Tc de 7,7 K, que sobe a 19,9 K com 3% de compressão.",
+     "A tendência: empilhamento e simetria viraram as principais variáveis de projeto em 2D, tanto para bandas quanto para spin."
     ],
     "en": [
-     "The Janus family gets two new chapters. In MNSi2XY monolayers, swapping the metals (Ga, In) and chalcogens (S, Se, Te) on each side yields a material that stacks functions: photocatalytic activity, high mobility, piezoelectric response and Rashba splitting. In VSSe the focus is magnetism: DFT and Monte Carlo show how carrier doping tunes ferromagnetism, with an eye on spintronics and valleytronics.",
-     "In carbon, δ-graphynes propose hexagons linked by double carbon chains and analyze structure, bands and magnetism. And in twisted graphyne heterostructures, the angle controls spin-dependent transport, with parity-dependent filtering and polarization reversal.",
-     "The trend: each new monolayer already arrives with an application in mind, and asymmetry (Janus) or twist are the favourite tools to create properties."
+     "In 3R WS2, from 2 to 4 layers, an experimental study combines SHG and nano-ARPES: the valence-band top at Γ rises from −1.40 to −1.11 eV with thickness, while the splitting at K stays near 0.42 eV. Hybrid DFT separates spin-orbit effects from interlayer coupling.",
+     "On the theory side, 513 BiXY bilayers show gaps ranging from semiconducting to nearly gapless and spin textures tunable by stacking and halogen. In bilayer graphene, intercalating Janus monolayers (WSSe or MnSSe) gives opposite Rashba signs in each layer, and gating picks the spin-current direction. And an AlB7 sheet, a doped borophene, combines Dirac nodal loops with superconductivity at Tc = 7.7 K, rising to 19.9 K under 3% compression.",
+     "The trend: stacking and symmetry have become the main design variables in 2D, for bands and spin alike."
     ]
    },
    "itens": [
     {
-     "id": "10.1039/d6ta05224j",
+     "id": "10.1103/ssf9-538q",
      "linha": {
-      "pt": "Janus MNSi2XY",
-      "en": "Janus MNSi2XY"
+      "pt": "WS2 3R por ARPES",
+      "en": "3R WS2 by ARPES"
      }
     },
     {
-     "id": "10.1039/d6cp03747j",
+     "id": "10.1103/c6sx-vnl3",
      "linha": {
-      "pt": "Janus VSSe",
-      "en": "Janus VSSe"
+      "pt": "Bicamadas BiXY",
+      "en": "BiXY bilayers"
      }
     },
     {
-     "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001546?dgcid=rss_sd_all",
+     "id": "10.1103/l6z8-4v33",
      "linha": {
-      "pt": "δ-grafinos",
-      "en": "δ-graphynes"
+      "pt": "Grafeno com Janus intercalado",
+      "en": "Janus-intercalated graphene"
      }
     },
     {
-     "id": "10.1039/d6tc03076a",
+     "id": "10.1103/9yr1-21zd",
      "linha": {
-      "pt": "Grafinos torcidos",
-      "en": "Twisted graphynes"
+      "pt": "Borofeno AlB7",
+      "en": "AlB7 borophene"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "Óptica, éxcitons e perovskitas",
-    "en": "Optics, excitons & perovskites"
+    "pt": "Éxcitons e polaritons",
+    "en": "Excitons & polaritons"
    },
    "arte": "espectro",
    "texto": {
     "pt": [
-     "Em CrCl3, a fotoluminescência larga vem de um acoplamento elétron-fônon forte na transição localizada dos íons de cromo. O espectro dá um deslocamento de Stokes de cerca de 266 meV e um fator de Huang-Rhys perto de 4,5; cálculos de primeiros princípios e de fônons mostram quais modos participam, e um modelo de Holstein estima o pólaron. É um bom exemplo de como ligar espectro medido e cálculo.",
-     "Na perovskita 2D (4-FPEA)2PbI4, fluorar o espaçador orgânico acende os éxcitons escuros sem campo magnético. O sinal aparece 7,8 meV abaixo do éxciton brilhante e vem do volume do cristal, não da superfície: uma rota química simples para mexer na estrutura fina excitônica.",
-     "Do lado do método, um trabalho propõe escolher os parâmetros de corte do shell DFT-1/2 a partir da ligação química, em perovskitas mistas FA/Cs. A correção barata de gap fica menos dependente de ajuste manual."
+     "Como provar que éxcitons condensaram? Uma proposta teórica sugere olhar o transporte dos portadores dopados: a condensação reduz o espalhamento e a resistividade cai, e perto de uma ressonância de Feshbach de estado sólido a hibridização com tríons inverte o sinal da resistividade Hall.",
+     "Dois experimentos levam os polaritons para dentro do próprio material. Numa metagrade de guias de onda de WS2, um modo de banda plana vira ressonância quiral, e o acoplamento com os éxcitons do WS2 dá desdobramento de Rabi de até 183,52 meV. Em microcristais de perovskita 2D, as faces quase perfeitas formam a cavidade, e aparecem polaritons vestidos de fônons, os fonoritons.",
+     "A tendência: cavidades auto-hibridizadas, em que o material é ao mesmo tempo meio ativo e ressonador, estão substituindo as microcavidades montadas."
     ],
     "en": [
-     "In CrCl3, the broadband photoluminescence comes from strong electron-phonon coupling in the localized transition of the chromium ions. The spectrum gives a Stokes shift of about 266 meV and a Huang-Rhys factor near 4.5; first-principles and phonon calculations show which modes take part, and a Holstein model estimates the polaron. A good example of linking a measured spectrum to calculation.",
-     "In the 2D perovskite (4-FPEA)2PbI4, fluorinating the organic spacer brightens dark excitons with no magnetic field. The signal sits 7.8 meV below the bright exciton and comes from the bulk of the crystal, not the surface: a simple chemical route to tune the excitonic fine structure.",
-     "On the method side, one paper proposes choosing the cutoff parameters of shell DFT-1/2 from chemical bonding, in mixed FA/Cs perovskites. The cheap gap correction becomes less dependent on manual tuning."
+     "How do you prove excitons have condensed? A theory proposal suggests looking at transport of doped carriers: condensation suppresses scattering and resistivity drops, and near a solid-state Feshbach resonance hybridization with trions flips the sign of the Hall resistivity.",
+     "Two experiments bring polaritons inside the material itself. In a WS2 waveguide metagrating, a flat-band mode becomes a chiral resonance, and coupling to WS2 excitons gives Rabi splitting up to 183.52 meV. In 2D perovskite microcrystals, the nearly perfect facets form the cavity, and phonon-dressed polaritons, phonoritons, appear.",
+     "The trend: self-hybridized cavities, where the material is both active medium and resonator, are replacing assembled microcavities."
     ]
    },
    "itens": [
     {
-     "id": "10.1103/jppj-kdth",
+     "id": "10.1103/tlyq-brfr",
      "linha": {
-      "pt": "Pólarons em CrCl3",
-      "en": "Polarons in CrCl3"
+      "pt": "Condensado de éxcitons pelo transporte",
+      "en": "Exciton condensate via transport"
      }
     },
     {
-     "id": "10.1002/adma.75731",
+     "id": "10.1103/fxyg-l4yz",
      "linha": {
-      "pt": "Éxcitons escuros acesos",
-      "en": "Dark excitons brightened"
+      "pt": "Polaritons quirais em metagrade",
+      "en": "Chiral polaritons in a metagrating"
      }
     },
     {
-     "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008098?dgcid=rss_sd_all",
+     "id": "10.48550/arXiv.2612.28770",
      "linha": {
-      "pt": "Shell DFT-1/2",
-      "en": "Shell DFT-1/2"
+      "pt": "Fonoritons em perovskita 2D",
+      "en": "Phonoritons in 2D perovskite"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "Superfícies e sensores",
-    "en": "Surfaces & sensors"
+    "pt": "Catálise em átomo isolado",
+    "en": "Single-atom catalysis"
    },
    "arte": "sensor",
    "texto": {
     "pt": [
-     "Dois trabalhos seguem o roteiro clássico dos sensores 2D, mas com alvos diferentes. No SiS2, puro e dopado com metais, o estudo por primeiros princípios avalia a adsorção de gases tóxicos e como a dopagem muda a resposta.",
-     "No C3B, o alvo são as nucleobases do DNA. Combinando DFT com funções de Green fora do equilíbrio (NEGF), os autores comparam C3B, grafeno, C3N e C6BN e mostram qual superfície distingue melhor as bases pelo sinal de transporte.",
-     "A tendência aqui é ir além da energia de adsorção: cada vez mais, o critério de um bom sensor é o sinal elétrico calculado, não só a ligação."
+     "Três trabalhos olham o átomo isolado de ângulos diferentes. Numa triagem DFT sobre Janus MoSTe, o Pd sai bifuncional para OER e ORR, com sobrepotenciais de 0,51 e 0,40 V, e a assimetria S/Te é o que ajusta a ligação com o oxigênio.",
+     "Em g-C3N4 de poucas camadas, átomos de Fe, Co e Ni ficam inertes entre as camadas e sobem para a superfície quando gases adsorvem, com barreiras abaixo de 0,88 eV. E, no experimento, COFs com cobalto isolado e esqueleto de estilbeno dissulfonado baixam a energia de ligação do éxciton para 14,60 meV e degradam todo o 4-clorofenol em 7 minutos.",
+     "A tendência: o sítio único deixou de ser visto como estático; ambiente, assimetria e até éxcitons entram no desenho do catalisador."
     ],
     "en": [
-     "Two papers follow the classic 2D-sensor workflow, with different targets. For SiS2, pristine and metal-doped, the first-principles study evaluates toxic gas adsorption and how doping changes the response.",
-     "For C3B, the target is DNA nucleobases. Combining DFT with non-equilibrium Green's functions (NEGF), the authors compare C3B, graphene, C3N and C6BN and show which surface best tells the bases apart through the transport signal.",
-     "The trend here is to go beyond adsorption energy: more and more, the criterion for a good sensor is the computed electrical signal, not just binding."
+     "Three studies look at the single atom from different angles. In a DFT screening on Janus MoSTe, Pd comes out bifunctional for OER and ORR, with overpotentials of 0.51 and 0.40 V, and the S/Te asymmetry is what tunes oxygen binding.",
+     "In few-layer g-C3N4, Fe, Co and Ni atoms sit inert between layers and rise to the surface when gases adsorb, with barriers below 0.88 eV. And experimentally, cobalt single-atom COFs with a disulfonated stilbene backbone lower the exciton binding energy to 14.60 meV and fully degrade 4-chlorophenol in 7 minutes.",
+     "The trend: the single site is no longer seen as static; environment, asymmetry and even excitons now enter catalyst design."
     ]
    },
    "itens": [
     {
-     "id": "https://www.sciencedirect.com/science/article/pii/S246802302603110X?dgcid=rss_sd_all",
+     "id": "10.1039/d6cp04279a",
      "linha": {
-      "pt": "Gases em SiS2",
-      "en": "Gases on SiS2"
+      "pt": "Pd em Janus MoSTe",
+      "en": "Pd on Janus MoSTe"
      }
     },
     {
-     "id": "10.1039/d6cp04261a",
+     "id": "10.1063/5.0365403",
      "linha": {
-      "pt": "DNA em C3B",
-      "en": "DNA on C3B"
+      "pt": "Sítios que migram em g-C3N4",
+      "en": "Migrating sites in g-C3N4"
+     }
+    },
+    {
+     "id": "10.1038/s41467-026-80998-4",
+     "linha": {
+      "pt": "COF com cobalto isolado",
+      "en": "Single-cobalt COF"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "Catálise e energia",
-    "en": "Catalysis & energy"
+    "pt": "Energia: perovskitas e baterias",
+    "en": "Energy: perovskites & batteries"
    },
    "arte": "ions",
    "texto": {
     "pt": [
-     "Na catálise, dois estudos procuram descritores. Aglomerados triatômicos de metais de transição ancorados em grafeno dopado com nitrogênio são avaliados para a redução eletroquímica de CO2, e redes 2D TM–N4 ligadas por pirazina são analisadas para várias reações ao mesmo tempo, com ML interpretável para explicar as tendências entre metais.",
-     "Nas baterias, o penta-octa-grafeno, um alótropo de carbono não hexagonal, é testado como ânodo de sódio, com capacidade e difusão de Na calculadas por primeiros princípios. E um trabalho na Nature Nanotechnology liga redes de poliedros haleto–poliânion à condução iônica e à mecânica de eletrólitos sólidos amorfos.",
-     "A tendência: a busca por catalisadores e eletrodos está saindo do caso a caso e indo para regras gerais, sejam descritores, ML interpretável ou motivos estruturais."
+     "Na perovskita CH3NH3PbBr3, STM com o laser ligado mostra que, sob luz, defeitos Schottky deslocam a banda de valência sem criar estados no gap, ajudando a separar cargas: um mecanismo microscópico para a tolerância a defeitos.",
+     "Nas baterias de estado sólido, um experimento a até 150 °C mostra que o eletrólito de haleto Li3InCl6 aguenta bem melhor o calor que o sulfeto Li6PS5Cl, mas reage no cátodo perto de 4,0 V. E uma recuratoria de quase 49 mil dispositivos de perovskita mostra que separar os dados por artigo derruba o R² de 0,69 para 0,46.",
+     "A tendência: medir e modelar nas condições de operação, com luz, calor e dados honestos, em vez de no escuro e no frio."
     ],
     "en": [
-     "In catalysis, two studies hunt for descriptors. Transition-metal triatomic clusters anchored on nitrogen-doped graphene are evaluated for CO2 electroreduction, and pyrazine-linked 2D TM–N4 frameworks are analyzed for several reactions at once, with interpretable ML to explain trends across metals.",
-     "In batteries, penta-octa-graphene, a non-hexagonal carbon allotrope, is tested as a sodium anode, with capacity and Na diffusion from first principles. And a Nature Nanotechnology paper links halide–polyanion polyhedral networks to ion conduction and mechanics in amorphous solid electrolytes.",
-     "The trend: the search for catalysts and electrodes is moving from case by case to general rules, whether descriptors, interpretable ML or structural motifs."
+     "In the perovskite CH3NH3PbBr3, STM with the laser on shows that under light Schottky defects shift the valence band without creating gap states, helping separate charges: a microscopic mechanism for defect tolerance.",
+     "In solid-state batteries, an experiment up to 150 °C shows the halide electrolyte Li3InCl6 handles heat much better than the sulfide Li6PS5Cl, but reacts in the cathode near 4.0 V. And a re-curation of almost 49 thousand perovskite devices shows that splitting data by paper drops R² from 0.69 to 0.46.",
+     "The trend: measuring and modeling under operating conditions, with light, heat and honest data, instead of in the dark and the cold."
     ]
    },
    "itens": [
     {
-     "id": "https://www.sciencedirect.com/science/article/pii/S2468023026031251?dgcid=rss_sd_all",
+     "id": "10.1103/m7wy-q3r3",
      "linha": {
-      "pt": "Trímeros para CO2",
-      "en": "Trimers for CO2"
+      "pt": "Defeitos sob luz em perovskita",
+      "en": "Defects under light in perovskite"
      }
     },
     {
-     "id": "https://www.sciencedirect.com/science/article/pii/S0169433226033945?dgcid=rss_sd_all",
+     "id": "10.1002/adfm.80325",
      "linha": {
-      "pt": "Redes TM–N4",
-      "en": "TM–N4 frameworks"
+      "pt": "Baterias sólidas a 150 °C",
+      "en": "Solid-state batteries at 150 °C"
      }
     },
     {
-     "id": "10.1039/d6ta08242d",
+     "id": "10.48550/arXiv.2612.27243",
      "linha": {
-      "pt": "Ânodo de penta-octa-grafeno",
-      "en": "Penta-octa-graphene anode"
-     }
-    },
-    {
-     "id": "10.1038/s41565-026-02345-4",
-     "linha": {
-      "pt": "Eletrólitos amorfos",
-      "en": "Amorphous electrolytes"
+      "pt": "ML em 50 mil células solares",
+      "en": "ML on 50k solar cells"
      }
     }
    ]
   },
   {
    "tema": {
-    "pt": "ML e descoberta de estruturas",
-    "en": "ML & structure discovery"
+    "pt": "Métodos e ML",
+    "en": "Methods & ML"
    },
-   "arte": "cristal",
+   "arte": "rede",
    "texto": {
     "pt": [
-     "O CrystalFormer-CSP junta dois modos de pensar: um modelo generativo pré-treinado propõe estruturas respeitando o grupo espacial (o pensamento rápido), e um campo de força universal de ML minimiza a energia (o pensamento lento). Um ajuste por reforço melhora a precisão, e há interface web e integração com modelos de linguagem.",
-     "Em paralelo, um fluxo de alto desempenho compara três rotas para achar materiais 2D (topológica, em camadas e híbrida) sobre 143 mil estruturas do Materials Project, com deduplicação, relaxação CHGNet e checagem de dimensionalidade em comum.",
-     "A tendência: os potenciais universais de ML viraram peça padrão dos fluxos de descoberta, e o diferencial agora está em como gerar e filtrar os candidatos."
+     "Para materiais correlacionados, uma implementação totalmente autoconsistente de GW+EDMFT, viabilizada pela compressão ISDF, corrige a superblindagem do cRPA: o SrMnO3 sai isolante de Mott como no experimento, e o LaNiO3 ganha a massa efetiva vista por ARPES.",
+     "No ML, um potencial interatômico treinado para acoplamentos cruzados catalisados por Pd prevê complexos, energias e caminhos de reação, abrindo triagem em larga escala de catalisadores moleculares.",
+     "A tendência: tanto em métodos de muitos corpos quanto em ML, ganha quem resolve bem um problema bem definido, em vez de prometer tudo."
     ],
     "en": [
-     "CrystalFormer-CSP joins two modes of thinking: a pretrained generative model proposes structures that respect the space group (fast thinking), and a universal ML force field minimizes the energy (slow thinking). Reinforcement fine-tuning improves accuracy, and there is a web interface and language-model integration.",
-     "In parallel, a high-throughput workflow compares three routes to find 2D materials (topological, layered and hybrid) over 143k Materials Project structures, with shared deduplication, CHGNet relaxation and dimensionality checks.",
-     "The trend: universal ML potentials have become a standard part of discovery workflows, and the edge now lies in how candidates are generated and filtered."
+     "For correlated materials, a fully self-consistent GW+EDMFT, made feasible by ISDF compression, fixes the overscreening of cRPA: SrMnO3 comes out a Mott insulator as in experiment, and LaNiO3 gets the mass enhancement seen in ARPES.",
+     "In ML, an interatomic potential trained for Pd-catalyzed cross-coupling predicts complexes, energies and reaction paths, opening high-throughput screening of molecular catalysts.",
+     "The trend: in many-body methods and in ML alike, the winners solve a well-defined problem well instead of promising everything."
     ]
    },
    "itens": [
     {
-     "id": "10.1103/fnym-1ypn",
+     "id": "10.1103/bp46-97l5",
      "linha": {
-      "pt": "CrystalFormer-CSP",
-      "en": "CrystalFormer-CSP"
+      "pt": "GW+EDMFT autoconsistente",
+      "en": "Self-consistent GW+EDMFT"
      }
     },
     {
-     "id": "10.1039/d6dd00388e",
+     "id": "10.1038/s43588-026-01106-6",
      "linha": {
-      "pt": "Três rotas para 2D",
-      "en": "Three routes to 2D"
+      "pt": "MLIP para acoplamento com Pd",
+      "en": "MLIP for Pd cross-coupling"
      }
     }
    ]
   }
  ],
- "edicao": 1,
- "capa": {
-  "arte": "moire"
- },
  "tendencias": {
   "titulo": {
    "pt": "Três fios que ligam a semana",
@@ -474,120 +475,120 @@
   },
   "texto": {
    "pt": [
-    "Torção como botão de controle. Três trabalhos usam o ângulo entre camadas como parâmetro de projeto: éxcitons moiré presos numa armadilha de luz, a shift current em MoS2 torcido e a filtragem de spin em heteroestruturas de grafino. O ângulo deixou de ser curiosidade e virou variável de engenharia.",
-    "ML com mais cuidado do que pressa. Em vez de mais um modelo que prevê tudo, a semana traz trabalhos sobre quando confiar no modelo: adaptar potenciais prontos sem retreinar, unir geração e otimização física na previsão de estruturas e usar ML interpretável para explicar tendências de catálise. A regra de parada do Monte Carlo de difusão conta a mesma história do lado da estatística.",
-    "Janus e carbono continuam em alta. Duas famílias Janus (MNSi2XY e VSSe) e três alótropos de carbono (δ-grafinos, penta-octa-grafeno e grafinos torcidos) mostram que a busca por novas monocamadas segue forte, agora quase sempre ligada a uma aplicação: fotocatálise, spintrônica ou baterias."
+    "Geometria além da energia. A métrica quântica define a blindagem dos éxcitons, a simetria do empilhamento define spin e bandas em bicamadas, e a assimetria Janus regula sítios catalíticos. Olhar só para energias de banda está ficando insuficiente.",
+    "Validação honesta. Potenciais universais acertam energias e erram fases de superfície; modelos treinados no Perovskite Database perdem precisão quando separados por artigo. A pergunta da semana não é se o modelo é bom, mas para quê.",
+    "Condições de operação. LaNiO3 medido operando, perovskita sob luz no STM, baterias a 150 °C, sítios que migram quando o gás chega: a área está trocando o retrato estático pelo material em funcionamento."
    ],
    "en": [
-    "Twist as a control knob. Three papers use the angle between layers as a design parameter: moiré excitons held in a light trap, shift current in twisted MoS2 and spin filtering in graphyne heterostructures. The angle is no longer a curiosity but an engineering variable.",
-    "ML with more care than haste. Instead of yet another model that predicts everything, the week brings papers on when to trust the model: adapting off-the-shelf potentials without retraining, joining generation and physical optimization for structure prediction, and using interpretable ML to explain catalysis trends. The diffusion Monte Carlo stopping rule tells the same story from the statistics side.",
-    "Janus and carbon are still hot. Two Janus families (MNSi2XY and VSSe) and three carbon allotropes (δ-graphynes, penta-octa-graphene and twisted graphynes) show that the search for new monolayers is going strong, now almost always tied to an application: photocatalysis, spintronics or batteries."
+    "Geometry beyond energy. The quantum metric sets exciton screening, stacking symmetry sets spin and bands in bilayers, and Janus asymmetry tunes catalytic sites. Looking only at band energies is becoming insufficient.",
+    "Honest validation. Universal potentials get energies right and surface phases wrong; models trained on the Perovskite Database lose accuracy when split by paper. The question of the week is not whether a model is good, but good for what.",
+    "Operating conditions. LaNiO3 measured operando, perovskite under light in the STM, batteries at 150 °C, sites that move when gas arrives: the field is trading the static snapshot for the working material."
    ]
   }
  },
  "quiz": [
   {
-   "id": "10.1103/y1ns-h3ct",
+   "id": "10.1103/p4ww-g8mb",
    "pergunta": {
-    "pt": "O que o BSE+ corrige no espectro de perda de energia?",
-    "en": "What does BSE+ fix in the energy-loss spectrum?"
+    "pt": "De onde vem, segundo o artigo, o comprimento de blindagem de Keldysh em 2D?",
+    "en": "According to the paper, where does the 2D Keldysh screening length come from?"
    },
    "opcoes": [
     {
-     "pt": "Um plásmon falso",
-     "en": "A spurious plasmon"
+     "pt": "Da métrica quântica entre bandas",
+     "en": "From the interband quantum metric"
     },
     {
-     "pt": "O gap fundamental",
-     "en": "The fundamental gap"
+     "pt": "Só da espessura da camada",
+     "en": "Only from the layer thickness"
     },
     {
-     "pt": "O acoplamento spin-órbita",
-     "en": "Spin-orbit coupling"
+     "pt": "Do substrato",
+     "en": "From the substrate"
     }
    ],
    "certa": 0,
    "explica": {
-    "pt": "Cortar as transições de alta energia cria um pico de plásmon que não existe; o BSE+ o suprime.",
-    "en": "Dropping high-energy transitions creates a plasmon peak that does not exist; BSE+ suppresses it."
+    "pt": "A parte intrínseca é governada pela métrica quântica, pesada pelo inverso do gap direto.",
+    "en": "The intrinsic part is governed by the quantum metric weighted by the inverse direct gap."
    }
   },
   {
-   "id": "10.1088/2053-1583/aec571",
+   "id": "10.48550/arXiv.2612.28720",
    "pergunta": {
-    "pt": "Por que o MoS2 torcido gera novas componentes da shift current?",
-    "en": "Why does twisted MoS2 produce new shift-current components?"
+    "pt": "Como o benzeno se move sobre grafeno/Ni(111)?",
+    "en": "How does benzene move on graphene/Ni(111)?"
    },
    "opcoes": [
     {
-     "pt": "Porque fica metálico",
-     "en": "Because it turns metallic"
+     "pt": "Movimento browniano contínuo",
+     "en": "Continuous Brownian motion"
     },
     {
-     "pt": "Porque a torção quebra simetrias",
-     "en": "Because twisting breaks symmetries"
+     "pt": "Saltos ativados termicamente",
+     "en": "Thermally activated jumps"
     },
     {
-     "pt": "Porque perde o gap",
-     "en": "Because it loses its gap"
+     "pt": "Não se move",
+     "en": "It does not move"
     }
    ],
    "certa": 1,
    "explica": {
-    "pt": "A torção quebra simetrias do cristal e ativa componentes do tensor que eram proibidas.",
-    "en": "Twisting breaks crystal symmetries and activates tensor components that were forbidden."
+    "pt": "Ao contrário do grafite, nas superfícies apoiadas em Ni a difusão é por saltos.",
+    "en": "Unlike graphite, on the Ni-supported surfaces diffusion is by jumps."
    }
   },
   {
-   "id": "10.1063/5.0361467",
+   "id": "10.48550/arXiv.2612.17754",
    "pergunta": {
-    "pt": "Com poucos dados, que tipo de correção de MLIP costuma funcionar melhor?",
-    "en": "With little data, which kind of MLIP correction usually works best?"
+    "pt": "Onde os potenciais universais mais erram em superfícies de óxidos?",
+    "en": "Where do universal potentials fail most on oxide surfaces?"
    },
    "opcoes": [
     {
-     "pt": "Ensembles muito flexíveis",
-     "en": "Very flexible ensembles"
+     "pt": "Na energia de superfície estática",
+     "en": "Static surface energy"
     },
     {
-     "pt": "Retreinar do zero",
-     "en": "Retraining from scratch"
+     "pt": "No potencial químico de transição entre superfícies",
+     "en": "Transition chemical potential between surfaces"
     },
     {
-     "pt": "Correções simples, pouco flexíveis",
-     "en": "Simple, low-flexibility corrections"
+     "pt": "Na ordem de reconstruções de mesma composição",
+     "en": "Ranking same-composition reconstructions"
+    }
+   ],
+   "certa": 1,
+   "explica": {
+    "pt": "Erros pequenos são amplificados e chegam a ~1 eV no potencial químico de transição.",
+    "en": "Small errors are amplified to ~1 eV in the transition chemical potential."
+   }
+  },
+  {
+   "id": "10.1002/adfm.80326",
+   "pergunta": {
+    "pt": "O que explica a alta atividade do LaNiO3 para OER neste trabalho?",
+    "en": "What explains LaNiO3's high OER activity in this work?"
+   },
+   "opcoes": [
+    {
+     "pt": "Reconstrução extensa da superfície",
+     "en": "Extensive surface reconstruction"
+    },
+    {
+     "pt": "Fases secundárias com Ni2+",
+     "en": "Ni2+ secondary phases"
+    },
+    {
+     "pt": "Adaptação limitada da superfície",
+     "en": "Limited surface adaptation"
     }
    ],
    "certa": 2,
    "explica": {
-    "pt": "Com poucos rótulos, as correções menos flexíveis ganham; os ensembles expressivos só passam na frente com mais dados.",
-    "en": "With few labels, low-flexibility corrections win; expressive ensembles only take over with more data."
-   }
-  },
-  {
-   "id": "10.1002/adma.75731",
-   "pergunta": {
-    "pt": "O que acendeu os éxcitons escuros na perovskita 2D, sem campo magnético?",
-    "en": "What brightened the dark excitons in the 2D perovskite, with no magnetic field?"
-   },
-   "opcoes": [
-    {
-     "pt": "Fluorar o espaçador orgânico",
-     "en": "Fluorinating the organic spacer"
-    },
-    {
-     "pt": "Aplicar pressão",
-     "en": "Applying pressure"
-    },
-    {
-     "pt": "Trocar o chumbo por estanho",
-     "en": "Swapping lead for tin"
-    }
-   ],
-   "certa": 0,
-   "explica": {
-    "pt": "Trocar PEA por 4-FPEA mistura estados escuros e brilhantes, como um campo interno.",
-    "en": "Swapping PEA for 4-FPEA mixes dark and bright states, like an internal field."
+    "pt": "Com fase pura e Ni3+, o material se mantém estável e se adapta pouco ao eletrólito.",
+    "en": "Phase-pure with Ni3+, the material stays stable and adapts little to the electrolyte."
    }
   }
  ]

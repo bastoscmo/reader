@@ -1,0 +1,498 @@
+{
+ "id": "10.1038/s41467-026-80998-4",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "acesso aberto",
+  "url": "https://doi.org/10.1038/s41467-026-80998-4",
+  "versao": "versão publicada"
+ },
+ "pt": {
+  "subtitulo": "Um COF β-cetoenamina com estilbeno dissulfonado e cobalto atomicamente disperso reduz a energia de ligação do éxciton e ativa peroximonossulfato via Co(IV)=O sob luz visível.",
+  "em_uma_frase": "Estender o esqueleto π-conjugado para separar espacialmente dois grupos sulfônicos fortalece o campo elétrico interno de um COF com Co de átomo único, baixa a energia de ligação aparente do éxciton para 14,60 meV e direciona a ativação de PMS para espécies Co(IV)=O altamente seletivas na degradação de poluentes.",
+  "numeros": [
+   {
+    "valor": "14,60 meV",
+    "rotulo": "energia de ligação do éxciton (PL em função da temperatura) no CoSA/DASD-COF, contra 28,46 e 43,09 meV nos análogos"
+   },
+   {
+    "valor": "57 mV",
+    "rotulo": "potencial de superfície sob luz medido por KPFM (27 e 38 mV nos análogos)"
+   },
+   {
+    "valor": "4,36 D",
+    "rotulo": "momento de dipolo calculado do DASD-COF (1,08 D no DABDA-COF, com grupos sulfônicos no mesmo anel)"
+   },
+   {
+    "valor": "0,75 min⁻¹",
+    "rotulo": "frequência de turnover (TOF) por sítio de Co na degradação de 4-clorofenol"
+   },
+   {
+    "valor": "96,97%",
+    "rotulo": "seletividade de Co(IV)=O na conversão PMSO → PMSO2"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "As <b>redes orgânicas covalentes</b> (COFs, do inglês covalent organic frameworks) são sólidos cristalinos porosos formados por blocos moleculares orgânicos unidos por ligações covalentes em arranjos periódicos, geralmente bidimensionais, que se empilham em camadas por interações π-π. A química reticular permite escolher os blocos de construção (monômeros com grupos aldeído, amina etc.) e, com isso, desenhar a topologia, o tamanho de poro e, de modo bem menos previsível, a estrutura eletrônica do material. Para fotocatálise, essa modularidade é atraente: cada monômero pode desempenhar um papel eletrônico distinto (doador ou aceitador de elétrons), e os poros oferecem acesso de reagentes a sítios ativos bem definidos. Um caso particular é o de COFs que ancoram <b>átomos metálicos isolados</b> (single-atom catalysts, SACs), em que cada átomo de metal coordenado à rede é, em princípio, um sítio catalítico idêntico, o que permite falar em atividade por sítio (frequência de turnover) com mais significado do que em nanopartículas.",
+     "Do ponto de vista físico, a fotoexcitação em um semicondutor orgânico não gera diretamente elétrons e buracos livres. A baixa constante dielétrica e a localização dos orbitais fazem com que o par elétron-buraco permaneça ligado pela atração coulombiana, formando um <b>éxciton</b> do tipo Frenkel ou de transferência de carga, com energia de ligação E_b tipicamente muito maior que a de semicondutores inorgânicos convencionais. Em uma imagem hidrogenoide simples, E_b escala com μ/ε², onde μ é a massa reduzida do par e ε a constante dielétrica efetiva; em sólidos orgânicos de baixa ε e bandas estreitas, E_b pode chegar a dezenas ou centenas de meV, bem acima da energia térmica k_BT ≈ 25 meV à temperatura ambiente. Enquanto o par permanece ligado, ele tende a recombinar (radiativamente, emitindo luz, ou não radiativamente) antes de chegar a um sítio catalítico. Por isso, a <b>dissociação de éxcitons</b> é frequentemente apontada como um gargalo da fotocatálise em polímeros conjugados e COFs.",
+     "Duas estratégias de engenharia molecular dominam a literatura citada pelos autores para facilitar essa dissociação. A primeira é a arquitetura <b>doador-aceitador (D-A)</b>: monômeros com níveis HOMO e LUMO escalonados fazem com que, no estado excitado, o elétron migre preferencialmente para a unidade aceitadora e o buraco permaneça na doadora, reduzindo a sobreposição entre as funções de onda e, portanto, a atração efetiva. A segunda é estender a <b>conjugação π</b>, deslocalizando os portadores e, em princípio, aumentando a blindagem e a mobilidade. Ambas são frequentemente descritas em termos de um <b>campo elétrico interno</b> (IEF, internal electric field), que nesse contexto é um conceito semiquantitativo associado à polarização intrínseca da rede (assimetria de carga entre unidades) e que favoreceria a separação de cargas.",
+     "O outro lado do problema é a química de tratamento de água. Os <b>processos oxidativos avançados</b> do tipo Fenton e 'Fenton-like' utilizam oxidantes como H2O2 ou o <b>peroximonossulfato</b> (PMS, HSO5⁻) ativados por metais de transição para gerar espécies reativas capazes de degradar micropoluentes orgânicos persistentes, como fenóis clorados, antibióticos e desreguladores endócrinos. Tradicionalmente, a ativação do PMS por cobalto foi associada a radicais (SO4•⁻, •OH), que são muito reativos, mas pouco seletivos: são consumidos por íons e matéria orgânica natural presentes na água real. Nos últimos anos, cresceu o interesse em vias <b>não radicalares</b>, como oxigênio singlete (1O2), transferência direta de elétrons e espécies <b>metal-oxo de alta valência</b>, como Co(IV)=O, que são eletrofílicas e atacam seletivamente poluentes ricos em elétrons, sendo menos sensíveis à matriz. A versão 'foto' desses processos (photo-Fenton-like) acopla um fotocatalisador ao ciclo redox do metal: elétrons fotogerados ajudam a manter o sítio metálico no estado adequado para ativar o oxidante.",
+     "O artigo de Fan et al. situa-se exatamente na interseção dessas duas linhas: usa ferramentas da física de éxcitons em semicondutores orgânicos (energia de ligação, separação de cargas, campos internos, tempos de vida de portadores) para explicar e otimizar um processo químico de ativação de oxidante em sítios de cobalto de átomo único, com foco em aplicação ambiental."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema enunciado pelos autores é que, em COFs com cobalto de átomo único (CoSA/COFs), o forte acoplamento coulombiano entre elétron e buraco fotogerados limita o fluxo de elétrons até os sítios de Co. Sem esse fluxo, a ativação do PMS é lenta e a formação de Co(IV)=O, a espécie oxidante que se deseja privilegiar, fica comprometida. Há, portanto, uma cadeia causal proposta: estrutura molecular da rede → polarização e campo interno → energia de ligação do éxciton → densidade e tempo de vida de portadores livres → densidade eletrônica no Co → adsorção e clivagem do PMS → seletividade para Co(IV)=O → cinética e seletividade de degradação.",
+     "Segundo o texto, as abordagens D-A convencionais geram uma polarização localizada que muitas vezes é insuficiente para vencer a energia de ligação do éxciton nesses materiais. As duas estratégias complementares (grupos fortemente retiradores de elétrons, que reforçam um efeito push-pull, e extensão da conjugação π) teriam sido exploradas de forma independente. A hipótese central do trabalho é que essas duas alavancas podem ser combinadas de maneira sinérgica: estender o esqueleto π para acomodar uma alta densidade de grupos ácido dissulfônico, mas de modo que esses grupos fiquem espacialmente separados, evitando que seus dipolos se cancelem.",
+     "A relevância prática é dupla. Em fotocatálise de forma geral, a dificuldade de separar cargas em materiais orgânicos é uma das razões pelas quais rendimentos quânticos aparentes permanecem baixos; uma regra de projeto molecular que reduza E_b de forma controlada teria valor além do tratamento de água. No contexto ambiental, sistemas não radicalares seletivos são desejáveis porque mantêm a eficiência em águas com íons, matéria orgânica natural e pH variável, condições em que processos baseados em radicais perdem desempenho. Além disso, o custo energético (energia elétrica por ordem de remoção, EE/O) e a estabilidade/lixiviação do metal são critérios decisivos para que qualquer catalisador saia da escala de béquer, e o artigo tenta abordar ambos.",
+     "Para um grupo de física computacional, o interesse do problema está em entender até que ponto descritores simples obtidos de cálculos (níveis HOMO/LUMO de monômeros, momento de dipolo, função trabalho, centro de banda d) conseguem antecipar tendências experimentais de dinâmica de portadores e reatividade, e quais são os limites dessa correspondência."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O trabalho é um exemplo de como a linguagem de éxcitons e campos internos está sendo usada como princípio de projeto em fotocatálise com materiais orgânicos cristalinos. A principal contribuição conceitual é a ideia de que a <b>geometria da distribuição dos grupos polares</b> importa tanto quanto sua quantidade: dois grupos sulfônicos no mesmo anel benzênico (monômero DABDA) produzem um dipolo calculado pequeno (1,08 D) por cancelamento vetorial, ao passo que os mesmos dois grupos distribuídos sobre um esqueleto de estilbeno (monômero DASD) produzem o maior dipolo da série (4,36 D). Essa observação é simples, mas traduz uma regra de projeto testável: maximizar polarização exige evitar simetrias que anulem os momentos locais, e a extensão π é uma maneira de 'abrir espaço' para isso sem destruir a planaridade.",
+     "Outro aspecto relevante é a tentativa de conectar, em um único sistema, várias medidas independentes de separação de cargas (E_b por fotoluminescência em função da temperatura, tempo de vida por TRPL, densidade de portadores por Mott-Schottky, densidade de carga superficial por fotocorrente transiente, potencial de superfície por KPFM sob luz e intensidade de campo interno pelo modelo de Kanata-Kito) com medidas químicas de rendimento de Co(IV)=O e cinética de degradação. A tendência é monotônica e consistente ao longo de todos esses indicadores para os três materiais, e há uma correlação linear entre a constante cinética normalizada e o rendimento de Co(IV)=O. Mesmo com as ressalvas discutidas adiante, esse tipo de conjunto coerente é o que permite começar a construir relações estrutura-propriedade-atividade em fotocatálise.",
+     "Para a comunidade de cálculo de materiais, o artigo também é instrutivo pelo que mostra e pelo que não mostra. Os cálculos DFT são usados como triagem (alinhamento de orbitais de fronteira, dipolos, planaridade, função trabalho) e como interpretação (PDOS do Co, centro de banda d dependente de spin, COHP da ligação Co-O, perfis de energia livre). Há um espaço claro para cálculos mais rigorosos de propriedades excitônicas (por exemplo, GW-BSE ou TDDFT em modelos periódicos ou fragmentos maiores, com blindagem dielétrica explícita), que poderiam testar diretamente a afirmação de que o campo interno reduz E_b, e não apenas inferi-la de descritores de estado fundamental.",
+     "Por fim, o trabalho avança na direção de aplicação, com reator air-lift contínuo, ensaio de 50 L e avaliação de ciclo de vida. Isso não é comum em artigos que partem de uma motivação fotofísica e ajuda a dimensionar se ganhos de E_b de algumas dezenas de meV se traduzem em vantagens operacionais."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Desenho molecular e triagem teórica.</b> Os três COFs compartilham o mesmo monômero aldeído, o 1,3,5-triformilfloroglucinol (TFP), e diferem na diamina sulfonada: ácido 2,5-diaminobenzenossulfônico (DABA, um grupo sulfônico), ácido 2,5-diaminobenzeno-1,4-dissulfônico (DABDA, dois grupos no mesmo anel) e ácido 4,4'-diaminoestilbeno-2,2'-dissulfônico (DASD, dois grupos sobre um esqueleto de estilbeno, mais estendido). A condensação de Schiff seguida de tautomerização enol-ceto produz a ligação <b>β-cetoenamina</b>, conhecida por conferir estabilidade química. Por DFT, os autores calcularam níveis HOMO e LUMO dos monômeros e verificaram que ambos os níveis do TFP ficam abaixo dos das aminas, configurando alinhamento escalonado, com TFP como aceitador e as diaminas como doadoras. Nos fragmentos de COF, o HOMO se distribui sobre o esqueleto conjugado e o LUMO se localiza sobretudo nos grupos sulfônicos, o que é lido como separação espacial de densidade típica de sistemas D-A. O DASD-COF mostra o menor gap calculado.",
+     "Em seguida, foram calculados potencial eletrostático (ESP), momento de dipolo, desvio de planaridade e função trabalho. As regiões de ESP negativo concentram-se nas ligações β-cetoenamina e nos grupos sulfônicos, que atuariam como 'sumidouros' de elétrons. No DASD-COF, uma unidade doadora estaria ligada a quatro unidades aceitadoras (dois anéis β-cetoenamina e os dois grupos sulfônicos), o que os autores chamam de <b>rede de transferência de carga de quatro canais</b>. Os momentos de dipolo calculados são 3,01 D (DABA-COF), 1,08 D (DABDA-COF) e 4,36 D (DASD-COF), além de 3,42 D para um modelo auxiliar com esqueleto de estilbeno monossulfonado (denominado DASA-COF). Os desvios máximos de coplanaridade das geometrias otimizadas são 0,096°, 3,949° e 0,732° para DABA, DABDA e DASD, e as funções trabalho são 5,71, 5,90 e 5,33 eV, respectivamente, sendo o menor valor no DASD-COF. É importante notar que o texto principal não informa código, funcional, base ou tratamento de dispersão e solvatação; os cálculos foram realizados com apoio de um serviço externo, segundo os agradecimentos, e os detalhes estariam no material suplementar.",
+     "<b>Síntese.</b> Os COFs foram preparados por <b>polimerização interfacial líquido-líquido</b>: TFP (0,1 mmol) dissolvido em 20 mL de ácido octanoico foi gotejado sobre 30 mL de solução aquosa da diamina (0,15 mmol), e o sistema ficou em repouso por 14 dias a 40 °C (DASD e DABDA) ou 25 °C (DABA). A fase aquosa foi dialisada por 72 h (corte de 30.000 Da) e liofilizada, resultando em sólidos esponjosos vermelhos. Os rendimentos foram 94,86% (DABA-COF) e 92,70% (DASD-COF), mas apenas 10,04% para DABDA-COF, atribuído a impedimento estérico entre os grupos sulfônicos vizinhos. O cobalto foi incorporado por impregnação: 50 mg de COF em etanol/água (1:1) com 5 mL de Co(NO3)2·6H2O a 6,78 mM (DABA, DABDA) ou 13,56 mM (DASD), agitação por 24 h, lavagem e secagem a vácuo a 60 °C.",
+     "<b>Caracterização estrutural.</b> FTIR mostra bandas de O=S=O (~1478, ~1076 e ~1018 cm⁻¹) e o surgimento de bandas de C=C (~1573 cm⁻¹) e C-N (~1235 cm⁻¹) após a polimerização. RMN de 13C em estado sólido (CP/MAS) exibe ressonâncias em ~180 ppm (carbonila) e ~147 ppm (β-cetoenamina). A difração de raios X de pó (PXRD) mostra a reflexão (100) em ~4,72°, ~4,65° e ~3,28° (2θ) e a reflexão (001) de empilhamento π-π em ~26,67°, ~26,55° e ~25,32° para DABA, DABDA e DASD. Para o DASD-COF, um refinamento com empilhamento AA reproduz o padrão com Rwp = 2,27% e Rp = 1,61% e célula a = b = 34,87 Å, c = 3,68 Å, γ = 120°. O DABDA-COF apresenta reflexão de baixo ângulo fraca e larga, ou seja, cristalinidade bem inferior. As áreas BET são 125,28 (DASD), 95,35 (DABA) e 79,37 m² g⁻¹ (DABDA), caindo para 92,47, 67,05 e 50,64 m² g⁻¹ após a incorporação de Co. A TGA indica estabilidade até ~300 °C para DABA- e DASD-COF e perda de massa a partir de ~230 °C para DABDA-COF.",
+     "<b>Prova de átomo único.</b> Os teores de Co por ICP-MS/XPS são semelhantes: 0,79 wt% (DABA), 0,87 wt% (DABDA) e 0,82 wt% (DASD), o que permite comparar os materiais com densidade de sítios parecida. A microscopia AC-HAADF-STEM mostra pontos brilhantes isolados; não há picos de nanopartículas de Co no PXRD; o mapeamento EDS é homogêneo. No XPS, o O 1s é deconvoluído em Co-O (536,08 eV), S-O (533,28 eV) e C=O (531,68 eV), e o Co 2p (780,24 e 796,52 eV) é compatível com Co(II); no DASD-COF os picos de Co 2p deslocam-se levemente para menor energia de ligação, interpretado como maior densidade eletrônica no Co. O XANES da borda K do Co assemelha-se ao do CoO (Co²⁺). O EXAFS em espaço R mostra o pico de Co-O em ~1,65 Å e ausência do espalhamento Co-Co em ~2,17 Å; a transformada wavelet confirma a ausência de sinal Co-Co. O ajuste quantitativo fornece número de coordenação ~2,0 e distância média Co-O de 2,06 Å.",
+     "<b>Ensaios catalíticos.</b> Em um béquer de 100 mL a 25 ± 2 °C, 5 mg de catalisador (0,1 g L⁻¹) foram dispersos em 50 mL de solução do poluente (10 mg L⁻¹), agitados 30 min no escuro para equilíbrio de adsorção; em seguida adicionou-se PMS (1,0 mM) e ligou-se uma lâmpada de xenônio de 300 W com filtro λ ≥ 420 nm, a 100 mW cm⁻². As alíquotas foram extintas com metanol, filtradas e analisadas por HPLC. As métricas incluem constante aparente de pseudo-primeira ordem, constante normalizada pela dose (k-value, em min⁻¹ M⁻¹), TOF por sítio de Co, rendimento quântico aparente (AQY) baseado no consumo de PMS, consumo de PMS, remoção de carbono orgânico total (TOC) e energia elétrica por ordem (EE/O).",
+     "<b>Identificação das espécies reativas.</b> O mecanismo foi investigado por um conjunto de técnicas típicas da área: envenenamento com KSCN (bloqueia sítios metálicos); supressores seletivos (TBA para •OH, CHCl3 para O2•⁻, metanol para SO4•⁻ e •OH, NaN3 para 1O2, PMSO para espécies metal-oxo); EPR com captores de spin (incluindo TEMP para 1O2); troca de H2O por D2O, que alonga o tempo de vida do 1O2 de ~3,7 μs para ~68 μs; a sonda PMSO → PMSO2 por transferência de átomo de oxigênio, cuja razão η = ΔPMSO2/ΔPMSO quantifica a contribuição metal-oxo; marcação isotópica com H2 18O, explorando a troca de oxigênio entre Co(IV)=O e a água, detectada por LC-MS; e espectroscopia Raman in situ e resolvida no tempo, buscando a banda de Co(IV)=O em ~571 cm⁻¹.",
+     "<b>Fotofísica e campo interno.</b> As propriedades ópticas e de portadores foram medidas por UV-vis de refletância difusa com gráfico de Tauc (gap óptico), análise de Mott-Schottky a 1000 Hz combinada com espectros de banda de valência por XPS (posições de bandas e densidade de portadores N_D a partir da inclinação 1/C² versus potencial), fotoluminescência estacionária e resolvida no tempo (TRPL), e <b>PL em função da temperatura</b> entre 80 e 280 K. Nesse último experimento, a queda da intensidade integrada com T é tipicamente ajustada por uma lei do tipo Arrhenius, I(T) = I0/[1 + A·exp(−E_b/k_BT)], da qual se extrai uma energia de ativação identificada com E_b (os autores relatam R² de 0,9908 a 0,9958 nos ajustes). A densidade de carga superficial foi estimada pela integral temporal da fotocorrente transiente, o potencial de superfície foi medido por <b>KPFM</b> com iluminação in situ, e a intensidade relativa do campo interno foi calculada pelo modelo de Kanata-Kito, que combina potencial de superfície e densidade de carga superficial (proporcional, em sua forma usual, a √(V_s·ρ)). Também foram feitas medidas de impedância, fotocorrente, potencial de circuito aberto e cronoamperometria com injeção de PMS.",
+     "<b>Cálculos de mecanismo.</b> Para os três CoSA/COFs foram construídos modelos estruturais e calculadas a PDOS dos orbitais 3d do Co com polarização de spin, os centros de banda d para spin α e β, as configurações de adsorção do PMS (coordenação pelo Oβ ao Co), energias de adsorção, diferença de densidade de carga, COHP/ICOHP da ligação Co-Oβ e perfis de energia livre de Gibbs para as vias PMS → *SO5 → *O (Co(IV)=O) e para a formação de 1O2 por desproporcionamento de SO5•⁻. A interpretação usa o modelo de Newns-Anderson-Grimley: centro de banda d mais próximo do nível de Fermi implica antiligantes menos ocupados e adsorção mais forte.",
+     "<b>Testes de aplicação.</b> Incluem estabilidade em matrizes (íons inorgânicos, matéria orgânica natural, águas reais), faixa de pH 3–11, lixiviação de Co, dez ciclos de reúso com caracterização pós-reação (XRD, FTIR, AC-HAADF-STEM), identificação de intermediários por HPLC-MS guiada por índices de reatividade calculados por DFT para o 4-CP, toxicidade prevista por QSAR (programa ECOSAR), um reator air-lift de circulação interna (ALICR, 1 L) com o catalisador imobilizado em esferas cerâmicas de alumina recobertas por hidrogel, operando em fluxo contínuo a 10 mL min⁻¹, um tanque de 50 L com o catalisador suportado em esponjas de poliuretano (2 g de catalisador com Nafion), ensaio de fitotoxicidade com sementes de trigo e avaliação de ciclo de vida com 18 categorias de impacto."
+    ],
+    "itens": [
+     {
+      "nome": "Monômeros e ligação",
+      "detalhe": "TFP (aceitador) + DABA, DABDA ou DASD (doadores sulfonados); ligação β-cetoenamina por condensação de Schiff e tautomerização enol-ceto."
+     },
+     {
+      "nome": "Síntese interfacial",
+      "detalhe": "Ácido octanoico/água, 14 dias a 40 °C (DASD, DABDA) ou 25 °C (DABA); diálise 72 h (MWCO 30 kDa) e liofilização. Co por impregnação com Co(NO3)2 (6,78 ou 13,56 mM)."
+     },
+     {
+      "nome": "Triagem por DFT",
+      "detalhe": "HOMO/LUMO de monômeros, ESP, dipolos (3,01/1,08/4,36 D), planaridade (0,096°/3,949°/0,732°), função trabalho (5,71/5,90/5,33 eV). Código e funcional não informados no texto principal."
+     },
+     {
+      "nome": "Estrutura e átomo único",
+      "detalhe": "FTIR, RMN 13C CP/MAS, PXRD com refinamento AA (Rwp 2,27%), BET (N2 a 77 K), TGA, SEM/TEM/HR-TEM, AC-HAADF-STEM, XPS, XANES/EXAFS (SSRF, Demeter) e transformada wavelet."
+     },
+     {
+      "nome": "Fotofísica",
+      "detalhe": "UV-vis DRS/Tauc, Mott-Schottky a 1000 Hz, PL e TRPL, PL de 80 a 280 K para E_b, fotocorrente transiente, KPFM sob luz, modelo de Kanata-Kito, EIS e OCP."
+     },
+     {
+      "nome": "Mecanismo químico",
+      "detalhe": "KSCN, TBA, CHCl3, MeOH, NaN3, PMSO; EPR (TEMP), D2O, sonda PMSO→PMSO2, H2 18O com LC-MS, Raman in situ (banda ~571 cm⁻¹)."
+     },
+     {
+      "nome": "Condições de reação",
+      "detalhe": "0,1 g L⁻¹ de catalisador, 1,0 mM de PMS, 10 mg L⁻¹ de poluente, pH inicial 7,04, 25 °C, Xe 300 W com λ ≥ 420 nm a 100 mW cm⁻²; triplicatas com desvio padrão."
+     },
+     {
+      "nome": "Escalonamento e sustentabilidade",
+      "detalhe": "ALICR de 1 L em fluxo de 10 mL min⁻¹ (12 h), tanque de 50 L com esponjas, efluente hospitalar real, fitotoxicidade em trigo, QSAR/ECOSAR e LCA com 18 categorias."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se insere em uma sequência de estudos que tratam efeitos excitônicos em COFs como alvo explícito de engenharia. Entre as referências citadas estão trabalhos sobre regulação computacional de efeitos excitônicos em COFs doador-aceitador (Qian et al., 2023), COFs com conjugação sp² ponteada por tiadiazol e energia de ligação de éxciton reduzida (Fu et al., 2024), extensão π em polímeros microporosos conjugados para modular efeitos excitônicos (Meng et al., 2023) e, mais diretamente, um estudo sobre comportamento excitônico em COFs de átomo único para degradação photo-Fenton-like (Zhu et al., 2025). O presente artigo se apresenta como o passo seguinte: em vez de usar apenas D-A, apenas grupos retiradores ou apenas extensão π, combina as três ideias em um mesmo monômero.",
+     "No lado químico, o artigo dialoga com a literatura de catalisadores de átomo único para reações Fenton-like baseadas em PMS e com o debate sobre vias não radicalares. Estudos citados exploram, por exemplo, pares axiais Co-O-Cu para favorecer Co(IV)=O (Chen et al., 2025), a formação de espécies cobalto-oxo de alta valência usando água como fonte de oxigênio (Su et al., 2025) e a seletividade de oxidantes não radicalares frente a poluentes ricos em elétrons. O uso combinado de PMSO como sonda, marcação com 18O e Raman in situ segue o conjunto de evidências que a comunidade passou a exigir para atribuir reatividade a espécies metal-oxo, já que o uso isolado de supressores químicos é sabidamente ambíguo.",
+     "Em termos de desempenho, os autores comparam o TOF de 0,75 min⁻¹ com uma tabela de catalisadores photo-Fenton-like da literatura (incluindo sistemas de Fe e Co de átomo único em nitreto de carbono, TiO2 e outros COFs) e afirmam superar a maioria em até 7,66 vezes; a constante normalizada (52,85 min⁻¹ M⁻¹) superaria os pares em 4,09 vezes, e a EE/O seria 5,70 vezes menor do que a do melhor sistema de referência. Essas comparações devem ser lidas com cuidado, porque condições de iluminação, dose de oxidante, concentração de catalisador e definição de TOF variam entre trabalhos; ainda assim, posicionam o material entre os mais ativos por sítio no conjunto compilado pelos autores.",
+     "Do ponto de vista metodológico, o artigo é representativo de uma tendência em química ambiental de materiais: forte apoio em caracterização avançada (síncrotron, microscopia corrigida por aberração), DFT usado de forma qualitativa e descritiva, e uma narrativa que liga propriedades fotofísicas a desempenho via medidas eletroquímicas em pó. Para quem trabalha com teoria de éxcitons, a ponte entre essas medidas e grandezas bem definidas (como E_b de um éxciton ligado em um cristal com blindagem dielétrica) é justamente o ponto em que há mais espaço para contribuição."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>O DASD-COF combina polarização alta e planaridade.</b> A previsão teórica central se confirma qualitativamente nas medidas: o material com estilbeno dissulfonado tem o maior dipolo calculado (4,36 D), a menor função trabalho (5,33 eV), um gap calculado reduzido e permanece quase plano (desvio máximo de 0,732°). Experimentalmente, é cristalino (empilhamento AA com espaçamento intercamadas de 0,37 nm observado por HR-TEM), tem a maior área BET e a melhor estabilidade térmica entre os três, enquanto o DABDA-COF, com os dois grupos sulfônicos no mesmo anel, tem baixo rendimento, cristalinidade pobre e menor estabilidade.",
+     "<b>Cobalto atomicamente disperso com coordenação de oxigênio.</b> As evidências de STEM, EXAFS (ausência de Co-Co, número de coordenação ~2,0, Co-O de 2,06 Å) e XANES (semelhante a CoO) indicam Co(II) isolado ligado a oxigênios da rede, com teores de Co comparáveis (0,79–0,87 wt%). A ligeira diminuição da energia de ligação do Co 2p no DASD-COF é interpretada como maior densidade eletrônica no metal.",
+     "<b>Separação de cargas melhora de forma monotônica DABDA < DABA < DASD.</b> O gap óptico cai de 2,63 eV (CoSA/DABDA-COF) para 2,11 eV (CoSA/DABA-COF) e 1,93 eV (CoSA/DASD-COF). A densidade de portadores por Mott-Schottky sobe de 3,04 × 10²¹ para 5,46 × 10²¹ e 13,31 × 10²¹ cm⁻³. A PL estacionária é mais fraca no DASD-COF, e o tempo de vida médio por TRPL aumenta de 0,78 ns para 2,12 ns e 4,54 ns. A energia de ligação extraída da PL em função da temperatura cai de 43,09 meV para 28,46 meV e 14,60 meV, valor este abaixo de k_BT à temperatura ambiente. A densidade de carga superficial é 4,18, 9,76 e 21,35 μC cm⁻², o potencial de superfície por KPFM sob luz é 27, 38 e 57 mV, e o campo interno pelo modelo de Kanata-Kito é 3,12 vezes (DABA) e 5,75 vezes (DASD) maior que o do DABDA. O DASD-COF também apresenta a menor resistência de transferência de carga e a maior fotocorrente.",
+     "<b>Atividade e eficiência.</b> Com 4-CP, as constantes aparentes são 0,5285 min⁻¹ (DASD), 0,1318 min⁻¹ (DABA) e 0,0568 min⁻¹ (DABDA), isto é, 4,01 e 9,30 vezes maiores para o DASD; a degradação completa de 4-CP (10 mg L⁻¹) ocorre em 7 min. Os autores argumentam que a área superficial, apenas 1,38 e 1,83 vezes maior, não explica essa diferença. Para SMX, BPA e CIP as constantes são 0,6273, 0,4429 e 0,9261 min⁻¹. O AQY baseado no consumo de PMS é 0,45%, contra 0,27% e 0,18%. O consumo de PMS em 10 min é 72,56% (contra 38,65% e 22,75%) e a remoção de TOC atinge 81,55% em 10 min. Sem catalisador, a remoção fica abaixo de 5%; no escuro, o CoSA/DASD-COF com PMS já remove 69,86% do 4-CP em 10 min, de modo que a luz acelera substancialmente, mas não cria do zero, a atividade.",
+     "<b>Co(IV)=O é a espécie dominante.</b> O KSCN suprime fortemente a reação, indicando os sítios de Co como ativos. TBA e CHCl3 têm efeito desprezível e o efeito do metanol é interpretado como pouco compatível com SO4•⁻ dominante; EPR e sondas não mostram radicais. NaN3, EPR com TEMP e o efeito do D2O indicam uma contribuição menor de 1O2. O PMSO inibe completamente a degradação; a conversão PMSO → PMSO2 atinge η = 96,97% no DASD-COF (462,05 μM de PMSO convertidos em 448,08 μM de PMSO2), contra 80,12% e 65,89% nos análogos. A marcação com 18O mostra incorporação de oxigênio da água no produto, e o Raman in situ mostra a banda em 571 cm⁻¹, que cresce sob luz e desaparece quando o 4-CP é adicionado. A contribuição estimada é de 92,82% de Co(IV)=O e 7,18% de 1O2; o DASD-COF gera 0,45 mM de Co(IV)=O, 3,02 e 7,88 vezes mais que os análogos, e a constante normalizada correlaciona-se linearmente com esse rendimento.",
+     "<b>DFT da ativação do PMS.</b> Os centros de banda d do Co no CoSA/DASD-COF sobem para −1,65 eV (spin α) e 0,28 eV (spin β) e, após adsorção de PMS, para −0,58 eV, o mais próximo do nível de Fermi entre os três. A energia de adsorção do PMS é −3,34 eV, a ICOHP de Co-Oβ é −1,30 eV (contra −1,05 e −1,22 eV) e a ligação Co-O é mais curta (1,84 Å). A energia total liberada na via até *O (Co(IV)=O) é 5,27 eV no DASD, contra 2,65 eV e 4,26 eV, e a via de 1O2 é menos favorecida (−1,22 eV). A cronoamperometria com injeção de PMS mostra um salto de corrente de 10,47 μA, contra 3,76 e 7,81 μA, em acordo qualitativo com a maior transferência de elétrons prevista.",
+     "<b>Seletividade, robustez e aplicação.</b> Entre 18 poluentes, os que possuem grupos doadores de elétrons (−OH, −NH2) são degradados rapidamente, e os que têm grupos retiradores reagem muito mais devagar, em acordo com a natureza eletrofílica do Co(IV)=O e racionalizado por energias de HOMO dos poluentes. A remoção de 4-CP permanece acima de 87,36% na faixa de pH 3–11, acima de 90,78% após 10 ciclos, e a lixiviação de Co é ~6,92 μg L⁻¹ (abaixo do limite de 50 μg L⁻¹ da US EPA citado). A EE/O mínima, 3,59 kWh L⁻¹, ocorre em 1 mM de PMS. No reator air-lift, a remoção de 4-CP fica em ~95% por 12 h; com efluente hospitalar real a remoção de TOC chega a 54,60% em 10 h. No tanque de 50 L, a remoção de antibióticos supera 90% em 10 ciclos, com lixiviação de 32,10 μg L⁻¹ e remoção de TOC de 61,85% em 10 h. A toxicidade prevista dos intermediários diminui ao longo da degradação."
+    ],
+    "itens": [
+     {
+      "nome": "Energia de ligação do éxciton",
+      "detalhe": "43,09 → 28,46 → 14,60 meV (DABDA → DABA → DASD), da PL entre 80 e 280 K (Fig. 4d)."
+     },
+     {
+      "nome": "Campo interno",
+      "detalhe": "KPFM sob luz: 27, 38 e 57 mV; carga superficial 4,18/9,76/21,35 μC cm⁻²; IEF 3,12× e 5,75× o do DABDA (Kanata-Kito)."
+     },
+     {
+      "nome": "Portadores",
+      "detalhe": "Tempo de vida médio 0,78/2,12/4,54 ns; N_D 3,04/5,46/13,31 × 10²¹ cm⁻³; gap óptico 2,63/2,11/1,93 eV."
+     },
+     {
+      "nome": "Cinética",
+      "detalhe": "k(4-CP) 0,5285 min⁻¹, 4,01× e 9,30× os análogos; TOF 0,75 min⁻¹; k normalizado 52,85 min⁻¹ M⁻¹; AQY 0,45%."
+     },
+     {
+      "nome": "Espécie reativa",
+      "detalhe": "Seletividade PMSO→PMSO2 de 96,97%; Raman 571 cm⁻¹; 18O da água; 92,82% Co(IV)=O e 7,18% 1O2."
+     },
+     {
+      "nome": "DFT",
+      "detalhe": "E_ads(PMS) −3,34 eV; ICOHP Co-Oβ −1,30 eV; centro de banda d após adsorção −0,58 eV; energia liberada até *O 5,27 eV."
+     },
+     {
+      "nome": "Aplicação",
+      "detalhe": "≥ 87,36% de remoção em pH 3–11; > 90,78% após 10 ciclos; ~95% em 12 h no ALICR; > 90% em 10 ciclos no tanque de 50 L."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que integrar grupos ácido dissulfônico retiradores de elétrons a um esqueleto π-conjugado estendido de estilbeno constrói um campo elétrico interno pronunciado no CoSA/DASD-COF. Esse campo reduziria a energia de ligação do éxciton, promovendo dissociação rápida, separação direcional de cargas e portadores de vida mais longa, que enriquecem a densidade eletrônica nos sítios de cobalto e reforçam a adsorção do PMS.",
+     "Como consequência química, o sistema CoSA/DASD-COF/PMS/luz visível opera majoritariamente por uma via não radicalar mediada por Co(IV)=O, com alta seletividade para poluentes ricos em elétrons, baixa sensibilidade à matriz aquosa, alta atividade intrínseca (TOF) e mineralização substancial. A espécie 1O2 tem papel secundário.",
+     "No plano aplicado, o catalisador mantém desempenho em reator air-lift contínuo e em escala de 50 L, com lixiviação de Co controlada, redução de toxicidade prevista dos intermediários e perfil de ciclo de vida mais favorável do que os análogos. Os autores apresentam o conjunto como um paradigma de projeto, a <b>engenharia de éxcitons</b> em fotocatalisadores de átomo único, potencialmente generalizável a outras reações fotocatalíticas.",
+     "Uma leitura equilibrada da conclusão é que o artigo estabelece uma correlação forte e consistente, em três materiais, entre o desenho molecular, um conjunto de indicadores de separação de cargas e a produção de Co(IV)=O. A afirmação causal específica, de que é a redução de E_b pelo campo interno que governa a atividade, é plausível e bem apoiada pela coerência dos dados, mas não é isolada experimentalmente de outros fatores que variam junto com o monômero."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>O que é medido como E_b.</b> A energia extraída da queda da PL com a temperatura é uma energia de ativação do processo que suprime a emissão. Ela coincide com a energia de ligação do éxciton apenas se o canal dominante de supressão for a dissociação térmica do éxciton; ativação de armadilhas, migração para centros não radiativos ou mudanças na distribuição de estados podem produzir a mesma forma funcional. Além disso, a presença do cobalto, que pode atuar como centro de extinção, varia de material para material. Valores de 14–43 meV são também baixos em comparação com o que se costuma esperar para COFs com camadas fracamente acopladas, o que reforça a cautela ao interpretá-los como E_b intrínseca. Medidas complementares (por exemplo, espectroscopia de absorção transiente ou dependência com o campo aplicado) ou cálculos excitônicos explícitos ajudariam a ancorar essa grandeza.",
+     "<b>Campo interno como conceito semiquantitativo.</b> O 'IEF' é inferido de dipolos calculados em modelos, de potencial de superfície por KPFM, de densidade de carga por fotocorrente integrada e de um modelo (Kanata-Kito) que fornece apenas razões relativas. Esses indicadores medem coisas diferentes e todos podem depender de morfologia, espessura do filme, contato elétrico e cristalinidade. Os dipolos de 1–4 D referem-se a fragmentos ou células modelo; em um cristal periódico, a noção de dipolo da célula depende da escolha da célula e da polarização de Berry, e o elo entre esse número e um campo que atua sobre um éxciton não é estabelecido quantitativamente.",
+     "<b>Variáveis correlacionadas.</b> Os três materiais diferem não só em polarização, mas também em cristalinidade (o DABDA-COF é pouco ordenado), área superficial, rendimento, estabilidade e até temperatura de síntese (25 °C para DABA) e concentração da solução de Co usada na impregnação (o dobro para DASD). Os autores tratam o efeito da área superficial, mas a cristalinidade e a qualidade do empilhamento afetam diretamente transporte e recombinação e poderiam explicar parte das tendências de PL, TRPL e fotocorrente. Com apenas três pontos, a separação entre causas é limitada.",
+     "<b>Métricas eletroquímicas em pós.</b> A densidade de portadores por Mott-Schottky de ~10²² cm⁻³ é muito alta para um semicondutor orgânico poroso, e a análise de Mott-Schottky em eletrodos de pó depende de hipóteses (área efetiva, constante dielétrica, ausência de estados de superfície) que raramente são satisfeitas; o mais seguro é ler esses números como tendência relativa. O mesmo vale para a carga superficial obtida da fotocorrente.",
+     "<b>Cálculos.</b> O texto principal não informa código, funcional, correção de Hubbard para o Co, tratamento de spin, dispersão, solvatação ou tamanho dos modelos; também usa um modelo auxiliar (DASA-COF) cuja relação com o material real não é totalmente clara. Energias de adsorção de PMS da ordem de −3 eV e energias liberadas de vários eV em perfis de Gibbs sem solvente explícito e sem potencial aplicado devem ser vistas como tendências. Nenhum cálculo trata o estado excitado ou o efeito do campo sobre E_b diretamente.",
+     "<b>Consistência interna e métricas de engenharia.</b> Há pequenas inconsistências a conferir no suplementar: os poluentes 'de teste' são descritos ora como portadores de grupos fortemente retiradores, ora como ricos em elétrons; a utilização de PMS é dada como 70,24% no texto, enquanto a figura mostra outro valor; e a EE/O é reportada em kWh L⁻¹, unidade incomum (em geral usa-se kWh m⁻³ por ordem), o que pode mudar a leitura da vantagem energética. O AQY de 0,45% é baixo em termos absolutos, a atividade no escuro (69,86% em 10 min) é substancial, e comparações de TOF com a literatura misturam condições distintas. Nos testes de escala, a lixiviação de Co no tanque de 50 L (32,10 μg L⁻¹) é bem maior que em béquer, e a estabilidade de longo prazo foi avaliada por horas, não meses."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para o projeto de fotocatalisadores orgânicos, a mensagem mais transferível é que a <b>disposição espacial</b> dos grupos polares sobre um esqueleto conjugado plano é uma variável de projeto tão relevante quanto a força retiradora dos grupos. Dois grupos sulfônicos em posições que cancelam dipolos podem piorar o material em relação a um único grupo, enquanto o mesmo número de grupos sobre um ligante mais longo e plano pode ampliar a polarização sem sacrificar a conjugação. Essa regra é facilmente testável com outras famílias de ligantes (bifenilas, naftalenos, ligantes vinileno) e outros grupos retiradores.",
+     "Para a física computacional de materiais, o trabalho expõe uma lacuna clara entre os descritores usados (dipolo de fragmento, função trabalho, gap HOMO-LUMO) e as grandezas que realmente se quer prever. Cálculos de estrutura eletrônica periódicos com funcionais híbridos ou GW, seguidos de Bethe-Salpeter, poderiam fornecer energias de ligação de éxcitons, caráter de transferência de carga e localização eletrônica-buraco nos três COFs, inclusive com e sem Co, e verificar se a ordem experimental 43 > 28 > 15 meV se reproduz. Também seria valioso calcular a polarização macroscópica (fase de Berry) ou o potencial eletrostático médio ao longo das camadas, em vez de dipolos de modelos isolados, e investigar como o empilhamento AA versus deslocado altera tanto E_b quanto o transporte entre camadas. Fluxos de alta vazão com ML poderiam usar esses descritores para triagem de ligantes.",
+     "Para a química de tratamento de água, o artigo reforça a tendência de buscar vias não radicalares seletivas e de comprovar espécies metal-oxo com evidências múltiplas (sonda PMSO com balanço de massa, 18O, Raman in situ). Ao mesmo tempo, mostra que a alavanca fotofísica pode ser usada para aumentar a fração de PMS convertida em Co(IV)=O, melhorando a eficiência de uso do oxidante, que é um custo operacional importante. Os resultados em reator contínuo e em 50 L sugerem que o conceito é compatível com imobilização, mas a lixiviação e a estabilidade em longo prazo precisarão de estudos de maior duração.",
+     "De modo mais amplo, o trabalho ilustra como conceitos de física de éxcitons estão migrando para a catálise ambiental. Para que essa migração produza regras de projeto robustas, a área precisará de medidas mais diretas de dissociação de éxcitons (espectroscopias ultrarrápidas, dependência com campo), de padronização de métricas como AQY e EE/O e de cálculos de estado excitado em modelos realistas. Este artigo oferece um conjunto de três materiais bem caracterizados e uma hipótese clara, o que o torna um bom caso de teste para esse tipo de esforço conjunto entre teoria e experimento."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "COF",
+    "def": "Rede orgânica covalente: sólido cristalino poroso de blocos orgânicos unidos covalentemente em arranjo periódico."
+   },
+   {
+    "termo": "Catalisador de átomo único (SAC)",
+    "def": "Catalisador em que átomos metálicos isolados, coordenados ao suporte, são os sítios ativos."
+   },
+   {
+    "termo": "Energia de ligação do éxciton (E_b)",
+    "def": "Energia necessária para separar o par elétron-buraco ligado em portadores livres."
+   },
+   {
+    "termo": "Campo elétrico interno (IEF)",
+    "def": "Campo associado à polarização intrínseca do material, invocado para explicar a separação de cargas fotogeradas."
+   },
+   {
+    "termo": "Peroximonossulfato (PMS)",
+    "def": "Oxidante HSO5⁻ ativado por metais ou luz para gerar espécies reativas em processos oxidativos avançados."
+   },
+   {
+    "termo": "Co(IV)=O",
+    "def": "Espécie cobalto-oxo de alta valência, eletrofílica, que oxida seletivamente compostos ricos em elétrons por transferência de oxigênio ou elétrons."
+   },
+   {
+    "termo": "KPFM",
+    "def": "Microscopia de força por sonda Kelvin: mede o potencial de superfície local; sob luz, revela o fotopotencial."
+   },
+   {
+    "termo": "Modelo de Kanata-Kito",
+    "def": "Relação que estima a intensidade relativa do campo interno a partir do potencial de superfície e da densidade de carga superficial."
+   },
+   {
+    "termo": "Centro de banda d",
+    "def": "Energia média da densidade de estados d do metal; quanto mais próximo do nível de Fermi, em geral mais forte a adsorção."
+   },
+   {
+    "termo": "TOF",
+    "def": "Frequência de turnover: número de eventos catalíticos por sítio ativo por unidade de tempo."
+   }
+  ],
+  "perguntas": [
+   "A energia de ativação obtida da PL em função da temperatura pode ser identificada com a energia de ligação do éxciton nesses materiais? Que experimento ou cálculo distinguiria dissociação de éxciton de ativação de armadilhas?",
+   "Como a diferença de cristalinidade e empilhamento entre os três COFs afeta a interpretação das tendências de TRPL, fotocorrente e E_b? É possível separar esse efeito do efeito de polarização?",
+   "Que tipo de cálculo (GW-BSE periódico, TDDFT em fragmentos, polarização de Berry) seria o mais informativo para testar a hipótese de que o campo interno reduz E_b, e qual tamanho de modelo seria necessário?",
+   "Dipolos de fragmentos isolados são bons descritores para COFs periódicos em camadas? Como definir o 'campo interno' de forma que seja comparável entre teoria e KPFM?",
+   "Dado que a atividade no escuro já é alta, qual parcela da melhora é realmente fotoinduzida, e como o AQY de 0,45% se compara a outras rotas de ativação de PMS?",
+   "A regra 'separar espacialmente grupos polares sobre um esqueleto π estendido e plano' é generalizável? Que famílias de ligantes você testaria primeiro em uma triagem computacional?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A β-ketoenamine COF with a disulfonated stilbene and atomically dispersed cobalt lowers the exciton binding energy and activates peroxymonosulfate via Co(IV)=O under visible light.",
+  "em_uma_frase": "Extending the π-conjugated backbone to spatially separate two sulfonic groups strengthens the internal electric field of a cobalt single-atom COF, lowers the apparent exciton binding energy to 14.60 meV, and steers PMS activation toward highly selective Co(IV)=O species for pollutant degradation.",
+  "numeros": [
+   {
+    "valor": "14.60 meV",
+    "rotulo": "exciton binding energy (temperature-dependent PL) of CoSA/DASD-COF, versus 28.46 and 43.09 meV for the analogues"
+   },
+   {
+    "valor": "57 mV",
+    "rotulo": "light-induced surface potential measured by KPFM (27 and 38 mV for the analogues)"
+   },
+   {
+    "valor": "4.36 D",
+    "rotulo": "computed dipole moment of DASD-COF (1.08 D for DABDA-COF, with both sulfonic groups on one ring)"
+   },
+   {
+    "valor": "0.75 min⁻¹",
+    "rotulo": "turnover frequency (TOF) per Co site for 4-chlorophenol degradation"
+   },
+   {
+    "valor": "96.97%",
+    "rotulo": "Co(IV)=O selectivity in the PMSO → PMSO2 conversion"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "<b>Covalent organic frameworks</b> (COFs) are porous crystalline solids built from organic molecular units joined by covalent bonds into periodic, usually two-dimensional, networks that stack into layers through π-π interactions. Reticular chemistry lets one choose the building blocks (monomers bearing aldehyde, amine and other groups) and thereby design the topology, the pore size and, far less predictably, the electronic structure of the material. For photocatalysis this modularity is attractive: each monomer can play a distinct electronic role (electron donor or acceptor), and the pores give reactants access to well-defined active sites. A particular case is that of COFs anchoring <b>isolated metal atoms</b> (single-atom catalysts, SACs), in which every metal atom coordinated to the framework is, in principle, an identical catalytic site, which makes per-site activity (turnover frequency) more meaningful than for nanoparticles.",
+     "From a physical standpoint, photoexcitation of an organic semiconductor does not directly create free electrons and holes. The low dielectric constant and orbital localization keep the electron-hole pair bound by Coulomb attraction, forming a Frenkel or charge-transfer <b>exciton</b> whose binding energy E_b is typically much larger than in conventional inorganic semiconductors. In a simple hydrogenic picture E_b scales as μ/ε², where μ is the reduced mass of the pair and ε the effective dielectric constant; in organic solids with low ε and narrow bands, E_b can reach tens or hundreds of meV, well above the thermal energy k_BT ≈ 25 meV at room temperature. While the pair remains bound, it tends to recombine (radiatively, emitting light, or non-radiatively) before it reaches a catalytic site. This is why <b>exciton dissociation</b> is often identified as a bottleneck for photocatalysis in conjugated polymers and COFs.",
+     "Two molecular-engineering strategies dominate the literature cited by the authors for easing this dissociation. The first is the <b>donor-acceptor (D-A)</b> architecture: monomers with staggered HOMO and LUMO levels make the electron move preferentially to the acceptor unit in the excited state while the hole stays on the donor, reducing wavefunction overlap and therefore the effective attraction. The second is to extend <b>π-conjugation</b>, delocalizing carriers and, in principle, increasing screening and mobility. Both are commonly described in terms of an <b>internal electric field</b> (IEF), which in this context is a semi-quantitative concept tied to the intrinsic polarization of the framework (charge asymmetry between units) that is thought to favour charge separation.",
+     "The other side of the problem is water-treatment chemistry. Fenton and Fenton-like <b>advanced oxidation processes</b> use oxidants such as H2O2 or <b>peroxymonosulfate</b> (PMS, HSO5⁻) activated by transition metals to generate reactive species capable of degrading persistent organic micropollutants such as chlorinated phenols, antibiotics and endocrine disruptors. Traditionally, Co-mediated PMS activation was associated with radicals (SO4•⁻, •OH), which are very reactive but poorly selective: they are scavenged by the ions and natural organic matter present in real water. In recent years there has been growing interest in <b>non-radical</b> pathways such as singlet oxygen (1O2), direct electron transfer and <b>high-valent metal-oxo</b> species such as Co(IV)=O, which are electrophilic, selectively attack electron-rich pollutants and are less sensitive to the matrix. The 'photo' version of these processes (photo-Fenton-like) couples a photocatalyst to the metal's redox cycle: photogenerated electrons help keep the metal site in the right state to activate the oxidant.",
+     "The paper by Fan et al. sits exactly at the intersection of these two lines: it uses tools from the physics of excitons in organic semiconductors (binding energy, charge separation, internal fields, carrier lifetimes) to explain and optimize a chemical process, oxidant activation at cobalt single-atom sites, with an environmental application in mind."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The problem stated by the authors is that, in cobalt single-atom COFs (CoSA/COFs), the strong Coulomb coupling between photogenerated electrons and holes limits the flow of electrons to the Co sites. Without that flow, PMS activation is slow and the formation of Co(IV)=O, the oxidizing species one wants to favour, is compromised. There is thus a proposed causal chain: molecular structure of the framework → polarization and internal field → exciton binding energy → density and lifetime of free carriers → electron density at Co → PMS adsorption and cleavage → selectivity toward Co(IV)=O → degradation kinetics and selectivity.",
+     "According to the text, conventional D-A approaches produce a localized polarization that is often insufficient to overcome the exciton binding energy in these materials. The two complementary strategies (strongly electron-withdrawing groups that reinforce a push-pull effect, and extension of π-conjugation) are said to have been explored independently. The central hypothesis of the work is that these two levers can be combined synergistically: extend the π backbone to accommodate a high density of disulfonic acid groups, but in such a way that these groups are spatially separated, preventing their dipoles from cancelling.",
+     "The practical relevance is twofold. In photocatalysis generally, the difficulty of separating charges in organic materials is one reason apparent quantum yields remain low; a molecular design rule that lowers E_b in a controlled way would have value beyond water treatment. In the environmental context, selective non-radical systems are desirable because they keep their efficiency in waters containing ions, natural organic matter and variable pH, conditions under which radical-based processes lose performance. In addition, the energy cost (electrical energy per order of removal, EE/O) and the stability and leaching of the metal are decisive criteria for any catalyst to leave the beaker scale, and the paper tries to address both.",
+     "For a computational physics group, the interest of the problem lies in understanding how far simple computed descriptors (monomer HOMO/LUMO levels, dipole moment, work function, d-band centre) can anticipate experimental trends in carrier dynamics and reactivity, and where that correspondence breaks down."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The work is an example of how the language of excitons and internal fields is being used as a design principle in photocatalysis with crystalline organic materials. The main conceptual contribution is the idea that the <b>geometry of the distribution of polar groups</b> matters as much as their number: two sulfonic groups on the same benzene ring (DABDA monomer) yield a small computed dipole (1.08 D) through vector cancellation, whereas the same two groups spread over a stilbene backbone (DASD monomer) give the largest dipole in the series (4.36 D). This observation is simple, but it translates into a testable design rule: maximizing polarization requires avoiding symmetries that cancel local moments, and π-extension is a way to 'make room' for this without destroying planarity.",
+     "Another relevant aspect is the attempt to connect, in a single system, several independent measures of charge separation (E_b from temperature-dependent photoluminescence, lifetimes from TRPL, carrier density from Mott-Schottky, surface charge density from transient photocurrent, surface potential from KPFM under light, and IEF strength from the Kanata-Kito model) with chemical measures of Co(IV)=O yield and degradation kinetics. The trend is monotonic and consistent across all these indicators for the three materials, and there is a linear correlation between the normalized rate constant and the Co(IV)=O yield. Even with the caveats discussed below, this kind of coherent dataset is what allows structure-property-activity relationships to begin to be built in photocatalysis.",
+     "For the materials-computation community, the paper is also instructive for what it shows and what it does not. DFT calculations are used as screening (frontier-orbital alignment, dipoles, planarity, work function) and as interpretation (Co PDOS, spin-resolved d-band centres, COHP of the Co-O bond, free-energy profiles). There is clear room for more rigorous calculations of excitonic properties (for example, GW-BSE or TDDFT on periodic models or larger fragments, with explicit dielectric screening), which could directly test the claim that the internal field reduces E_b rather than inferring it from ground-state descriptors.",
+     "Finally, the work moves toward application, with a continuous air-lift reactor, a 50 L test and a life-cycle assessment. This is not common in papers that start from a photophysical motivation and helps gauge whether gains in E_b of a few tens of meV translate into operational advantages."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Molecular design and theoretical screening.</b> The three COFs share the same aldehyde monomer, 1,3,5-triformylphloroglucinol (TFP), and differ in the sulfonated diamine: 2,5-diaminobenzenesulfonic acid (DABA, one sulfonic group), 2,5-diaminobenzene-1,4-disulfonic acid (DABDA, two groups on the same ring) and 4,4'-diaminostilbene-2,2'-disulfonic acid (DASD, two groups on a more extended stilbene backbone). Schiff-base condensation followed by enol-keto tautomerization yields the <b>β-ketoenamine</b> linkage, known for conferring chemical stability. Using DFT, the authors computed monomer HOMO and LUMO levels and found that both TFP levels lie below those of the amines, giving a staggered alignment with TFP as acceptor and the diamines as donors. In the COF fragments, the HOMO is spread over the conjugated backbone and the LUMO is localized mainly on the sulfonic groups, read as the spatial separation of density typical of D-A systems. DASD-COF shows the smallest computed gap.",
+     "Next, electrostatic potential (ESP), dipole moment, deviation from planarity and work function were computed. Negative ESP regions concentrate on the β-ketoenamine linkages and sulfonic groups, which would act as electron 'sinks'. In DASD-COF, one donor unit would be linked to four acceptor units (two β-ketoenamine rings and the two sulfonic groups), which the authors call a <b>four-channel charge-transfer network</b>. The computed dipole moments are 3.01 D (DABA-COF), 1.08 D (DABDA-COF) and 4.36 D (DASD-COF), plus 3.42 D for an auxiliary model with a monosulfonated stilbene backbone (labelled DASA-COF). The maximum deviations from coplanarity of the optimized geometries are 0.096°, 3.949° and 0.732° for DABA, DABDA and DASD, and the work functions are 5.71, 5.90 and 5.33 eV, respectively, the lowest being that of DASD-COF. It is important to note that the main text does not report the code, functional, basis, or treatment of dispersion and solvation; according to the acknowledgements the calculations were done with the help of an external service, and details are presumably in the supplementary material.",
+     "<b>Synthesis.</b> The COFs were prepared by <b>liquid-liquid interfacial polymerization</b>: TFP (0.1 mmol) dissolved in 20 mL of octanoic acid was added dropwise on top of 30 mL of an aqueous solution of the diamine (0.15 mmol), and the system was left undisturbed for 14 days at 40 °C (DASD and DABDA) or 25 °C (DABA). The aqueous phase was dialysed for 72 h (30,000 Da cut-off) and freeze-dried, giving red sponge-like solids. Yields were 94.86% (DABA-COF) and 92.70% (DASD-COF) but only 10.04% for DABDA-COF, attributed to steric hindrance between neighbouring sulfonic groups. Cobalt was incorporated by impregnation: 50 mg of COF in ethanol/water (1:1) with 5 mL of Co(NO3)2·6H2O at 6.78 mM (DABA, DABDA) or 13.56 mM (DASD), stirred for 24 h, washed and vacuum-dried at 60 °C.",
+     "<b>Structural characterization.</b> FTIR shows O=S=O bands (~1478, ~1076 and ~1018 cm⁻¹) and the appearance of C=C (~1573 cm⁻¹) and C-N (~1235 cm⁻¹) bands after polymerization. Solid-state 13C CP/MAS NMR shows resonances at ~180 ppm (carbonyl) and ~147 ppm (β-ketoenamine). Powder X-ray diffraction (PXRD) shows the (100) reflection at ~4.72°, ~4.65° and ~3.28° (2θ) and the (001) π-π stacking reflection at ~26.67°, ~26.55° and ~25.32° for DABA, DABDA and DASD. For DASD-COF, a refinement with AA stacking reproduces the pattern with Rwp = 2.27% and Rp = 1.61% and a cell with a = b = 34.87 Å, c = 3.68 Å, γ = 120°. DABDA-COF has a weak, broad low-angle reflection, i.e. much poorer crystallinity. BET areas are 125.28 (DASD), 95.35 (DABA) and 79.37 m² g⁻¹ (DABDA), dropping to 92.47, 67.05 and 50.64 m² g⁻¹ after Co incorporation. TGA indicates stability up to ~300 °C for DABA- and DASD-COF and mass loss starting at ~230 °C for DABDA-COF.",
+     "<b>Single-atom evidence.</b> Co loadings from ICP-MS/XPS are similar: 0.79 wt% (DABA), 0.87 wt% (DABDA) and 0.82 wt% (DASD), allowing comparison at similar site density. AC-HAADF-STEM shows isolated bright spots; there are no Co nanoparticle peaks in PXRD; EDS mapping is homogeneous. In XPS, O 1s is deconvoluted into Co-O (536.08 eV), S-O (533.28 eV) and C=O (531.68 eV), and Co 2p (780.24 and 796.52 eV) is consistent with Co(II); in DASD-COF the Co 2p peaks shift slightly to lower binding energy, interpreted as higher electron density at Co. The Co K-edge XANES resembles that of CoO (Co²⁺). R-space EXAFS shows the Co-O peak at ~1.65 Å and no Co-Co scattering at ~2.17 Å; the wavelet transform confirms the absence of a Co-Co signal. Quantitative fitting gives a coordination number of ~2.0 and an average Co-O distance of 2.06 Å.",
+     "<b>Catalytic tests.</b> In a 100 mL beaker at 25 ± 2 °C, 5 mg of catalyst (0.1 g L⁻¹) were dispersed in 50 mL of pollutant solution (10 mg L⁻¹) and stirred for 30 min in the dark to reach adsorption equilibrium; PMS (1.0 mM) was then added and a 300 W xenon lamp with a λ ≥ 420 nm cut-off filter was switched on at 100 mW cm⁻². Aliquots were quenched with methanol, filtered and analysed by HPLC. Metrics include the apparent pseudo-first-order rate constant, the dose-normalized constant (k-value, in min⁻¹ M⁻¹), TOF per Co site, the apparent quantum yield (AQY) based on PMS consumption, PMS consumption, total organic carbon (TOC) removal and electrical energy per order (EE/O).",
+     "<b>Identification of reactive species.</b> The mechanism was probed with a set of techniques typical of the field: KSCN poisoning (blocks metal sites); selective quenchers (TBA for •OH, CHCl3 for O2•⁻, methanol for SO4•⁻ and •OH, NaN3 for 1O2, PMSO for metal-oxo species); EPR with spin traps (including TEMP for 1O2); replacing H2O with D2O, which lengthens the 1O2 lifetime from ~3.7 μs to ~68 μs; the PMSO → PMSO2 oxygen-atom-transfer probe, whose ratio η = ΔPMSO2/ΔPMSO quantifies the metal-oxo contribution; H2 18O isotope labelling, exploiting oxygen exchange between Co(IV)=O and water, detected by LC-MS; and in-situ and time-resolved Raman spectroscopy targeting the Co(IV)=O band at ~571 cm⁻¹.",
+     "<b>Photophysics and internal field.</b> Optical and carrier properties were measured by UV-vis diffuse reflectance with Tauc plots (optical gap), Mott-Schottky analysis at 1000 Hz combined with XPS valence-band spectra (band positions and carrier density N_D from the slope of 1/C² versus potential), steady-state and time-resolved photoluminescence (TRPL), and <b>temperature-dependent PL</b> between 80 and 280 K. In the latter, the decrease of integrated intensity with T is typically fitted with an Arrhenius-type law, I(T) = I0/[1 + A·exp(−E_b/k_BT)], from which an activation energy identified with E_b is extracted (the authors report R² of 0.9908 to 0.9958 for the fits). The surface charge density was estimated from the time integral of the transient photocurrent, the surface potential was measured by <b>KPFM</b> with in-situ illumination, and the relative IEF strength was computed from the Kanata-Kito model, which combines surface potential and surface charge density (in its usual form proportional to √(V_s·ρ)). Impedance, photocurrent, open-circuit potential and chronoamperometry with PMS injection were also measured.",
+     "<b>Mechanistic calculations.</b> For the three CoSA/COFs, structural models were built and the spin-polarized PDOS of the Co 3d orbitals, the d-band centres for α and β spin, the PMS adsorption configurations (coordination through Oβ to Co), adsorption energies, charge-density differences, COHP/ICOHP of the Co-Oβ bond, and Gibbs free-energy profiles were computed for the PMS → *SO5 → *O (Co(IV)=O) pathway and for 1O2 formation through SO5•⁻ disproportionation. The interpretation relies on the Newns-Anderson-Grimley model: a d-band centre closer to the Fermi level implies less-populated antibonding states and stronger adsorption.",
+     "<b>Application tests.</b> These include stability in various matrices (inorganic ions, natural organic matter, real waters), a pH range of 3–11, Co leaching, ten reuse cycles with post-reaction characterization (XRD, FTIR, AC-HAADF-STEM), identification of intermediates by HPLC-MS guided by DFT reactivity indices for 4-CP, QSAR-predicted toxicity (ECOSAR), an air-lift internal circulating reactor (ALICR, 1 L) with the catalyst immobilized on hydrogel-coated porous alumina ceramic balls, operated in continuous flow at 10 mL min⁻¹, a 50 L tank with the catalyst supported on polyurethane sponges (2 g of catalyst with Nafion), a wheat-seed phytotoxicity assay and a life-cycle assessment covering 18 impact categories."
+    ],
+    "itens": [
+     {
+      "nome": "Monomers and linkage",
+      "detalhe": "TFP (acceptor) + DABA, DABDA or DASD (sulfonated donors); β-ketoenamine linkage via Schiff-base condensation and enol-keto tautomerization."
+     },
+     {
+      "nome": "Interfacial synthesis",
+      "detalhe": "Octanoic acid/water, 14 days at 40 °C (DASD, DABDA) or 25 °C (DABA); 72 h dialysis (MWCO 30 kDa) and freeze-drying. Co by impregnation with Co(NO3)2 (6.78 or 13.56 mM)."
+     },
+     {
+      "nome": "DFT screening",
+      "detalhe": "Monomer HOMO/LUMO, ESP, dipoles (3.01/1.08/4.36 D), planarity (0.096°/3.949°/0.732°), work function (5.71/5.90/5.33 eV). Code and functional not given in the main text."
+     },
+     {
+      "nome": "Structure and single atoms",
+      "detalhe": "FTIR, 13C CP/MAS NMR, PXRD with AA refinement (Rwp 2.27%), BET (N2 at 77 K), TGA, SEM/TEM/HR-TEM, AC-HAADF-STEM, XPS, XANES/EXAFS (SSRF, Demeter) and wavelet transform."
+     },
+     {
+      "nome": "Photophysics",
+      "detalhe": "UV-vis DRS/Tauc, Mott-Schottky at 1000 Hz, PL and TRPL, PL from 80 to 280 K for E_b, transient photocurrent, KPFM under light, Kanata-Kito model, EIS and OCP."
+     },
+     {
+      "nome": "Chemical mechanism",
+      "detalhe": "KSCN, TBA, CHCl3, MeOH, NaN3, PMSO; EPR (TEMP), D2O, PMSO→PMSO2 probe, H2 18O with LC-MS, in-situ Raman (~571 cm⁻¹ band)."
+     },
+     {
+      "nome": "Reaction conditions",
+      "detalhe": "0.1 g L⁻¹ catalyst, 1.0 mM PMS, 10 mg L⁻¹ pollutant, initial pH 7.04, 25 °C, 300 W Xe with λ ≥ 420 nm at 100 mW cm⁻²; triplicates with standard deviation."
+     },
+     {
+      "nome": "Scale-up and sustainability",
+      "detalhe": "1 L ALICR at 10 mL min⁻¹ flow (12 h), 50 L tank with sponges, real hospital wastewater, wheat phytotoxicity, QSAR/ECOSAR and LCA with 18 categories."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work belongs to a sequence of studies that treat excitonic effects in COFs as an explicit engineering target. References cited include work on computation-based regulation of excitonic effects in donor-acceptor COFs (Qian et al., 2023), thiadiazole-bridged sp²-carbon-conjugated COFs with reduced exciton binding energy (Fu et al., 2024), π-extension in conjugated microporous polymers to modulate excitonic effects (Meng et al., 2023) and, most directly, a study on excitonic behaviour in single-atom COFs for photo-Fenton-like degradation (Zhu et al., 2025). The present paper presents itself as the next step: rather than using only D-A, only withdrawing groups or only π-extension, it combines the three ideas in a single monomer.",
+     "On the chemistry side, the paper engages with the literature on single-atom catalysts for PMS-based Fenton-like reactions and with the debate on non-radical pathways. Cited studies explore, for instance, axial Co-O-Cu pairs to favour Co(IV)=O (Chen et al., 2025), the formation of high-valent cobalt-oxo species using water as the oxygen source (Su et al., 2025), and the selectivity of non-radical oxidants toward electron-rich pollutants. The combined use of PMSO as a probe, 18O labelling and in-situ Raman follows the set of evidence the community has come to require before attributing reactivity to metal-oxo species, since chemical quenchers alone are known to be ambiguous.",
+     "In terms of performance, the authors compare the TOF of 0.75 min⁻¹ with a table of photo-Fenton-like catalysts from the literature (including Fe and Co single-atom systems on carbon nitride, TiO2 and other COFs) and claim to surpass most by up to 7.66-fold; the normalized constant (52.85 min⁻¹ M⁻¹) would exceed its counterparts by 4.09-fold, and EE/O would be 5.70 times lower than that of the best reference system. These comparisons should be read with care, because illumination conditions, oxidant dose, catalyst concentration and the definition of TOF vary between works; still, they place the material among the most active per site within the set compiled by the authors.",
+     "Methodologically, the paper is representative of a trend in environmental materials chemistry: heavy reliance on advanced characterization (synchrotron, aberration-corrected microscopy), DFT used qualitatively and descriptively, and a narrative linking photophysical properties to performance via electrochemical measurements on powders. For those working on exciton theory, the bridge between these measurements and well-defined quantities (such as the E_b of a bound exciton in a dielectrically screened crystal) is precisely where there is most room for contribution."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>DASD-COF combines high polarization and planarity.</b> The central theoretical prediction is qualitatively borne out by measurements: the disulfonated stilbene material has the largest computed dipole (4.36 D), the lowest work function (5.33 eV), a reduced computed gap, and remains nearly planar (maximum deviation 0.732°). Experimentally it is crystalline (AA stacking with a 0.37 nm interlayer spacing seen by HR-TEM), has the largest BET area and the best thermal stability of the three, whereas DABDA-COF, with both sulfonic groups on the same ring, has a low yield, poor crystallinity and lower stability.",
+     "<b>Atomically dispersed cobalt with oxygen coordination.</b> Evidence from STEM, EXAFS (no Co-Co, coordination number ~2.0, Co-O at 2.06 Å) and XANES (similar to CoO) points to isolated Co(II) bound to framework oxygens, with comparable Co loadings (0.79–0.87 wt%). The slight decrease of the Co 2p binding energy in DASD-COF is interpreted as higher electron density at the metal.",
+     "<b>Charge separation improves monotonically DABDA < DABA < DASD.</b> The optical gap falls from 2.63 eV (CoSA/DABDA-COF) to 2.11 eV (CoSA/DABA-COF) and 1.93 eV (CoSA/DASD-COF). The Mott-Schottky carrier density rises from 3.04 × 10²¹ to 5.46 × 10²¹ and 13.31 × 10²¹ cm⁻³. Steady-state PL is weakest for DASD-COF, and the TRPL average lifetime increases from 0.78 ns to 2.12 ns and 4.54 ns. The binding energy extracted from temperature-dependent PL drops from 43.09 meV to 28.46 meV and 14.60 meV, the latter below k_BT at room temperature. Surface charge density is 4.18, 9.76 and 21.35 μC cm⁻², the KPFM surface potential under light is 27, 38 and 57 mV, and the Kanata-Kito IEF is 3.12 times (DABA) and 5.75 times (DASD) that of DABDA. DASD-COF also shows the lowest charge-transfer resistance and the highest photocurrent.",
+     "<b>Activity and efficiency.</b> With 4-CP, the apparent rate constants are 0.5285 min⁻¹ (DASD), 0.1318 min⁻¹ (DABA) and 0.0568 min⁻¹ (DABDA), i.e. 4.01 and 9.30 times higher for DASD; complete degradation of 4-CP (10 mg L⁻¹) occurs within 7 min. The authors argue that surface area, only 1.38 and 1.83 times larger, cannot explain this difference. For SMX, BPA and CIP the constants are 0.6273, 0.4429 and 0.9261 min⁻¹. The AQY based on PMS consumption is 0.45%, versus 0.27% and 0.18%. PMS consumption within 10 min is 72.56% (versus 38.65% and 22.75%) and TOC removal reaches 81.55% in 10 min. Without catalyst, removal stays below 5%; in the dark, CoSA/DASD-COF with PMS already removes 69.86% of 4-CP in 10 min, so light substantially accelerates, but does not create from scratch, the activity.",
+     "<b>Co(IV)=O is the dominant species.</b> KSCN strongly suppresses the reaction, pointing to the Co sites as active. TBA and CHCl3 have negligible effects and the methanol effect is interpreted as inconsistent with dominant SO4•⁻; EPR and probes show no radicals. NaN3, TEMP-EPR and the D2O effect indicate a minor 1O2 contribution. PMSO completely inhibits degradation; the PMSO → PMSO2 conversion reaches η = 96.97% for DASD-COF (462.05 μM PMSO converted to 448.08 μM PMSO2), versus 80.12% and 65.89% for the analogues. 18O labelling shows incorporation of oxygen from water into the product, and in-situ Raman shows the 571 cm⁻¹ band, which grows under light and disappears when 4-CP is added. The estimated contributions are 92.82% Co(IV)=O and 7.18% 1O2; DASD-COF produces 0.45 mM Co(IV)=O, 3.02 and 7.88 times more than the analogues, and the normalized rate constant correlates linearly with this yield.",
+     "<b>DFT of PMS activation.</b> The Co d-band centres in CoSA/DASD-COF shift up to −1.65 eV (α spin) and 0.28 eV (β spin) and, after PMS adsorption, to −0.58 eV, the closest to the Fermi level among the three. The PMS adsorption energy is −3.34 eV, the Co-Oβ ICOHP is −1.30 eV (versus −1.05 and −1.22 eV) and the Co-O bond is shorter (1.84 Å). The total energy released along the pathway to *O (Co(IV)=O) is 5.27 eV for DASD, versus 2.65 eV and 4.26 eV, and the 1O2 pathway is less favoured (−1.22 eV). Chronoamperometry with PMS injection shows a current jump of 10.47 μA, versus 3.76 and 7.81 μA, in qualitative agreement with the larger predicted electron transfer.",
+     "<b>Selectivity, robustness and application.</b> Among 18 pollutants, those bearing electron-donating groups (−OH, −NH2) are degraded rapidly, while those with electron-withdrawing groups react much more slowly, consistent with the electrophilic nature of Co(IV)=O and rationalized by pollutant HOMO energies. 4-CP removal stays above 87.36% over pH 3–11 and above 90.78% after 10 cycles, and Co leaching is ~6.92 μg L⁻¹ (below the cited 50 μg L⁻¹ US EPA limit). The minimum EE/O, 3.59 kWh L⁻¹, occurs at 1 mM PMS. In the air-lift reactor, 4-CP removal stays at ~95% for 12 h; with real hospital wastewater, TOC removal reaches 54.60% in 10 h. In the 50 L tank, antibiotic removal exceeds 90% over 10 cycles, with 32.10 μg L⁻¹ leaching and 61.85% TOC removal in 10 h. The predicted toxicity of intermediates decreases during degradation."
+    ],
+    "itens": [
+     {
+      "nome": "Exciton binding energy",
+      "detalhe": "43.09 → 28.46 → 14.60 meV (DABDA → DABA → DASD), from PL between 80 and 280 K (Fig. 4d)."
+     },
+     {
+      "nome": "Internal field",
+      "detalhe": "KPFM under light: 27, 38 and 57 mV; surface charge 4.18/9.76/21.35 μC cm⁻²; IEF 3.12× and 5.75× that of DABDA (Kanata-Kito)."
+     },
+     {
+      "nome": "Carriers",
+      "detalhe": "Average lifetime 0.78/2.12/4.54 ns; N_D 3.04/5.46/13.31 × 10²¹ cm⁻³; optical gap 2.63/2.11/1.93 eV."
+     },
+     {
+      "nome": "Kinetics",
+      "detalhe": "k(4-CP) 0.5285 min⁻¹, 4.01× and 9.30× the analogues; TOF 0.75 min⁻¹; normalized k 52.85 min⁻¹ M⁻¹; AQY 0.45%."
+     },
+     {
+      "nome": "Reactive species",
+      "detalhe": "PMSO→PMSO2 selectivity 96.97%; Raman 571 cm⁻¹; 18O from water; 92.82% Co(IV)=O and 7.18% 1O2."
+     },
+     {
+      "nome": "DFT",
+      "detalhe": "E_ads(PMS) −3.34 eV; Co-Oβ ICOHP −1.30 eV; d-band centre after adsorption −0.58 eV; energy released to *O 5.27 eV."
+     },
+     {
+      "nome": "Application",
+      "detalhe": "≥ 87.36% removal at pH 3–11; > 90.78% after 10 cycles; ~95% over 12 h in the ALICR; > 90% over 10 cycles in the 50 L tank."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that integrating electron-withdrawing disulfonic acid groups into an extended π-conjugated stilbene backbone builds a pronounced internal electric field in CoSA/DASD-COF. This field would lower the exciton binding energy, promoting fast dissociation, directional charge separation and longer-lived carriers, which enrich electron density at the cobalt sites and strengthen PMS adsorption.",
+     "As a chemical consequence, the CoSA/DASD-COF/PMS/visible-light system operates mainly through a non-radical pathway mediated by Co(IV)=O, with high selectivity toward electron-rich pollutants, low sensitivity to the water matrix, high intrinsic activity (TOF) and substantial mineralization. 1O2 plays a secondary role.",
+     "On the applied side, the catalyst retains its performance in a continuous air-lift reactor and at 50 L scale, with controlled Co leaching, reduced predicted toxicity of intermediates and a more favourable life-cycle profile than its analogues. The authors present the whole as a design paradigm, <b>exciton engineering</b> in single-atom photocatalysts, potentially generalizable to other photocatalytic reactions.",
+     "A balanced reading of the conclusion is that the paper establishes a strong and consistent correlation, across three materials, between molecular design, a set of charge-separation indicators and Co(IV)=O production. The specific causal claim, that it is the IEF-driven reduction of E_b that governs activity, is plausible and well supported by the coherence of the data, but it is not experimentally isolated from other factors that vary together with the monomer."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>What is measured as E_b.</b> The energy extracted from the temperature quenching of PL is an activation energy of whatever process suppresses emission. It coincides with the exciton binding energy only if the dominant quenching channel is thermal exciton dissociation; trap activation, migration to non-radiative centres or changes in the distribution of states can produce the same functional form. Moreover, the presence of cobalt, which can act as a quenching centre, differs from material to material. Values of 14–43 meV are also low compared with what is usually expected for COFs with weakly coupled layers, which reinforces caution in interpreting them as intrinsic E_b. Complementary measurements (for example, transient absorption or field-dependence) or explicit excitonic calculations would help anchor this quantity.",
+     "<b>Internal field as a semi-quantitative concept.</b> The 'IEF' is inferred from dipoles computed on models, KPFM surface potential, charge density from integrated photocurrent, and a model (Kanata-Kito) that only provides relative ratios. These indicators measure different things and may all depend on morphology, film thickness, electrical contact and crystallinity. The 1–4 D dipoles refer to fragments or model cells; in a periodic crystal the notion of a cell dipole depends on the cell choice and on the Berry-phase polarization, and the link between that number and a field acting on an exciton is not established quantitatively.",
+     "<b>Correlated variables.</b> The three materials differ not only in polarization but also in crystallinity (DABDA-COF is poorly ordered), surface area, yield, stability, and even synthesis temperature (25 °C for DABA) and the concentration of the Co solution used for impregnation (twice as high for DASD). The authors address surface area, but crystallinity and stacking quality directly affect transport and recombination and could explain part of the PL, TRPL and photocurrent trends. With only three data points, disentangling causes is limited.",
+     "<b>Electrochemical metrics on powders.</b> A Mott-Schottky carrier density of ~10²² cm⁻³ is very high for a porous organic semiconductor, and Mott-Schottky analysis on powder electrodes rests on assumptions (effective area, dielectric constant, absence of surface states) that are rarely satisfied; it is safest to read these numbers as relative trends. The same applies to the surface charge derived from photocurrent.",
+     "<b>Calculations.</b> The main text does not report the code, functional, Hubbard correction for Co, spin treatment, dispersion, solvation or model size; it also uses an auxiliary model (DASA-COF) whose relationship to the real material is not entirely clear. PMS adsorption energies of order −3 eV and released energies of several eV in Gibbs profiles without explicit solvent or applied potential should be read as trends. No calculation addresses the excited state or the effect of the field on E_b directly.",
+     "<b>Internal consistency and engineering metrics.</b> There are small inconsistencies worth checking in the supplement: the test pollutants are described both as bearing strongly electron-withdrawing groups and as electron-rich; PMS utilization is given as 70.24% in the text while the figure shows a different value; and EE/O is reported in kWh L⁻¹, an unusual unit (kWh m⁻³ per order is standard), which may change how the energy advantage is read. The AQY of 0.45% is low in absolute terms, dark activity (69.86% in 10 min) is substantial, and TOF comparisons with the literature mix different conditions. In the scale-up tests, Co leaching in the 50 L tank (32.10 μg L⁻¹) is much higher than in the beaker, and long-term stability was assessed over hours, not months."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For the design of organic photocatalysts, the most transferable message is that the <b>spatial arrangement</b> of polar groups on a planar conjugated backbone is a design variable as relevant as the withdrawing strength of the groups. Two sulfonic groups in dipole-cancelling positions can make the material worse than a single group, whereas the same number of groups on a longer, planar linker can increase polarization without sacrificing conjugation. This rule is easily testable with other linker families (biphenyls, naphthalenes, vinylene linkers) and other withdrawing groups.",
+     "For computational materials physics, the work exposes a clear gap between the descriptors used (fragment dipole, work function, HOMO-LUMO gap) and the quantities one actually wants to predict. Periodic electronic-structure calculations with hybrid functionals or GW, followed by Bethe-Salpeter, could provide exciton binding energies, charge-transfer character and electron-hole localization for the three COFs, with and without Co, and check whether the experimental order 43 > 28 > 15 meV is reproduced. It would also be valuable to compute the macroscopic polarization (Berry phase) or the average electrostatic potential across layers instead of isolated-model dipoles, and to investigate how AA versus offset stacking changes both E_b and interlayer transport. High-throughput workflows with ML could use such descriptors for linker screening.",
+     "For water-treatment chemistry, the paper reinforces the trend toward selective non-radical pathways and toward proving metal-oxo species with multiple lines of evidence (PMSO probe with mass balance, 18O, in-situ Raman). At the same time, it shows that the photophysical lever can be used to increase the fraction of PMS converted into Co(IV)=O, improving oxidant utilization, which is an important operating cost. The continuous-reactor and 50 L results suggest that the concept is compatible with immobilization, but leaching and long-term stability will require longer studies.",
+     "More broadly, the work illustrates how exciton-physics concepts are migrating into environmental catalysis. For this migration to yield robust design rules, the field will need more direct measurements of exciton dissociation (ultrafast spectroscopies, field dependence), standardization of metrics such as AQY and EE/O, and excited-state calculations on realistic models. This paper offers a set of three well-characterized materials and a clear hypothesis, which makes it a good test case for that kind of joint theory-experiment effort."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "COF",
+    "def": "Covalent organic framework: a porous crystalline solid of organic building blocks covalently linked into a periodic network."
+   },
+   {
+    "termo": "Single-atom catalyst (SAC)",
+    "def": "A catalyst whose active sites are isolated metal atoms coordinated to a support."
+   },
+   {
+    "termo": "Exciton binding energy (E_b)",
+    "def": "The energy needed to split a bound electron-hole pair into free carriers."
+   },
+   {
+    "termo": "Internal electric field (IEF)",
+    "def": "A field associated with the material's intrinsic polarization, invoked to explain separation of photogenerated charges."
+   },
+   {
+    "termo": "Peroxymonosulfate (PMS)",
+    "def": "The oxidant HSO5⁻, activated by metals or light to produce reactive species in advanced oxidation processes."
+   },
+   {
+    "termo": "Co(IV)=O",
+    "def": "A high-valent, electrophilic cobalt-oxo species that selectively oxidizes electron-rich compounds via oxygen-atom or electron transfer."
+   },
+   {
+    "termo": "KPFM",
+    "def": "Kelvin probe force microscopy: measures the local surface potential; under light it reveals the photovoltage."
+   },
+   {
+    "termo": "Kanata-Kito model",
+    "def": "A relation estimating relative internal-field strength from surface potential and surface charge density."
+   },
+   {
+    "termo": "d-band centre",
+    "def": "Mean energy of the metal d density of states; closer to the Fermi level usually means stronger adsorption."
+   },
+   {
+    "termo": "TOF",
+    "def": "Turnover frequency: number of catalytic events per active site per unit time."
+   }
+  ],
+  "perguntas": [
+   "Can the activation energy obtained from temperature-dependent PL be identified with the exciton binding energy in these materials? Which experiment or calculation would distinguish exciton dissociation from trap activation?",
+   "How do the differences in crystallinity and stacking between the three COFs affect the interpretation of the TRPL, photocurrent and E_b trends? Can this effect be separated from the polarization effect?",
+   "Which kind of calculation (periodic GW-BSE, TDDFT on fragments, Berry-phase polarization) would be most informative to test the hypothesis that the internal field lowers E_b, and what model size would be required?",
+   "Are dipoles of isolated fragments good descriptors for periodic layered COFs? How should the 'internal field' be defined so that it is comparable between theory and KPFM?",
+   "Given that dark activity is already high, what fraction of the improvement is genuinely photoinduced, and how does an AQY of 0.45% compare with other PMS-activation routes?",
+   "Is the rule 'spatially separate polar groups on an extended, planar π backbone' generalizable? Which linker families would you test first in a computational screening?"
+  ]
+ }
+}

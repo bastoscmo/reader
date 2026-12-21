@@ -1,0 +1,460 @@
+{
+ "id": "10.1103/tlyq-brfr",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2606.07752",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Teoria cinética mostra que o transporte de portadores dopados pode revelar condensação de éxcitons: queda de resistividade e inversão de sinal do Hall perto de uma ressonância de Feshbach.",
+  "em_uma_frase": "Em heteroestruturas de TMD que formam misturas Bose-Fermi, o condensado de éxcitons hibridiza buracos e tríons, gera massa efetiva negativa e inverte o sinal da resistividade Hall, enquanto a mudança no espectro bosônico estreita a ressonância na resistividade longitudinal, oferecendo assinaturas elétricas diretas da condensação.",
+  "numeros": [
+   {
+    "valor": "0,25 × 10¹² cm⁻²",
+    "rotulo": "densidade de éxcitons usada como referência nas simulações"
+   },
+   {
+    "valor": "−10 meV",
+    "rotulo": "energia de ligação do tríon adotada (E_t0)"
+   },
+   {
+    "valor": "0,1 T",
+    "rotulo": "campo magnético padrão para o cálculo do Hall"
+   },
+   {
+    "valor": "10 ps",
+    "rotulo": "tempo de relaxação extrínseco (desordem) assumido para todas as espécies"
+   },
+   {
+    "valor": "T ≲ 0,01 T_F",
+    "rotulo": "temperaturas efetivas dos portadores dopados já acessíveis experimentalmente"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Um éxciton é um par elétron-buraco ligado pela atração coulombiana. Por ser formado por dois férmions, ele se comporta, em escalas maiores que seu raio e em densidades não muito altas, como um bóson composto. Desde os anos 1960, com as ideias de Keldysh e Kopaev sobre a instabilidade do estado semimetálico, e depois com propostas em poços quânticos duplos (Zhu, Littlewood, Hybertsen e Rice, 1995), existe a expectativa de que éxcitons possam sofrer uma condensação do tipo Bose-Einstein, formando um estado coerente macroscópico análogo ao de átomos ultrafrios ou ao de pares de Cooper. A grande vantagem dos éxcitons em relação a átomos é a massa pequena, da ordem da massa do elétron, o que eleva a temperatura de degenerescência quântica para valores muito maiores do que os nanokelvins típicos de gases atômicos.",
+     "O obstáculo histórico é que éxcitons comuns vivem pouco: elétron e buraco se recombinam e emitem um fóton. A solução clássica é separar espacialmente as cargas em duas camadas, criando <b>éxcitons intercamada</b> (ou indiretos), cujo tempo de vida cresce enormemente por causa da pequena sobreposição das funções de onda. Nos dicalcogenetos de metais de transição (TMDs) bidimensionais, como WSe2, MoSe2 e WS2, esse esquema ganhou força: a blindagem dielétrica fraca em 2D gera energias de ligação de centenas de meV para éxcitons intracamada e dezenas de meV para os intercamada, e o empilhamento com hBN permite controlar a separação entre camadas, a densidade de portadores via portas elétricas e a injeção elétrica de éxcitons em equilíbrio. Experimentos recentes, citados pelos autores, relatam isolantes excitônicos fortemente correlacionados, isolantes de Mott excitônicos em redes moiré e fluidos de tríons intercamada.",
+     "Em duas dimensões há uma sutileza fundamental. O teorema de Hohenberg-Mermin-Wagner proíbe ordem de longo alcance verdadeira a temperatura finita: flutuações térmicas de fase destroem o condensado no limite termodinâmico. O que existe é uma transição de <b>Berezinskii-Kosterlitz-Thouless (BKT)</b> para uma fase superfluida com ordem de quase longo alcance, em que correlações decaem como lei de potência. Para um gás de Bose fracamente interagente em 2D, a temperatura de transição foi tratada por Fisher e Hohenberg (1988) e calculada numericamente por Prokof'ev, Ruebenacker e Svistunov (2001); ela cresce essencialmente de forma linear com a densidade, com correções logarítmicas. Em amostras finitas, porém, o comprimento de coerência pode exceder o tamanho do sistema, e um quase-condensado com fração condensada efetiva n0 passa a ser uma descrição útil.",
+     "Outro ingrediente do artigo vem da física atômica: a <b>ressonância de Feshbach</b>. Em gases ultrafrios, quando a energia de um estado ligado (uma molécula) em um canal fechado é sintonizada para perto do limiar de espalhamento de dois átomos em um canal aberto, o comprimento de espalhamento diverge e muda de sinal, permitindo ajustar à vontade a intensidade das interações. Em heteroestruturas de TMD foi demonstrado (Schwartz et al., 2021; Kuhlenkamp et al., 2022) um análogo de estado sólido: um buraco em uma camada pode tunelar para outra e formar com um éxciton um estado ligado de três corpos, o <b>tríon</b>, cuja energia relativa é controlada por um campo elétrico perpendicular E_z. Isso torna as heteroestruturas plataformas para <b>misturas Bose-Fermi</b> fortemente interagentes e sintonizáveis, com férmions (buracos), bósons (éxcitons) e moléculas fermiônicas (tríons) coexistindo em equilíbrio."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Apesar de décadas de propostas e de progresso experimental rápido nos TMDs, uma evidência direta e inequívoca da condensação de éxcitons nessas heteroestruturas ainda falta. Os autores lembram que medidas recentes de suscetibilidade de spin trazem indícios consistentes com condensação, mas não constituem uma sonda de transporte. A assinatura canônica em sistemas de dupla camada seria a medida de <b>contrafluxo</b>, em que correntes opostas fluem nas duas camadas e o condensado de pares elétron-buraco transporta essa corrente sem dissipação, como observado em bicamadas de Hall quântico (revisão de Eisenstein, 2014). Nos TMDs, essa medida é dificultada por vazamento de corrente entre camadas e pela dificuldade de fazer contatos elétricos independentes e de boa qualidade em cada camada.",
+     "A pergunta do artigo é, portanto, prática: existe alguma grandeza de transporte de carga, mensurável com técnicas usuais (resistividade longitudinal e Hall de uma camada dopada), que responda de forma qualitativa e distintiva ao aparecimento de um condensado de éxcitons? O ponto conceitual é que os éxcitons são neutros e não carregam corrente sob campo elétrico uniforme; logo, qualquer assinatura elétrica precisa vir indiretamente, pela forma como o condensado altera o comportamento dos portadores carregados com os quais ele interage.",
+     "Esse problema é relevante porque a condensação de éxcitons é um dos poucos casos em que se pode, em princípio, estudar superfluidez bosônica em um sistema de estado sólido totalmente controlado eletricamente: densidade de éxcitons, densidade de portadores e intensidade de interação são todos parâmetros de porta. Sem uma sonda robusta, porém, é difícil separar um condensado de outras fases excitônicas correlacionadas (isolantes de Mott excitônicos, cristais, líquidos de tríons), e afirmações de condensação ficam dependentes de interpretação de espectroscopia óptica, que é sensível a muitos outros efeitos.",
+     "Há ainda um aspecto metodológico. Sistemas Bose-Fermi fortemente interagentes são notoriamente difíceis de tratar teoricamente; a proposta precisa de um modelo controlado o suficiente para que as previsões sejam quantitativas e, ao mesmo tempo, realista o suficiente para servir de guia a experimentos. Os autores contornam essa dificuldade explorando a ressonância de Feshbach de estado sólido, em que a interação efetiva é mediada pelo tríon e o problema se torna tratável de forma essencialmente perturbativa no vértice de formação do tríon."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para quem trabalha com éxcitons em materiais 2D, o artigo desloca a discussão de uma sonda puramente óptica para uma sonda elétrica. Medidas de transporte em uma camada dopada são rotineiras em laboratórios de dispositivos de van der Waals, e a proposta não exige contatos separados nas camadas que hospedam os éxcitons, apenas na camada dopada. Isso reduz substancialmente a barreira experimental em relação ao contrafluxo.",
+     "O trabalho também fornece duas assinaturas de natureza diferente. A primeira, a redução do espaço de fase de espalhamento quando os éxcitons condensam, é geral: depende apenas de que o espectro de excitações bosônicas mude de quadrático (partículas livres) para linear (modos sonoros de Bogoliubov), e por isso pode ser aplicada a heteroestruturas mais simples, sem ressonância sintonizável. A segunda, a inversão de sinal do Hall, é específica do cenário com ressonância de Feshbach, mas é qualitativa e por isso muito mais difícil de confundir com efeitos triviais. Ter um critério geral e um critério 'forte' é exatamente o que se espera de uma proposta de detecção.",
+     "Para a comunidade de física computacional e de estrutura eletrônica, o artigo é um exemplo instrutivo de como uma <b>reconstrução de bandas</b> induzida por um parâmetro de ordem bosônico produz efeitos análogos aos de uma hibridização de bandas em sólidos: aparecem um gap de hibridização, regiões de curvatura negativa e portadores com massa efetiva negativa, como no topo de uma banda de valência. A conexão entre curvatura de banda e sinal do coeficiente Hall é um conceito central de teoria de bandas que aqui aparece em um contexto inesperado, controlado por um condensado.",
+     "Por fim, o trabalho se insere num programa maior de usar misturas Bose-Fermi em TMDs como simuladores quânticos de estado sólido, em diálogo direto com gases ultrafrios. Ferramentas de transporte que funcionam em regime fortemente interagente e com parâmetros sintonizáveis abrem caminho para estudar, por exemplo, supercondutividade mediada por éxcitons e instabilidades de onda de densidade, temas que os próprios autores mencionam como perspectivas."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O sistema considerado é uma heteroestrutura de três camadas de TMD. A camada superior é dopada com buracos e separada das outras duas por uma camada isolante de hBN, fina o bastante para permitir tunelamento de buracos para a camada do meio com taxa t. Entre a camada do meio e a inferior são injetados eletricamente éxcitons intercamada. Como esses éxcitons são fortemente ligados, são tratados como bósons independentes e bem definidos. Um buraco que tunela para a camada do meio pode formar com um éxciton um estado ligado fermiônico, o tríon. Um campo elétrico perpendicular E_z desloca a energia do tríon em relação ao contínuo buraco + éxciton; a dessintonia é definida como Δ = e E_z d − E_t0, com d a espessura do hBN e E_t0 a energia de ligação do tríon. Em transporte, um campo E_x aplicado apenas na camada superior gera a corrente de buracos e um campo magnético B perpendicular produz o efeito Hall.",
+     "O modelo é uma mistura Bose-Fermi de três espécies com dispersões quadráticas: buracos com ε_h(p) = p²/2m_h − μ_h, éxcitons com ε_x(k) = k²/2m_x − μ_x e tríons com ε_t(p) = p²/2m_t − μ_t + Δ. O equilíbrio químico impõe μ_h + μ_x = μ_t, e as massas obedecem m_t/3 = m_x/2 = m_h, isto é, contam-se as 'massas de constituintes' (um buraco, dois portadores no éxciton, três no tríon). A interação entre buracos e éxcitons é tratada como mediada pelo tríon, por um vértice do tipo g (m†_{p+k} h_p x_k + h.c.), que converte um buraco e um éxciton em um tríon e vice-versa. Os autores destacam que essa descrição é exata na ressonância e permite tratar o vértice de forma efetivamente perturbativa. A constante g é fixada por g ≃ (3π/m_h |E_t0|)^(1/2) t, com t = 0,3 meV e E_t0 = −10 meV.",
+     "A condensação é tratada em nível de campo médio de Bogoliubov. O operador de éxciton é decomposto em uma parte macroscópica na origem, com amplitude √n0, e flutuações em k ≠ 0, reescritas em termos de novos bósons b_k que são os modos sonoros do condensado, com coeficientes ũ_k e ṽ_k satisfazendo ũ² − ṽ² = 1 e dispersão ω(k) = [(E_k)² − (u n0)²]^(1/2), onde E_k = ε_x(k) + 2u n0 e μ_x = u n0. O efeito central da condensação sobre os férmions é imediato: substituindo x_0 por √n0 no vértice de formação do tríon, surge um termo quadrático g√n0 (h†_p m_p + h.c.), que mistura buraco e tríon de mesmo momento. Esse termo é diagonalizado por uma transformação unitária para duas novas espécies fermiônicas, e e f, com dispersões λ_e,f(p) = [ε_h + ε_t]/2 ± ([ε_h − ε_t]²/4 + g² n0)^(1/2). No cruzamento evitado abre-se um gap de hibridização 2δ = 2g√n0. O restante da interação, envolvendo os modos sonoros, é reescrito como um vértice entre os férmions e e f e os bósons b, com acoplamentos g^(±)_αβ dados por combinações de u, v, ũ, ṽ e g, listadas no material suplementar.",
+     "Um ponto delicado é como descrever o quase-condensado em 2D. Os autores partem de um gás de Bose com interação repulsiva fraca u, que sofre transição BKT a T⋆. O número total de éxcitons, fixo experimentalmente, se divide em fração condensada n0, flutuações quânticas n_q = n0 m_x u/2π e flutuações térmicas n_th. Estas últimas divergem logaritmicamente no infravermelho em 2D, refletindo o teorema de Hohenberg-Mermin-Wagner. Para regularizar, introduz-se um corte infravermelho dependente da temperatura, escolhido fenomenologicamente para que n0 dependa linearmente de T. O resultado é n0 = n_x (1 − T/T⋆)/(1 + u m_x/2π), com T⋆ proporcional à densidade total de éxcitons e dado por uma fórmula do tipo Fisher-Hohenberg/Prokof'ev-Svistunov com uma constante K ≈ 380 determinada numericamente. A justificativa para o campo médio é que, abaixo de T⋆, o comprimento de coerência cresce exponencialmente com 1/T e acaba excedendo o tamanho da amostra; os autores também lembram que abordagens de campo médio semelhantes reproduziram medidas de suscetibilidade de spin.",
+     "O transporte é obtido por uma <b>teoria cinética</b>. Os campos entram por substituição mínima antes da diagonalização: para buracos, (ε_h, p) → (ε_h + eV(x), p − eA), e para tríons apenas p → p − eA, porque somente a camada superior é submetida ao potencial V(x) = −E_x x, enquanto o campo magnético atua sobre buracos e tríons (os éxcitons são neutros). Como as quasipartículas e e f são misturas de buraco e tríon, cada uma herda uma fração da carga do buraco no acoplamento ao campo elétrico: ξ_e,f = (1 ± (ε_h − ε_t)/[(ε_h − ε_t)² + 4δ²]^(1/2))/2, entre 0 e 1. A corrente na camada superior é então J_h = Σ_α ∫ ξ_α(p) ⟨α†α⟩ e ∂ε_h/∂p, com contribuições das duas espécies; sem condensado, a corrente é carregada só pelos buracos, mesmo quando os tríons são postos fora do equilíbrio por arrasto.",
+     "As integrais de colisão são derivadas com o formalismo de Keldysh em tempo real, em segunda ordem nos acoplamentos g^(±)_αβ, a partir das autoenergias retardada, avançada e de Keldysh de férmions e bósons. O resultado é um sistema de três equações de Boltzmann acopladas (para b, e e f), linearizadas em torno do equilíbrio. Os autores desprezam o termo de arrasto de bósons fora do equilíbrio sobre os férmions, por ser de ordem |g|⁴, e acrescentam um tempo de relaxação constante τ que representa desordem, igual para todas as espécies e fixado em τ = 10 ps com base em experimentos de transporte em WSe2. A solução usa um ansatz g_α(p) = −v_α(p)·K_α(λ_α(p)), aproveitando que as velocidades das duas espécies são colineares e que as matrizes de colisão são relevantes apenas para momentos próximos; o sistema é resolvido numericamente em uma grade de momentos. Da relação linear E_x = ρ_xμ J_μ extraem-se ρ_xx e ρ_xy.",
+     "Os parâmetros padrão são μ_h = 7 meV, n_x = 0,25 × 10¹² cm⁻², u = 4 meV e B = 0,1 T. As curvas são calculadas em função de Δ para diferentes temperaturas e densidades de éxcitons, e comparadas a um caso de referência sem condensado, obtido tomando n0 → 0 à mesma temperatura e à mesma densidade total. Essa comparação 'com e sem condensado' é o experimento numérico central do trabalho. Para interpretar os resultados, os autores usam ainda um quadro de dois fluidos tipo Drude, com condutividades aditivas das espécies e e f, cada uma com carga efetiva ξ_α e, massa m_α e tempo de relaxação τ_α que inclui espalhamento intrabanda, interbanda e extrínseco."
+    ],
+    "itens": [
+     {
+      "nome": "Geometria",
+      "detalhe": "Tricamada de TMD: camada superior dopada com buracos, hBN como barreira de tunelamento (taxa t = 0,3 meV), éxcitons intercamada injetados eletricamente entre camadas do meio e inferior; E_z controla a dessintonia Δ = eE_z d − E_t0."
+     },
+     {
+      "nome": "Modelo de muitos corpos",
+      "detalhe": "Mistura Bose-Fermi de buracos, éxcitons e tríons com dispersões quadráticas, m_t/3 = m_x/2 = m_h, μ_h + μ_x = μ_t; interação mediada pelo tríon com g ≃ (3π/m_h|E_t0|)^(1/2) t, E_t0 = −10 meV."
+     },
+     {
+      "nome": "Condensado",
+      "detalhe": "Bogoliubov de campo médio, interação bosônica u = 4 meV; quase-condensado 2D com corte infravermelho fenomenológico que dá n0 = n_x(1 − T/T⋆)/(1 + u m_x/2π); T⋆ via fórmula de gás de Bose 2D com K ≈ 380."
+     },
+     {
+      "nome": "Reconstrução de bandas",
+      "detalhe": "Hibridização buraco-tríon g√n0 → bandas e, f com gap 2δ = 2g√n0; frações de carga ξ_e,f ∈ [0,1]; massas efetivas m⋆ = (∂²λ/∂p²)⁻¹ de sinais opostos no cruzamento evitado."
+     },
+     {
+      "nome": "Teoria cinética",
+      "detalhe": "Integrais de colisão via Keldysh em 2ª ordem; três equações de Boltzmann acopladas linearizadas; tempo de relaxação extrínseco τ = 10 ps; arrasto bosônico de ordem |g|⁴ desprezado; solução numérica em grade de momentos."
+     },
+     {
+      "nome": "Parâmetros e observáveis",
+      "detalhe": "μ_h = 7 meV, n_x = 0,25 × 10¹² cm⁻², B = 0,1 T (variado no End Matter); ρ_xx e ρ_xy em função de Δ, T e n_x, comparados com o caso n0 → 0."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O artigo é a continuação de uma linha de trabalho do mesmo grupo. Em 2024, Zerba, Kuhlenkamp, Imamoğlu e Knap propuseram usar misturas Bose-Fermi sintonizáveis em TMDs para realizar supercondutividade topológica. Em 2025, Zerba, Kuhlenkamp, Mangeolle e Knap desenvolveram a teoria cinética de transporte nessas misturas sem condensado e sem campo magnético, mostrando que a corrente de buracos arrasta tríons e éxcitons e que, perto da ressonância, o espalhamento com bósons termicamente excitados dá uma resistividade com comportamento universal em 1/T. O presente trabalho adiciona dois elementos: o campo magnético, que dá acesso ao Hall, e a condensação dos éxcitons, que reconstrói as bandas e muda o espectro bosônico.",
+     "Do lado experimental, o contexto é o de uma rápida sequência de resultados em heteroestruturas de TMD: isolantes excitônicos fortemente correlacionados em duplas camadas atômicas, isolantes de Mott excitônicos e escadas de dipolos em redes moiré, fluidos de tríons intercamada controlados eletricamente, arrasto coulombiano perfeito em um isolante excitônico e, mais recentemente, observação de condensados excitônicos de dois componentes por suscetibilidade de spin. As ressonâncias de Feshbach de estado sólido foram demonstradas experimentalmente em bicamadas semicondutoras torcidas e caracterizadas espectroscopicamente. O artigo combina esses ingredientes reais em uma proposta concreta.",
+     "Em relação a abordagens anteriores de detecção, a proposta se diferencia do contrafluxo por não exigir correntes independentes nas duas camadas excitônicas, e se diferencia de sondas ópticas por medir uma propriedade de equilíbrio próximo (resposta linear) de portadores, não emissão ou absorção. A ideia de usar a mudança do espectro bosônico (de quadrático para linear) para alterar o espalhamento de férmions tem paralelo em misturas Bose-Fermi de átomos frios, mas aqui ela é traduzida em observáveis de transporte elétrico, que não têm análogo direto em gases atômicos.",
+     "É importante notar que se trata de um trabalho teórico, dentro do formato de carta da Physical Review Letters, com um 'End Matter' sobre robustez em campo magnético e origem da assimetria dos picos e um material suplementar com as derivações. Os autores informam que dados e códigos estão disponíveis mediante solicitação em um repositório Zenodo."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O resultado principal é a <b>inversão de sinal da resistividade Hall</b> perto da ressonância. Quando os éxcitons condensam, as bandas de buraco e tríon se hibridizam e, no cruzamento evitado, as duas bandas resultantes têm curvaturas de sinais opostos. A ressonância ocorre perto de Δ⋆ ≈ (3/2)μ_h, quando o nível de Fermi coincide com o cruzamento evitado, e ali a maior parte da corrente de buracos é carregada por excitações cuja massa efetiva mudou de sinal. No quadro de Drude, a resistividade Hall é inversamente proporcional à massa efetiva dos portadores, de modo que o sinal de ρ_xy acompanha o sinal de m⋆. O cálculo cinético completo confirma isso: com condensado, ρ_xy em função de Δ exibe uma estrutura de dois picos de sinais opostos, com um pico negativo grande. Os buracos têm massa efetiva positiva para Δ ≲ Δ⋆ e negativa para Δ ≳ Δ⋆, o que explica a estrutura de sinais. Sem condensado, à mesma T e n_x, a curva de ρ_xy é quase sem estrutura, com apenas um pequeno pico na ressonância devido a interações de muitos corpos; no limite de Drude ela seria independente de Δ.",
+     "O segundo grupo de resultados trata da <b>dependência com temperatura e densidade</b>. A altura dos picos de ρ_xy cresce rapidamente com 1/T (Fig. 2a). A explicação é de ativação térmica: o alargamento térmico faz o transporte ser uma média sobre as duas bandas de curvaturas opostas, apagando o efeito; abaixando a temperatura, essa média é suprimida. Além disso, a temperaturas menores n0 é maior, portanto δ é maior, o que reduz ainda mais o borramento. Um δ maior também reduz o módulo da curvatura no cruzamento evitado, o que tenderia a diminuir ρ_xy ∝ 1/m⋆, mas os autores verificam numericamente que esse efeito é desprezível nos parâmetros usados. Em temperatura intermediária fixa, a altura do pico negativo escala como exp(δ/T), com δ = g√n0 ∝ g√n_x pela Eq. (2), e por isso cresce com a densidade total de éxcitons.",
+     "O terceiro resultado é a <b>assimetria entre os picos</b>: o pico negativo é muito maior que o positivo. No End Matter os autores mostram que, sem interações, os dois picos teriam alturas iguais e opostas; a assimetria é, portanto, um efeito de interação. Ela resulta de dois fatores. Primeiro, os picos não ficam simétricos em relação a Δ⋆: ao baixar a temperatura, o pico de ρ_xx se desloca para Δ menores e leva junto o envelope de ρ_xy, de modo que o pico negativo fica praticamente na ressonância e o positivo é empurrado para longe dela. Segundo, o espalhamento interbanda mediado por bósons depende do quanto as duas superfícies de Fermi são deslocadas pelo campo. Na ressonância, ξ_e = ξ_f = 1/2 e as duas distribuições se deslocam igualmente; fora dela, uma espécie domina e só uma superfície se desloca, de modo que o momento bosônico mínimo necessário para espalhar de uma para outra é menor, e o espalhamento é mais eficiente. Num modelo de dois fluidos, a razão entre as alturas dos picos depende da razão τ_f/τ_e nas posições Δ±, e a condição para o pico negativo dominar se reduz a uma desigualdade entre núcleos de colisão interbanda, satisfeita pelo argumento de espaço de fase.",
+     "O quarto resultado é a <b>robustez em campo magnético</b>. A condutividade Hall σ_xy em função de B mostra que o pico negativo, assinatura do condensado, sobrevive numa faixa de campos, mas desaparece em campos grandes por efeitos magnetorresistivos. O quadro de dois fluidos explica: em campo fraco, 1/τ_α ≫ eB/m_α e σ_xy é linear em B, com sinal determinado pela espécie mais leve (f no pico negativo, onde m_f < 0); em campo forte, 1/τ_α ≪ eB/m_α, σ_xy ∝ 1/B e o sinal passa a ser ditado pela espécie mais pesada (e no pico negativo, com m_e > 0), o que inverte o sinal. Nos valores de Δ onde o sinal em campo fraco é positivo, não há inversão. Isso delimita a janela experimental útil: campos pequenos, como o padrão de 0,1 T.",
+     "O quinto resultado diz respeito à <b>resistividade longitudinal</b>. Perto da ressonância, o espalhamento com bósons termicamente excitados domina o transporte com ou sem condensação, e ρ_xx segue o comportamento universal em 1/T já encontrado no trabalho anterior. A densidade n_x só afeta ρ_xx perto da ressonância, onde mais éxcitons significam mais bósons para espalhar, levando a um aumento aproximadamente linear do pico com n_x. Longe da ressonância, ρ_xx depende pouco de T e n_x porque o espalhamento bóson-férmion é muito menor que o espalhamento por desordem. O fato notável é que, com condensação, o espaço de fase disponível para espalhamento diminui abruptamente, porque as excitações bosônicas passam a ser modos sonoros lineares. O efeito é mais forte para Δ > Δ⋆; para Δ ≪ Δ⋆ ele aparece menos, o que os autores atribuem à discretização finita da grade de momentos, mais relevante para superfícies de Fermi de tríons grandes. Consequência: o pico de ressonância em ρ_xx fica mais estreito quando os éxcitons condensam, e a meia largura a meia altura (HWHM) em função da temperatura exibe uma cúspide no início da condensação (Fig. 3b), em comparação com a curva sem condensado.",
+     "Por fim, os autores enfatizam a <b>generalidade</b> da assinatura longitudinal: a redução do espaço de fase pela mudança da dispersão bosônica não depende da ressonância de Feshbach. Mesmo em heteroestruturas mais simples, em que Δ é fixo e as interações entre éxcitons e portadores não podem ser sintonizadas, a condensação deve produzir uma cúspide na resistividade longitudinal ao baixar a temperatura abaixo da temperatura efetiva de condensação."
+    ],
+    "itens": [
+     {
+      "nome": "Inversão de sinal do Hall",
+      "detalhe": "Com condensado, ρ_xy(Δ) tem dois picos de sinais opostos e um pico negativo grande perto de Δ⋆ ≈ (3/2)μ_h; sem condensado (n0 → 0, mesmas T e n_x) a curva é quase sem estrutura (Figs. 1c e 2a)."
+     },
+     {
+      "nome": "Massa efetiva negativa",
+      "detalhe": "Hibridização g√n0 abre gap 2δ e cria bandas de curvaturas opostas; buracos têm m⋆ > 0 para Δ ≲ Δ⋆ e m⋆ < 0 para Δ ≳ Δ⋆."
+     },
+     {
+      "nome": "Ativação térmica",
+      "detalhe": "Picos de ρ_xy crescem rapidamente com 1/T; altura do pico negativo ∼ exp(δ/T) com δ ∝ g√n_x, portanto cresce com n_x."
+     },
+     {
+      "nome": "Assimetria interação-induzida",
+      "detalhe": "Sem interações os picos teriam alturas iguais e opostas; deslocamento da ressonância e restrições de espaço de fase no espalhamento interbanda ampliam o pico negativo (End Matter B)."
+     },
+     {
+      "nome": "Janela de campo magnético",
+      "detalhe": "Pico negativo robusto em campos baixos; em campos altos σ_xy ∝ 1/B e o sinal muda por efeitos magnetorresistivos (Fig. 4)."
+     },
+     {
+      "nome": "Estreitamento de ρ_xx",
+      "detalhe": "Modos sonoros lineares reduzem o espaço de fase de espalhamento; HWHM do pico de ressonância exibe cúspide na condensação (Fig. 3b); assinatura válida também com Δ fixo."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que o transporte de carga é uma sonda poderosa da condensação de éxcitons em heteroestruturas semicondutoras e identificam duas assinaturas. A primeira é uma redução da resistividade causada pela supressão do espalhamento de portadores pelo condensado, que se manifesta como estreitamento do pico de ressonância em ρ_xx e como uma cúspide na sua largura em função da temperatura. A segunda, presente quando há uma ressonância de Feshbach sintonizável, é a reconstrução das bandas de quasipartículas induzida pelo condensado, que produz massa efetiva negativa e inversão do sinal da resistividade Hall.",
+     "A mensagem de fundo é que um parâmetro de ordem neutro pode ser lido eletricamente desde que acople a portadores carregados de forma que altere ou a estrutura de bandas destes, ou o espectro de excitações com que eles espalham. Na configuração com tríons, os dois mecanismos atuam simultaneamente, e a dependência com Δ, T, n_x e B forma um conjunto de testes cruzados que um experimento pode explorar.",
+     "Como perspectivas, os autores apontam a estrutura de spin e vale dos éxcitons e o papel da curvatura de Berry, que podem gerar fenômenos de transporte adicionais. Eles também lembram que as temperaturas efetivas muito baixas dos portadores dopados, T ≲ 0,01 T_F, já acessíveis experimentalmente, tornam esses sistemas plataformas promissoras para misturas Bose-Fermi fortemente interagentes, nas quais poderiam surgir supercondutividade mediada por interações e instabilidades nemáticas ou de onda de densidade concorrentes."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A descrição do condensado é de campo médio de Bogoliubov aplicada a um sistema estritamente 2D, onde não existe condensado verdadeiro. Os autores reconhecem isso e regularizam a divergência das flutuações térmicas com um corte infravermelho escolhido fenomenologicamente para impor n0 linear em T. Essa escolha é razoável, mas é uma hipótese, não um resultado; a forma de n0(T) perto de T⋆, onde a física BKT de vórtices é dominante, não é capturada. Como a cúspide em ρ_xx é justamente uma assinatura da entrada na fase condensada, a forma exata dessa cúspide em um sistema real pode diferir da calculada, e efeitos de tamanho finito da amostra entram de modo não explícito.",
+     "O modelo de três espécies usa dispersões quadráticas simples, razão de massas fixa (m_t/3 = m_x/2 = m_h) e éxcitons como bósons pontuais sem estrutura interna. A estrutura de spin e vale dos éxcitons, a curvatura de Berry e eventuais efeitos de moiré são deixados de fora, e os próprios autores listam spin-vale e Berry como trabalho futuro. Em TMDs, esses graus de liberdade são justamente marcantes, e podem contribuir para o Hall (por exemplo, por efeitos Hall anômalos de vale) em escalas comparáveis às discutidas, o que exigiria cuidado na interpretação experimental do sinal de ρ_xy.",
+     "O tratamento cinético é de segunda ordem no vértice com o tríon e despreza o arrasto bosônico fora do equilíbrio sobre os férmions (ordem |g|⁴). A desordem entra como um único tempo de relaxação τ = 10 ps igual para todas as espécies. Os autores afirmam que os resultados não dependem qualitativamente de τ, mas desordem real em TMDs costuma ser inomogênea e pode afetar de modo diferente buracos, tríons e éxcitons, e também alargar a ressonância de Feshbach. Interações coulombianas de longo alcance entre os portadores e possíveis fases competidoras (cristais de Wigner, isolantes excitônicos de Mott) não fazem parte do modelo.",
+     "Há também uma limitação numérica explicitamente apontada: para Δ ≪ Δ⋆ o efeito de estreitamento em ρ_xx aparece atenuado por causa da discretização finita da grade de momentos, que se torna mais importante para superfícies de Fermi de tríons grandes. Isso significa que parte das curvas nesse regime não é totalmente convergida, e a assimetria entre os lados da ressonância em ρ_xx deve ser lida com cautela.",
+     "Do ponto de vista experimental, a assinatura Hall mais forte exige a configuração tricamada com tunelamento controlado, injeção elétrica de éxcitons e um campo E_z capaz de varrer Δ através da ressonância, tudo a temperaturas abaixo de T⋆ e com campos magnéticos baixos, pois em campos grandes a inversão de sinal se perde por magnetorresistência. Além disso, a comparação central do artigo, 'com e sem condensado à mesma T e n_x', é um experimento numérico que não pode ser feito literalmente no laboratório; experimentalmente será preciso inferir a ausência de condensado por variação de temperatura ou densidade, o que mistura efeitos de ativação térmica com os de condensação. Por fim, uma inversão de sinal do Hall ou uma mudança na largura de um pico de resistividade podem, em princípio, ter outras origens (mudança de tipo de portador, bandas múltiplas, inomogeneidade), e um protocolo experimental robusto precisaria verificar a dependência combinada com Δ, T, n_x e B prevista aqui."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para experimentais, a principal implicação é um roteiro concreto: em vez de lutar por contatos separados nas duas camadas excitônicas, medir resistividade longitudinal e Hall de uma camada dopada adjacente, procurando o estreitamento do pico de ressonância e a cúspide em sua largura ao resfriar e, onde houver ressonância sintonizável, um pico negativo grande em ρ_xy que cresce ao baixar a temperatura e ao aumentar a densidade de éxcitons, e que desaparece em campos magnéticos altos. A dependência simultânea com quatro parâmetros de controle é o que dá força ao teste.",
+     "Para teóricos e para quem faz modelagem de materiais, o artigo mostra o valor de combinar um modelo mínimo bem escolhido (interação mediada pelo tríon, exata na ressonância) com uma teoria cinética completa, em vez de parar em argumentos de Drude. Vários efeitos importantes, como a assimetria dos picos e a sensibilidade a B, só aparecem quando as integrais de colisão com os modos sonoros são tratadas explicitamente. Ao mesmo tempo, os parâmetros do modelo (massas, energia de ligação do tríon, taxa de tunelamento, interação éxciton-éxciton) são exatamente o tipo de quantidade que cálculos de primeiros princípios, como GW-BSE para energias de ligação e massas, ou cálculos de tunelamento através de hBN, podem fornecer para combinações específicas de materiais. Há aqui uma ponte natural entre física de muitos corpos fenomenológica e estrutura eletrônica realista.",
+     "Conceitualmente, o trabalho reforça a ideia de que heteroestruturas de TMD são simuladores quânticos de misturas Bose-Fermi com controle elétrico de todos os parâmetros relevantes, inclusive a intensidade de interação. A noção de que um condensado bosônico neutro pode reconstruir bandas fermiônicas e criar portadores de massa negativa é uma forma elegante de 'engenharia de bandas por parâmetro de ordem', e pode inspirar propostas análogas em outros sistemas híbridos, como misturas de polaritons e elétrons ou sistemas moiré com éxcitons e elétrons correlacionados.",
+     "Finalmente, se confirmadas, essas assinaturas permitiriam mapear diagramas de fase excitônicos por transporte, distinguindo condensado de outras fases correlacionadas e abrindo caminho para investigar, no mesmo dispositivo, fenômenos mais exóticos mencionados pelos autores, como supercondutividade mediada por éxcitons e instabilidades nemáticas ou de onda de densidade. O passo decisivo agora é experimental, e a viabilidade dependerá de alcançar T abaixo de T⋆ com densidades de éxcitons comparáveis às usadas nas simulações (0,25 × 10¹² cm⁻²) e qualidade de amostra suficiente para que o espalhamento por desordem não mascare os efeitos de espalhamento com bósons."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Éxciton intercamada",
+    "def": "Par elétron-buraco ligado com elétron e buraco em camadas diferentes; tem dipolo permanente e longo tempo de vida."
+   },
+   {
+    "termo": "Tríon",
+    "def": "Estado ligado de três partículas (aqui, um buraco e um éxciton), que se comporta como férmion carregado."
+   },
+   {
+    "termo": "Ressonância de Feshbach de estado sólido",
+    "def": "Controle da interação buraco-éxciton ajustando, via campo E_z, a energia do tríon em relação ao contínuo buraco + éxciton."
+   },
+   {
+    "termo": "Mistura Bose-Fermi",
+    "def": "Sistema em que bósons (éxcitons) e férmions (buracos, tríons) coexistem e interagem."
+   },
+   {
+    "termo": "Transição BKT",
+    "def": "Transição de Berezinskii-Kosterlitz-Thouless para superfluidez em 2D, com ordem de quase longo alcance em vez de condensado verdadeiro."
+   },
+   {
+    "termo": "Modos de Bogoliubov",
+    "def": "Excitações coletivas de um condensado fracamente interagente, com dispersão linear (som) a baixos momentos."
+   },
+   {
+    "termo": "Gap de hibridização",
+    "def": "Separação 2δ = 2g√n0 aberta no cruzamento evitado das bandas de buraco e tríon quando os éxcitons condensam."
+   },
+   {
+    "termo": "Massa efetiva negativa",
+    "def": "Curvatura negativa da dispersão; portadores com m⋆ < 0 respondem a campos como cargas de sinal oposto, invertendo o Hall."
+   },
+   {
+    "termo": "Dessintonia Δ",
+    "def": "Δ = eE_z d − E_t0: distância em energia entre o tríon e o limiar buraco + éxciton, controlada pelo campo perpendicular."
+   },
+   {
+    "termo": "HWHM",
+    "def": "Meia largura a meia altura do pico de ressonância em ρ_xx; seu comportamento com T revela a condensação."
+   }
+  ],
+  "perguntas": [
+   "Como um experimento poderia distinguir a inversão de sinal do Hall prevista aqui de efeitos de múltiplas bandas, mudança de tipo de portador ou efeito Hall de vale em TMDs?",
+   "Quão sensível é a cúspide na HWHM de ρ_xx à forma assumida para n0(T) e à física de vórtices perto da transição BKT, que o campo médio não captura?",
+   "Quais parâmetros do modelo (massas, E_t0, taxa de tunelamento t, interação u) poderiam ser obtidos por cálculos de primeiros princípios, e quais combinações de TMDs maximizariam o gap 2δ?",
+   "A assinatura longitudinal geral (com Δ fixo) é suficiente para afirmar condensação em heteroestruturas bicamada, ou ela pode ser confundida com outras mudanças de fase excitônicas?",
+   "Como a inclusão de desordem inomogênea e de espécies com tempos de relaxação diferentes alteraria a assimetria dos picos de ρ_xy?",
+   "Que outros sistemas híbridos (polaritons, éxcitons em moiré) poderiam usar a ideia de reconstrução de bandas por um condensado neutro como sonda elétrica?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Kinetic theory shows that transport of doped carriers can reveal exciton condensation: a resistivity reduction and a Hall sign reversal near a Feshbach resonance.",
+  "em_uma_frase": "In TMD heterostructures that host Bose-Fermi mixtures, an exciton condensate hybridizes holes and trions, creates a negative effective mass and reverses the sign of the Hall resistivity, while the change in the bosonic spectrum narrows the resonance in the longitudinal resistivity, providing direct electrical signatures of condensation.",
+  "numeros": [
+   {
+    "valor": "0.25 × 10¹² cm⁻²",
+    "rotulo": "reference exciton density used in the simulations"
+   },
+   {
+    "valor": "−10 meV",
+    "rotulo": "trion binding energy adopted (E_t0)"
+   },
+   {
+    "valor": "0.1 T",
+    "rotulo": "default magnetic field for the Hall calculation"
+   },
+   {
+    "valor": "10 ps",
+    "rotulo": "extrinsic (disorder) relaxation time assumed for all species"
+   },
+   {
+    "valor": "T ≲ 0.01 T_F",
+    "rotulo": "effective temperatures of doped carriers already reached experimentally"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "An exciton is an electron-hole pair bound by the Coulomb attraction. Being made of two fermions, it behaves, on length scales larger than its radius and at moderate densities, as a composite boson. Since the 1960s, with the ideas of Keldysh and Kopaev on the instability of the semimetallic state, and later with proposals in coupled quantum wells (Zhu, Littlewood, Hybertsen and Rice, 1995), there has been the expectation that excitons might undergo a Bose-Einstein-type condensation, forming a macroscopic coherent state analogous to that of ultracold atoms or Cooper pairs. The big advantage of excitons over atoms is their small mass, of the order of the electron mass, which raises the quantum degeneracy temperature to values far above the nanokelvin scale typical of atomic gases.",
+     "The historical obstacle is that ordinary excitons are short-lived: electron and hole recombine and emit a photon. The classic solution is to separate the charges spatially into two layers, creating <b>interlayer excitons</b> (or indirect excitons), whose lifetime grows enormously because of the small overlap of the wave functions. In two-dimensional transition-metal dichalcogenides (TMDs) such as WSe2, MoSe2 and WS2, this scheme has gained momentum: weak dielectric screening in 2D yields binding energies of hundreds of meV for intralayer excitons and tens of meV for interlayer ones, and stacking with hBN allows control of the layer separation, of the carrier density through electrostatic gates, and of electrical injection of excitons in equilibrium. Recent experiments cited by the authors report strongly correlated excitonic insulators, excitonic Mott insulators in moiré lattices and interlayer trion fluids.",
+     "In two dimensions there is a fundamental subtlety. The Hohenberg-Mermin-Wagner theorem forbids true long-range order at finite temperature: thermal phase fluctuations destroy the condensate in the thermodynamic limit. What exists instead is a <b>Berezinskii-Kosterlitz-Thouless (BKT)</b> transition into a superfluid phase with quasi-long-range order, in which correlations decay as a power law. For a weakly interacting 2D Bose gas, the transition temperature was treated by Fisher and Hohenberg (1988) and computed numerically by Prokof'ev, Ruebenacker and Svistunov (2001); it grows essentially linearly with density, with logarithmic corrections. In finite samples, however, the coherence length can exceed the system size, and a quasi-condensate with an effective condensed fraction n0 becomes a useful description.",
+     "Another ingredient of the paper comes from atomic physics: the <b>Feshbach resonance</b>. In ultracold gases, when the energy of a bound state (a molecule) in a closed channel is tuned close to the scattering threshold of two atoms in an open channel, the scattering length diverges and changes sign, allowing the interaction strength to be tuned at will. In TMD heterostructures a solid-state analogue has been demonstrated (Schwartz et al., 2021; Kuhlenkamp et al., 2022): a hole in one layer can tunnel into another and form, together with an exciton, a three-body bound state, the <b>trion</b>, whose relative energy is controlled by a perpendicular electric field E_z. This turns the heterostructures into platforms for strongly interacting and tunable <b>Bose-Fermi mixtures</b>, with fermions (holes), bosons (excitons) and fermionic molecules (trions) coexisting in equilibrium."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Despite decades of proposals and fast experimental progress in TMDs, direct and unambiguous evidence of exciton condensation in these heterostructures is still missing. The authors note that recent spin-susceptibility measurements provide evidence consistent with condensation, but they are not a transport probe. The canonical signature in double-layer systems would be a <b>counterflow</b> measurement, in which opposite currents flow in the two layers and the condensate of electron-hole pairs carries this current without dissipation, as observed in quantum Hall bilayers (review by Eisenstein, 2014). In TMDs, this measurement is hampered by interlayer current leakage and by the difficulty of making independent, high-quality electrical contacts to each layer.",
+     "The question of the paper is therefore a practical one: is there a charge-transport quantity, measurable with standard techniques (longitudinal and Hall resistivity of a doped layer), that responds qualitatively and distinctively to the onset of an exciton condensate? The conceptual point is that excitons are neutral and carry no current under a uniform electric field; hence any electrical signature must arise indirectly, through the way the condensate modifies the behavior of the charged carriers it interacts with.",
+     "The problem matters because exciton condensation is one of the few cases in which bosonic superfluidity can, in principle, be studied in a fully electrically controlled solid-state system: exciton density, carrier density and interaction strength are all gate parameters. Without a robust probe, however, it is hard to separate a condensate from other correlated excitonic phases (excitonic Mott insulators, crystals, trion liquids), and claims of condensation remain dependent on the interpretation of optical spectroscopy, which is sensitive to many other effects.",
+     "There is also a methodological aspect. Strongly interacting Bose-Fermi systems are notoriously hard to treat theoretically; the proposal needs a model controlled enough for its predictions to be quantitative and, at the same time, realistic enough to guide experiments. The authors circumvent this difficulty by exploiting the solid-state Feshbach resonance, in which the effective interaction is mediated by the trion and the problem becomes tractable in an essentially perturbative way in the trion-formation vertex."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For those working on excitons in 2D materials, the paper shifts the discussion from a purely optical probe to an electrical one. Transport measurements on a doped layer are routine in van der Waals device laboratories, and the proposal does not require separate contacts to the layers hosting the excitons, only to the doped layer. This substantially lowers the experimental barrier compared with counterflow.",
+     "The work also provides two signatures of different nature. The first, the reduction of the scattering phase space when excitons condense, is general: it depends only on the bosonic excitation spectrum changing from quadratic (free particles) to linear (Bogoliubov sound modes), and can therefore be applied to simpler heterostructures without a tunable resonance. The second, the Hall sign reversal, is specific to the Feshbach-resonance scenario, but it is qualitative and therefore much harder to confuse with trivial effects. Having a general criterion and a 'strong' criterion is exactly what one expects from a detection proposal.",
+     "For the computational and electronic-structure community, the paper is an instructive example of how a <b>band reconstruction</b> induced by a bosonic order parameter produces effects analogous to band hybridization in solids: a hybridization gap appears, together with regions of negative curvature and carriers with negative effective mass, as at the top of a valence band. The connection between band curvature and the sign of the Hall coefficient is a central concept of band theory that here appears in an unexpected context, controlled by a condensate.",
+     "Finally, the work belongs to a broader program of using Bose-Fermi mixtures in TMDs as solid-state quantum simulators, in direct dialogue with ultracold gases. Transport tools that work in the strongly interacting regime and with tunable parameters open the way to study, for instance, exciton-mediated superconductivity and density-wave instabilities, topics the authors themselves mention as perspectives."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The system considered is a heterostructure of three TMD layers. The top layer is hole-doped and separated from the other two by an insulating hBN layer, thin enough to allow hole tunneling into the middle layer with rate t. Interlayer excitons are electrically injected between the middle and bottom layers. Since these excitons are tightly bound, they are treated as independent, well-defined bosons. A hole that tunnels into the middle layer can form a fermionic bound state with an exciton, the trion. A perpendicular electric field E_z shifts the trion energy relative to the hole + exciton continuum; the detuning is defined as Δ = e E_z d − E_t0, with d the hBN thickness and E_t0 the trion binding energy. For transport, a field E_x applied only to the top layer drives the hole current, and a perpendicular magnetic field B produces the Hall effect.",
+     "The model is a three-species Bose-Fermi mixture with quadratic dispersions: holes with ε_h(p) = p²/2m_h − μ_h, excitons with ε_x(k) = k²/2m_x − μ_x and trions with ε_t(p) = p²/2m_t − μ_t + Δ. Chemical equilibrium imposes μ_h + μ_x = μ_t, and the masses obey m_t/3 = m_x/2 = m_h, i.e., they count 'constituent masses' (one hole, two carriers in the exciton, three in the trion). The hole-exciton interaction is treated as mediated by the trion, through a vertex of the form g (m†_{p+k} h_p x_k + h.c.), which converts a hole and an exciton into a trion and vice versa. The authors stress that this description is exact at resonance and allows the vertex to be treated in an effectively perturbative way. The constant g is fixed by g ≃ (3π/m_h |E_t0|)^(1/2) t, with t = 0.3 meV and E_t0 = −10 meV.",
+     "Condensation is treated at the Bogoliubov mean-field level. The exciton operator is decomposed into a macroscopic part at the origin, with amplitude √n0, and fluctuations at k ≠ 0, rewritten in terms of new bosons b_k that are the sound modes of the condensate, with coefficients ũ_k and ṽ_k satisfying ũ² − ṽ² = 1 and dispersion ω(k) = [(E_k)² − (u n0)²]^(1/2), where E_k = ε_x(k) + 2u n0 and μ_x = u n0. The central effect of condensation on the fermions is immediate: replacing x_0 by √n0 in the trion-formation vertex yields a quadratic term g√n0 (h†_p m_p + h.c.), which mixes hole and trion at the same momentum. This term is diagonalized by a unitary transformation into two new fermionic species, e and f, with dispersions λ_e,f(p) = [ε_h + ε_t]/2 ± ([ε_h − ε_t]²/4 + g² n0)^(1/2). A hybridization gap 2δ = 2g√n0 opens at the avoided crossing. The rest of the interaction, involving the sound modes, is rewritten as a vertex between the e and f fermions and the b bosons, with couplings g^(±)_αβ given by combinations of u, v, ũ, ṽ and g, listed in the supplemental material.",
+     "A delicate point is how to describe the quasi-condensate in 2D. The authors start from a Bose gas with weak repulsive interaction u that undergoes a BKT transition at T⋆. The total number of excitons, fixed experimentally, splits into the condensed fraction n0, quantum fluctuations n_q = n0 m_x u/2π and thermal fluctuations n_th. The latter diverge logarithmically in the infrared in 2D, reflecting the Hohenberg-Mermin-Wagner theorem. To regularize them, a temperature-dependent infrared cutoff is introduced, chosen phenomenologically so that n0 depends linearly on T. The result is n0 = n_x (1 − T/T⋆)/(1 + u m_x/2π), with T⋆ proportional to the total exciton density and given by a Fisher-Hohenberg/Prokof'ev-Svistunov-type formula with a numerically determined constant K ≈ 380. The justification for mean field is that, below T⋆, the coherence length grows exponentially with 1/T and eventually exceeds the sample size; the authors also recall that similar mean-field approaches reproduced spin-susceptibility measurements.",
+     "Transport is obtained from a <b>kinetic theory</b>. Fields enter through minimal substitution before diagonalization: for holes, (ε_h, p) → (ε_h + eV(x), p − eA), and for trions only p → p − eA, because only the top layer is subject to the potential V(x) = −E_x x, while the magnetic field acts on holes and trions (excitons are neutral). Since the e and f quasiparticles are mixtures of hole and trion, each inherits a fraction of the hole charge in its coupling to the electric field: ξ_e,f = (1 ± (ε_h − ε_t)/[(ε_h − ε_t)² + 4δ²]^(1/2))/2, between 0 and 1. The current in the top layer is then J_h = Σ_α ∫ ξ_α(p) ⟨α†α⟩ e ∂ε_h/∂p, with contributions from both species; without condensate, the current is carried by holes only, even when trions are driven out of equilibrium by drag.",
+     "The collision integrals are derived with the real-time Keldysh formalism, to second order in the couplings g^(±)_αβ, from the retarded, advanced and Keldysh self-energies of fermions and bosons. The result is a system of three coupled Boltzmann equations (for b, e and f), linearized around equilibrium. The authors neglect the drag of out-of-equilibrium bosons on the fermions, which is of order |g|⁴, and add a constant relaxation time τ representing disorder, equal for all species and set to τ = 10 ps based on transport experiments on WSe2. The solution uses an ansatz g_α(p) = −v_α(p)·K_α(λ_α(p)), exploiting the fact that the velocities of the two species are collinear and that the collision matrices are relevant only for nearby momenta; the system is solved numerically on a momentum grid. From the linear relation E_x = ρ_xμ J_μ one extracts ρ_xx and ρ_xy.",
+     "The default parameters are μ_h = 7 meV, n_x = 0.25 × 10¹² cm⁻², u = 4 meV and B = 0.1 T. Curves are computed as a function of Δ for different temperatures and exciton densities, and compared with a reference case without condensate, obtained by taking n0 → 0 at the same temperature and the same total density. This 'with versus without condensate' comparison is the central numerical experiment of the work. To interpret the results, the authors also use a Drude-like two-fluid picture, with additive conductivities of the e and f species, each with effective charge ξ_α e, mass m_α and relaxation time τ_α including intraband, interband and extrinsic scattering."
+    ],
+    "itens": [
+     {
+      "nome": "Geometry",
+      "detalhe": "TMD trilayer: hole-doped top layer, hBN as tunneling barrier (rate t = 0.3 meV), electrically injected interlayer excitons between middle and bottom layers; E_z controls the detuning Δ = eE_z d − E_t0."
+     },
+     {
+      "nome": "Many-body model",
+      "detalhe": "Bose-Fermi mixture of holes, excitons and trions with quadratic dispersions, m_t/3 = m_x/2 = m_h, μ_h + μ_x = μ_t; trion-mediated interaction with g ≃ (3π/m_h|E_t0|)^(1/2) t, E_t0 = −10 meV."
+     },
+     {
+      "nome": "Condensate",
+      "detalhe": "Bogoliubov mean field, boson interaction u = 4 meV; 2D quasi-condensate with phenomenological infrared cutoff giving n0 = n_x(1 − T/T⋆)/(1 + u m_x/2π); T⋆ from a 2D Bose-gas formula with K ≈ 380."
+     },
+     {
+      "nome": "Band reconstruction",
+      "detalhe": "Hole-trion hybridization g√n0 → e, f bands with gap 2δ = 2g√n0; charge fractions ξ_e,f ∈ [0,1]; effective masses m⋆ = (∂²λ/∂p²)⁻¹ of opposite signs at the avoided crossing."
+     },
+     {
+      "nome": "Kinetic theory",
+      "detalhe": "Collision integrals via Keldysh at second order; three coupled linearized Boltzmann equations; extrinsic relaxation time τ = 10 ps; bosonic drag of order |g|⁴ neglected; numerical solution on a momentum grid."
+     },
+     {
+      "nome": "Parameters and observables",
+      "detalhe": "μ_h = 7 meV, n_x = 0.25 × 10¹² cm⁻², B = 0.1 T (varied in the End Matter); ρ_xx and ρ_xy versus Δ, T and n_x, compared with the n0 → 0 case."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The paper continues a line of work by the same group. In 2024, Zerba, Kuhlenkamp, Imamoğlu and Knap proposed using tunable Bose-Fermi mixtures in TMDs to realize topological superconductivity. In 2025, Zerba, Kuhlenkamp, Mangeolle and Knap developed the kinetic theory of transport in these mixtures without condensate and without magnetic field, showing that the hole current drags trions and excitons and that, near resonance, scattering with thermally excited bosons gives a resistivity with universal 1/T behavior. The present work adds two elements: the magnetic field, which gives access to the Hall response, and exciton condensation, which reconstructs the bands and changes the bosonic spectrum.",
+     "On the experimental side, the context is a rapid sequence of results in TMD heterostructures: strongly correlated excitonic insulators in atomic double layers, excitonic Mott insulators and dipole ladders in moiré lattices, electrically controlled interlayer trion fluids, perfect Coulomb drag in an excitonic insulator and, most recently, the observation of two-component exciton condensates through spin susceptibility. Solid-state Feshbach resonances were demonstrated experimentally in twisted semiconductor bilayers and characterized spectroscopically. The paper combines these real ingredients into a concrete proposal.",
+     "Relative to earlier detection approaches, the proposal differs from counterflow by not requiring independent currents in the two excitonic layers, and differs from optical probes by measuring a near-equilibrium (linear-response) property of carriers rather than emission or absorption. The idea of using the change in the bosonic spectrum (from quadratic to linear) to modify fermion scattering has a parallel in cold-atom Bose-Fermi mixtures, but here it is translated into electrical transport observables, which have no direct analogue in atomic gases.",
+     "It is important to note that this is a theoretical work, in the letter format of Physical Review Letters, with an 'End Matter' on robustness in magnetic field and the origin of the peak asymmetry, and a supplemental material with the derivations. The authors state that data and codes are available upon reasonable request through a Zenodo repository."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The main result is the <b>sign reversal of the Hall resistivity</b> near resonance. When excitons condense, the hole and trion bands hybridize and, at the avoided crossing, the two resulting bands have curvatures of opposite sign. The resonance occurs near Δ⋆ ≈ (3/2)μ_h, when the Fermi level coincides with the avoided crossing, and there most of the hole current is carried by excitations whose effective mass has changed sign. In the Drude picture, the Hall resistivity is inversely proportional to the carriers' effective mass, so the sign of ρ_xy follows the sign of m⋆. The full kinetic calculation confirms this: with a condensate, ρ_xy as a function of Δ shows a two-peak structure of opposite signs, with a large negative peak. Holes have positive effective mass for Δ ≲ Δ⋆ and negative effective mass for Δ ≳ Δ⋆, which explains the sign structure. Without condensate, at the same T and n_x, the ρ_xy curve is nearly featureless, with only a small peak at resonance due to many-body interactions; in the Drude limit it would be independent of Δ.",
+     "The second group of results concerns the <b>dependence on temperature and density</b>. The height of the ρ_xy peaks grows rapidly with 1/T (Fig. 2a). The explanation is thermal activation: thermal broadening makes transport an average over the two bands with opposite curvatures, washing out the effect; lowering the temperature suppresses this averaging. Moreover, at lower temperatures n0 is larger, hence δ is larger, which further reduces the smearing. A larger δ also reduces the magnitude of the curvature at the avoided crossing, which would tend to decrease ρ_xy ∝ 1/m⋆, but the authors verify numerically that this effect is negligible for the parameters used. At fixed intermediate temperature, the height of the negative peak scales as exp(δ/T), with δ = g√n0 ∝ g√n_x by Eq. (2), and therefore grows with the total exciton density.",
+     "The third result is the <b>asymmetry between the peaks</b>: the negative peak is much larger than the positive one. In the End Matter the authors show that, without interactions, the two peaks would have equal and opposite heights; the asymmetry is thus an interaction effect. It results from two factors. First, the peaks are not symmetric with respect to Δ⋆: upon lowering the temperature, the ρ_xx peak shifts to lower Δ and carries the ρ_xy envelope with it, so the negative peak sits essentially at resonance while the positive one is pushed away from it. Second, boson-mediated interband scattering depends on how much the two Fermi surfaces are displaced by the field. At resonance, ξ_e = ξ_f = 1/2 and both distributions are displaced equally; away from it, one species dominates and only one surface is displaced, so the minimal boson momentum required to scatter from one to the other is smaller and scattering is more efficient. In a two-fluid model, the ratio of peak heights depends on the ratio τ_f/τ_e at the positions Δ±, and the condition for the negative peak to dominate reduces to an inequality between interband collision kernels, satisfied by the phase-space argument.",
+     "The fourth result is the <b>robustness in magnetic field</b>. The Hall conductivity σ_xy as a function of B shows that the negative peak, the signature of the condensate, survives over a range of fields but disappears at large fields due to magnetoresistive effects. The two-fluid picture explains this: at weak field, 1/τ_α ≫ eB/m_α and σ_xy is linear in B, with its sign set by the lightest species (f at the negative peak, where m_f < 0); at strong field, 1/τ_α ≪ eB/m_α, σ_xy ∝ 1/B and the sign is dictated by the heaviest species (e at the negative peak, with m_e > 0), which reverses the sign. At values of Δ where the weak-field sign is positive, there is no reversal. This delimits the useful experimental window: small fields, such as the default 0.1 T.",
+     "The fifth result concerns the <b>longitudinal resistivity</b>. Near resonance, scattering with thermally excited bosons dominates transport with or without condensation, and ρ_xx follows the universal 1/T behavior already found in the previous work. The density n_x affects ρ_xx only near resonance, where more excitons mean more bosons to scatter from, leading to an approximately linear increase of the peak with n_x. Away from resonance, ρ_xx depends weakly on T and n_x because boson-fermion scattering is much weaker than disorder scattering. The remarkable fact is that, upon condensation, the phase space available for scattering drops abruptly, because the bosonic excitations become linear sound modes. The effect is strongest for Δ > Δ⋆; for Δ ≪ Δ⋆ it appears weaker, which the authors attribute to the finite discretization of the momentum grid, more relevant for large trion Fermi surfaces. Consequence: the resonance peak in ρ_xx becomes narrower when excitons condense, and the half width at half maximum (HWHM) as a function of temperature exhibits a cusp at the onset of condensation (Fig. 3b), compared with the non-condensed curve.",
+     "Finally, the authors emphasize the <b>generality</b> of the longitudinal signature: the reduction of phase space due to the change in bosonic dispersion does not depend on the Feshbach resonance. Even in simpler heterostructures, where Δ is fixed and the interactions between excitons and carriers cannot be tuned, condensation should produce a cusp in the longitudinal resistivity as the temperature is lowered below the effective condensation temperature."
+    ],
+    "itens": [
+     {
+      "nome": "Hall sign reversal",
+      "detalhe": "With a condensate, ρ_xy(Δ) has two peaks of opposite sign and a large negative peak near Δ⋆ ≈ (3/2)μ_h; without condensate (n0 → 0, same T and n_x) the curve is nearly featureless (Figs. 1c and 2a)."
+     },
+     {
+      "nome": "Negative effective mass",
+      "detalhe": "Hybridization g√n0 opens a gap 2δ and creates bands of opposite curvature; holes have m⋆ > 0 for Δ ≲ Δ⋆ and m⋆ < 0 for Δ ≳ Δ⋆."
+     },
+     {
+      "nome": "Thermal activation",
+      "detalhe": "ρ_xy peaks grow rapidly with 1/T; negative-peak height ∼ exp(δ/T) with δ ∝ g√n_x, hence it grows with n_x."
+     },
+     {
+      "nome": "Interaction-induced asymmetry",
+      "detalhe": "Without interactions the peaks would have equal and opposite heights; resonance shift and phase-space constraints on interband scattering enhance the negative peak (End Matter B)."
+     },
+     {
+      "nome": "Magnetic-field window",
+      "detalhe": "Negative peak robust at low fields; at high fields σ_xy ∝ 1/B and the sign changes due to magnetoresistive effects (Fig. 4)."
+     },
+     {
+      "nome": "Narrowing of ρ_xx",
+      "detalhe": "Linear sound modes reduce the scattering phase space; the HWHM of the resonance peak shows a cusp at condensation (Fig. 3b); signature also valid at fixed Δ."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that charge transport is a powerful probe of exciton condensation in semiconductor heterostructures and identify two signatures. The first is a reduction of the resistivity caused by the suppression of carrier scattering by the condensate, which manifests as a narrowing of the resonance peak in ρ_xx and as a cusp in its width as a function of temperature. The second, present when there is a tunable Feshbach resonance, is the condensate-induced reconstruction of the quasiparticle bands, which produces a negative effective mass and a sign reversal of the Hall resistivity.",
+     "The underlying message is that a neutral order parameter can be read out electrically provided it couples to charged carriers in a way that alters either their band structure or the excitation spectrum they scatter from. In the trion setup, both mechanisms act simultaneously, and the dependence on Δ, T, n_x and B forms a set of cross-checks that an experiment can exploit.",
+     "As perspectives, the authors point to the spin-valley structure of excitons and the role of Berry curvature, which may give rise to additional transport phenomena. They also recall that the very low effective temperatures of doped carriers, T ≲ 0.01 T_F, already reached experimentally, make these systems promising platforms for strongly interacting Bose-Fermi mixtures, in which interaction-mediated superconductivity and competing nematic or density-wave instabilities could emerge."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The description of the condensate is Bogoliubov mean field applied to a strictly 2D system, where no true condensate exists. The authors acknowledge this and regularize the divergence of thermal fluctuations with an infrared cutoff chosen phenomenologically to impose n0 linear in T. This choice is reasonable, but it is an assumption, not a result; the shape of n0(T) near T⋆, where BKT vortex physics dominates, is not captured. Since the cusp in ρ_xx is precisely a signature of entering the condensed phase, the exact shape of that cusp in a real system may differ from the computed one, and finite-size effects of the sample enter only implicitly.",
+     "The three-species model uses simple quadratic dispersions, a fixed mass ratio (m_t/3 = m_x/2 = m_h) and excitons as point-like bosons without internal structure. The spin-valley structure of excitons, Berry curvature and possible moiré effects are left out, and the authors themselves list spin-valley and Berry physics as future work. In TMDs, these degrees of freedom are prominent and may contribute to the Hall response (for example, through anomalous valley Hall effects) on comparable scales, which would require care in the experimental interpretation of the sign of ρ_xy.",
+     "The kinetic treatment is second order in the trion vertex and neglects the drag of out-of-equilibrium bosons on the fermions (order |g|⁴). Disorder enters as a single relaxation time τ = 10 ps equal for all species. The authors state that the results do not depend qualitatively on τ, but real disorder in TMDs is often inhomogeneous and may affect holes, trions and excitons differently, and may also broaden the Feshbach resonance. Long-range Coulomb interactions among carriers and possible competing phases (Wigner crystals, excitonic Mott insulators) are not part of the model.",
+     "There is also an explicitly acknowledged numerical limitation: for Δ ≪ Δ⋆ the narrowing effect in ρ_xx appears attenuated because of the finite discretization of the momentum grid, which becomes more important for large trion Fermi surfaces. This means that part of the curves in that regime is not fully converged, and the asymmetry between the two sides of the resonance in ρ_xx should be read with caution.",
+     "From the experimental standpoint, the strongest Hall signature requires the trilayer configuration with controlled tunneling, electrical injection of excitons and a field E_z able to sweep Δ through the resonance, all at temperatures below T⋆ and at low magnetic fields, since at large fields the sign reversal is lost to magnetoresistance. Moreover, the central comparison of the paper, 'with versus without condensate at the same T and n_x', is a numerical experiment that cannot be done literally in the laboratory; experimentally, the absence of a condensate will have to be inferred by varying temperature or density, which mixes thermal-activation effects with those of condensation. Finally, a Hall sign reversal or a change in the width of a resistivity peak can, in principle, have other origins (change of carrier type, multiple bands, inhomogeneity), and a robust experimental protocol would need to verify the combined dependence on Δ, T, n_x and B predicted here."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For experimentalists, the main implication is a concrete roadmap: instead of fighting for separate contacts on the two excitonic layers, measure the longitudinal and Hall resistivity of an adjacent doped layer, looking for the narrowing of the resonance peak and the cusp in its width upon cooling and, where a tunable resonance exists, a large negative peak in ρ_xy that grows when the temperature is lowered and the exciton density increased, and that disappears at high magnetic fields. The simultaneous dependence on four control parameters is what gives the test its strength.",
+     "For theorists and materials modelers, the paper shows the value of combining a well-chosen minimal model (trion-mediated interaction, exact at resonance) with a full kinetic theory, rather than stopping at Drude arguments. Several important effects, such as the peak asymmetry and the sensitivity to B, appear only when the collision integrals with the sound modes are treated explicitly. At the same time, the model parameters (masses, trion binding energy, tunneling rate, exciton-exciton interaction) are exactly the kind of quantities that first-principles calculations, such as GW-BSE for binding energies and masses, or tunneling calculations through hBN, can provide for specific material combinations. There is a natural bridge here between phenomenological many-body physics and realistic electronic structure.",
+     "Conceptually, the work reinforces the idea that TMD heterostructures are quantum simulators of Bose-Fermi mixtures with electrical control of all relevant parameters, including the interaction strength. The notion that a neutral bosonic condensate can reconstruct fermionic bands and create negative-mass carriers is an elegant form of 'band engineering by an order parameter', and may inspire analogous proposals in other hybrid systems, such as polariton-electron mixtures or moiré systems with excitons and correlated electrons.",
+     "Finally, if confirmed, these signatures would allow excitonic phase diagrams to be mapped by transport, distinguishing a condensate from other correlated phases and opening the way to investigate, in the same device, more exotic phenomena mentioned by the authors, such as exciton-mediated superconductivity and nematic or density-wave instabilities. The decisive step is now experimental, and feasibility will depend on reaching T below T⋆ with exciton densities comparable to those used in the simulations (0.25 × 10¹² cm⁻²) and sample quality sufficient for disorder scattering not to mask the effects of scattering with bosons."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Interlayer exciton",
+    "def": "Bound electron-hole pair with electron and hole in different layers; it has a permanent dipole and a long lifetime."
+   },
+   {
+    "termo": "Trion",
+    "def": "Three-particle bound state (here, a hole and an exciton) that behaves as a charged fermion."
+   },
+   {
+    "termo": "Solid-state Feshbach resonance",
+    "def": "Control of the hole-exciton interaction by tuning, via the field E_z, the trion energy relative to the hole + exciton continuum."
+   },
+   {
+    "termo": "Bose-Fermi mixture",
+    "def": "System in which bosons (excitons) and fermions (holes, trions) coexist and interact."
+   },
+   {
+    "termo": "BKT transition",
+    "def": "Berezinskii-Kosterlitz-Thouless transition to superfluidity in 2D, with quasi-long-range order instead of a true condensate."
+   },
+   {
+    "termo": "Bogoliubov modes",
+    "def": "Collective excitations of a weakly interacting condensate, with linear (sound-like) dispersion at low momenta."
+   },
+   {
+    "termo": "Hybridization gap",
+    "def": "Splitting 2δ = 2g√n0 opened at the avoided crossing of the hole and trion bands when excitons condense."
+   },
+   {
+    "termo": "Negative effective mass",
+    "def": "Negative curvature of the dispersion; carriers with m⋆ < 0 respond to fields like charges of opposite sign, reversing the Hall response."
+   },
+   {
+    "termo": "Detuning Δ",
+    "def": "Δ = eE_z d − E_t0: energy distance between the trion and the hole + exciton threshold, controlled by the perpendicular field."
+   },
+   {
+    "termo": "HWHM",
+    "def": "Half width at half maximum of the resonance peak in ρ_xx; its temperature dependence reveals condensation."
+   }
+  ],
+  "perguntas": [
+   "How could an experiment distinguish the Hall sign reversal predicted here from multiband effects, a change of carrier type or the valley Hall effect in TMDs?",
+   "How sensitive is the cusp in the HWHM of ρ_xx to the assumed form of n0(T) and to vortex physics near the BKT transition, which mean field does not capture?",
+   "Which model parameters (masses, E_t0, tunneling rate t, interaction u) could be obtained from first-principles calculations, and which TMD combinations would maximize the gap 2δ?",
+   "Is the general longitudinal signature (at fixed Δ) sufficient to claim condensation in bilayer heterostructures, or could it be confused with other excitonic phase changes?",
+   "How would inhomogeneous disorder and species-dependent relaxation times change the asymmetry of the ρ_xy peaks?",
+   "Which other hybrid systems (polaritons, moiré excitons) could use the idea of band reconstruction by a neutral condensate as an electrical probe?"
+  ]
+ }
+}

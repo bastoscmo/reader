@@ -1,0 +1,514 @@
+{
+ "id": "10.1063/5.0349869",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2503.21607",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Uma bicamada CVD da liga WS2xSe2(1−x) (x = 0,88) com campo elétrico interno mostra éxcitons intercamada sem precisar empilhar dois materiais diferentes.",
+  "em_uma_frase": "A desordem de calcogênios numa bicamada de liga W(S,Se)2 cria um campo elétrico vertical, verificado por PFM, que produz alinhamento tipo II e gera éxcitons intercamada com polarização circular negativa dominada por spin, não por vale.",
+  "numeros": [
+   {
+    "valor": "1,710 eV",
+    "rotulo": "pico do éxciton intercamada (IX) à temperatura ambiente, 0,167 eV abaixo do éxciton A (1,877 eV)"
+   },
+   {
+    "valor": "0,14 eV",
+    "rotulo": "queda de potencial entre camadas (E·d) estimada pelo modelo a partir da separação A–IX"
+   },
+   {
+    "valor": "≈ 10 meV",
+    "rotulo": "deslocamento para o azul do IX a 90 K ao aumentar a potência de excitação (repulsão dipolo–dipolo)"
+   },
+   {
+    "valor": "77%",
+    "rotulo": "maior grau de polarização circular do éxciton A (90 K, excitação ressonante de 1,96 eV, 0,7 mW/µm²)"
+   },
+   {
+    "valor": "20 meV",
+    "rotulo": "separação energética escuro–claro obtida no ajuste de Boltzmann da intensidade do IX vs. T"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Os dicalcogenetos de metais de transição (TMDCs) do tipo MX2, com M = Mo ou W e X = S ou Se, tornaram-se a plataforma padrão da óptica de semicondutores bidimensionais. Na forma de monocamada eles são semicondutores de gap direto, com os extremos de banda nos pontos K e −K da zona de Brillouin. Como a monocamada não tem centro de inversão e o acoplamento spin-órbita é forte, os dois vales são ligados pela simetria de reversão temporal, E(k,↑) = E(−k,↓): o spin fica travado ao índice de vale. Daí nasce a famosa regra de seleção quiral, em que luz circular σ+ excita preferencialmente o vale K e luz σ− o vale −K. Essa é a base da chamada <b>valetrônica</b>, que propõe usar o índice de vale como grau de liberdade para guardar e processar informação.",
+     "A forte interação coulombiana em 2D faz com que a resposta óptica seja dominada por <b>éxcitons</b>, pares elétron–buraco ligados com energias de ligação de centenas de meV. Nos TMDCs à base de tungstênio, a banda de valência em K se divide por spin-órbita em centenas de meV (o artigo usa 2λv ≈ 0,4 eV), originando os éxcitons A e B, enquanto a banda de condução tem desdobramento bem menor, de dezenas de meV (2λc). Nos materiais de W, a ordem das sub-bandas de condução faz com que o estado excitônico de menor energia seja <i>escuro</i> por spin, o que explica, por exemplo, por que a fotoluminescência (PL) da monocamada de WSe2 cresce com a temperatura: os portadores precisam ser termicamente ativados para o estado claro.",
+     "Quando se empilham duas camadas, aparece um novo objeto: o <b>éxciton intercamada</b> (IX), em que elétron e buraco moram em camadas diferentes. A separação espacial reduz a sobreposição das funções de onda, o que alonga o tempo de vida (da ordem de ns, contra ps para o éxciton intracamada, segundo o próprio artigo) e diminui a energia de ligação. O IX carrega ainda um dipolo elétrico permanente perpendicular ao plano, cuja energia pode ser sintonizada por campo elétrico (efeito Stark) e cujas interações mútuas são repulsivas. Essas propriedades motivam propostas de condensação de Bose–Einstein de éxcitons, superfluidez e dispositivos excitônicos.",
+     "A receita usual para obter IX eficiente é uma <b>heteroestrutura</b> com alinhamento de bandas tipo II, por exemplo WSe2/MoSe2: o máximo da banda de valência fica numa camada e o mínimo da banda de condução na outra. Após a criação de um éxciton intracamada, ocorre transferência de carga intercamada em escala de femtossegundos, e elétron e buraco relaxam para camadas opostas. Já a bicamada homogênea no empilhamento 2H (rotação relativa de 180° entre camadas) é um semicondutor de gap indireto com simetria de inversão global; as duas camadas são degeneradas e não há, a princípio, força motriz para separar cargas. Nessa bicamada, a rotação troca os vales K e −K entre as camadas preservando a configuração de spin, o que produz o acoplamento <b>spin–vale–camada</b>, tema central da interpretação do artigo.",
+     "Há ainda uma questão de simetria importante para as medidas de polarização. Na bicamada 2H com inversão global, a excitação σ+ ocupa igualmente K e −K, de modo que a polarização de vale total é nula. Mesmo assim, experimentos mostram PL com polarização circular robusta em bicamadas de WS2 e WSe2. A explicação aceita é que, como cada camada individual é não centrossimétrica, o que se mede é uma polarização de <i>spin</i> travada à camada, a chamada <b>polarização de spin escondida</b> (hidden spin polarization), observada por ARPES resolvida em spin em bicamadas de WSe2 e MoS2. Quebrar a inversão com um campo elétrico vertical, seja externo ou interno, remove a degenerescência entre camadas e torna possíveis tanto uma polarização de vale líquida quanto um alinhamento tipo II dentro de um mesmo material."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema que o artigo ataca é prático e conceitual ao mesmo tempo. Na prática, quase todo estudo de IX em TMDCs usa heteroestruturas montadas camada a camada. Esse processo é trabalhoso, pouco escalável e sensível à qualidade da interface: bolhas, contaminantes e desalinhamento angular alteram o acoplamento entre camadas e, portanto, a energia, o brilho e a polarização dos IX. Os autores argumentam que bicamadas crescidas naturalmente, sem interface fabricada, são livres de contaminantes entre camadas e tendem a ter maior eficiência de emissão, mas elas carecem do ingrediente essencial, o desnível de energia entre camadas.",
+     "Conceitualmente, a pergunta é: é possível induzir um alinhamento tipo II numa bicamada de um único material, quebrando a simetria de inversão por meios químicos em vez de por empilhamento de compostos diferentes ou por um gate externo? A proposta é usar a <b>liga</b> WS2xSe2(1−x). Substituir uma fração dos átomos de S por Se, que tem eletronegatividade diferente, introduziria um desequilíbrio de carga na direção vertical e, com ele, um dipolo e um campo elétrico internos. Esse campo deslocaria as bandas da camada superior para cima e as da inferior para baixo, criando o desnível necessário.",
+     "Há também um problema de interpretação. Em bicamadas, a polarização circular da PL costuma ser lida como polarização de vale, como nas monocamadas. Mas, se a inversão global é apenas fracamente quebrada, a maior parte do dicroísmo circular pode vir de spin e não de vale. Separar essas duas contribuições com um modelo explícito e com parâmetros ajustados aos dados é relevante para quem quer usar o grau de polarização como métrica de qualidade valetrônica.",
+     "Por fim, a dependência térmica é um gargalo para aplicações. A polarização circular de éxcitons em TMDCs costuma cair com o aumento da temperatura por espalhamento intervale assistido por fônons. O artigo relata para o IX o comportamento oposto, com o módulo da polarização crescendo com a temperatura, o que, se confirmado e ampliado, seria atraente para dispositivos à temperatura ambiente."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de materiais 2D, a mensagem principal é que a <b>engenharia de composição</b> pode substituir, pelo menos em parte, a engenharia de empilhamento. Se uma única etapa de CVD produzir bicamadas com campo interno e IX, ganha-se escalabilidade e reprodutibilidade, e o parâmetro x da liga passa a ser um botão adicional: ele controla o gap e, segundo os autores, a intensidade do campo vertical. No limite em que uma face é toda S e a outra toda Se, tem-se o material Janus WSSe, onde o campo seria máximo; os autores notam que a geração de IX em bicamadas Janus ainda não foi demonstrada, o que coloca o trabalho como passo intermediário nesse caminho.",
+     "Para quem faz teoria e simulação, o trabalho é um caso interessante de como um modelo mínimo de quatro bandas, do tipo k·p com acoplamento spin–vale–camada, hopping intercamada t⊥ e um termo de campo ±Ed/2, consegue organizar um conjunto amplo de observações: sinal da helicidade do IX, ordem de grandeza da separação A–IX, polarização de vale quase nula e polarização de spin próxima de 1. Esse tipo de modelo é exatamente o que se deveria parametrizar com cálculos de primeiros princípios (DFT com spin-órbita, GW, BSE) em ligas e bicamadas com campo, e o artigo deixa claro onde esse trabalho falta.",
+     "Para a valetrônica e a spintrônica ópticas, a distinção entre polarização de spin e de vale é fundamental. O resultado de que ρVP ≈ −2% enquanto Spol ≈ 0,96 no modelo ajustado sugere que, em bicamadas 2H mesmo com campo moderado, a leitura da polarização circular como 'polarização de vale' é enganosa. Isso conecta a espectroscopia de PL ao tema da polarização de spin escondida e aponta para o uso do grau de liberdade de camada como recurso, e não como estorvo.",
+     "Finalmente, a técnica de verificação do campo, a <b>microscopia de força piezoelétrica</b> (PFM), é aplicada pelos autores pela primeira vez, segundo eles, a um TMDC à base de tungstênio. Isso amplia o repertório de caracterização direta de dipolos fora do plano em materiais 2D, algo útil também para Janus e para materiais ferroelétricos deslizantes."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O trabalho é essencialmente experimental, com um modelo teórico analítico como suporte interpretativo. A cadeia metodológica tem cinco blocos: síntese por CVD, caracterização estrutural e composicional, medida do campo interno por PFM, espectroscopia de PL em várias modalidades (potência, energia de excitação, temperatura, gate, polarização linear e circular) e, por fim, um modelo de Hamiltoniano de bicamada usado para extrair parâmetros e interpretar a polarização.",
+     "<b>Síntese.</b> A liga foi crescida por deposição química a vapor em forno tubular horizontal caseiro, com tubo de alumina de 45 mm. O precursor de W é WO3 em pó, colocado numa barquinha de quartzo na zona quente (cerca de 950 °C); S e Se em pó ficam numa zona mais fria (cerca de 200 °C). O tubo é evacuado e purgado com Ar de alta pureza; a rampa é de 25 °C/min com 10 sccm de Ar, atingindo o máximo em 30 min, e a temperatura máxima é mantida por 10 min com 40 sccm de Ar antes do resfriamento natural. As distâncias entre precursores, a temperatura e os fluxos foram otimizados, mas os valores de distância e as massas de precursor não são detalhados no texto. O substrato é SiO2/Si.",
+     "<b>Caracterização básica.</b> A imagem óptica mostra flocos hexagonais. A composição foi obtida por EDX em microscópio eletrônico de varredura: 33,3% W, 58,3% S e 8,4% Se em porcentagem atômica, o que corresponde a x ≈ 0,88, ou seja, uma liga muito rica em enxofre. A AFM dá espessura de 1,5 nm, interpretada como bicamada. O Raman (grade de 1800 linhas/mm) mostra picos em 260,7 cm⁻¹ (A1g de Se–W), 342,6 cm⁻¹ (atribuído a efeito de liga ou análogo ao modo 2LA do WS2), 356 cm⁻¹ (E2g de S–W) e 416 cm⁻¹ (A1g de S–W). Vale notar que a atribuição de número de camadas repousa na AFM; não há, no texto, uma análise de separação de modos Raman ou de modos de baixa frequência (cisalhamento/respiração), que seria uma confirmação independente.",
+     "<b>PFM.</b> As medidas foram feitas em modo de contato num AFM MFP-3D (Asylum Research) com rastreamento de ressonância de contato em dupla frequência (DART). O princípio é o efeito piezoelétrico inverso: aplica-se à ponta uma tensão V = VDC + VAC cos(ωt) e mede-se, via amplificador lock-in, o primeiro harmônico da deflexão, A1ω, e sua fase φ. No modo vertical, que é sensível à deformação em z, a fase de 0° ou 180° indica polarização paralela ou antiparalela ao campo AC. Operar na ressonância de contato amplifica o sinal pelo fator de qualidade Q (10–100). Os autores fazem três tipos de medida: imagens de amplitude e fase com VDC = 0 (contraste floco/substrato), perfil de linha, e espectroscopia de amplitude e fase versus VDC varrida de −7 V a +7 V, com o sinal AC sobreposto. Uma medida de controle no substrato SiO2/Si nu não mostra chaveamento de fase nem laço em borboleta. A partir de A1ω = d33·VAC·Q, com Q = 100, estimam d33 = 3,4 pm/V, valor que os próprios autores chamam de qualitativo.",
+     "<b>Espectroscopia óptica.</b> PL e Raman foram medidos num micro-Raman LabRAM HR (Horiba) em retroespalhamento, com CCD resfriado por Peltier, objetiva 50× (NA 0,75) e grade de 600 linhas/mm para PL. Duas energias de excitação: 2,54 eV (488 nm, laser de argônio), fora de ressonância, e 1,96 eV (633 nm, HeNe), quase ressonante com o éxciton A. A temperatura (90–300 K) é controlada num criostato Linkam THMS600 com fluxo de nitrogênio líquido. Para polarização circular, polarizadores lineares e lâminas de quarto de onda nos caminhos de excitação e detecção definem configurações co (σ+/σ+) e cruzada (σ+/σ−); o grau de polarização é PC = [I(σ+) − I(σ−)]/[I(σ+) + I(σ−)]. Para polarização linear, excita-se com luz vertical e detecta-se nas componentes paralela e perpendicular, definindo PLP de forma análoga, que mede coerência de vale.",
+     "<b>Protocolos de identificação do IX.</b> O pico candidato a IX foi submetido a uma bateria de testes: (i) dependência da intensidade integrada com a potência, ajustada por I ∝ P^α; (ii) deslocamento espectral do pico com a potência a 90 K, para densidades de 0,02 a 0,49 mW/µm²; (iii) comparação entre excitação de 2,54 eV e 1,96 eV a 100 K, nas mesmas condições, para verificar se excitar ressonantemente o éxciton A alimenta o IX; (iv) PL resolvida em helicidade com σ+ e σ−, em três amostras; (v) PL versus temperatura, com ajuste de Varshni para as energias e de um modelo de dois níveis para as intensidades; (vi) PL sob tensão de gate traseiro de −60 V a +60 V, a 133 K; e (vii) PL resolvida em polarização linear. A homogeneidade foi verificada com espectros em 16 posições de duas amostras de lotes diferentes.",
+     "<b>Dispositivo com gate.</b> Os contatos foram definidos por litografia a laser (Microtech LW405, dose de 160 mJ/cm²) sobre fotorresiste AZ1512-HS, com deposição de Cr/Au (5 nm/60 nm) por evaporação por feixe de elétrons e lift-off em acetona. O SiO2 atua como dielétrico e o Si dopado como gate traseiro. A espessura do óxido não é informada no texto, o que impede converter tensão em campo elétrico e, portanto, extrair o momento de dipolo do IX a partir da inclinação do efeito Stark.",
+     "<b>Modelo teórico.</b> A interpretação usa um Hamiltoniano mínimo 4×4 (por spin) para a bicamada 2H perto de ±K, na linha do modelo k·p de monocamadas, com base nos orbitais d_z² (banda de condução) e (d_x²−y² ∓ iτz d_xy)/√2 (banda de valência) de cada camada. Os termos incluem o gap Δ, o desdobramento de spin −λ σz τz sz (acoplamento spin–vale–camada, com σz o índice de camada), o hopping intracamada at(τz kx ± iky), o hopping intercamada t⊥ apenas para buracos de valência e o potencial ±Ed/2 do campo interno. Em ±K, as bandas de condução já são diagonais, com energias Δ ± λc ± Ed/2; a parte de valência é um problema 2×2 que mistura as camadas com coeficientes α1(E) e α2(E), cujas energias são El = √[(λv − Ed/2)² + t⊥²] e Eu = √[(λv + Ed/2)² + t⊥²].",
+     "Os elementos de matriz ópticos P± = ⟨ψCB|p̂±|ψVB⟩ são calculados com p̂α = (m/ħ)∂H/∂kα, gerando a Tabela I com as oito transições possíveis (intracamada e intercamada, σ+ e σ−, em K e −K) em termos de |P0|² e de |α1|², |α2|². A partir dela definem-se três medidas: a polarização de vale ρVP (diferença de população entre K e −K sob σ+), a polarização de spin Spol (diferença entre spin ↑ e ↓) e o grau de polarização circular PC, na forma de Du et al. Os parâmetros 2λc e 2λv da liga são obtidos por interpolação linear (que os autores chamam de regra de Anderson) entre valores de cálculo de bandas para WS2 e WSe2: 2λc = 27 e 38 meV, 2λv = 421 e 456 meV, resultando em 2λc = 0,02832 eV e 2λv = 0,4252 eV. O hopping t⊥ ≈ 0,056 eV é tomado próximo ao da bicamada de WS2, não ajustado. O único parâmetro extraído dos dados é Ed.",
+     "<b>Modelos fenomenológicos de temperatura.</b> As energias de pico são ajustadas pela equação de Varshni, Eg(T) = Eg(0) − αT²/(β + T). A intensidade do IX é ajustada por um modelo de dois níveis com estados escuros abaixo de estados claros separados por ΔE, IPL(T) = A·exp(−ΔE/kBT)/[1 + exp(−ΔE/kBT)]. Para o éxciton A, o grau de polarização em estado estacionário é PC = P0/(1 + 2τ/τs), com τ o tempo de vida do éxciton e τs o tempo de vida da polarização de spin; supõe-se τ/τs = c·exp(−ΔE/kBT), com ΔE a energia de ativação do espalhamento intervale."
+    ],
+    "itens": [
+     {
+      "nome": "Síntese CVD",
+      "detalhe": "WO3 a ~950 °C; S e Se a ~200 °C; rampa de 25 °C/min com 10 sccm de Ar; 10 min no patamar com 40 sccm de Ar; substrato SiO2/Si; forno caseiro com tubo de alumina de 45 mm."
+     },
+     {
+      "nome": "Composição e espessura",
+      "detalhe": "EDX: W 33,3%, S 58,3%, Se 8,4% (x = 0,88); AFM: 1,5 nm (bicamada); Raman com picos em 260,7, 342,6, 356 e 416 cm⁻¹."
+     },
+     {
+      "nome": "PFM vertical (DART)",
+      "detalhe": "MFP-3D, modo de contato; VDC de −7 a +7 V com sinal AC sobreposto; detecção lock-in do 1º harmônico; controle no SiO2/Si nu; d33 ≈ 3,4 pm/V (Q = 100, qualitativo)."
+     },
+     {
+      "nome": "Micro-PL / Raman",
+      "detalhe": "LabRAM HR em retroespalhamento; objetiva 50×, NA 0,75; grades de 1800 (Raman) e 600 linhas/mm (PL); excitação de 2,54 eV (488 nm) e 1,96 eV (633 nm); criostato Linkam de 90 a 300 K."
+     },
+     {
+      "nome": "PL resolvida em helicidade",
+      "detalhe": "Polarizadores + lâmina λ/4 na excitação e na detecção; PC = [I(σ+) − I(σ−)]/[I(σ+) + I(σ−)]; σ+ e σ−; três amostras; varreduras de potência (0,01–0,7 mW/µm²) e de temperatura."
+     },
+     {
+      "nome": "Dispositivo com gate traseiro",
+      "detalhe": "Litografia a laser, contatos Cr/Au 5/60 nm, gate de Si dopado através do SiO2; VG de −60 a +60 V a 133 K."
+     },
+     {
+      "nome": "Modelo de bicamada 2H",
+      "detalhe": "Hamiltoniano mínimo tipo k·p com −λσzτzsz, t⊥ (só valência) e ±Ed/2; 2λv = 0,4252 eV e 2λc = 0,02832 eV interpolados de WS2/WSe2; t⊥ ≈ 0,056 eV; Ed ajustado aos picos."
+     },
+     {
+      "nome": "Ajustes fenomenológicos",
+      "detalhe": "Lei de potência I ∝ P^α; Varshni para energias; Boltzmann de dois níveis para a intensidade do IX; PC = P0/(1 + 2τ/τs) com τ/τs ativado termicamente para o éxciton A."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se insere em três linhas de pesquisa que o próprio artigo cita. A primeira é a de IX em heteroestruturas tipo II, em especial WSe2/MoSe2, onde já se havia observado emissão do IX com helicidade oposta à da excitação (trabalho de Hsu et al., 2018) e sintonia da energia por gate (Rivera et al., 2015). O artigo usa explicitamente esses resultados como critérios de identificação: se o pico candidato se comporta como os IX de heteroestruturas, ele seria um IX.",
+     "A segunda linha é a de bicamadas homogêneas 2H e sua física spin–vale–camada. Gong et al. (2013) e Jones et al. (2014) estabeleceram o modelo de acoplamento entre spin, vale e camada e mostraram como um campo elétrico vertical controla a polarização em bicamadas; Zhu et al. (2014) relataram polarização circular robusta em bicamadas de WS2; Du et al. (2019) formularam o grau de polarização em termos do modelo de bicamada, fórmula que este artigo adota diretamente. Experimentos de ARPES resolvida em spin (Riley et al., 2014; Razzoli et al., 2017; Bertoni et al., 2016) deram base experimental à ideia de polarização de spin escondida. O presente trabalho aplica esse ferramental a uma bicamada em que o campo é interno e de origem composicional.",
+     "A terceira linha é a de ligas e materiais Janus. Ligas WS2xSe2(1−x) já eram conhecidas como forma de sintonizar o gap (Duan et al., 2016), e a monocamada Janus MoSSe foi demonstrada com caracterização piezoelétrica (Lu et al., 2017). Um trabalho anterior dos mesmos autores (Nayak et al., 2024) já tinha usado PFM para detectar campo vertical em liga de TMDC. O passo novo aqui é juntar essas peças: usar a desordem de liga como fonte de campo, numa bicamada de W, e conectar esse campo à formação de IX.",
+     "Em relação à dependência térmica, o artigo dialoga com estudos de bicamadas de WSe2 e WS2 em que a polarização do éxciton A cai com a temperatura por causa da competição entre transições diretas K–K e indiretas (Λ–Γ, K–Γ), conforme Godiksen et al. (2022), e com medidas de Kerr resolvidas no tempo em bicamada de WSe2 (Niu et al., 2018). O comportamento inverso do IX, com |PC| crescendo com T, só teria paralelo, segundo os autores, numa heteroestrutura de três camadas de WSe2 sobre monocamada de MoS2 (Tan et al., 2021). Já o deslocamento do IX para o azul com temperatura contrasta com o observado em MoS2/MoSe2/MoS2 (Baranowski et al., 2017), diferença que os autores atribuem às estruturas de banda distintas de compostos de W e de Mo."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Um novo pico abaixo do éxciton A.</b> À temperatura ambiente, sob excitação de 2,54 eV, a PL da bicamada mostra o éxciton A em 1,877 eV, o B em 2,263 eV, o trion A em 1,843 eV e um pico adicional em 1,710 eV, atribuído ao IX. A separação A–B de cerca de 0,386 eV é próxima do valor quase constante de 0,4 eV observado em WX2 de uma a quatro camadas, o que os autores leem como sinal de que o hopping intercamada é suprimido em compostos de W. A separação trion–A (0,034 eV) cai na faixa usual. O IX fica 0,167 eV abaixo do éxciton A, o que é coerente com um par elétron–buraco mais fracamente ligado e com o desnível de bandas entre camadas.",
+     "<b>Comportamento com potência.</b> Os expoentes da lei de potência são praticamente lineares para trion (0,98 ± 0,07), éxciton A (0,95 ± 0,05) e éxciton B (1,0 ± 0,05). Para o IX, α = 0,88 ± 0,05, levemente sublinear. A 90 K, o pico do IX se desloca cerca de 10 meV para o azul entre a menor e a maior potência, o que os autores atribuem à repulsão dipolo–dipolo entre IX alinhados verticalmente, assinatura típica desses éxcitons.",
+     "<b>O IX é alimentado pelo éxciton A.</b> A 100 K, a emissão do IX é muito mais intensa quando a excitação (1,96 eV) é ressonante com o éxciton A do que com 2,54 eV, nas mesmas condições. Isso indica que o IX se forma por transferência de carga após a criação de um éxciton intracamada, como em heteroestruturas.",
+     "<b>Campo elétrico interno detectado por PFM.</b> As imagens de amplitude mostram contraste claro entre o floco e o substrato. As curvas de espectroscopia exibem um laço de amplitude em forma de borboleta e um laço de histerese na fase com chaveamentos bruscos de cerca de 180°, que os autores tomam como evidência direta de dipolo elétrico intrínseco fora do plano. O substrato nu não mostra essas assinaturas. O d33 estimado é de 3,4 pm/V.",
+     "<b>Sintonia por gate.</b> A 133 K, a energia do IX varia linearmente com a tensão de gate de −60 V a +60 V em cada ramo, com deslocamento para o vermelho tanto para tensões positivas quanto negativas. Os autores interpretam isso como o dipolo do IX sendo orientado principalmente pelo campo aplicado.",
+     "<b>Helicidade invertida do IX.</b> Sob excitação σ+ fora de ressonância, os éxcitons A e B têm PC positivo, enquanto o IX tem PC negativo, de cerca de −10% à temperatura ambiente (Fig. 3c). Com excitação σ−, o IX emite preferencialmente σ+, ou seja, a inversão é simétrica. O resultado foi reproduzido em duas amostras adicionais. Como transições indiretas são não polarizadas, a resposta dependente de helicidade descarta, segundo os autores, uma origem indireta do pico. Com excitação ressonante de 1,96 eV, a polarização negativa do IX aumenta 2,4 vezes à temperatura ambiente e 3,2 vezes a 100 K em relação à de 2,54 eV, atribuída à menor despolarização de vale intracamada.",
+     "<b>Polarização do éxciton A versus temperatura.</b> Com excitação de 1,96 eV, |PC| do éxciton A cresce ao resfriar, de cerca de 40% à temperatura ambiente até aproximadamente 72% a 90 K; aumentando a potência para 0,7 mW/µm², chega a 77% a 90 K. A dependência térmica é bem descrita por PC = P0/(1 + 2τ/τs) com τ/τs = c·exp(−ΔE/kBT), com c = 5,25 e ΔE = 67 meV; a 90 K, o valor medido implica τ/τs ≈ 0,15, comparável a ~0,19 reportado a 10 K na bicamada de WSe2.",
+     "<b>Polarização do IX cresce com temperatura.</b> Ao contrário do éxciton A, o módulo de PC do IX diminui ao resfriar e aumenta ao aquecer. A intensidade do IX também cresce com T e é ajustada por um modelo de dois níveis com estados escuros 20 meV abaixo dos claros. Os autores argumentam que, como a componente cruzada I(σ−) domina perto do pico do IX e é ela que cresce termicamente, PC fica mais negativo com T. Simultaneamente, o pico do éxciton A se desloca para o vermelho (Varshni com Eg(0) = 1,91 eV, α = 0,2 meV/K, β = 237 K), enquanto o do IX se desloca para o azul (Eg(0) = 1,67 eV, α = −0,15 meV/K, β = 106 K), atribuído ao aumento da densidade de IX e da repulsão dipolar.",
+     "<b>O modelo: polarização de spin, não de vale.</b> Pela Tabela I, a excitação σ+ cria majoritariamente elétrons de spin ↑ na camada superior do vale −K e na camada inferior do vale K. A transferência de carga com conservação de spin para a banda de condução de menor energia da outra camada, no mesmo vale, gera um IX que emite com helicidade σ−, explicando o sinal negativo. A formação do IX no vale K exigiria dois spin-flips e é desfavorecida. Igualando a separação A–IX a 2λc + Ed = 0,167 eV, obtém-se Ed = 0,14 eV; o modelo também dá a separação A–B como 2λv − 2λc = 0,3969 eV, próxima dos 0,386 eV medidos. Com t⊥ ≈ 0,056 eV, resulta ρVP ≈ −0,024 (cerca de −2%), Spol = 0,957 e PC = 0,92 (92%), contra 77% medido no melhor caso, a diferença sendo atribuída a mecanismos de despolarização não incluídos.",
+     "<b>Achados secundários.</b> O grau de polarização linear à temperatura ambiente com excitação de 633 nm é de 52% para o éxciton A e 7,5% para o IX, indicando coerência de vale. Uma análise de forma de linha a 90 K sugere que o IX tem estrutura de dois picos separados por ~26 meV, próximo do desdobramento de spin da banda de condução de ~28 meV, o que seria compatível com IX com e sem conservação de spin; os autores frisam que não resolveram diretamente os dois picos e que mais medidas são necessárias."
+    ],
+    "itens": [
+     {
+      "nome": "Pico IX em bicamada de liga",
+      "detalhe": "1,710 eV à temperatura ambiente; 0,167 eV abaixo do éxciton A (1,877 eV); ausente em monocamadas puras de WS2 e WSe2 segundo as referências citadas."
+     },
+     {
+      "nome": "Assinaturas dipolares",
+      "detalhe": "Deslocamento para o azul de ~10 meV com a potência a 90 K; deslocamento linear com gate de −60 a +60 V a 133 K; deslocamento para o azul com aumento de T."
+     },
+     {
+      "nome": "Formação via éxciton A",
+      "detalhe": "Emissão do IX muito mais forte com excitação ressonante de 1,96 eV a 100 K (Fig. 1h)."
+     },
+     {
+      "nome": "Dipolo vertical por PFM",
+      "detalhe": "Laço em borboleta na amplitude e chaveamento de fase de ~180° com VDC entre −7 e +7 V; substrato sem resposta; d33 ≈ 3,4 pm/V."
+     },
+     {
+      "nome": "Helicidade oposta do IX",
+      "detalhe": "PC ≈ −10% à temperatura ambiente sob σ+ (2,54 eV); inversão também com σ−; reproduzido em 3 amostras; aumento de 2,4× (RT) e 3,2× (100 K) com excitação ressonante."
+     },
+     {
+      "nome": "|PC| do IX cresce com T",
+      "detalhe": "Tendência oposta à do éxciton A; intensidade do IX ajustada com ΔE = 20 meV entre estados escuros e claros."
+     },
+     {
+      "nome": "Éxciton A muito polarizado",
+      "detalhe": "~72% a 90 K (0,17 mW/µm²) e 77% a 90 K (0,7 mW/µm²); ajuste c = 5,25, ΔE = 67 meV; τ/τs ≈ 0,15."
+     },
+     {
+      "nome": "Spin domina a polarização",
+      "detalhe": "Com Ed = 0,14 eV e t⊥ ≈ 0,056 eV: ρVP ≈ −2%, Spol = 0,957, PC teórico = 92%."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que a desordem dos calcogênios numa bicamada de liga WS2xSe2(1−x) gera um campo elétrico interno fora do plano que, ao abrir um desnível de energia entre as camadas, produz um alinhamento tipo II e permite a formação eficiente de éxcitons intercamada. Propõem, portanto, a formação de liga como uma rota alternativa às heteroestruturas empilhadas para gerar IX.",
+     "A PFM é apresentada como evidência direta do campo interno, enquanto as medidas de PL dependentes de potência, temperatura, gate, energia de excitação e polarização formam um conjunto de evidências confirmatórias de que o pico em 1,710 eV é de fato um IX. O comportamento de polarização, em especial a helicidade invertida do IX, é explicado por um modelo mínimo de bicamada no qual a interação entre spin, vale e camada é essencial.",
+     "No plano interpretativo, a conclusão mais relevante é que, com os parâmetros ajustados, o grau de polarização circular nessa bicamada é dominado pela polarização de spin, e não pela polarização de vale, que fica em torno de −2%. Isso aproxima as medidas de PL do conceito de polarização de spin escondida observado por ARPES.",
+     "Os autores destacam ainda que o aumento de |PC| do IX com a temperatura e a presença de IX à temperatura ambiente são promissores para dispositivos valetrônicos e para o estudo de fenômenos coletivos de éxcitons, e apontam o material Janus WSSe em bicamada, onde o campo seria máximo, como próximo alvo natural."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>Origem microscópica do campo.</b> O argumento central é que substituir S por Se 'em ambos os lados' do plano de W gera um desequilíbrio de carga vertical. Numa liga aleatória, porém, a ocupação dos sítios de calcogênio superior e inferior seria, em média, equivalente; um dipolo líquido requer alguma assimetria sistemática entre as faces (por exemplo, induzida pelo crescimento ou pelo substrato) ou entre as duas camadas da bicamada. O artigo não quantifica essa assimetria, não traz microscopia de resolução atômica nem cálculos de primeiros princípios do potencial de dipolo da liga. O campo é inferido, não derivado da estrutura. Também com apenas 8,4% de Se, um campo que produz Ed = 0,14 eV é grande, e isso merece checagem independente, por exemplo com DFT em supercélulas de liga com distribuições assimétricas.",
+     "<b>PFM em filmes ultrafinos.</b> Laços de amplitude em borboleta e histerese de fase em PFM são condizentes com piezo/ferroeletricidade, mas também podem surgir de efeitos eletrostáticos, injeção de carga, eletroquímica de superfície e água adsorvida, sobretudo em amostras de poucos nm sobre SiO2. O controle no substrato nu é útil, mas não descarta artefatos que dependam do próprio floco (por exemplo, carga armadilhada no TMDC). Além disso, um chaveamento de fase sob tensão externa sugere polarização reorientável, o que nem sempre é coerente com um dipolo fixo de origem composicional. Os próprios autores admitem que o d33 é qualitativo.",
+     "<b>Identificação do IX.</b> O pico em 1,710 eV tem várias assinaturas compatíveis com IX, mas algumas também seriam compatíveis com éxcitons ligados a defeitos ou localizados, comuns em amostras CVD e em ligas: expoente de potência levemente sublinear (0,88), intensidade crescente com T, e possível estrutura de dois picos. A ausência de medidas resolvidas no tempo é marcante, pois o tempo de vida longo (ns) é talvez a assinatura mais direta de IX e foi citada na introdução como motivação; não foi medido. Também não há comparação, nas mesmas condições, com bicamadas puras de WS2 e WSe2 crescidas pelo mesmo método, nem com monocamadas da mesma liga, o que seria o controle mais convincente de que o pico depende da liga e da bicamada.",
+     "<b>Resposta ao gate.</b> O deslocamento para o vermelho tanto para gate positivo quanto negativo é pouco usual para um dipolo permanente pré-orientado por um campo interno, que deveria dar efeito Stark linear com sinal definido. Os autores explicam que a orientação do dipolo é controlada principalmente pelo campo aplicado, mas isso parece entrar em tensão com a premissa de um campo interno capaz de definir o alinhamento tipo II. Sem a espessura do óxido e sem a inclinação quantitativa, não é possível extrair o momento de dipolo e compará-lo com a distância entre camadas.",
+     "<b>Modelo com poucos graus de liberdade efetivos.</b> O valor Ed = 0,14 eV é obtido supondo que a separação A–IX é exatamente 2λc + Ed, o que ignora a diferença de energias de ligação entre éxcitons intra e intercamada (que pode ser de dezenas a centenas de meV). Assim, Ed absorve essa diferença e não é uma medida independente do campo. Os parâmetros 2λv e 2λc vêm de interpolação linear entre WS2 e WSe2, e t⊥ é emprestado da bicamada de WS2. O modelo trata só os pontos ±K, sem os vales Λ e Γ que dominam o gap indireto da bicamada e que o próprio artigo invoca para explicar a dependência térmica. A desordem da liga entra apenas via o termo de campo, sem efeitos de espalhamento ou localização.",
+     "<b>Dependência térmica.</b> O argumento de que |PC| do IX cresce com T por causa do aumento da componente cruzada é qualitativo: PC é uma razão, e o crescimento de I(σ−) só aumenta |PC| se I(σ+) não crescer na mesma proporção. Os valores absolutos de PC do IX são pequenos (alguns % a ~10%) e variam entre conjuntos de medida e condições (potência, tempo de integração, energia de excitação), o que pede barras de erro e estatística entre amostras. O ajuste de dois níveis com ΔE = 20 meV e o de τ/τs com ΔE = 67 meV são fenomenológicos; τ e τs não foram medidos por TRPL ou Kerr resolvido no tempo, técnicas que os autores sugerem.",
+     "<b>Faixa de temperatura e figuras.</b> As medidas vão de 90 a 300 K (criostato de nitrogênio), então o comportamento a hélio líquido, onde a estrutura fina do IX seria mais clara, não é acessado. Por fim, o texto usado é um pré-print; detalhes numéricos e algumas figuras podem ter mudado na versão publicada."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Se a rota se confirmar, ela muda a lógica de projeto de sistemas com IX: em vez de buscar pares de materiais com alinhamento tipo II e fabricar interfaces limpas, pode-se buscar composições de liga ou estruturas Janus que gerem campos internos suficientes numa bicamada crescida diretamente. Isso abre um espaço de busca contínuo (x, sequência de empilhamento, metal) e favorece a produção em escala por CVD. A comparação sistemática entre x variável, bicamadas puras e Janus seria o teste natural, e também o modo de separar o efeito do campo do efeito da desordem.",
+     "Para a física computacional de materiais, o artigo deixa uma lista clara de tarefas. Primeiro, calcular com DFT o potencial eletrostático e o desnível de bandas entre camadas em bicamadas de liga WS2xSe2(1−x), com distribuições de Se simétricas e assimétricas, para checar se um x tão rico em S pode gerar Ed da ordem de 0,1 eV. Segundo, obter t⊥, λv e λc da liga diretamente de cálculos com spin-órbita, em vez de interpolação. Terceiro, calcular com GW-BSE as energias e forças de oscilador de éxcitons intra e intercamada, incluindo os vales Λ e Γ, para separar a diferença de energia de ligação da diferença de bandas. Quarto, modelar as regras de seleção do IX com conservação e com troca de spin, testando a hipótese de estrutura fina de ~26 meV.",
+     "Para a valetrônica, o resultado reforça que, em bicamadas 2H, a polarização circular é principalmente uma questão de spin travado à camada. Isso desloca a atenção do índice de vale para o índice de camada como grau de liberdade controlável, e sugere que métricas de 'polarização de vale' em bicamadas devem ser reportadas com cuidado, idealmente acompanhadas de uma estimativa de ρVP e Spol num modelo explícito.",
+     "Por fim, para aplicações, o aumento de |PC| do IX com temperatura e a operação à temperatura ambiente são atraentes, mas os valores absolutos ainda são modestos. O próximo passo experimental decisivo seria combinar PL resolvida no tempo, medidas a baixa temperatura com resolução da estrutura fina, efeito Stark quantitativo e comparação com controles sem liga. Se o IX e o campo interno resistirem a esses testes, a liga se torna uma plataforma simples para explorar fenômenos coletivos de éxcitons dipolares e dispositivos excitônicos."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Éxciton intercamada (IX)",
+    "def": "par elétron–buraco ligado com elétron e buraco em camadas diferentes; tem dipolo vertical e vida longa."
+   },
+   {
+    "termo": "Alinhamento tipo II",
+    "def": "configuração em que o máximo da banda de valência e o mínimo da banda de condução ficam em camadas diferentes."
+   },
+   {
+    "termo": "Empilhamento 2H",
+    "def": "bicamada com rotação de 180° entre camadas; tem simetria de inversão global e troca K e −K entre camadas."
+   },
+   {
+    "termo": "Acoplamento spin–vale–camada",
+    "def": "termo −λσzτzsz que liga spin, índice de vale e índice de camada nas bicamadas de TMDC."
+   },
+   {
+    "termo": "Grau de polarização circular (PC)",
+    "def": "[I(σ+) − I(σ−)]/[I(σ+) + I(σ−)] medido na PL sob excitação circular."
+   },
+   {
+    "termo": "Polarização de spin escondida",
+    "def": "polarização de spin local em cada camada não centrossimétrica, cancelada globalmente pela inversão da bicamada."
+   },
+   {
+    "termo": "PFM",
+    "def": "microscopia de força piezoelétrica: mede deformação local induzida por tensão AC na ponta de AFM (efeito piezo inverso)."
+   },
+   {
+    "termo": "Laço em borboleta",
+    "def": "curva de amplitude de deformação versus tensão DC típica de materiais piezo/ferroelétricos."
+   },
+   {
+    "termo": "Equação de Varshni",
+    "def": "Eg(T) = Eg(0) − αT²/(β + T), descrição empírica do deslocamento do gap com temperatura."
+   },
+   {
+    "termo": "Material Janus",
+    "def": "camada de TMDC com calcogênios diferentes em cada face (ex.: S de um lado, Se do outro), com dipolo intrínseco."
+   }
+  ],
+  "perguntas": [
+   "Como uma liga aleatória com apenas 8,4% de Se pode gerar um dipolo vertical líquido? Que assimetria estrutural seria necessária, e como testá-la com DFT ou microscopia atômica?",
+   "A estimativa Ed = 0,14 eV ignora a diferença de energia de ligação entre éxcitons intra e intercamada. Quanto isso poderia mudar Ed e as conclusões sobre ρVP e Spol?",
+   "As assinaturas apresentadas (potência, temperatura, gate, helicidade) distinguem bem um IX de um éxciton ligado a defeito? Que medida isolada seria mais decisiva: tempo de vida, efeito Stark quantitativo ou controles sem liga?",
+   "Como conciliar o deslocamento para o vermelho com gate de ambos os sinais com a hipótese de um campo interno que pré-orienta o dipolo do IX?",
+   "Os laços de PFM em filmes de 1,5 nm sobre SiO2 podem ter origem eletrostática? Que controles adicionais (outra espessura, bicamada pura, medidas sem histerese) ajudariam?",
+   "Se a polarização circular em bicamadas 2H é essencialmente de spin, como reportar 'polarização de vale' em bicamadas de modo honesto e comparável?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A CVD-grown WS2xSe2(1−x) (x = 0.88) alloy bilayer with a built-in electric field shows interlayer excitons without stacking two different materials.",
+  "em_uma_frase": "Chalcogen disorder in a W(S,Se)2 alloy bilayer creates a vertical electric field, probed by PFM, that yields a type-II alignment and generates interlayer excitons with negative circular polarization dominated by spin rather than valley.",
+  "numeros": [
+   {
+    "valor": "1.710 eV",
+    "rotulo": "interlayer exciton (IX) peak at room temperature, 0.167 eV below the A exciton (1.877 eV)"
+   },
+   {
+    "valor": "0.14 eV",
+    "rotulo": "interlayer potential drop (E·d) estimated by the model from the A–IX separation"
+   },
+   {
+    "valor": "≈ 10 meV",
+    "rotulo": "IX blue shift at 90 K with increasing excitation power (dipole–dipole repulsion)"
+   },
+   {
+    "valor": "77%",
+    "rotulo": "highest A-exciton degree of circular polarization (90 K, resonant 1.96 eV excitation, 0.7 mW/µm²)"
+   },
+   {
+    "valor": "20 meV",
+    "rotulo": "dark–bright energy separation from the Boltzmann fit of IX intensity vs. T"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Transition metal dichalcogenides (TMDCs) of the MX2 type, with M = Mo or W and X = S or Se, have become the standard platform for two-dimensional semiconductor optics. As monolayers they are direct-gap semiconductors with band edges at the K and −K points of the Brillouin zone. Because the monolayer lacks an inversion centre and spin–orbit coupling is strong, the two valleys are linked by time-reversal symmetry, E(k,↑) = E(−k,↓): spin is locked to the valley index. This gives the well-known chiral selection rule, in which σ+ circularly polarized light preferentially excites the K valley and σ− light the −K valley. This is the basis of so-called <b>valleytronics</b>, which proposes to use the valley index as a degree of freedom to store and process information.",
+     "The strong Coulomb interaction in 2D makes the optical response dominated by <b>excitons</b>, bound electron–hole pairs with binding energies of hundreds of meV. In tungsten-based TMDCs, the valence band at K is spin–orbit split by hundreds of meV (the paper uses 2λv ≈ 0.4 eV), giving rise to the A and B excitons, while the conduction band has a much smaller splitting of tens of meV (2λc). In W compounds, the ordering of the conduction sub-bands makes the lowest-energy excitonic state spin-<i>dark</i>, which explains, for example, why the photoluminescence (PL) of monolayer WSe2 grows with temperature: carriers must be thermally activated into the bright state.",
+     "When two layers are stacked, a new object appears: the <b>interlayer exciton</b> (IX), in which electron and hole live in different layers. The spatial separation reduces the wavefunction overlap, which lengthens the lifetime (of order ns, versus ps for the intralayer exciton, according to the paper) and lowers the binding energy. The IX also carries a permanent out-of-plane electric dipole whose energy can be tuned by an electric field (Stark effect) and whose mutual interactions are repulsive. These properties motivate proposals of excitonic Bose–Einstein condensation, superfluidity and excitonic devices.",
+     "The usual recipe for efficient IX is a <b>heterostructure</b> with type-II band alignment, for example WSe2/MoSe2: the valence band maximum sits in one layer and the conduction band minimum in the other. After an intralayer exciton is created, interlayer charge transfer occurs on femtosecond timescales, and electron and hole relax into opposite layers. A homogeneous bilayer in 2H stacking (a 180° relative rotation between layers), by contrast, is an indirect-gap semiconductor with global inversion symmetry; the two layers are degenerate and there is, in principle, no driving force to separate charges. In this bilayer, the rotation swaps the K and −K valleys between layers while keeping the spin configuration, producing the <b>spin–valley–layer</b> coupling that is central to the paper's interpretation.",
+     "There is also a symmetry issue that matters for polarization measurements. In the inversion-symmetric 2H bilayer, σ+ excitation populates K and −K equally, so the total valley polarization vanishes. Nevertheless, experiments show robust circularly polarized PL in WS2 and WSe2 bilayers. The accepted explanation is that, since each individual layer is non-centrosymmetric, what is measured is a layer-locked <i>spin</i> polarization, the so-called <b>hidden spin polarization</b>, observed by spin-resolved ARPES in WSe2 and MoS2 bilayers. Breaking inversion with a vertical electric field, whether external or internal, lifts the layer degeneracy and makes possible both a net valley polarization and a type-II alignment within a single material."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The problem the paper tackles is both practical and conceptual. In practice, almost every IX study in TMDCs uses heterostructures assembled layer by layer. This is laborious, poorly scalable and sensitive to interface quality: bubbles, contaminants and angular misalignment alter the interlayer coupling and therefore the energy, brightness and polarization of the IX. The authors argue that naturally grown bilayers, without a fabricated interface, are free of interlayer contaminants and tend to have higher emission efficiency, but they lack the essential ingredient, an energy offset between layers.",
+     "Conceptually, the question is: can a type-II alignment be induced in a bilayer of a single material by breaking inversion symmetry chemically, rather than by stacking different compounds or applying an external gate? The proposal is to use the <b>alloy</b> WS2xSe2(1−x). Replacing a fraction of S atoms by Se, which has a different electronegativity, would introduce a vertical charge imbalance and, with it, an internal dipole and electric field. This field would shift the bands of the upper layer up and those of the lower layer down, creating the required offset.",
+     "There is also an interpretation problem. In bilayers, the circular polarization of PL is often read as valley polarization, as in monolayers. But if global inversion is only weakly broken, most of the circular dichroism may come from spin rather than valley. Separating these two contributions with an explicit model and parameters fitted to data is relevant to anyone who wants to use the degree of polarization as a valleytronic figure of merit.",
+     "Finally, temperature dependence is a bottleneck for applications. The circular polarization of excitons in TMDCs usually drops with increasing temperature because of phonon-assisted intervalley scattering. The paper reports the opposite behaviour for the IX, with the modulus of polarization growing with temperature, which, if confirmed and enhanced, would be attractive for room-temperature devices."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the 2D materials community, the main message is that <b>composition engineering</b> can replace, at least partly, stacking engineering. If a single CVD step yields bilayers with an internal field and IX, one gains scalability and reproducibility, and the alloy parameter x becomes an extra knob: it controls the gap and, according to the authors, the strength of the vertical field. In the limit where one face is all S and the other all Se one obtains the Janus material WSSe, where the field would be largest; the authors note that IX generation in Janus bilayers has not yet been demonstrated, which places this work as an intermediate step along that path.",
+     "For theory and simulation people, the work is an interesting case of how a minimal four-band model, k·p-like with spin–valley–layer coupling, interlayer hopping t⊥ and a field term ±Ed/2, can organize a broad set of observations: the sign of the IX helicity, the order of magnitude of the A–IX separation, nearly vanishing valley polarization and spin polarization close to 1. This kind of model is exactly what one should parametrize with first-principles calculations (DFT with spin–orbit, GW, BSE) for alloys and bilayers under field, and the paper makes clear where that work is missing.",
+     "For optical valleytronics and spintronics, the distinction between spin and valley polarization is fundamental. The result that ρVP ≈ −2% while Spol ≈ 0.96 in the fitted model suggests that, in 2H bilayers even under a moderate field, reading circular polarization as 'valley polarization' is misleading. This connects PL spectroscopy to the topic of hidden spin polarization and points to the layer degree of freedom as a resource rather than a nuisance.",
+     "Finally, the technique used to verify the field, <b>piezoresponse force microscopy</b> (PFM), is applied by the authors, by their account, for the first time to a tungsten-based TMDC. This extends the toolbox for direct characterization of out-of-plane dipoles in 2D materials, which is also useful for Janus and sliding-ferroelectric materials."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The work is essentially experimental, with an analytical theoretical model as interpretive support. The methodological chain has five blocks: CVD synthesis, structural and compositional characterization, measurement of the internal field by PFM, PL spectroscopy in several modalities (power, excitation energy, temperature, gate, linear and circular polarization), and finally a bilayer Hamiltonian model used to extract parameters and interpret the polarization.",
+     "<b>Synthesis.</b> The alloy was grown by chemical vapour deposition in a home-built horizontal tube furnace with a 45 mm alumina tube. The W precursor is WO3 powder, placed in a quartz boat in the hot zone (about 950 °C); S and Se powders sit in a cooler zone (about 200 °C). The tube is evacuated and purged with high-purity Ar; the ramp is 25 °C/min under 10 sccm Ar, reaching the maximum in 30 min, and the maximum temperature is held for 10 min under 40 sccm Ar before natural cooling. Precursor distances, temperature and flows were optimized, but the distance values and precursor masses are not detailed in the text. The substrate is SiO2/Si.",
+     "<b>Basic characterization.</b> Optical images show hexagonal flakes. Composition was obtained by EDX in a scanning electron microscope: 33.3% W, 58.3% S and 8.4% Se in atomic percentage, corresponding to x ≈ 0.88, i.e. a strongly sulfur-rich alloy. AFM gives a thickness of 1.5 nm, interpreted as a bilayer. Raman (1800 grooves/mm grating) shows peaks at 260.7 cm⁻¹ (Se–W A1g), 342.6 cm⁻¹ (assigned to an alloying effect or analogous to the 2LA mode of WS2), 356 cm⁻¹ (S–W E2g) and 416 cm⁻¹ (S–W A1g). Note that the layer-number assignment rests on AFM; the text contains no analysis of Raman mode separation or of low-frequency (shear/breathing) modes, which would be an independent confirmation.",
+     "<b>PFM.</b> Measurements were done in contact mode on an MFP-3D AFM (Asylum Research) with dual AC resonance tracking (DART). The principle is the inverse piezoelectric effect: a voltage V = VDC + VAC cos(ωt) is applied to the tip and the first harmonic of the deflection, A1ω, and its phase φ are measured with a lock-in amplifier. In vertical mode, which is sensitive to z strain, a phase of 0° or 180° indicates polarization parallel or antiparallel to the AC field. Working at the contact resonance amplifies the signal by the quality factor Q (10–100). The authors perform three types of measurement: amplitude and phase images at VDC = 0 (flake/substrate contrast), a line profile, and amplitude and phase spectroscopy versus VDC swept from −7 V to +7 V with the AC signal superimposed. A control on bare SiO2/Si shows neither phase switching nor a butterfly loop. From A1ω = d33·VAC·Q with Q = 100 they estimate d33 = 3.4 pm/V, a value the authors themselves call qualitative.",
+     "<b>Optical spectroscopy.</b> PL and Raman were measured on a LabRAM HR micro-Raman (Horiba) in backscattering, with a Peltier-cooled CCD, a 50× objective (NA 0.75) and a 600 grooves/mm grating for PL. Two excitation energies were used: 2.54 eV (488 nm, argon-ion laser), off resonance, and 1.96 eV (633 nm, HeNe), near resonance with the A exciton. Temperature (90–300 K) is controlled in a Linkam THMS600 cryostat with liquid-nitrogen flow. For circular polarization, linear polarizers and quarter-wave plates in the excitation and detection paths define co (σ+/σ+) and cross (σ+/σ−) configurations; the degree of polarization is PC = [I(σ+) − I(σ−)]/[I(σ+) + I(σ−)]. For linear polarization, excitation is vertically polarized and detection is parallel and perpendicular, defining PLP analogously, a measure of valley coherence.",
+     "<b>IX identification protocols.</b> The IX candidate peak was subjected to a battery of tests: (i) power dependence of the integrated intensity, fitted with I ∝ P^α; (ii) spectral shift of the peak with power at 90 K, for densities from 0.02 to 0.49 mW/µm²; (iii) comparison between 2.54 eV and 1.96 eV excitation at 100 K under identical conditions, to check whether resonantly exciting the A exciton feeds the IX; (iv) helicity-resolved PL with σ+ and σ−, on three samples; (v) PL versus temperature, with Varshni fits for energies and a two-level model for intensities; (vi) PL under back-gate voltage from −60 V to +60 V at 133 K; and (vii) linear-polarization-resolved PL. Homogeneity was checked with spectra at 16 positions on two samples from different batches.",
+     "<b>Gated device.</b> Contacts were defined by laser lithography (Microtech LW405, dose 160 mJ/cm²) on AZ1512-HS photoresist, with Cr/Au (5 nm/60 nm) deposited by electron-beam evaporation and lift-off in acetone. The SiO2 acts as dielectric and the doped Si as back gate. The oxide thickness is not given in the text, which prevents converting voltage into electric field and hence extracting the IX dipole moment from the slope of the Stark shift.",
+     "<b>Theoretical model.</b> The interpretation uses a minimal 4×4 (per spin) Hamiltonian for the 2H bilayer near ±K, in the spirit of the monolayer k·p model, with the d_z² (conduction band) and (d_x²−y² ∓ iτz d_xy)/√2 (valence band) orbitals of each layer as basis. The terms include the gap Δ, the spin splitting −λ σz τz sz (spin–valley–layer coupling, with σz the layer index), the intralayer hopping at(τz kx ± iky), the interlayer hopping t⊥ for valence holes only, and the ±Ed/2 potential of the internal field. At ±K the conduction bands are already diagonal, with energies Δ ± λc ± Ed/2; the valence part is a 2×2 problem mixing the layers with coefficients α1(E) and α2(E), whose energies are El = √[(λv − Ed/2)² + t⊥²] and Eu = √[(λv + Ed/2)² + t⊥²].",
+     "The optical matrix elements P± = ⟨ψCB|p̂±|ψVB⟩ are computed with p̂α = (m/ħ)∂H/∂kα, giving Table I with the eight possible transitions (intra- and interlayer, σ+ and σ−, at K and −K) in terms of |P0|² and |α1|², |α2|². From it three measures are defined: the valley polarization ρVP (population difference between K and −K under σ+), the spin polarization Spol (difference between spin ↑ and ↓) and the degree of circular polarization PC, in the form of Du et al. The alloy parameters 2λc and 2λv are obtained by linear interpolation (which the authors call Anderson's rule) between band-structure values for WS2 and WSe2: 2λc = 27 and 38 meV, 2λv = 421 and 456 meV, giving 2λc = 0.02832 eV and 2λv = 0.4252 eV. The hopping t⊥ ≈ 0.056 eV is taken close to that of bilayer WS2, not fitted. The only parameter extracted from data is Ed.",
+     "<b>Phenomenological temperature models.</b> Peak energies are fitted with the Varshni equation, Eg(T) = Eg(0) − αT²/(β + T). IX intensity is fitted with a two-level model with dark states lying ΔE below bright states, IPL(T) = A·exp(−ΔE/kBT)/[1 + exp(−ΔE/kBT)]. For the A exciton, the steady-state degree of polarization is PC = P0/(1 + 2τ/τs), with τ the exciton lifetime and τs the spin-polarization lifetime; τ/τs = c·exp(−ΔE/kBT) is assumed, with ΔE the activation energy for intervalley scattering."
+    ],
+    "itens": [
+     {
+      "nome": "CVD synthesis",
+      "detalhe": "WO3 at ~950 °C; S and Se at ~200 °C; 25 °C/min ramp under 10 sccm Ar; 10 min plateau under 40 sccm Ar; SiO2/Si substrate; home-built furnace with 45 mm alumina tube."
+     },
+     {
+      "nome": "Composition and thickness",
+      "detalhe": "EDX: W 33.3%, S 58.3%, Se 8.4% (x = 0.88); AFM: 1.5 nm (bilayer); Raman peaks at 260.7, 342.6, 356 and 416 cm⁻¹."
+     },
+     {
+      "nome": "Vertical PFM (DART)",
+      "detalhe": "MFP-3D, contact mode; VDC from −7 to +7 V with superimposed AC; lock-in detection of 1st harmonic; bare SiO2/Si control; d33 ≈ 3.4 pm/V (Q = 100, qualitative)."
+     },
+     {
+      "nome": "Micro-PL / Raman",
+      "detalhe": "LabRAM HR in backscattering; 50× objective, NA 0.75; 1800 (Raman) and 600 grooves/mm (PL) gratings; 2.54 eV (488 nm) and 1.96 eV (633 nm) excitation; Linkam cryostat from 90 to 300 K."
+     },
+     {
+      "nome": "Helicity-resolved PL",
+      "detalhe": "Polarizers + λ/4 plate in excitation and detection; PC = [I(σ+) − I(σ−)]/[I(σ+) + I(σ−)]; σ+ and σ−; three samples; power (0.01–0.7 mW/µm²) and temperature sweeps."
+     },
+     {
+      "nome": "Back-gated device",
+      "detalhe": "Laser lithography, Cr/Au 5/60 nm contacts, doped-Si gate through SiO2; VG from −60 to +60 V at 133 K."
+     },
+     {
+      "nome": "2H bilayer model",
+      "detalhe": "Minimal k·p-like Hamiltonian with −λσzτzsz, t⊥ (valence only) and ±Ed/2; 2λv = 0.4252 eV and 2λc = 0.02832 eV interpolated from WS2/WSe2; t⊥ ≈ 0.056 eV; Ed fitted to peak positions."
+     },
+     {
+      "nome": "Phenomenological fits",
+      "detalhe": "Power law I ∝ P^α; Varshni for energies; two-level Boltzmann for IX intensity; PC = P0/(1 + 2τ/τs) with thermally activated τ/τs for the A exciton."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work sits at the crossing of three research lines that the paper itself cites. The first is IX in type-II heterostructures, especially WSe2/MoSe2, where IX emission with helicity opposite to the excitation had already been observed (Hsu et al., 2018) and gate tuning of its energy demonstrated (Rivera et al., 2015). The paper uses these results explicitly as identification criteria: if the candidate peak behaves like heterostructure IX, it would be an IX.",
+     "The second line is homogeneous 2H bilayers and their spin–valley–layer physics. Gong et al. (2013) and Jones et al. (2014) established the spin–valley–layer coupling model and showed how a vertical electric field controls polarization in bilayers; Zhu et al. (2014) reported robust circular polarization in WS2 bilayers; Du et al. (2019) formulated the degree of polarization in terms of the bilayer model, a formula the present paper adopts directly. Spin-resolved ARPES experiments (Riley et al., 2014; Razzoli et al., 2017; Bertoni et al., 2016) gave experimental grounding to hidden spin polarization. The present work applies this toolbox to a bilayer in which the field is internal and of compositional origin.",
+     "The third line is alloys and Janus materials. WS2xSe2(1−x) alloys were already known as a way to tune the gap (Duan et al., 2016), and the Janus MoSSe monolayer was demonstrated with piezoelectric characterization (Lu et al., 2017). An earlier work by the same authors (Nayak et al., 2024) had already used PFM to detect a vertical field in a TMDC alloy. The new step here is to put these pieces together: using alloy disorder as a field source, in a W bilayer, and connecting that field to IX formation.",
+     "On temperature dependence, the paper engages with studies of WSe2 and WS2 bilayers in which the A-exciton polarization drops with temperature because of competition between direct K–K and indirect (Λ–Γ, K–Γ) transitions, following Godiksen et al. (2022), and with time-resolved Kerr measurements on bilayer WSe2 (Niu et al., 2018). The inverse IX behaviour, with |PC| growing with T, would have a parallel, according to the authors, only in a heterostructure of trilayer WSe2 on monolayer MoS2 (Tan et al., 2021). The blue shift of the IX with temperature contrasts with what was observed in MoS2/MoSe2/MoS2 (Baranowski et al., 2017), a difference the authors attribute to the distinct band structures of W and Mo compounds."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>A new peak below the A exciton.</b> At room temperature, under 2.54 eV excitation, the bilayer PL shows the A exciton at 1.877 eV, the B exciton at 2.263 eV, the A trion at 1.843 eV and an extra peak at 1.710 eV, assigned to the IX. The A–B separation of about 0.386 eV is close to the nearly constant 0.4 eV observed in WX2 from one to four layers, which the authors read as a sign that interlayer hopping is suppressed in W compounds. The trion–A separation (0.034 eV) is within the usual range. The IX lies 0.167 eV below the A exciton, consistent with a more weakly bound electron–hole pair and with the interlayer band offset.",
+     "<b>Power behaviour.</b> The power-law exponents are practically linear for the trion (0.98 ± 0.07), A exciton (0.95 ± 0.05) and B exciton (1.0 ± 0.05). For the IX, α = 0.88 ± 0.05, slightly sublinear. At 90 K the IX peak blue-shifts by about 10 meV from the lowest to the highest power, which the authors attribute to dipole–dipole repulsion between vertically aligned IX, a typical signature of these excitons.",
+     "<b>The IX is fed by the A exciton.</b> At 100 K, IX emission is much stronger when the excitation (1.96 eV) is resonant with the A exciton than with 2.54 eV under identical conditions. This indicates that the IX forms by charge transfer after an intralayer exciton is created, as in heterostructures.",
+     "<b>Internal electric field detected by PFM.</b> Amplitude images show clear contrast between flake and substrate. Spectroscopy curves display a butterfly-shaped amplitude loop and a phase hysteresis loop with sharp switches of about 180°, which the authors take as direct evidence of an intrinsic out-of-plane electric dipole. The bare substrate shows none of these signatures. The estimated d33 is 3.4 pm/V.",
+     "<b>Gate tuning.</b> At 133 K, the IX energy varies linearly with gate voltage from −60 V to +60 V on each branch, red-shifting for both positive and negative voltages. The authors interpret this as the IX dipole being oriented mainly by the applied field.",
+     "<b>Reversed IX helicity.</b> Under off-resonant σ+ excitation, the A and B excitons have positive PC, while the IX has negative PC, about −10% at room temperature (Fig. 3c). With σ− excitation the IX emits preferentially σ+, i.e. the reversal is symmetric. The result was reproduced on two additional samples. Since indirect transitions are unpolarized, the helicity-dependent response rules out, according to the authors, an indirect origin of the peak. With resonant 1.96 eV excitation, the negative IX polarization increases 2.4 times at room temperature and 3.2 times at 100 K relative to 2.54 eV, attributed to reduced intralayer valley depolarization.",
+     "<b>A-exciton polarization versus temperature.</b> With 1.96 eV excitation, the A-exciton |PC| grows on cooling, from about 40% at room temperature to approximately 72% at 90 K; raising the power to 0.7 mW/µm² brings it to 77% at 90 K. The temperature dependence is well described by PC = P0/(1 + 2τ/τs) with τ/τs = c·exp(−ΔE/kBT), with c = 5.25 and ΔE = 67 meV; at 90 K the measured value implies τ/τs ≈ 0.15, comparable to ~0.19 reported at 10 K for bilayer WSe2.",
+     "<b>IX polarization grows with temperature.</b> Unlike the A exciton, the IX |PC| decreases on cooling and increases on heating. The IX intensity also grows with T and is fitted by a two-level model with dark states 20 meV below the bright ones. The authors argue that, since the cross-polarized component I(σ−) dominates near the IX peak and is the one that grows thermally, PC becomes more negative with T. At the same time, the A-exciton peak red-shifts (Varshni with Eg(0) = 1.91 eV, α = 0.2 meV/K, β = 237 K), while the IX peak blue-shifts (Eg(0) = 1.67 eV, α = −0.15 meV/K, β = 106 K), attributed to the increasing IX density and dipolar repulsion.",
+     "<b>The model: spin, not valley, polarization.</b> From Table I, σ+ excitation creates mainly spin-↑ electrons in the upper layer of the −K valley and in the lower layer of the K valley. Spin-conserving charge transfer to the lowest conduction band of the other layer, in the same valley, generates an IX that emits with σ− helicity, explaining the negative sign. IX formation in the K valley would require two spin flips and is disfavoured. Setting the A–IX separation equal to 2λc + Ed = 0.167 eV gives Ed = 0.14 eV; the model also gives the A–B separation as 2λv − 2λc = 0.3969 eV, close to the measured 0.386 eV. With t⊥ ≈ 0.056 eV, one gets ρVP ≈ −0.024 (about −2%), Spol = 0.957 and PC = 0.92 (92%), against 77% measured in the best case, the difference being attributed to depolarization mechanisms not included.",
+     "<b>Secondary findings.</b> The room-temperature degree of linear polarization under 633 nm excitation is 52% for the A exciton and 7.5% for the IX, indicating valley coherence. A line-shape analysis at 90 K suggests that the IX has a two-peak structure separated by ~26 meV, close to the conduction-band spin splitting of ~28 meV, which would be consistent with spin-conserving and spin-flip IX; the authors stress that they did not resolve the two peaks directly and that more measurements are needed."
+    ],
+    "itens": [
+     {
+      "nome": "IX peak in an alloy bilayer",
+      "detalhe": "1.710 eV at room temperature; 0.167 eV below the A exciton (1.877 eV); absent in pristine WS2 and WSe2 monolayers according to the cited references."
+     },
+     {
+      "nome": "Dipolar signatures",
+      "detalhe": "~10 meV blue shift with power at 90 K; linear gate shift from −60 to +60 V at 133 K; blue shift with increasing T."
+     },
+     {
+      "nome": "Formation via the A exciton",
+      "detalhe": "IX emission much stronger under resonant 1.96 eV excitation at 100 K (Fig. 1h)."
+     },
+     {
+      "nome": "Vertical dipole by PFM",
+      "detalhe": "Butterfly amplitude loop and ~180° phase switching with VDC between −7 and +7 V; no substrate response; d33 ≈ 3.4 pm/V."
+     },
+     {
+      "nome": "Opposite IX helicity",
+      "detalhe": "PC ≈ −10% at room temperature under σ+ (2.54 eV); reversal also under σ−; reproduced on 3 samples; 2.4× (RT) and 3.2× (100 K) enhancement under resonant excitation."
+     },
+     {
+      "nome": "IX |PC| grows with T",
+      "detalhe": "Opposite trend to the A exciton; IX intensity fitted with ΔE = 20 meV between dark and bright states."
+     },
+     {
+      "nome": "Highly polarized A exciton",
+      "detalhe": "~72% at 90 K (0.17 mW/µm²) and 77% at 90 K (0.7 mW/µm²); fit c = 5.25, ΔE = 67 meV; τ/τs ≈ 0.15."
+     },
+     {
+      "nome": "Spin dominates the polarization",
+      "detalhe": "With Ed = 0.14 eV and t⊥ ≈ 0.056 eV: ρVP ≈ −2%, Spol = 0.957, theoretical PC = 92%."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that chalcogen disorder in a WS2xSe2(1−x) alloy bilayer generates an internal out-of-plane electric field that, by opening an energy offset between the layers, produces a type-II alignment and enables efficient formation of interlayer excitons. They therefore propose alloying as an alternative route to stacked heterostructures for generating IX.",
+     "PFM is presented as direct evidence of the internal field, while the PL measurements depending on power, temperature, gate, excitation energy and polarization form a set of confirmatory evidence that the 1.710 eV peak is indeed an IX. The polarization behaviour, in particular the reversed IX helicity, is explained by a minimal bilayer model in which the interplay between spin, valley and layer is essential.",
+     "On the interpretive side, the most relevant conclusion is that, with the fitted parameters, the degree of circular polarization in this bilayer is dominated by spin polarization rather than valley polarization, which stays around −2%. This brings PL measurements close to the concept of hidden spin polarization observed by ARPES.",
+     "The authors also highlight that the increase of IX |PC| with temperature and the presence of IX at room temperature are promising for valleytronic devices and for the study of collective excitonic phenomena, and they point to the Janus WSSe bilayer, where the field would be largest, as the natural next target."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>Microscopic origin of the field.</b> The central argument is that replacing S by Se 'on both sides' of the W plane creates a vertical charge imbalance. In a random alloy, however, occupation of the top and bottom chalcogen sites would on average be equivalent; a net dipole requires some systematic asymmetry between faces (for example induced by growth or by the substrate) or between the two layers of the bilayer. The paper does not quantify this asymmetry and provides neither atomic-resolution microscopy nor first-principles calculations of the alloy's dipole potential. The field is inferred, not derived from the structure. Also, with only 8.4% Se, a field producing Ed = 0.14 eV is large, and this deserves independent checking, for example with DFT on alloy supercells with asymmetric distributions.",
+     "<b>PFM on ultrathin films.</b> Butterfly amplitude loops and phase hysteresis in PFM are consistent with piezo/ferroelectricity, but they can also arise from electrostatic effects, charge injection, surface electrochemistry and adsorbed water, especially on few-nm samples on SiO2. The bare-substrate control is useful but does not rule out artefacts that depend on the flake itself (for example charge trapped in the TMDC). Moreover, phase switching under external voltage suggests a reorientable polarization, which is not obviously consistent with a fixed dipole of compositional origin. The authors themselves admit that d33 is qualitative.",
+     "<b>IX identification.</b> The 1.710 eV peak has several signatures compatible with an IX, but some would also be compatible with defect-bound or localized excitons, common in CVD samples and alloys: a slightly sublinear power exponent (0.88), intensity growing with T, and a possible two-peak structure. The absence of time-resolved measurements is striking, since the long (ns) lifetime is perhaps the most direct IX signature and was cited in the introduction as motivation; it was not measured. There is also no comparison, under the same conditions, with pristine WS2 and WSe2 bilayers grown by the same method, nor with monolayers of the same alloy, which would be the most convincing control that the peak depends on the alloy and on the bilayer.",
+     "<b>Gate response.</b> A red shift for both positive and negative gate is unusual for a permanent dipole pre-oriented by an internal field, which should give a linear Stark effect of definite sign. The authors explain that the dipole orientation is mainly controlled by the applied field, but this seems in tension with the premise of an internal field strong enough to set up the type-II alignment. Without the oxide thickness and a quantitative slope, the dipole moment cannot be extracted and compared with the interlayer distance.",
+     "<b>A model with few effective degrees of freedom.</b> The value Ed = 0.14 eV is obtained by assuming that the A–IX separation is exactly 2λc + Ed, which ignores the difference in binding energy between intra- and interlayer excitons (which can be tens to hundreds of meV). Thus Ed absorbs this difference and is not an independent measure of the field. The 2λv and 2λc parameters come from linear interpolation between WS2 and WSe2, and t⊥ is borrowed from bilayer WS2. The model treats only the ±K points, without the Λ and Γ valleys that dominate the indirect gap of the bilayer and that the paper itself invokes to explain the temperature dependence. Alloy disorder enters only through the field term, without scattering or localization effects.",
+     "<b>Temperature dependence.</b> The argument that IX |PC| grows with T because the cross-polarized component increases is qualitative: PC is a ratio, and growth of I(σ−) increases |PC| only if I(σ+) does not grow in the same proportion. The absolute IX PC values are small (a few % to ~10%) and vary between measurement sets and conditions (power, integration time, excitation energy), which calls for error bars and statistics across samples. The two-level fit with ΔE = 20 meV and the τ/τs fit with ΔE = 67 meV are phenomenological; τ and τs were not measured by TRPL or time-resolved Kerr rotation, techniques the authors themselves suggest.",
+     "<b>Temperature range and figures.</b> Measurements span 90 to 300 K (nitrogen cryostat), so the liquid-helium regime, where the IX fine structure would be clearer, is not accessed. Finally, the text used here is a preprint; numerical details and some figures may have changed in the published version."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "If the route is confirmed, it changes the design logic of IX systems: instead of seeking material pairs with type-II alignment and fabricating clean interfaces, one can look for alloy compositions or Janus structures that generate sufficient internal fields in a directly grown bilayer. This opens a continuous search space (x, stacking sequence, metal) and favours scalable CVD production. A systematic comparison across variable x, pristine bilayers and Janus would be the natural test, and also the way to separate the effect of the field from that of disorder.",
+     "For computational materials physics, the paper leaves a clear task list. First, compute with DFT the electrostatic potential and interlayer band offset in WS2xSe2(1−x) alloy bilayers, with symmetric and asymmetric Se distributions, to check whether such an S-rich x can produce Ed of order 0.1 eV. Second, obtain t⊥, λv and λc for the alloy directly from spin–orbit calculations rather than by interpolation. Third, compute with GW-BSE the energies and oscillator strengths of intra- and interlayer excitons, including the Λ and Γ valleys, to separate the binding-energy difference from the band offset. Fourth, model the IX selection rules with spin conservation and spin flip, testing the ~26 meV fine-structure hypothesis.",
+     "For valleytronics, the result reinforces that in 2H bilayers circular polarization is mainly a matter of layer-locked spin. This shifts attention from the valley index to the layer index as a controllable degree of freedom, and suggests that 'valley polarization' figures in bilayers should be reported with care, ideally together with an estimate of ρVP and Spol in an explicit model.",
+     "Finally, for applications, the increase of IX |PC| with temperature and room-temperature operation are attractive, but absolute values are still modest. The decisive next experimental step would be to combine time-resolved PL, low-temperature measurements resolving the fine structure, a quantitative Stark effect and comparison with alloy-free controls. If the IX and the internal field survive these tests, alloying becomes a simple platform for exploring collective phenomena of dipolar excitons and excitonic devices."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Interlayer exciton (IX)",
+    "def": "bound electron–hole pair with electron and hole in different layers; has a vertical dipole and a long lifetime."
+   },
+   {
+    "termo": "Type-II alignment",
+    "def": "configuration in which the valence band maximum and conduction band minimum lie in different layers."
+   },
+   {
+    "termo": "2H stacking",
+    "def": "bilayer with a 180° rotation between layers; globally inversion symmetric, swaps K and −K between layers."
+   },
+   {
+    "termo": "Spin–valley–layer coupling",
+    "def": "the −λσzτzsz term linking spin, valley index and layer index in TMDC bilayers."
+   },
+   {
+    "termo": "Degree of circular polarization (PC)",
+    "def": "[I(σ+) − I(σ−)]/[I(σ+) + I(σ−)] measured in PL under circular excitation."
+   },
+   {
+    "termo": "Hidden spin polarization",
+    "def": "local spin polarization in each non-centrosymmetric layer, cancelled globally by the bilayer's inversion symmetry."
+   },
+   {
+    "termo": "PFM",
+    "def": "piezoresponse force microscopy: measures local strain induced by an AC voltage on an AFM tip (inverse piezo effect)."
+   },
+   {
+    "termo": "Butterfly loop",
+    "def": "strain amplitude versus DC voltage curve typical of piezo/ferroelectric materials."
+   },
+   {
+    "termo": "Varshni equation",
+    "def": "Eg(T) = Eg(0) − αT²/(β + T), an empirical description of the gap shift with temperature."
+   },
+   {
+    "termo": "Janus material",
+    "def": "TMDC layer with different chalcogens on each face (e.g. S on one side, Se on the other), with an intrinsic dipole."
+   }
+  ],
+  "perguntas": [
+   "How can a random alloy with only 8.4% Se generate a net vertical dipole? What structural asymmetry would be needed, and how could it be tested with DFT or atomic-resolution microscopy?",
+   "The estimate Ed = 0.14 eV ignores the binding-energy difference between intra- and interlayer excitons. How much could this change Ed and the conclusions on ρVP and Spol?",
+   "Do the presented signatures (power, temperature, gate, helicity) distinguish an IX well from a defect-bound exciton? Which single measurement would be most decisive: lifetime, quantitative Stark effect, or alloy-free controls?",
+   "How can the red shift for both gate polarities be reconciled with the hypothesis of an internal field that pre-orients the IX dipole?",
+   "Could the PFM loops on 1.5 nm films on SiO2 have an electrostatic origin? Which additional controls (different thickness, pristine bilayer, non-hysteretic measurements) would help?",
+   "If circular polarization in 2H bilayers is essentially spin polarization, how should 'valley polarization' in bilayers be reported honestly and comparably?"
+  ]
+ }
+}

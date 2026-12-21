@@ -1,0 +1,484 @@
+{
+ "id": "10.48550/arXiv.2612.28720",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.28720",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Benzeno em grafeno/Ni(111) e h-BN/Ni(111) salta entre sítios, ao contrário do movimento browniano em grafite, e barreiras iguais escondem caminhos, correlações e atrito muito diferentes.",
+  "em_uma_frase": "Mesma estrutura de overlayer e praticamente a mesma barreira de ativação não garantem a mesma difusão: no benzeno sobre grafeno e h-BN suportados em Ni(111), o mecanismo microscópico depende da topologia da paisagem de adsorção, das correlações intermoleculares e do acoplamento dissipativo com o substrato metálico.",
+  "numeros": [
+   {
+    "valor": "(29 ± 3) meV",
+    "rotulo": "energia de ativação experimental (HeSE) do benzeno em h-BN/Ni(111), igual à barreira vdW-DFT de ~29 meV com rotação de ~30°"
+   },
+   {
+    "valor": "(27 ± 4) meV",
+    "rotulo": "energia de ativação aparente em grafeno/Ni(111) a ~0,2 ML, essencialmente igual à do h-BN"
+   },
+   {
+    "valor": "p3 = (34 ± 11)%",
+    "rotulo": "probabilidade de saltos ao terceiro vizinho em h-BN/Ni(111), com p2 ≈ 0 (no grafeno: p3 = (12 ± 10)%)"
+   },
+   {
+    "valor": "−0,625 eV",
+    "rotulo": "energia de adsorção vdW-DFT do benzeno em h-BN/Ni(111), centro C3 sobre o nitrogênio"
+   },
+   {
+    "valor": "(59 ± 3) meV",
+    "rotulo": "energia de ativação aparente em grafeno/Ni(111) a ~0,6 ML, efeito de interações repulsivas"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "A difusão de moléculas em superfícies é um dos processos elementares mais importantes da ciência de superfícies: ela controla a chegada de reagentes a sítios ativos em catálise heterogênea, a nucleação e o crescimento de filmes, a automontagem molecular e o transporte em escala nanométrica. Do ponto de vista macroscópico, a difusão costuma ser resumida em um único número, o coeficiente de difusão D, e em uma energia de ativação E_a obtida de um gráfico de Arrhenius. O problema é que esses dois números comprimem uma enorme quantidade de física: a forma da superfície de energia potencial lateral sentida pela molécula, o modo como ela troca energia com o substrato (atrito), a influência de graus de liberdade internos como a rotação e, em coberturas finitas, as interações entre as próprias moléculas adsorvidas.",
+     "Microscopicamente, há dois limites clássicos. Quando a corrugação lateral da energia de adsorção é pequena em comparação com k_B T, a molécula se move de maneira quase contínua, como uma partícula browniana num banho térmico, e a dinâmica é dominada pelo atrito com o substrato. Quando a corrugação é apreciável, a molécula passa a maior parte do tempo vibrando em mínimos locais e, ocasionalmente, salta por cima de uma barreira para um sítio vizinho: é a difusão por saltos termicamente ativada. Entre esses extremos existem regimes intermediários, saltos longos (múltiplos sítios por evento, típicos de baixo atrito) e acoplamento entre translação e rotação. Distinguir esses regimes exige uma sonda sensível simultaneamente ao tempo e ao comprimento característicos do movimento.",
+     "A espectroscopia de spin-eco de hélio (HeSE) é exatamente essa sonda. Um feixe de átomos de 3He com spin nuclear polarizado é dividido em dois pacotes de onda separados por um tempo t_SE; a perda de coerência entre eles após o espalhamento pela superfície mede a função de espalhamento intermediária I(ΔK, t), isto é, a correlação temporal da densidade de adsorbatos numa escala de comprimento definida pela transferência de momento paralela ΔK. Como o hélio térmico tem energia de poucos meV, é neutro e não penetra a superfície, a técnica é não destrutiva e extremamente sensível à camada mais externa, cobrindo escalas de picossegundos a nanossegundos. A dependência da taxa de decaimento α em ΔK é a impressão digital do mecanismo: parabólica (α = D ΔK²) para difusão browniana, oscilatória para saltos entre sítios discretos, com patamar finito em ΔK → 0 para movimentos confinados.",
+     "O sistema escolhido conecta essa física à de materiais bidimensionais. Grafeno e nitreto de boro hexagonal (h-BN) têm redes em favo de mel quase idênticas, mas propriedades químicas e eletrônicas muito diferentes: o grafeno é um semimetal com átomos de carbono equivalentes; o h-BN é um isolante de gap largo com sub-redes de boro e nitrogênio quimicamente distintas. Quando crescidos sobre Ni(111), ambos formam camadas comensuráveis (1 × 1), mas a interação com o metal modifica sua estrutura eletrônica e sua corrugação. O benzeno, por sua vez, é o adsorbato aromático arquetípico: adsorve plano, ligado predominantemente por forças de van der Waals, e sua difusão sobre grafite já foi medida por alargamento de linha com hélio e nêutrons, servindo como referência de movimento browniano quase contínuo em superfícies grafíticas pouco corrugadas.",
+     "Para o lado teórico, a descrição dessas interfaces exige DFT com correção de dispersão (o termo vdW-DFT usado no artigo se refere a PBE com correção D3 de Grimme), já que funcionais semilocais sozinhos praticamente não ligam o benzeno a uma camada grafítica. Já o atrito, que é uma propriedade dinâmica, pode ser obtido de dinâmica molecular de equilíbrio pela relação de Green–Kubo, que expressa o coeficiente de atrito como a integral temporal da autocorrelação da força lateral flutuante sobre a molécula. Como essas simulações precisam de dezenas de picossegundos sobre centenas de átomos, potenciais interatômicos de aprendizado de máquina treinados em DFT tornaram-se a ferramenta natural, e é isso que o trabalho usa."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A pergunta central do artigo é: o que, microscopicamente, determina como uma molécula se move sobre uma superfície atomicamente plana? A prática comum é inferir mecanismos a partir de quantidades macroscópicas como D e E_a, usando descrições simplificadas das interações. Os autores argumentam que essas quantidades, sozinhas, não dizem como as moléculas se movem, nem separam a influência do substrato dos efeitos coletivos entre moléculas. O par grafeno/h-BN oferece um experimento quase controlado para testar essa afirmação: mesma geometria de rede, química diferente, e o mesmo suporte metálico.",
+     "Havia também uma lacuna específica. O benzeno em grafite tem uma referência experimental bem estabelecida de difusão browniana quase contínua, mas suas versões em grafeno e h-BN suportados em metal eram pouco exploradas do ponto de vista dinâmico. Para h-BN, cálculos para a folha livre previam adsorção sobre o nitrogênio (sítio N-top) e os experimentos haviam estabelecido apenas a geometria plana e a estabilidade térmica. Ao mesmo tempo, estudos anteriores com outros adsorbatos, em especial água, mostraram que o metal de suporte pode remodelar substancialmente a adsorção e a difusão em camadas 2D nominalmente semelhantes. Não era óbvio, portanto, se o benzeno em grafeno/Ni(111) se comportaria como em grafite.",
+     "A relevância vai além do caso particular. Grafeno e h-BN suportados em metais são precisamente as superfícies sobre as quais se faz funcionalização, crescimento epitaxial de heteroestruturas, síntese em superfície e automontagem de redes moleculares. Saber se a molécula difunde por saltos ou continuamente, quais caminhos prefere, se há anisotropia e qual o papel das interações laterais é essencial para modelos cinéticos (por exemplo, Monte Carlo cinético) dessas etapas. Além disso, para quem faz teoria, um conjunto de dados que separa barreira, distribuição de saltos, correlações coletivas e atrito é um benchmark muito mais exigente que um único valor de D."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de materiais 2D e física computacional, a mensagem principal é desconfortável e útil: barreiras de difusão calculadas por DFT (tipicamente via NEB ou varreduras restritas) e energias de ativação experimentais podem concordar perfeitamente e, ainda assim, não capturar o mecanismo. Aqui, grafeno/Ni(111) e h-BN/Ni(111) têm E_a de (27 ± 4) meV e (29 ± 3) meV, iguais dentro do erro, mas distribuições de saltos, anisotropia, correlações coletivas e atrito diferentes. Isso desloca o foco do número E_a para a topologia completa da paisagem de energia, para a dinâmica coletiva e para a dissipação.",
+     "O segundo ponto de interesse é a demonstração de que um material 2D não pode ser tratado isoladamente de seu suporte. O benzeno liga mais fortemente ao h-BN/Ni(111) do que ao h-BN livre (−0,625 eV contra cerca de −0,48 eV calculados na literatura para a folha livre), dessorve a temperatura mais alta do que do grafeno/Ni(111), e o atrito calculado aumenta cerca de uma ordem de grandeza quando as folhas são apoiadas em Ni(111). Para quem modela adsorção em heteroestruturas usando folhas livres por conveniência computacional, este é um alerta quantitativo.",
+     "Por fim, o trabalho é um exemplo de como combinar experimento com resolução em ΔK e tempo, DFT com dispersão e dinâmica molecular com potenciais de aprendizado de máquina (MACE ajustado em PBE+D3) num mesmo problema. O uso de modelos fundacionais ajustados para calcular atrito por Green–Kubo em interfaces molécula/2D/metal ainda é recente, e o artigo explicita protocolos (réplicas, correção de tamanho finito, jackknife) que podem ser reaproveitados."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "Preparação das amostras. A monocamada de h-BN foi obtida por deposição química de vapor de borazina sobre Ni(111) a 1050 K, processo autolimitante que garante uma única camada; o crescimento foi acompanhado in situ pela intensidade do pico de difração de primeira ordem de hélio, que cai no início (perda de ordem) e depois sobe acima do valor inicial, refletindo a maior corrugação eletrônica do h-BN em relação ao Ni nu. O grafeno foi crescido por exposição a eteno (C2H4) com o cristal a 730 K. O benzeno foi então dosado e a cobertura calibrada pela atenuação da refletividade especular: uma queda para um terço da refletividade inicial corresponde a cerca de 0,2 ML, cobertura escolhida para que as interações intermoleculares fiquem visíveis sem saturar a superfície. Uma monocamada (1 ML) é definida pela completude da primeira camada com a superestrutura (√7 × √7)R19,1°.",
+     "Estrutura estática. Varreduras de difração unidimensionais ao longo de um azimute girado 19° em relação à direção ΓM do substrato, e mapas bidimensionais, mostram que em ambas as superfícies o benzeno forma a mesma superestrutura comensurável (√7 × √7)R19° observada em grafite exfoliado, com dois domínios rotacionais a ±19°. A transferência de momento paralela é ΔK = k_i[sen(ϑ_f) − sen(ϑ_i)], com geometria fixa fonte–amostra–detector de 44,4°; ΔK é variado girando a amostra. As intensidades de difração são bem mais fracas em h-BN/Ni(111).",
+     "Espectroscopia de spin-eco. As medidas dinâmicas foram feitas no espectrômetro de 3He do Laboratório Cavendish, com feixe de energia incidente de 8 meV. Para cada ΔK, a função de espalhamento intermediária foi ajustada por I(ΔK, t_SE) = a(ΔK) exp[−α(ΔK) t_SE] + b(ΔK), em que α é a taxa de defasagem, a a amplitude da componente que decai e b uma componente que não decai. Em h-BN/Ni(111) uma única exponencial basta; em grafeno/Ni(111) aparece uma componente rápida adicional nos primeiros ~45 ps, que é excluída do ajuste para isolar a dinâmica translacional mais lenta. As medidas principais foram feitas a ~0,2 ML, a 130 K para h-BN/Ni(111) e 110 K para grafeno/Ni(111).",
+     "Modelo de Chudley–Elliott. A dependência α(ΔK) foi ajustada pelo modelo de Chudley–Elliott incluindo saltos às três primeiras camadas de vizinhos: α(ΔK) = (2/τ) Σ_n p_n sen²(ΔK·l_n/2) + C, com p_n a probabilidade de salto para a n-ésima camada de vizinhos, l_n o vetor de salto, τ o tempo médio de residência e C uma constante independente de ΔK que absorve movimentos localizados. Como cada comprimento de salto contribui com uma oscilação de período diferente em ΔK, o ajuste permite separar quanto da difusão vem de saltos curtos e longos, e em que direções.",
+     "Separação entre dinâmica coletiva e de partícula única. O HeSE mede a ISF coerente, que inclui correlações entre moléculas. Na vizinhança de um máximo do fator de estrutura estático, as flutuações de densidade decaem mais devagar e α exibe um mínimo: o estreitamento de de Gennes. Em grafeno/Ni(111) esse padrão pico–vale é pronunciado; os autores removem a contribuição das correlações com um tratamento aproximado do fator de forma de espalhamento para obter taxas 'incoerentes', de partícula única, que entram no ajuste de Chudley–Elliott. A posição do vale também serve de calibração independente da cobertura: assumindo arranjo localmente quase hexagonal, ΔK_dip ≈ 4π/(√3 r), e Θ = (r_ML/r)², com r_ML = √7 a_Ni ≈ 6,59 Å; um vale em ~0,5 Å⁻¹ dá r ≈ 14,5 Å e Θ ≈ 0,21 ML, consistente com a calibração por refletividade.",
+     "Energias de ativação e dessorção. A dependência em temperatura de α foi ajustada por Arrhenius, α(T) = α0 exp(−E_a/k_B T), em ΔK escolhidos onde as correlações coletivas pesam pouco: 0,33 Å⁻¹ para h-BN/Ni(111) e 0,77 Å⁻¹ para grafeno/Ni(111). Para grafeno, a análise foi repetida a 0,2 e 0,6 ML e em dois ΔK. A estabilidade térmica foi estimada pela recuperação da refletividade especular durante aquecimento linear e analisada pela fórmula de Redhead para dessorção de primeira ordem, com pré-fator ν varrido entre 5 × 10¹³ e 5 × 10¹⁵ s⁻¹, pois não houve medidas a várias taxas de aquecimento.",
+     "Cálculos vdW-DFT. Cálculos periódicos com polarização de spin foram feitos no CASTEP com PBE + D3 de Grimme, pseudopotenciais ultrassuaves de Vanderbilt, corte de 550 eV e malha k 3 × 3 × 1. O Ni(111) foi representado por uma placa de cinco camadas numa supercélula 4 × 4 (parâmetro de rede calculado de 3,50 Å), com as duas camadas inferiores fixas, e o h-BN colocado a 2,15 Å do metal, com B em sítios fcc e N em sítios top. A energia de adsorção é E_ads = E_sup+mol − E_sup − E_mol. As barreiras de difusão e rotação foram obtidas por otimizações com os carbonos ipso (C1) e para (C4) restritos em x e y e livres em z, o que permite mapear a superfície de energia potencial lateral e perfis de difusão com e sem rotação (0–30° e 0–60°).",
+     "Atrito por Green–Kubo. O atrito interfacial foi calculado com dinâmica molecular de equilíbrio usando o modelo fundacional MACE-MH-1 com uma 'cabeça' ajustada a dados VASP PBE para Ni(111) e suas camadas de grafeno e h-BN, avaliada com TurboMACE e com D3(BJ) adicionado em tempo de execução. O treino usou 271 cálculos pontuais PBE (Ni bulk, placa de Ni, folhas livres, varreduras de altura e registro, interfaces relaxadas, h-BN/Ni ondulado e benzeno nas folhas livres), mas o benzeno sobre as folhas suportadas não fazia parte do conjunto. Para cada uma das quatro superfícies (grafeno livre, h-BN livre, grafeno/Ni, h-BN/Ni) foram preparadas 20 réplicas com uma molécula; após equilíbrio de Langevin de 1 ps, seguiu-se dinâmica microcanônica (Verlet, passo de 0,5 fs) com 20 ps úteis nas folhas livres e 5 ps nas suportadas, a temperatura nominal de 200 K. O coeficiente corrente λ_GK(t) = (1/2Ak_BT) ∫ ⟨F_x(τ)F_x(0) + F_y(τ)F_y(0)⟩ dτ usa a força lateral total sobre os 12 átomos e a área A da projeção de van der Waals da molécula. Efeitos de tamanho finito foram corrigidos ajustando ao integral corrente um modelo biexponencial (procedimento de Oga et al.), e a solução da equação de Volterra para o núcleo de memória serviu de verificação sem ajuste; os erros vêm de jackknife deixando uma réplica de fora."
+    ],
+    "itens": [
+     {
+      "nome": "HeSE (3He)",
+      "detalhe": "Feixe de 8 meV, geometria fixa de 44,4°, ΔK variado girando a amostra; ISF ajustada por a·exp(−α t_SE) + b; ~0,2 ML; 130 K (h-BN/Ni) e 110 K (grafeno/Ni); componente rápida < ~45 ps excluída no grafeno."
+     },
+     {
+      "nome": "Modelo de Chudley–Elliott",
+      "detalhe": "Saltos para três camadas de vizinhos (p1, p2, p3), tempo de residência τ e constante C para movimento localizado; aplicado às taxas incoerentes no grafeno após correção de de Gennes."
+     },
+     {
+      "nome": "Amostras",
+      "detalhe": "h-BN por CVD de borazina em Ni(111) a 1050 K (autolimitante); grafeno por eteno a 730 K; cobertura por atenuação da refletividade especular (1/3 ≈ 0,2 ML) e checada pela posição do vale de de Gennes."
+     },
+     {
+      "nome": "Arrhenius e Redhead",
+      "detalhe": "E_a em ΔK = 0,33 Å⁻¹ (h-BN/Ni) e 0,77 Å⁻¹ (grafeno/Ni); dessorção de primeira ordem com ν = 5 × 10¹³–5 × 10¹⁵ s⁻¹."
+     },
+     {
+      "nome": "vdW-DFT",
+      "detalhe": "CASTEP, PBE + D3, ultrassuaves, 550 eV, k 3 × 3 × 1; Ni(111) cinco camadas 4 × 4 (a = 3,50 Å), duas inferiores fixas; h-BN a 2,15 Å com B fcc e N top; barreiras com C1 e C4 restritos em x, y."
+     },
+     {
+      "nome": "Potencial de ML e MD",
+      "detalhe": "MACE-MH-1 ajustado (271 pontos VASP PBE) + D3(BJ), TurboMACE; 20 réplicas por superfície; 1 ps Langevin + NVE com passo 0,5 fs; 20 ps (livres) e 5 ps (suportadas) analisados a 200 K; células de 162 a 588 átomos."
+     },
+     {
+      "nome": "Green–Kubo",
+      "detalhe": "Autocorrelação da força lateral total, normalização por área de vdW; correção biexponencial de tamanho finito (Oga et al.), checagem pela equação de Volterra, erros por jackknife."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "A referência de partida é o benzeno em grafite, estudado com alargamento de linha de hélio e nêutrons, que estabeleceu movimento rápido em escalas de pico a nanossegundos e uma difusão browniana quase contínua, com a taxa α crescendo aproximadamente como ΔK². Um desses trabalhos (Hedgeland et al., 2009) usou justamente esse sistema como protótipo para medir a dissipação friccional de uma única molécula em escala nanométrica. O artigo se posiciona como a extensão desse benchmark para camadas 2D suportadas.",
+     "Para h-BN, a literatura teórica com DFT de van der Waals (entre outros, Berland e Hyldgaard) analisava a ligação e a corrugação do benzeno em folhas livres de h-BN e grafeno, prevendo sítios top e N-top com energias semelhantes, cerca de −0,49 e −0,48 eV para grafeno e h-BN livres, respectivamente. Os novos cálculos mostram que o suporte de Ni aumenta a ligação no h-BN para −0,625 eV, e a dessorção térmica confirma ligação mais forte em h-BN/Ni(111) do que em grafeno/Ni(111). Isso conversa com resultados anteriores para água em grafeno e h-BN suportados, nos quais o metal subjacente alterava a dinâmica de difusão e o atrito.",
+     "Em termos de energias de ativação, as barreiras de ~27–29 meV são baixas comparadas às de 90–120 meV relatadas para benzeno em superfícies metálicas nuas e próximas do valor de ~42 meV relatado para benzeno em grafeno/Ru(0001). Interações laterais repulsivas também já haviam sido vistas para benzeno em Cu(001), de modo que o efeito coletivo não é exclusivo de camadas 2D. Difusão anisotrópica, por sua vez, era conhecida em superfícies cristalinas devido à topografia, como degraus; a novidade aqui é encontrar anisotropia em uma superfície atomicamente plana, e apenas em uma das duas camadas estruturalmente quase idênticas.",
+     "No lado de atrito, o artigo dialoga com medidas recentes de atrito por deslizamento com resolução atômica sobre ligações aromáticas, que mostraram dependência da dissipação com a ordem de ligação local, e com estudos de atrito de água em grafeno e h-BN. A diferença principal é que, para benzeno, o contraste entre folhas livres é pequeno, e o que gera o contraste entre as interfaces suportadas é o acoplamento com o Ni."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "Primeiro achado: mesma estrutura, outro mecanismo. Benzeno em grafeno/Ni(111) e h-BN/Ni(111) forma a mesma superestrutura comensurável (√7 × √7)R19° que em grafite, mas, em vez da dependência parabólica α = DΔK² característica do movimento browniano no grafite, ambas as superfícies suportadas exibem α(ΔK) oscilatória, assinatura de saltos termicamente ativados entre sítios discretos. Ou seja, colocar uma única camada grafítica sobre um metal muda qualitativamente o regime de difusão, e a estrutura estática do overlayer não prevê isso.",
+     "Segundo achado: distribuições de saltos diferentes. O ajuste de Chudley–Elliott dá, para grafeno/Ni(111), p1 = (64 ± 6)%, p2 = (24 ± 8)%, p3 = (12 ± 10)% e τ = 0,13 ns, com D = (3,3 ± 0,2) × 10⁻¹⁰ m² s⁻¹ a 110 K. Para h-BN/Ni(111), p1 = (66 ± 13)%, p2 ≈ 0, p3 = (34 ± 11)%, τ = 0,16 ns e D = (4,4 ± 0,3) × 10⁻¹⁰ m² s⁻¹ a 130 K. A supressão do segundo vizinho com peso grande no terceiro mostra que a distribuição de saltos não é simplesmente função da distância entre sítios, mas da conectividade da paisagem de energia. Além disso, o movimento em h-BN/Ni(111) é marcadamente anisotrópico, o que não ocorre no grafeno.",
+     "Terceiro achado: a paisagem de energia explica a anisotropia. A superfície de energia potencial vdW-DFT para h-BN/Ni(111) mostra mínimo com o centro C3 do benzeno sobre nitrogênio (E_ads = −0,625 eV) e máximos com o centro sobre boro. Ao longo da direção y, o caminho atravessa a região desfavorável centrada no boro, gerando uma barreira mais alta e larga, sem mínimo intermediário; ao longo de x a barreira é menor e diminui ainda mais quando a rotação é permitida. O caminho de menor energia envolve uma rotação contínua no plano de cerca de 30° durante a translação entre sítios N equivalentes, com barreira de ~29 meV, em concordância notável com a energia de ativação experimental de (29 ± 3) meV. A geometria centrada em N também é compatível com o espaçamento da superestrutura √7 observada.",
+     "Quarto achado: correlações coletivas no grafeno. A taxa coerente em grafeno/Ni(111) exibe um padrão pico–vale pronunciado, o estreitamento de de Gennes, indicativo de interações repulsivas entre moléculas de benzeno. Com o aumento da cobertura de 0,1 para 0,2 e 0,6 ML o padrão fica mais forte e o vale se desloca para ΔK maiores, como esperado para separação intermolecular menor. Em h-BN/Ni(111) só há um indício fraco do mesmo efeito. As energias de ativação aparentes no grafeno sobem de (27 ± 4) meV e (44 ± 4) meV a 0,2 ML (em 0,33 e 0,77 Å⁻¹) para (55 ± 5) e (59 ± 3) meV a 0,6 ML; os autores interpretam isso como efeito das correlações sobre a dinâmica coletiva, e não necessariamente como aumento da barreira de partícula única. (Note-se que o texto principal atribui (27 ± 4) meV à medida em 0,77 Å⁻¹, enquanto o material suplementar associa esse valor a 0,33 Å⁻¹; a discrepância não altera a conclusão, mas convém observá-la.)",
+     "Quinto achado: movimento confinado adicional em h-BN. Em h-BN/Ni(111) o ajuste requer uma constante C ≈ 4 ns⁻¹ quando ΔK → 0, e a amplitude da componente que decai na ISF permanece grande em ΔK pequeno, onde a sensibilidade a translações no plano desaparece. Isso favorece um movimento localizado com deslocamento perpendicular à superfície, como vibrações impedidas fora do plano ou 'flapping' dos hidrogênios. Os autores são explícitos de que os dados não identificam o modo de forma inequívoca e que a DFT não estabelece a origem desse offset.",
+     "Sexto achado: o suporte de Ni domina o atrito. Os coeficientes de atrito Green–Kubo a 200 K são pequenos nas folhas livres e aumentam cerca de uma ordem de grandeza quando as folhas são apoiadas em Ni(111), com o maior valor em h-BN/Ni(111). Como o contraste entre grafeno e h-BN livres é pequeno, é o acoplamento com o metal, e não apenas a diferença química entre as folhas, que gera o contraste. Combinado com barreiras quase iguais (27 e 29 meV), isso mostra que escala energética de salto e acoplamento dissipativo são informações complementares que não variam necessariamente juntas. Os autores também ressaltam que o atrito maior em h-BN/Ni(111) não explica, por si só, a fração maior de saltos longos ali.",
+     "Por fim, a dessorção térmica corrobora a ordem de energias de ligação: máximo de dessorção em ~215 K para h-BN/Ni(111) e ~150 K para grafeno/Ni(111), com energias estimadas por Redhead de 0,63–0,72 eV e 0,46–0,52 eV, respectivamente, dependendo do pré-fator assumido."
+    ],
+    "itens": [
+     {
+      "nome": "Mesma superestrutura, regime diferente",
+      "detalhe": "(√7 × √7)R19° em grafite, grafeno/Ni e h-BN/Ni (Fig. 1b); α(ΔK) oscilatória nos suportados versus parabólica no grafite (Fig. 2)."
+     },
+     {
+      "nome": "Saltos em grafeno/Ni(111)",
+      "detalhe": "p1 = 64%, p2 = 24%, p3 = 12%, τ = 0,13 ns, D = (3,3 ± 0,2) × 10⁻¹⁰ m² s⁻¹ a 110 K (Tabela 1)."
+     },
+     {
+      "nome": "Saltos em h-BN/Ni(111)",
+      "detalhe": "p1 = 66%, p2 ≈ 0, p3 = 34%, τ = 0,16 ns, D = (4,4 ± 0,3) × 10⁻¹⁰ m² s⁻¹ a 130 K; forte anisotropia direcional."
+     },
+     {
+      "nome": "Barreira com rotação",
+      "detalhe": "vdW-DFT: rotação de ~30° no caminho de menor energia, barreira ~29 meV; HeSE: (29 ± 3) meV (Fig. 4)."
+     },
+     {
+      "nome": "Interações repulsivas no grafeno",
+      "detalhe": "Estreitamento de de Gennes crescente com cobertura; E_a aparente até (59 ± 3) meV a ~0,6 ML (Fig. 4b, SI Fig. 5–6)."
+     },
+     {
+      "nome": "Movimento confinado em h-BN",
+      "detalhe": "C ≈ 4 ns⁻¹ e amplitude a(ΔK) grande em ΔK pequeno; compatível com movimento fora do plano (SI Fig. 7)."
+     },
+     {
+      "nome": "Atrito governado pelo Ni",
+      "detalhe": "λ Green–Kubo ~uma ordem de grandeza maior nas folhas suportadas; maior em h-BN/Ni(111) (Fig. 5)."
+     },
+     {
+      "nome": "Dessorção",
+      "detalhe": "Picos em ~215 K (h-BN/Ni) e ~150 K (grafeno/Ni); E_des ≈ 0,63–0,72 eV e 0,46–0,52 eV (Redhead)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que overlayers moleculares estruturalmente idênticos podem ter dinâmicas microscópicas fundamentalmente distintas. Enquanto o benzeno em grafite apresenta movimento browniano quase contínuo, em grafeno/Ni(111) e h-BN/Ni(111) a difusão é por saltos ativados; e, entre essas duas, o grafeno favorece saltos curtos com correlações coletivas fortes devidas a repulsão intermolecular, enquanto o h-BN favorece caminhos anisotrópicos, maior fração de saltos longos e um componente adicional de movimento confinado. Tudo isso com barreiras de ativação praticamente iguais.",
+     "A interpretação proposta é que três fatores distintos, mas interligados, governam o transporte: a topologia da paisagem de energia de adsorção (que define quais caminhos são viáveis e se a rotação ajuda), as correlações intermoleculares (que modificam a dinâmica coletiva e as energias de ativação aparentes) e a dissipação friccional (que depende fortemente do acoplamento com o substrato metálico). Em particular, a forte influência do Ni no atrito implica que as propriedades de um material 2D não podem ser consideradas independentemente de sua interface de suporte.",
+     "Os autores sugerem que essa sensibilidade abre a possibilidade de ajustar a difusão em escala nanométrica escolhendo o substrato e o acoplamento interfacial, controlando não só taxas, mas também caminhos preferenciais e dinâmica coletiva, e que os resultados estendem o benchmark do benzeno em grafite para camadas 2D suportadas, servindo para testar descrições microscópicas de transporte e dissipação."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A conexão entre teoria e experimento é assimétrica entre os dois sistemas. O texto apresenta superfície de energia potencial e perfis de barreira vdW-DFT apenas para h-BN/Ni(111); para grafeno/Ni(111) não há cálculo equivalente de paisagem e caminhos, de modo que a explicação microscópica do predomínio de saltos curtos no grafeno permanece essencialmente qualitativa. Além disso, os cálculos estáticos (CASTEP, h-BN a 2,15 Å do Ni) e o conjunto de referência do potencial de ML (VASP, h-BN/Ni quimissorvido e ondulado) não são idênticos, e o texto não discute a consistência entre essas duas descrições da interface.",
+     "O cálculo de atrito tem várias ressalvas, algumas reconhecidas pelos próprios autores: é feito para uma única molécula a 200 K, temperatura bem acima das medidas HeSE (110–130 K) e acima do pico de dessorção do grafeno/Ni(111) (~150 K); é uma média sobre direções, ignorando a anisotropia observada; as trajetórias nas superfícies suportadas são curtas (5 ps úteis por réplica); o benzeno sobre as folhas suportadas não estava no conjunto de treino do potencial; e não há perda de energia eletrônica não adiabática, que num substrato metálico pode ser relevante. As barras de erro por jackknife só capturam variabilidade estatística, não erros sistemáticos do potencial, do modelo de núcleo ou da janela de análise. O texto também não fornece os valores numéricos de λ, apenas a razão de cerca de uma ordem de grandeza.",
+     "No lado experimental, algumas incertezas são grandes: p3 = (12 ± 10)% no grafeno e p1 = (66 ± 13)% no h-BN; o ajuste com três camadas de vizinhos e uma constante C tem muitos parâmetros para curvas α(ΔK) com resolução finita. A remoção das correlações no grafeno usa um tratamento aproximado do fator de forma, e o resultado de partícula única depende dessa aproximação. Os coeficientes D foram medidos a temperaturas diferentes, como os próprios autores alertam, e portanto não comparam mobilidades diretamente. A interpretação da componente rápida no grafeno (primeiros ~45 ps), simplesmente excluída do ajuste, não é discutida.",
+     "As energias de dessorção por Redhead dependem de um pré-fator assumido, de taxas de aquecimento diferentes entre os sistemas e do uso indireto da refletividade especular; servem como comparação relativa, não absoluta. Há também uma pequena inconsistência entre texto principal e material suplementar sobre em qual ΔK foi obtido o valor de (27 ± 4) meV no grafeno. Por fim, o modelo de Chudley–Elliott pressupõe saltos instantâneos e não correlacionados; os próprios autores mencionam saltos múltiplos ou correlacionados como possível origem dos saltos longos no h-BN, o que sugere que uma análise com simulações de Langevin ou Monte Carlo cinético diretamente comparadas à ISF seria o próximo passo."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem calcula difusão de adsorbatos em materiais 2D, a lição prática é não parar na barreira. Concordância entre uma barreira NEB e um E_a de Arrhenius é necessária, mas não suficiente: é preciso verificar a topologia da paisagem (quais vizinhos estão conectados por caminhos de baixa energia, se há anisotropia), o papel de graus de liberdade internos como a rotação (aqui responsável por baixar a barreira para ~29 meV) e, quando possível, comparar diretamente com observáveis resolvidos em ΔK, como α(ΔK), em vez de apenas com D.",
+     "Para a modelagem de heteroestruturas e interfaces 2D/metal, o trabalho reforça que folhas livres são aproximações perigosas para propriedades de adsorção e, sobretudo, dissipativas. A energia de adsorção, a corrugação e o atrito mudam de maneira apreciável com o suporte. Isso tem consequências para modelos de crescimento em superfície, funcionalização e catálise em camadas 2D suportadas, e sugere que a escolha do substrato é um parâmetro de projeto para controlar caminhos de difusão, e não apenas taxas.",
+     "Metodologicamente, o artigo aponta uma direção promissora: usar potenciais de aprendizado de máquina ajustados a partir de modelos fundacionais para obter propriedades dinâmicas (atrito por Green–Kubo, núcleos de memória) com estatística de dezenas de réplicas, que seriam inviáveis com AIMD. O passo seguinte natural seria fechar o laço, simulando a dinâmica em coberturas e temperaturas experimentais e calculando diretamente a ISF coerente, incluindo anisotropia, rotação e interações laterais, e avaliar a contribuição eletrônica não adiabática ao atrito em superfícies metálicas suportadas.",
+     "Por fim, o resultado de que interações laterais podem dobrar a energia de ativação aparente medida por uma técnica coerente (de ~27 para ~59 meV com o aumento de cobertura) é um aviso geral para a interpretação de dados de difusão: energias de ativação extraídas de sinais coletivos não devem ser identificadas diretamente com barreiras de molécula isolada calculadas por DFT."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Espectroscopia de spin-eco de hélio (HeSE)",
+    "def": "Técnica de espalhamento de átomos de 3He polarizados que mede a função de espalhamento intermediária em escalas de ps a ns, sem perturbar os adsorbatos."
+   },
+   {
+    "termo": "Função de espalhamento intermediária (ISF)",
+    "def": "I(ΔK, t): correlação temporal da densidade de adsorbatos numa escala de comprimento 2π/ΔK; seu decaimento revela o mecanismo de movimento."
+   },
+   {
+    "termo": "Taxa de defasagem α(ΔK)",
+    "def": "Taxa de decaimento exponencial da ISF; parabólica em ΔK para difusão browniana e oscilatória para difusão por saltos."
+   },
+   {
+    "termo": "Modelo de Chudley–Elliott",
+    "def": "Modelo de saltos instantâneos entre sítios de uma rede, com probabilidades p_n por camada de vizinhos e tempo de residência τ."
+   },
+   {
+    "termo": "Estreitamento de de Gennes",
+    "def": "Redução da taxa de relaxação coerente perto do máximo do fator de estrutura estático, causada por correlações entre adsorbatos."
+   },
+   {
+    "termo": "Energia de ativação aparente",
+    "def": "E_a obtida de um ajuste de Arrhenius de α(T); em sinais coerentes pode incluir efeitos coletivos e diferir da barreira de partícula única."
+   },
+   {
+    "termo": "Relação de Green–Kubo para atrito",
+    "def": "Coeficiente de atrito obtido pela integral da autocorrelação de equilíbrio da força lateral flutuante sobre a molécula."
+   },
+   {
+    "termo": "(√7 × √7)R19°",
+    "def": "Superestrutura comensurável com célula √7 vezes maior que a do substrato e girada 19°; uma molécula de benzeno por célula na monocamada."
+   },
+   {
+    "termo": "MACE-MH-1",
+    "def": "Modelo fundacional de potencial interatômico por aprendizado de máquina, aqui ajustado a dados PBE para Ni(111), grafeno e h-BN."
+   },
+   {
+    "termo": "Análise de Redhead",
+    "def": "Estimativa da energia de dessorção de primeira ordem a partir da temperatura de pico, da taxa de aquecimento e de um pré-fator assumido."
+   }
+  ],
+  "perguntas": [
+   "Por que uma camada única de grafeno sobre Ni(111) transformaria difusão browniana quase contínua (grafite) em difusão por saltos? Corrugação maior, atrito maior ou ambos?",
+   "Como seria o caminho de menor energia e a superfície de potencial do benzeno em grafeno/Ni(111), e ela explicaria a predominância de saltos ao primeiro vizinho?",
+   "O atrito calculado a 200 K para uma molécula isolada, sem contribuição eletrônica não adiabática, é comparável com a dinâmica medida a 110–130 K? Que simulação faria essa ponte de forma quantitativa?",
+   "Até que ponto o ajuste de Chudley–Elliott com três camadas de vizinhos e uma constante C é unicamente determinado pelos dados, dadas as incertezas de p_n?",
+   "Se energias de ativação aparentes dependem de cobertura e de ΔK, como comparar de forma justa barreiras DFT com experimentos coerentes de difusão em outros sistemas 2D?",
+   "Que outro par de materiais 2D (por exemplo, com suportes diferentes do Ni) testaria melhor a hipótese de que o substrato controla caminhos de difusão e atrito?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Benzene on graphene/Ni(111) and h-BN/Ni(111) hops between sites, unlike its Brownian motion on graphite, and equal barriers hide very different pathways, correlations and friction.",
+  "em_uma_frase": "The same overlayer structure and practically the same activation barrier do not guarantee the same diffusion: for benzene on Ni(111)-supported graphene and h-BN, the microscopic mechanism depends on the topology of the adsorption landscape, intermolecular correlations and dissipative coupling to the metal substrate.",
+  "numeros": [
+   {
+    "valor": "(29 ± 3) meV",
+    "rotulo": "experimental (HeSE) activation energy of benzene on h-BN/Ni(111), matching the ~29 meV vdW-DFT barrier with ~30° rotation"
+   },
+   {
+    "valor": "(27 ± 4) meV",
+    "rotulo": "apparent activation energy on graphene/Ni(111) at ~0.2 ML, essentially equal to that on h-BN"
+   },
+   {
+    "valor": "p3 = (34 ± 11)%",
+    "rotulo": "third-neighbour jump probability on h-BN/Ni(111), with p2 ≈ 0 (graphene: p3 = (12 ± 10)%)"
+   },
+   {
+    "valor": "−0.625 eV",
+    "rotulo": "vdW-DFT adsorption energy of benzene on h-BN/Ni(111), C3 centre above nitrogen"
+   },
+   {
+    "valor": "(59 ± 3) meV",
+    "rotulo": "apparent activation energy on graphene/Ni(111) at ~0.6 ML, an effect of repulsive interactions"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Molecular diffusion on surfaces is one of the most important elementary processes in surface science: it controls the arrival of reactants at active sites in heterogeneous catalysis, the nucleation and growth of films, molecular self-assembly and transport at the nanoscale. Macroscopically, diffusion is usually summarised by a single number, the diffusion coefficient D, and by an activation energy E_a obtained from an Arrhenius plot. The problem is that these two numbers compress a great deal of physics: the shape of the lateral potential-energy surface felt by the molecule, the way it exchanges energy with the substrate (friction), the influence of internal degrees of freedom such as rotation and, at finite coverage, the interactions among the adsorbed molecules themselves.",
+     "Microscopically, there are two classic limits. When the lateral corrugation of the adsorption energy is small compared with k_B T, the molecule moves almost continuously, like a Brownian particle in a thermal bath, and the dynamics is dominated by friction with the substrate. When the corrugation is appreciable, the molecule spends most of its time vibrating in local minima and occasionally hops over a barrier to a neighbouring site: thermally activated jump diffusion. Between these extremes there are intermediate regimes, long jumps (several sites per event, typical of low friction) and coupling between translation and rotation. Distinguishing these regimes requires a probe that is simultaneously sensitive to the characteristic time and length of the motion.",
+     "Helium spin-echo spectroscopy (HeSE) is exactly such a probe. A beam of 3He atoms with polarised nuclear spin is split into two wave packets separated by a time t_SE; the loss of coherence between them after scattering from the surface measures the intermediate scattering function I(ΔK, t), that is, the temporal correlation of the adsorbate density on a length scale set by the parallel momentum transfer ΔK. Because thermal helium has an energy of a few meV, is neutral and does not penetrate the surface, the technique is non-destructive and extremely sensitive to the outermost layer, covering picosecond to nanosecond timescales. The dependence of the decay rate α on ΔK is the fingerprint of the mechanism: parabolic (α = D ΔK²) for Brownian diffusion, oscillatory for jumps between discrete sites, with a finite plateau as ΔK → 0 for confined motion.",
+     "The chosen system links this physics to two-dimensional materials. Graphene and hexagonal boron nitride (h-BN) have almost identical honeycomb lattices but very different chemical and electronic properties: graphene is a semimetal with equivalent carbon atoms; h-BN is a wide-gap insulator with chemically distinct boron and nitrogen sublattices. When grown on Ni(111), both form commensurate (1 × 1) layers, but the interaction with the metal modifies their electronic structure and corrugation. Benzene, in turn, is the archetypal aromatic adsorbate: it adsorbs flat, bound predominantly by van der Waals forces, and its diffusion on graphite has already been measured by helium and neutron linewidth broadening, serving as a reference for near-continuous Brownian motion on weakly corrugated graphitic surfaces.",
+     "On the theory side, describing these interfaces requires DFT with a dispersion correction (the term vdW-DFT used in the paper refers to PBE with Grimme's D3 correction), since semilocal functionals alone barely bind benzene to a graphitic layer. Friction, being a dynamical property, can be obtained from equilibrium molecular dynamics through the Green–Kubo relation, which expresses the friction coefficient as the time integral of the autocorrelation of the fluctuating lateral force on the molecule. Because such simulations require tens of picoseconds over hundreds of atoms, machine-learning interatomic potentials trained on DFT have become the natural tool, and this is what the work uses."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The central question of the paper is: what, microscopically, determines how a molecule moves on an atomically flat surface? Common practice is to infer mechanisms from macroscopic quantities such as D and E_a, using simplified descriptions of the interactions. The authors argue that these quantities alone do not tell how molecules move, nor do they separate the influence of the substrate from collective effects among molecules. The graphene/h-BN pair offers an almost controlled experiment to test this claim: the same lattice geometry, different chemistry, and the same metal support.",
+     "There was also a specific gap. Benzene on graphite has a well-established experimental reference of near-continuous Brownian diffusion, but its counterparts on metal-supported graphene and h-BN had been little explored dynamically. For h-BN, calculations for the free-standing sheet predicted adsorption above nitrogen (N-top site), and experiments had established only the flat geometry and thermal stability. At the same time, previous studies with other adsorbates, especially water, had shown that the supporting metal can substantially reshape adsorption and diffusion on nominally similar 2D layers. It was therefore not obvious whether benzene on graphene/Ni(111) would behave as on graphite.",
+     "The relevance goes beyond this particular case. Metal-supported graphene and h-BN are precisely the surfaces on which functionalisation, epitaxial growth of heterostructures, on-surface synthesis and self-assembly of molecular networks take place. Knowing whether a molecule diffuses by hopping or continuously, which pathways it prefers, whether there is anisotropy and what role lateral interactions play is essential for kinetic models (for example, kinetic Monte Carlo) of these steps. Moreover, for theorists, a data set that separates barrier, jump distribution, collective correlations and friction is a far more demanding benchmark than a single value of D."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the 2D-materials and computational-physics community, the main message is uncomfortable and useful: DFT diffusion barriers (typically from NEB or constrained scans) and experimental activation energies may agree perfectly and still fail to capture the mechanism. Here, graphene/Ni(111) and h-BN/Ni(111) have E_a of (27 ± 4) meV and (29 ± 3) meV, equal within error, yet different jump distributions, anisotropy, collective correlations and friction. This shifts the focus from the number E_a to the full topology of the energy landscape, to collective dynamics and to dissipation.",
+     "The second point of interest is the demonstration that a 2D material cannot be treated in isolation from its support. Benzene binds more strongly to h-BN/Ni(111) than to free-standing h-BN (−0.625 eV versus about −0.48 eV calculated in the literature for the free sheet), desorbs at a higher temperature than from graphene/Ni(111), and the calculated friction increases by about an order of magnitude when the sheets are supported on Ni(111). For anyone modelling adsorption on heterostructures using free-standing sheets for computational convenience, this is a quantitative warning.",
+     "Finally, the work is an example of how to combine ΔK- and time-resolved experiment, dispersion-corrected DFT and molecular dynamics with machine-learning potentials (MACE fine-tuned to PBE+D3) on a single problem. The use of fine-tuned foundation models to compute Green–Kubo friction at molecule/2D/metal interfaces is still recent, and the paper makes explicit protocols (replicas, finite-size correction, jackknife) that can be reused."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "Sample preparation. The h-BN monolayer was obtained by chemical vapour deposition of borazine on Ni(111) at 1050 K, a self-terminating process that ensures a single layer; growth was followed in situ through the intensity of the first-order helium diffraction peak, which drops at the beginning (loss of order) and then rises above its initial value, reflecting the larger electronic corrugation of h-BN compared with bare Ni. Graphene was grown by exposure to ethene (C2H4) with the crystal at 730 K. Benzene was then dosed and the coverage calibrated from the attenuation of the specular reflectivity: a drop to one third of the initial reflectivity corresponds to about 0.2 ML, a coverage chosen so that intermolecular interactions become visible without saturating the surface. One monolayer (1 ML) is defined by completion of the first layer with the (√7 × √7)R19.1° superstructure.",
+     "Static structure. One-dimensional diffraction scans along an azimuth rotated by 19° relative to the substrate ΓM direction, and two-dimensional maps, show that on both surfaces benzene forms the same commensurate (√7 × √7)R19° superstructure observed on exfoliated graphite, with two rotational domains at ±19°. The parallel momentum transfer is ΔK = k_i[sin(ϑ_f) − sin(ϑ_i)], with a fixed 44.4° source–sample–detector geometry; ΔK is varied by rotating the sample. Diffraction intensities are considerably weaker on h-BN/Ni(111).",
+     "Spin-echo spectroscopy. Dynamical measurements were performed on the 3He spectrometer at the Cavendish Laboratory, with an incident beam energy of 8 meV. For each ΔK, the intermediate scattering function was fitted by I(ΔK, t_SE) = a(ΔK) exp[−α(ΔK) t_SE] + b(ΔK), where α is the dephasing rate, a the amplitude of the decaying component and b a non-decaying component. On h-BN/Ni(111) a single exponential suffices; on graphene/Ni(111) an additional fast component appears within the first ~45 ps, which is excluded from the fit to isolate the slower translational dynamics. The main measurements were carried out at ~0.2 ML, at 130 K for h-BN/Ni(111) and 110 K for graphene/Ni(111).",
+     "Chudley–Elliott model. The dependence α(ΔK) was fitted with the Chudley–Elliott model including jumps to the first three neighbour shells: α(ΔK) = (2/τ) Σ_n p_n sin²(ΔK·l_n/2) + C, with p_n the probability of a jump to the n-th neighbour shell, l_n the jump vector, τ the mean residence time and C a ΔK-independent constant absorbing localised motion. Because each jump length contributes an oscillation with a different period in ΔK, the fit makes it possible to separate how much of the diffusion comes from short and long jumps, and in which directions.",
+     "Separating collective and single-particle dynamics. HeSE measures the coherent ISF, which includes correlations between molecules. Near a maximum of the static structure factor, density fluctuations decay more slowly and α shows a minimum: de Gennes narrowing. On graphene/Ni(111) this peak–dip pattern is pronounced; the authors remove the contribution of correlations with an approximate treatment of the scattering form factor to obtain 'incoherent', single-particle rates, which enter the Chudley–Elliott fit. The position of the dip also provides an independent coverage calibration: assuming a locally quasi-hexagonal arrangement, ΔK_dip ≈ 4π/(√3 r) and Θ = (r_ML/r)², with r_ML = √7 a_Ni ≈ 6.59 Å; a dip at ~0.5 Å⁻¹ gives r ≈ 14.5 Å and Θ ≈ 0.21 ML, consistent with the reflectivity calibration.",
+     "Activation and desorption energies. The temperature dependence of α was fitted with Arrhenius, α(T) = α0 exp(−E_a/k_B T), at ΔK values chosen where collective correlations matter little: 0.33 Å⁻¹ for h-BN/Ni(111) and 0.77 Å⁻¹ for graphene/Ni(111). For graphene, the analysis was repeated at 0.2 and 0.6 ML and at two ΔK values. Thermal stability was estimated from the recovery of the specular reflectivity during linear heating and analysed with the Redhead formula for first-order desorption, with the prefactor ν scanned between 5 × 10¹³ and 5 × 10¹⁵ s⁻¹, since no measurements at several heating rates were available.",
+     "vdW-DFT calculations. Periodic spin-polarised calculations were performed in CASTEP with PBE + Grimme D3, Vanderbilt ultrasoft pseudopotentials, a 550 eV cutoff and a 3 × 3 × 1 k-mesh. Ni(111) was represented by a five-layer slab in a 4 × 4 supercell (calculated lattice parameter 3.50 Å), with the two bottom layers fixed, and h-BN placed 2.15 Å above the metal, with B on fcc and N on top sites. The adsorption energy is E_ads = E_sur+mol − E_sur − E_mol. Diffusion and rotation barriers were obtained from optimisations with the ipso (C1) and para (C4) carbons constrained in x and y and free in z, which allows mapping the lateral potential-energy surface and diffusion profiles with and without rotation (0–30° and 0–60°).",
+     "Green–Kubo friction. Interfacial friction was computed with equilibrium molecular dynamics using the MACE-MH-1 foundation model with a 'head' fine-tuned on VASP PBE data for Ni(111) and its graphene and h-BN overlayers, evaluated with TurboMACE and with D3(BJ) added at run time. Training used 271 PBE single points (bulk Ni, Ni slab, free-standing sheets, height and registry scans, relaxed interfaces, rippled h-BN/Ni and benzene on the free-standing sheets), but benzene on the supported sheets was not part of the set. For each of the four surfaces (free-standing graphene, free-standing h-BN, graphene/Ni, h-BN/Ni), 20 replicas with one molecule were prepared; after 1 ps of Langevin equilibration, microcanonical dynamics followed (velocity Verlet, 0.5 fs timestep) with 20 ps retained on the free-standing sheets and 5 ps on the supported ones, at a nominal temperature of 200 K. The running coefficient λ_GK(t) = (1/2Ak_BT) ∫ ⟨F_x(τ)F_x(0) + F_y(τ)F_y(0)⟩ dτ uses the total lateral force on the 12 atoms and the projected van der Waals area A of the molecule. Finite-size effects were corrected by fitting a biexponential model to the running integral (procedure of Oga et al.), and solving the Volterra equation for the memory kernel served as a fit-free check; errors come from a leave-one-replica-out jackknife."
+    ],
+    "itens": [
+     {
+      "nome": "HeSE (3He)",
+      "detalhe": "8 meV beam, fixed 44.4° geometry, ΔK varied by rotating the sample; ISF fitted by a·exp(−α t_SE) + b; ~0.2 ML; 130 K (h-BN/Ni) and 110 K (graphene/Ni); fast component < ~45 ps excluded on graphene."
+     },
+     {
+      "nome": "Chudley–Elliott model",
+      "detalhe": "Jumps to three neighbour shells (p1, p2, p3), residence time τ and constant C for localised motion; applied to incoherent rates on graphene after de Gennes correction."
+     },
+     {
+      "nome": "Samples",
+      "detalhe": "h-BN by borazine CVD on Ni(111) at 1050 K (self-terminating); graphene from ethene at 730 K; coverage from specular reflectivity attenuation (1/3 ≈ 0.2 ML) and checked via the de Gennes dip position."
+     },
+     {
+      "nome": "Arrhenius and Redhead",
+      "detalhe": "E_a at ΔK = 0.33 Å⁻¹ (h-BN/Ni) and 0.77 Å⁻¹ (graphene/Ni); first-order desorption with ν = 5 × 10¹³–5 × 10¹⁵ s⁻¹."
+     },
+     {
+      "nome": "vdW-DFT",
+      "detalhe": "CASTEP, PBE + D3, ultrasoft, 550 eV, 3 × 3 × 1 k-mesh; five-layer 4 × 4 Ni(111) (a = 3.50 Å), two bottom layers fixed; h-BN at 2.15 Å with B fcc and N top; barriers with C1 and C4 constrained in x, y."
+     },
+     {
+      "nome": "ML potential and MD",
+      "detalhe": "Fine-tuned MACE-MH-1 (271 VASP PBE points) + D3(BJ), TurboMACE; 20 replicas per surface; 1 ps Langevin + NVE with 0.5 fs step; 20 ps (free-standing) and 5 ps (supported) analysed at 200 K; cells of 162 to 588 atoms."
+     },
+     {
+      "nome": "Green–Kubo",
+      "detalhe": "Autocorrelation of the total lateral force, vdW-area normalisation; biexponential finite-size correction (Oga et al.), Volterra-equation check, jackknife errors."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The starting reference is benzene on graphite, studied with helium and neutron linewidth broadening, which established rapid motion on pico- to nanosecond timescales and near-continuous Brownian diffusion, with α growing approximately as ΔK². One of those works (Hedgeland et al., 2009) used precisely this system as a prototype to measure single-molecule frictional dissipation at the nanoscale. The paper positions itself as the extension of this benchmark to supported 2D layers.",
+     "For h-BN, the theoretical literature using van der Waals DFT (among others, Berland and Hyldgaard) analysed the binding and corrugation of benzene on free-standing h-BN and graphene, predicting top and N-top sites with similar energies, about −0.49 and −0.48 eV for free-standing graphene and h-BN, respectively. The new calculations show that the Ni support strengthens binding on h-BN to −0.625 eV, and thermal desorption confirms stronger binding on h-BN/Ni(111) than on graphene/Ni(111). This connects with earlier results for water on supported graphene and h-BN, in which the underlying metal altered diffusion dynamics and friction.",
+     "In terms of activation energies, barriers of ~27–29 meV are low compared with the 90–120 meV reported for benzene on bare metal surfaces, and close to the ~42 meV reported for benzene on graphene/Ru(0001). Repulsive lateral interactions had also been seen for benzene on Cu(001), so the collective effect is not exclusive to 2D layers. Anisotropic diffusion, in turn, was known on crystalline surfaces owing to topography, such as step edges; the novelty here is finding anisotropy on an atomically flat surface, and on only one of two structurally almost identical layers.",
+     "On the friction side, the paper engages with recent atomically resolved sliding-friction measurements over aromatic bonds, which showed dissipation depending on local bond order, and with friction studies of water on graphene and h-BN. The main difference is that, for benzene, the contrast between free-standing sheets is small, and what creates the contrast between the supported interfaces is the coupling to Ni."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "First finding: same structure, different mechanism. Benzene on graphene/Ni(111) and h-BN/Ni(111) forms the same commensurate (√7 × √7)R19° superstructure as on graphite, but instead of the parabolic dependence α = DΔK² characteristic of Brownian motion on graphite, both supported surfaces show an oscillatory α(ΔK), the signature of thermally activated jumps between discrete sites. In other words, placing a single graphitic layer on a metal qualitatively changes the diffusion regime, and the static overlayer structure does not predict this.",
+     "Second finding: different jump distributions. The Chudley–Elliott fit gives, for graphene/Ni(111), p1 = (64 ± 6)%, p2 = (24 ± 8)%, p3 = (12 ± 10)% and τ = 0.13 ns, with D = (3.3 ± 0.2) × 10⁻¹⁰ m² s⁻¹ at 110 K. For h-BN/Ni(111), p1 = (66 ± 13)%, p2 ≈ 0, p3 = (34 ± 11)%, τ = 0.16 ns and D = (4.4 ± 0.3) × 10⁻¹⁰ m² s⁻¹ at 130 K. The suppression of the second neighbour together with a large third-neighbour weight shows that the jump distribution is not simply a function of the distance between sites but of the connectivity of the energy landscape. In addition, motion on h-BN/Ni(111) is markedly anisotropic, which is not the case on graphene.",
+     "Third finding: the energy landscape explains the anisotropy. The vdW-DFT potential-energy surface for h-BN/Ni(111) shows a minimum with the C3 centre of benzene above nitrogen (E_ads = −0.625 eV) and maxima with the centre above boron. Along the y direction, the pathway crosses the unfavourable boron-centred region, producing a higher and broader barrier without an intermediate minimum; along x the barrier is lower and decreases further when rotation is allowed. The lowest-energy pathway involves a continuous in-plane rotation of about 30° during translation between equivalent N sites, with a barrier of ~29 meV, in remarkable agreement with the experimental activation energy of (29 ± 3) meV. The N-centred geometry is also compatible with the spacing of the observed √7 superstructure.",
+     "Fourth finding: collective correlations on graphene. The coherent rate on graphene/Ni(111) shows a pronounced peak–dip pattern, de Gennes narrowing, indicative of repulsive interactions between benzene molecules. As the coverage increases from 0.1 to 0.2 and 0.6 ML the pattern becomes stronger and the dip shifts to larger ΔK, as expected for smaller intermolecular separation. On h-BN/Ni(111) there is only a weak indication of the same effect. The apparent activation energies on graphene rise from (27 ± 4) meV and (44 ± 4) meV at 0.2 ML (at 0.33 and 0.77 Å⁻¹) to (55 ± 5) and (59 ± 3) meV at 0.6 ML; the authors interpret this as an effect of correlations on the collective dynamics, not necessarily as an increase of the single-particle barrier. (Note that the main text attributes (27 ± 4) meV to the measurement at 0.77 Å⁻¹, whereas the supplementary material associates this value with 0.33 Å⁻¹; the discrepancy does not alter the conclusion but is worth noting.)",
+     "Fifth finding: additional confined motion on h-BN. On h-BN/Ni(111) the fit requires a constant C ≈ 4 ns⁻¹ as ΔK → 0, and the amplitude of the decaying ISF component remains large at small ΔK, where sensitivity to in-plane translation vanishes. This favours a localised motion with displacement perpendicular to the surface, such as hindered out-of-plane vibrations or flapping of the hydrogen atoms. The authors are explicit that the data do not identify the mode unambiguously and that DFT does not establish the origin of this offset.",
+     "Sixth finding: the Ni support dominates friction. The Green–Kubo friction coefficients at 200 K are small on the free-standing sheets and increase by about an order of magnitude when the sheets are supported on Ni(111), with the largest value on h-BN/Ni(111). Because the contrast between free-standing graphene and h-BN is small, it is the coupling to the metal, and not merely the chemical difference between the sheets, that creates the contrast. Combined with almost equal barriers (27 and 29 meV), this shows that the energetic scale of hopping and dissipative coupling are complementary pieces of information that need not vary together. The authors also stress that the larger friction on h-BN/Ni(111) does not by itself explain the larger fraction of long jumps there.",
+     "Finally, thermal desorption corroborates the ordering of binding energies: desorption maximum at ~215 K for h-BN/Ni(111) and ~150 K for graphene/Ni(111), with Redhead estimates of 0.63–0.72 eV and 0.46–0.52 eV, respectively, depending on the assumed prefactor."
+    ],
+    "itens": [
+     {
+      "nome": "Same superstructure, different regime",
+      "detalhe": "(√7 × √7)R19° on graphite, graphene/Ni and h-BN/Ni (Fig. 1b); oscillatory α(ΔK) on the supported layers versus parabolic on graphite (Fig. 2)."
+     },
+     {
+      "nome": "Jumps on graphene/Ni(111)",
+      "detalhe": "p1 = 64%, p2 = 24%, p3 = 12%, τ = 0.13 ns, D = (3.3 ± 0.2) × 10⁻¹⁰ m² s⁻¹ at 110 K (Table 1)."
+     },
+     {
+      "nome": "Jumps on h-BN/Ni(111)",
+      "detalhe": "p1 = 66%, p2 ≈ 0, p3 = 34%, τ = 0.16 ns, D = (4.4 ± 0.3) × 10⁻¹⁰ m² s⁻¹ at 130 K; strong directional anisotropy."
+     },
+     {
+      "nome": "Rotation-assisted barrier",
+      "detalhe": "vdW-DFT: ~30° rotation along the lowest-energy pathway, barrier ~29 meV; HeSE: (29 ± 3) meV (Fig. 4)."
+     },
+     {
+      "nome": "Repulsive interactions on graphene",
+      "detalhe": "de Gennes narrowing growing with coverage; apparent E_a up to (59 ± 3) meV at ~0.6 ML (Fig. 4b, SI Figs. 5–6)."
+     },
+     {
+      "nome": "Confined motion on h-BN",
+      "detalhe": "C ≈ 4 ns⁻¹ and large a(ΔK) at small ΔK; compatible with out-of-plane motion (SI Fig. 7)."
+     },
+     {
+      "nome": "Friction governed by Ni",
+      "detalhe": "Green–Kubo λ ~an order of magnitude larger on supported sheets; largest on h-BN/Ni(111) (Fig. 5)."
+     },
+     {
+      "nome": "Desorption",
+      "detalhe": "Peaks at ~215 K (h-BN/Ni) and ~150 K (graphene/Ni); E_des ≈ 0.63–0.72 eV and 0.46–0.52 eV (Redhead)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that structurally identical molecular overlayers can have fundamentally different microscopic dynamics. Whereas benzene on graphite shows near-continuous Brownian motion, on graphene/Ni(111) and h-BN/Ni(111) diffusion proceeds by activated jumps; and, between these two, graphene favours short jumps with strong collective correlations due to intermolecular repulsion, while h-BN favours anisotropic pathways, a larger fraction of long jumps and an additional confined-motion component. All this with practically equal activation barriers.",
+     "The proposed interpretation is that three distinct but interconnected factors govern transport: the topology of the adsorption-energy landscape (which defines which pathways are viable and whether rotation helps), intermolecular correlations (which modify the collective dynamics and the apparent activation energies) and frictional dissipation (which depends strongly on coupling to the metal substrate). In particular, the strong influence of Ni on friction implies that the properties of a 2D material cannot be considered independently of its supporting interface.",
+     "The authors suggest that this sensitivity opens the possibility of tailoring nanoscale diffusion by choosing the substrate and the interfacial coupling, controlling not only rates but also preferred pathways and collective dynamics, and that the results extend the benzene-on-graphite benchmark to supported 2D layers, serving to test microscopic descriptions of transport and dissipation."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The link between theory and experiment is asymmetric between the two systems. The text presents a vdW-DFT potential-energy surface and barrier profiles only for h-BN/Ni(111); for graphene/Ni(111) there is no equivalent calculation of landscape and pathways, so the microscopic explanation of the predominance of short jumps on graphene remains essentially qualitative. Furthermore, the static calculations (CASTEP, h-BN 2.15 Å above Ni) and the reference set of the ML potential (VASP, chemisorbed and rippled h-BN/Ni) are not identical, and the text does not discuss the consistency between these two descriptions of the interface.",
+     "The friction calculation has several caveats, some acknowledged by the authors themselves: it is done for a single molecule at 200 K, well above the HeSE measurement temperatures (110–130 K) and above the desorption peak of graphene/Ni(111) (~150 K); it is direction-averaged, ignoring the observed anisotropy; trajectories on the supported surfaces are short (5 ps retained per replica); benzene on the supported sheets was not in the training set of the potential; and there is no non-adiabatic electronic energy loss, which may be relevant on a metal substrate. The jackknife error bars capture only statistical variability, not systematic errors of the potential, kernel model or analysis window. The text also does not give the numerical values of λ, only the ratio of about an order of magnitude.",
+     "On the experimental side, some uncertainties are large: p3 = (12 ± 10)% on graphene and p1 = (66 ± 13)% on h-BN; a fit with three neighbour shells and a constant C has many parameters for α(ΔK) curves of finite resolution. Removing correlations on graphene relies on an approximate treatment of the form factor, and the single-particle result depends on that approximation. The D values were measured at different temperatures, as the authors themselves warn, and therefore do not compare mobilities directly. The interpretation of the fast component on graphene (first ~45 ps), simply excluded from the fit, is not discussed.",
+     "The Redhead desorption energies depend on an assumed prefactor, on different heating rates for the two systems and on the indirect use of specular reflectivity; they serve as a relative rather than absolute comparison. There is also a small inconsistency between main text and supplementary material about at which ΔK the (27 ± 4) meV value on graphene was obtained. Finally, the Chudley–Elliott model assumes instantaneous, uncorrelated jumps; the authors themselves mention multiple or correlated jumps as a possible origin of the long jumps on h-BN, which suggests that an analysis with Langevin or kinetic Monte Carlo simulations compared directly with the ISF would be the next step."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For anyone computing adsorbate diffusion on 2D materials, the practical lesson is not to stop at the barrier. Agreement between an NEB barrier and an Arrhenius E_a is necessary but not sufficient: one must check the topology of the landscape (which neighbours are connected by low-energy pathways, whether there is anisotropy), the role of internal degrees of freedom such as rotation (here responsible for lowering the barrier to ~29 meV) and, when possible, compare directly with ΔK-resolved observables such as α(ΔK), rather than only with D.",
+     "For the modelling of heterostructures and 2D/metal interfaces, the work reinforces that free-standing sheets are dangerous approximations for adsorption and, above all, dissipative properties. Adsorption energy, corrugation and friction change appreciably with the support. This has consequences for models of on-surface growth, functionalisation and catalysis on supported 2D layers, and suggests that the choice of substrate is a design parameter for controlling diffusion pathways, not only rates.",
+     "Methodologically, the paper points to a promising direction: using machine-learning potentials fine-tuned from foundation models to obtain dynamical properties (Green–Kubo friction, memory kernels) with statistics over tens of replicas, which would be unfeasible with AIMD. The natural next step would be to close the loop by simulating the dynamics at experimental coverages and temperatures and computing the coherent ISF directly, including anisotropy, rotation and lateral interactions, and to assess the non-adiabatic electronic contribution to friction on metal-supported surfaces.",
+     "Finally, the result that lateral interactions can double the apparent activation energy measured by a coherent technique (from ~27 to ~59 meV with increasing coverage) is a general warning for the interpretation of diffusion data: activation energies extracted from collective signals should not be identified directly with isolated-molecule barriers computed by DFT."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Helium spin-echo spectroscopy (HeSE)",
+    "def": "Scattering technique with polarised 3He atoms that measures the intermediate scattering function on ps to ns timescales without perturbing the adsorbates."
+   },
+   {
+    "termo": "Intermediate scattering function (ISF)",
+    "def": "I(ΔK, t): temporal correlation of the adsorbate density on a length scale 2π/ΔK; its decay reveals the motion mechanism."
+   },
+   {
+    "termo": "Dephasing rate α(ΔK)",
+    "def": "Exponential decay rate of the ISF; parabolic in ΔK for Brownian diffusion and oscillatory for jump diffusion."
+   },
+   {
+    "termo": "Chudley–Elliott model",
+    "def": "Model of instantaneous jumps between lattice sites, with probabilities p_n per neighbour shell and residence time τ."
+   },
+   {
+    "termo": "de Gennes narrowing",
+    "def": "Reduction of the coherent relaxation rate near the maximum of the static structure factor, caused by correlations between adsorbates."
+   },
+   {
+    "termo": "Apparent activation energy",
+    "def": "E_a from an Arrhenius fit of α(T); for coherent signals it may include collective effects and differ from the single-particle barrier."
+   },
+   {
+    "termo": "Green–Kubo relation for friction",
+    "def": "Friction coefficient obtained from the integral of the equilibrium autocorrelation of the fluctuating lateral force on the molecule."
+   },
+   {
+    "termo": "(√7 × √7)R19°",
+    "def": "Commensurate superstructure with a cell √7 times larger than the substrate's and rotated by 19°; one benzene molecule per cell in the monolayer."
+   },
+   {
+    "termo": "MACE-MH-1",
+    "def": "Foundation machine-learning interatomic potential, here fine-tuned to PBE data for Ni(111), graphene and h-BN."
+   },
+   {
+    "termo": "Redhead analysis",
+    "def": "Estimate of the first-order desorption energy from the peak temperature, heating rate and an assumed prefactor."
+   }
+  ],
+  "perguntas": [
+   "Why would a single graphene layer on Ni(111) turn near-continuous Brownian diffusion (graphite) into jump diffusion? Larger corrugation, larger friction, or both?",
+   "What would the lowest-energy pathway and potential-energy surface of benzene on graphene/Ni(111) look like, and would they explain the predominance of first-neighbour jumps?",
+   "Is friction computed at 200 K for an isolated molecule, without non-adiabatic electronic contribution, comparable with dynamics measured at 110–130 K? Which simulation would bridge this quantitatively?",
+   "To what extent is the Chudley–Elliott fit with three neighbour shells and a constant C uniquely determined by the data, given the uncertainties on p_n?",
+   "If apparent activation energies depend on coverage and ΔK, how can DFT barriers be fairly compared with coherent diffusion experiments on other 2D systems?",
+   "Which other pair of 2D materials (for example, with supports other than Ni) would best test the hypothesis that the substrate controls diffusion pathways and friction?"
+  ]
+ }
+}

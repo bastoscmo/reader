@@ -1,0 +1,506 @@
+{
+ "id": "10.48550/arXiv.2612.27243",
+ "semana": "2026-12-21",
+ "gerado": "2026-12-21",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.27243",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Uma auditoria da Perovskite Database mostra que imputação e validação ingênua inflam a precisão de modelos de eficiência; com validação por publicação, sobra metade do sinal aprendível.",
+  "em_uma_frase": "Quando se separam publicações inteiras e se respeita a deriva temporal do campo, modelos de ML treinados em cerca de 49 mil células de perovskita explicam só 0,46 da variância de eficiência (contra 0,69 com divisão aleatória), mas ainda recuperam regras de projeto coerentes com as células recordes.",
+  "numeros": [
+   {
+    "valor": "48.960",
+    "rotulo": "células curadas, de 9.797 publicações (2009–2026)"
+   },
+   {
+    "valor": "0,69 → 0,46",
+    "rotulo": "R² do LightGBM: divisão aleatória vs. publicações inteiras fora do treino"
+   },
+   {
+    "valor": "0,81",
+    "rotulo": "teto de R² imposto pelo ruído entre réplicas (desvio de 2,47 pp)"
+   },
+   {
+    "valor": "0,13 → 0,43",
+    "rotulo": "R² prospectivo (publicações após 2019): alvo bruto vs. alvo sem tendência anual"
+   },
+   {
+    "valor": "77%",
+    "rotulo": "gaps no extrato pré-limpo iguais a 1,60 eV, valor imputado pela mediana"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "As células solares de perovskita de haleto metálico são talvez o caso mais rápido de ascensão de uma tecnologia fotovoltaica. O material absorvedor tem estrutura ABX3: um cátion monovalente grande no sítio A (metilamônio, MA; formamidínio, FA; césio, Cs; ou misturas), um metal divalente no sítio B (quase sempre Pb, às vezes Sn) e um haleto no sítio X (I, Br, Cl). Como o artigo lembra na introdução, a eficiência de conversão de potência (PCE) passou de 3,8% em dispositivos sensibilizados por corante, no trabalho de Kojima e colaboradores (2009), para eficiências certificadas acima de 26% em junção simples em pouco mais de uma década. Do ponto de vista físico, isso decorre de uma combinação rara: gap direto sintonizável pela composição, coeficiente de absorção alto, massas efetivas pequenas, comprimentos de difusão longos e uma surpreendente tolerância a defeitos, tudo obtido por processamento em solução a baixa temperatura.",
+     "Esse progresso, porém, não veio de um único material, mas de uma otimização coletiva em um espaço de parâmetros enorme. A estabilidade estrutural da rede perovskita é guiada em primeira aproximação pelo fator de tolerância de Goldschmidt, t = (r_A + r_X)/[√2 (r_B + r_X)], e pelo fator octaédrico µ = r_B/r_X, calculados com raios iônicos de Shannon e raios efetivos para cátions moleculares. O FA puro, por exemplo, tem t alto o bastante para favorecer uma fase hexagonal não fotoativa à temperatura ambiente; daí a estratégia de misturar FA com pequenas frações de Cs, MA ou Br para estabilizar a fase α (cúbica/pseudocúbica) preta. A mistura de haletos, por sua vez, abre o gap (o Br aumenta E_g), mas acima de certas frações induz a segregação de haletos sob iluminação, que cria domínios ricos em I com gap menor e derruba a tensão de circuito aberto.",
+     "Além da composição, o resultado depende da química da solução precursora e da rota de cristalização. Solventes como DMF e DMSO formam adutos com o PbI2 e controlam a nucleação; o resfriamento com antissolvente (gotejar clorobenzeno, éter dietílico, tolueno ou acetato de etila durante o spin coating) induz uma supersaturação rápida que gera filmes densos e lisos; a deposição sequencial em duas etapas converte uma camada de PbI2 em perovskita com uma solução de sais orgânicos em isopropanol. Por fim, a célula é uma pilha: substrato, camada transportadora de elétrons (ETL: TiO2 compacto ou mesoporoso, SnO2, fulerenos, ZnO), absorvedor, camada transportadora de buracos (HTL: spiro-OMeTAD, PTAA, PEDOT:PSS, NiOx, monocamadas autoarranjadas – SAMs) e contato traseiro (Au, Ag, carbono). A ordem define a arquitetura n–i–p (convencional) ou p–i–n (invertida). Cada escolha interage com as outras, e detalhes que raramente chegam à seção de métodos (pureza e idade dos precursores, umidade da caixa de luvas) pesam no resultado.",
+     "O limite termodinâmico de referência para uma junção simples é o limite de balanço detalhado de Shockley–Queisser: assumindo apenas recombinação radiativa e absorção perfeita acima do gap, calcula-se a PCE máxima em função de E_g sob o espectro AM1.5G. Para gaps em torno de 1,5–1,6 eV esse limite fica pouco acima de 30% (o artigo usa 31,8% como teto na faixa dos melhores dispositivos com gap medido). A distância entre a célula real e esse limite pode ser decomposta em perdas de corrente (J_sc), de tensão (V_oc, dominada por recombinação não radiativa) e de fator de preenchimento (FF, que reflete resistências em série, recombinação e extração imperfeita nos contatos).",
+     "Em paralelo, a ciência de materiais orientada a dados ganhou força: bases como Materials Project e NOMAD tornaram cálculos e medidas pesquisáveis, e modelos de aprendizado de máquina (ML) passaram a ser treinados para prever propriedades e sugerir candidatos. Para perovskitas, o Perovskite Database Project (Jacobsson e colaboradores, Nature Energy, 2021) extraiu, seguindo os princípios FAIR, centenas de campos de cada dispositivo publicado – composição, processamento, pilha e métricas J–V – e hoje hospeda mais de 50 mil entradas na infraestrutura NOMAD. Trata-se de uma fonte natural para ML, e diversos trabalhos (o artigo cita, por exemplo, Odabaşı e Yıldırım, 2019) já treinaram modelos de PCE sobre dados desse tipo. O ponto do presente trabalho é que uma base extraída da literatura não é um experimento planejado, e isso muda o que se pode concluir dela."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A pergunta que o autor coloca é deliberadamente modesta: o que se pode – e o que não se pode – aprender sobre como maximizar a PCE de uma célula de perovskita usando apenas a Perovskite Database? A resposta não é trivial porque os dados têm quatro características estruturais que violam as hipóteses usuais de amostras independentes e identicamente distribuídas. Primeiro, os dispositivos chegam em aglomerados de réplicas quase idênticas do mesmo laboratório. Segundo, o relato das variáveis-chave é incompleto e não aleatório. Terceiro, receitas de alto desempenho estão sobrerrepresentadas porque são as que viram publicação. Quarto, toda a distribuição de eficiências se desloca para cima com o tempo, à medida que a comunidade aprende.",
+     "Cada uma dessas características pode inflar a precisão aparente de um modelo e distorcer conclusões. O exemplo mais simples é o vazamento de informação (leakage) na validação: se dez células idênticas de um mesmo artigo forem divididas aleatoriamente entre treino e teste, o modelo é recompensado por memorizar a receita, e não por aprender química. Esse fenômeno é bem conhecido em ciência de dados em geral (o artigo cita trabalhos de Kaufman e colaboradores, Kapoor e Narayanan, Roberts e colaboradores, Sheridan e Meredig e colaboradores), mas raramente é quantificado em modelos de eficiência de perovskitas.",
+     "Há ainda um problema mais prosaico e menos discutido: o pré-processamento. O estudo começou de um extrato pré-limpo da base (43.398 registros, 20 campos) que circulou em um estudo anterior de ciência de dados. Nesse extrato, as lacunas tinham sido preenchidas com medianas e modas por coluna, um passo padrão em muitos pipelines. O autor mostra que esse passo aparentemente inofensivo substituiu silenciosamente a maior parte dos gaps, espessuras e condições de recozimento – e até parte da variável-alvo – por valores fictícios. Um modelo treinado nisso aprende, por exemplo, que um gap de 1,60 eV e um filme de 360 nm são compatíveis com qualquer eficiência, e o significado físico desses descritores se perde.",
+     "A relevância é dupla. Para quem projeta dispositivos, regras de projeto extraídas de modelos inflados podem ser artefatos: uma escolha que ficou comum depois de 2018 parece benéfica simplesmente porque dispositivos mais recentes são melhores. Para quem faz ML em materiais, o caso é um laboratório exemplar de armadilhas que se repetem em qualquer base construída a partir da literatura – estrutura hierárquica (dispositivo dentro de receita dentro de publicação), dados faltantes não aleatórios, viés de publicação e deriva temporal. Medir o tamanho de cada efeito, em vez de apenas mencioná-lo, é o que o trabalho se propõe."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para a comunidade de física computacional de materiais, a importância do trabalho está menos nas perovskitas em si e mais no protocolo. Muitos de nós treinamos modelos em bases agregadas – seja de cálculos DFT de alto rendimento, seja de propriedades experimentais extraídas de artigos – e reportamos R² ou MAE obtidos por validação cruzada aleatória. O artigo mostra, com números, que essa prática pode superestimar o desempenho em cerca de 0,23 unidade de R² quando há réplicas e efeitos de laboratório, e que mesmo a validação agrupada não captura o pior cenário prático, que é prever o futuro de um campo em movimento.",
+     "O trabalho também propõe um número de referência que quase nunca é reportado: o teto de R² imposto pelo ruído entre réplicas. Se células nominalmente idênticas de um mesmo artigo variam com desvio-padrão de 2,47 pp, nenhum modelo baseado nas mesmas entradas pode explicar essa dispersão. Reportar o R² junto com esse teto transforma um número isolado em uma fração interpretável do que é, em princípio, aprendível. É uma ideia simples e transferível: em bases de DFT, o análogo seria a dispersão entre cálculos do mesmo material com parâmetros ligeiramente diferentes, ou entre funcionais.",
+     "Para a área de perovskitas, a contribuição é uma síntese quantitativa e auditável do que a literatura de dez anos efetivamente diz. As atribuições de Shapley e as razões de chances estratificadas por ano convergem para uma hierarquia clara: composição do sítio A e do haleto, escolha das camadas transportadoras e cristalização assistida por antissolvente a partir de soluções com DMSO concentram o sinal aprendível, enquanto condições de recozimento e aditivos pesam pouco uma vez fixados esses fatores. A busca bayesiana restrita ao domínio coberto pelos dados reencontra a composição das células recordes atuais. Isso não é uma descoberta de material novo, mas é uma validação de que o conhecimento coletivo está codificado na base e pode ser extraído – desde que se tomem os cuidados certos.",
+     "Por fim, o artigo tem valor didático e metodológico como modelo de reprodutibilidade: todos os números são gerados por scripts a partir de um único arquivo de resultados, e o fluxo de trabalho é aberto e reexecutável. Para grupos que lidam com dados da comunidade, as cinco práticas propostas no final (manter faltantes como faltantes, agrupar a validação pela fonte, incluir um teste temporal, reportar o teto de réplicas e estratificar associações por tempo) formam uma lista de verificação útil."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Dados.</b> Dois conjuntos são analisados. O primeiro é o extrato pré-limpo (43.398 registros, 20 campos), usado apenas para caracterizar as consequências da limpeza original. O segundo é a versão aberta completa da Perovskite Solar Cell Database no NOMAD, obtida via API em 25 de outubro de 2026 como 51.651 entradas de 10.250 publicações (cinco uploads). De cada entrada foram extraídos metadados da referência (DOI, revista, data), geometria e arquitetura da célula, sequências das camadas (substrato, ETL, HTL, contato traseiro), composição do absorvedor, dimensionalidade, gap e sua base declarada, espessura, aditivos, o procedimento de deposição (número de etapas, solventes e proporções, atmosfera, antissolvente, recozimento térmico e por solvente) e as métricas J–V (V_oc, J_sc, FF, PCE, espectro e intensidade de iluminação, certificação).",
+     "<b>Auditoria do extrato.</b> Para cada campo numérico, o autor compara o número de registros no valor modal com o do segundo valor mais frequente e com a mediana da coluna. Uma razão moda/segundo colocado muito acima do esperado por arredondamento, com a moda coincidindo com a mediana, é a assinatura de imputação por estatística de coluna. A mesma análise foi aplicada à própria PCE. Registros com alvo imputado foram descartados, e os demais valores-sentinela foram convertidos em faltantes, para que a ausência de informação fosse preservada como tal para os modelos de árvores (que tratam faltantes nativamente) em vez de virar uma medida fictícia. A ausência de correlação entre os indicadores de sentinela (correlações par a par abaixo de 0,13, com exceção de 0,33 entre temperatura e tempo de recozimento, segundo o suplemento) mostra que a imputação foi feita campo a campo e que filtrar linhas completas não recupera o padrão original de dados faltantes.",
+     "<b>Curadoria da versão completa.</b> Foram mantidos dispositivos com PCE reportada, que descrevem uma célula única (e não módulo), iluminação AM1.5 entre 90 e 110 mW cm−2 ou não reportada, e 0% < PCE ≤ 28%. Um ponto importante: gaps foram mantidos apenas quando a base declara que foram medidos (início de absorção, gráfico de Tauc, EQE ou fotoluminescência); valores estimados a partir da composição ou copiados da literatura – a grande maioria das entradas – viraram faltantes. Espessura e temperatura e tempo de recozimento foram extraídos de texto livre e descartados fora de janelas fisicamente plausíveis. Como teste de consistência, o produto V_oc·J_sc·FF foi comparado com a PCE reportada (96% dentro de 10%; as discrepâncias vêm sobretudo de FF reportado em porcentagem em vez de fração). O conjunto final tem 48.960 dispositivos de 9.797 publicações (2009–2026), correspondendo a 22.864 receitas distintas.",
+     "<b>Descritores.</b> As fórmulas de composição foram convertidas em frações molares por sítio da primeira camada absorvedora: no sítio A, MA, FA, Cs, Rb/K/Na, guanidínio, cátions espaçadores grandes e outros; no sítio B, Pb, Sn e outros; no sítio X, I, Br, Cl e outros; além das razões A/B e X/B, do número de espécies no sítio A, e dos fatores t e µ calculados com raios de Shannon e raios efetivos de cátions moleculares (com raios médios por sítio; indefinidos se algum íon não tiver raio tabelado). O processamento foi codificado pelo número de etapas, solventes da primeira solução (DMF, DMSO, GBL, NMP, 2-metoxietanol), fração volumétrica de DMSO, uso de isopropanol na segunda etapa, método de deposição (spin coating, evaporação, blade/slot-die, spray, sequencial em duas etapas), uso e tipo de antissolvente, atmosfera, recozimento por solvente e temperatura e tempo de recozimento térmico. Aditivos entram como indicadores de relato, número, logaritmo da concentração e onze famílias químicas (cloretos, tiocianatos, sais alcalinos, SnF2, ácidos, espaçadores de amônio, bases de Lewis, polímeros, carbono/nanopartículas, acetatos, água). A pilha entra como arquitetura (n–i–p ou p–i–n), família de ETL, família de HTL, contato traseiro, flexibilidade do substrato e logaritmo da área ativa.",
+     "Três conjuntos aninhados de descritores foram definidos: M (material e processamento), MD (M mais a pilha do dispositivo) e MDY (MD mais o ano de publicação). A inclusão do ano é uma escolha consciente: ele absorve a curva de aprendizado da comunidade, de modo que as atribuições restantes descrevam escolhas disponíveis a um experimentalista em um dado momento, e não o simples fato de que tudo melhorou com o tempo.",
+     "<b>Modelos e protocolos de validação.</b> Foram comparados um preditor de média, regressão ridge (com imputação pela mediana e indicadores de faltantes), random forest, XGBoost e LightGBM. Os hiperparâmetros do LightGBM foram ajustados com o estimador de Parzen em árvore (TPE) do Optuna, usando validação cruzada interna de cinco partições agrupada por publicação, apenas no conjunto de desenvolvimento (a configuração final tem 1.200 árvores, taxa de aprendizado 0,0157 e 220 folhas). A avaliação principal separa todos os dispositivos publicados após 2019 (9.211 dispositivos de 2.791 publicações), que o modelo nunca vê. No conjunto de desenvolvimento, a validação cruzada foi feita com três partições de rigor crescente: aleatória, agrupada por receita (strings idênticas de composição, processamento e pilha) e agrupada por publicação. Intervalos de confiança vêm de bootstrap sobre publicações.",
+     "<b>Teto de ruído.</b> O R² máximo alcançável foi estimado como 1 − σ²_within/σ²_total, onde σ²_within é a variância combinada da PCE entre dispositivos que compartilham a mesma receita dentro da mesma publicação. A lógica é que essa dispersão não pode ser explicada por nenhum modelo das mesmas entradas, pois as entradas são idênticas. Também foram testadas a extrapolação para químicas não vistas (retirando famílias inteiras de sítio A) e uma curva de aprendizado (subamostrando publicações).",
+     "<b>Alvo sem tendência.</b> Como ensembles de árvores não conseguem prever fora da faixa de alvos vista no treino, foi avaliada uma variante em que o modelo aprende a PCE menos a mediana anual do conjunto de desenvolvimento; na predição, a tendência é extrapolada linearmente a partir dos últimos cinco anos de desenvolvimento (inclinação de 1,01 pp por ano) e somada de volta. É uma correção simples, mas que muda qualitativamente o desempenho prospectivo.",
+     "<b>Interpretação.</b> As atribuições foram calculadas com TreeSHAP sobre o modelo MDY ajustado reajustado a todos os dados, resumidas como valor absoluto médio de Shapley por descritor e por grupo, com valores de interação par a par calculados em um subconjunto, a partir de um modelo substituto compacto (400 árvores de 31 folhas). A robustez do ranking foi verificada contra atribuições do XGBoost e contra importância por permutação no teste temporal. Como complemento independente de modelo, cada receita (PCE mediana por receita) foi rotulada como pertencente ou não ao decil superior de seu ano de publicação, e a associação de cada escolha binária com esse rótulo foi estimada como razão de chances de Mantel–Haenszel combinada entre anos, com controle da taxa de falsas descobertas de Benjamini–Hochberg. A estratificação por ano é crucial: sem ela, qualquer escolha que se popularizou recentemente pareceria benéfica.",
+     "<b>Projeto inverso.</b> Um ensemble de 16 modelos LightGBM ajustados, cada um treinado em uma amostra bootstrap de publicações e sobre o alvo sem tendência, fornece média µ e dispersão σ para qualquer receita candidata; a mediana do ano mais recente (21,8% em 2026) é somada de volta, para expressar as previsões na escala da prática atual. O espaço de busca inclui fração de Cs, razão FA:MA, co-cátion Rb/K opcional, fração de Br (com o gap previsto por um ajuste quadrático aos gaps medidos, R² = 0,80), espessura, temperatura e tempo de recozimento, uma ou duas etapas, sistema de solventes e fração de DMSO, antissolvente, atmosfera, recozimento por solvente e seis famílias de aditivos, para duas pilhas de referência (n–i–p SnO2/spiro-OMeTAD/Au e p–i–n SAM/fulereno/Ag) no ano mais recente. Maximiza-se o limite inferior de confiança µ − σ com TPE multivariado (1.500 avaliações por pilha), em grades discretas realistas (espessura em passos de 50 nm, temperatura em passos de 10 °C, no máximo uma família de aditivo). O domínio de aplicabilidade é imposto exigindo que a distância padronizada média aos cinco vizinhos reais mais próximos (entre 7.354 vetores de projeto distintos) não exceda o percentil 95 dessa mesma grandeza entre as receitas reais (1,24). Modelos separados para V_oc, J_sc e FF permitem decompor as perdas em relação ao limite de balanço detalhado no gap previsto."
+    ],
+    "itens": [
+     {
+      "nome": "Fonte de dados",
+      "detalhe": "Perovskite Solar Cell Database (NOMAD), 51.651 entradas de 10.250 publicações; 48.960 dispositivos após curadoria; extrato pré-limpo de 43.398 registros usado só para auditoria"
+     },
+     {
+      "nome": "Descritores",
+      "detalhe": "frações por sítio (A, B, X), fatores de Goldschmidt t e octaédrico µ, solventes, fração de DMSO, antissolvente, atmosfera, recozimento, 11 famílias de aditivos, ETL/HTL/contato, arquitetura, área; conjuntos aninhados M, MD, MDY"
+     },
+     {
+      "nome": "Modelos",
+      "detalhe": "média, ridge, random forest, XGBoost, LightGBM ajustado por Optuna/TPE com validação interna agrupada por publicação"
+     },
+     {
+      "nome": "Validação",
+      "detalhe": "5 partições aleatórias, por receita e por publicação; teste temporal com publicações após 2019 (9.211 dispositivos); retirada de famílias inteiras de sítio A; bootstrap sobre publicações"
+     },
+     {
+      "nome": "Teto de ruído",
+      "detalhe": "R²_max = 1 − σ²_within/σ²_total, com σ_within das réplicas da mesma receita no mesmo artigo"
+     },
+     {
+      "nome": "Correção de deriva",
+      "detalhe": "alvo = PCE − mediana anual; tendência extrapolada dos 5 últimos anos (1,01 pp/ano)"
+     },
+     {
+      "nome": "Interpretação",
+      "detalhe": "TreeSHAP (médias de |SHAP|, interações), checagem com XGBoost e importância por permutação; razões de chances de Mantel–Haenszel por ano com FDR de Benjamini–Hochberg"
+     },
+     {
+      "nome": "Projeto inverso",
+      "detalhe": "ensemble de 16 LightGBM por bootstrap; maximiza µ − σ com TPE (1.500 avaliações/pilha); domínio de aplicabilidade por distância aos 5 vizinhos reais (limiar 1,24); perdas vs. limite de Shockley–Queisser"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se insere em uma linha de esforços para aplicar ML a dados de perovskitas. O artigo cita modelos de eficiência e estabilidade treinados sobre dados da literatura (Odabaşı e Yıldırım, 2019) e trabalhos que acoplam ML a experimentação automatizada ou de alto rendimento (Hartono et al., 2020; Sun et al., 2019; Liu et al., 2022). Em geral, esses estudos reportam desempenho em validação aleatória; o próprio autor mostra que, no extrato pré-limpo, um modelo de gradient boosting reproduz um R² aleatório de 0,54, consistente com valores relatados para esse tipo de dado, e cai para 0,39 quando receitas são confinadas a uma partição.",
+     "No plano metodológico, a contribuição dialoga com a literatura geral sobre vazamento e validação não independente: o artigo cita a formalização de leakage em mineração de dados (Kaufman et al., 2012), a crise de reprodutibilidade em ciência baseada em ML (Kapoor e Narayanan, 2023), a validação em blocos para dados com estrutura espacial, temporal ou hierárquica (Roberts et al., 2017), a validação temporal em química medicinal (Sheridan, 2013) e, em materiais, a validação por extrapolação a grupos excluídos (Meredig et al., 2018). O mérito aqui é aplicar todas essas ideias simultaneamente a uma base de grande porte e quantificar quanto cada uma reduz o desempenho aparente.",
+     "Em relação à própria Perovskite Database, o estudo é crítico sem ser negativo. Ele mostra que o patamar de 1,60 eV no extrato não é só artefato de imputação, mas também uma convenção herdada da base: segundo a tabela suplementar, mais de 21 mil entradas têm gap declarado como estimado pela composição e mais de 27 mil têm base desconhecida, enquanto apenas 1.233 dispositivos (2,5%) têm gap marcado como medido. A conclusão do autor é que o esquema da base já comporta informação mais rica; o que falta é disciplina de relato.",
+     "Por fim, o projeto inverso conecta o trabalho à literatura de otimização bayesiana e aprendizado ativo em materiais (o artigo cita Lookman et al., 2019, e Jones, Schonlau e Welch, 1998). A diferença em relação a muitos estudos de \"descoberta\" guiada por ML é a ênfase explícita no domínio de aplicabilidade: o otimizador é penalizado ao sair da região coberta por dados reais, e os candidatos fora dela são reportados separadamente. Essa postura conservadora é coerente com a mensagem geral de que o modelo descreve a fronteira empírica, e não a supera."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Um extrato pré-limpo não é um conjunto de dados limpo.</b> No extrato de 43.398 registros, a moda de cada campo numérico coincide com a mediana e supera o segundo valor mais frequente por um fator incompatível com arredondamento: 77% dos gaps são 1,60 eV (cerca de 32 vezes o segundo colocado), 69% das espessuras são 360 nm, 81% das temperaturas de recozimento são 100 °C e 93% das concentrações de aditivos são 0,06. A própria variável-alvo foi imputada: o texto principal reporta 1.304 dispositivos com PCE exatamente 12,8%, 4,3 vezes a ocupação dos bins vizinhos de 0,1%. Além disso, os 41.846 dispositivos que sobrevivem à remoção de alvos imputados correspondem a apenas 11.910 receitas distintas; 85% compartilham o vetor de entrada completo com pelo menos outro dispositivo, e o maior grupo tem 1.234 células nominalmente idênticas. Com divisão aleatória, o LightGBM ajustado obtém R² = 0,54; com receitas confinadas, 0,39 (±0,04), e o MAE sobe de 2,66 para 3,15 pp. Reverter as sentinelas para faltantes quase não muda essas estimativas, o que mostra que a inflação vem da estrutura de réplicas, não da imputação. O desvio-padrão combinado entre réplicas, 3,24 pp, limita o R² a 0,61 nesse extrato.",
+     "<b>A paisagem da base completa.</b> A PCE mediana sobe de 7,5% em 2012 para 21,8% em 2026 (ρ de Spearman = 0,41 entre ano e PCE), e o percentil 99 acompanha o recorde certificado com alguns anos de atraso. A ordem das famílias químicas é a que um experimentalista reconheceria: absorvedores baseados em FA – α-FAPbI3 puro (mediana 20,0%, dominado por publicações recentes), triplo cátion estabilizado com Cs (17,8%), FA–MA (17,6%) e Cs–FA (17,2%) – superam o MAPbI3 (12,4%, de longe o mais estudado, com 28.686 dispositivos), as perovskitas inorgânicas de Cs (9,3%), os absorvedores com estanho (7,9%) e os materiais de baixa dimensionalidade ou sem chumbo. Entre os dispositivos com gap medido, os melhores se concentram entre 1,50 e 1,65 eV, onde o percentil 99 atinge 22,8% contra um limite de balanço detalhado de 31,8%; o gap em si correlaciona fracamente com a eficiência (ρ = −0,18), porque a maioria dos dispositivos está muito abaixo do limite por razões alheias à absorção. No ternário MA–FA–Cs, a região de alto desempenho é uma faixa estreita com fração de FA acima de 0,8 e Cs abaixo de 0,15. Nenhum descritor isolado correlaciona com a PCE além de |ρ| = 0,44: a estrutura dos dados é multivariada.",
+     "<b>Quanto da variância é aprendível.</b> Na base curada, o LightGBM ajustado atinge R² = 0,69 com validação aleatória, 0,56 agrupando receitas e 0,46 (±0,02) retirando publicações inteiras. A diferença de 0,23 entre o primeiro e o último número é atribuída à memorização de receitas e laboratórios. O ruído de réplicas dentro de publicações (desvio combinado de 2,47 pp) impõe um teto de 0,81, de modo que o modelo agrupado por publicação captura pouco mais da metade do que é em princípio aprendível. Nesse protocolo, os ensembles de árvores têm desempenho parecido (random forest 0,43, XGBoost 0,44), a ridge não fica muito atrás (0,37), e o MAE do melhor modelo é 2,90 pp contra 4,27 pp do preditor de média. Acrescentar a pilha do dispositivo aos descritores de material e processamento eleva o R² agrupado de 0,34 para 0,44, e o ano o leva a 0,46: camadas transportadoras e contatos são tão informativos quanto a receita do absorvedor – algo ausente do extrato original.",
+     "<b>O teste prospectivo expõe uma falha qualitativa.</b> Treinando com publicações até 2019 e prevendo os 9.211 dispositivos posteriores, a média do período de treino erra por 6,93 pp, porque a distribuição inteira subiu. Os ensembles de árvores, incapazes de extrapolar além dos alvos vistos, subestimam sistematicamente os dispositivos recentes: o LightGBM ajustado obtém R² = 0,13 (IC 95% 0,06–0,19), MAE de 4,50 pp e resíduo mediano de −8,8 pp no decil superior – justamente as células que se gostaria de antecipar. A ridge, que extrapola a tendência linear no ano, faz melhor em termos absolutos (R² = 0,32, MAE 3,92 pp), e o LightGBM treinado com alvo sem tendência recupera a maior parte do déficit (R² = 0,43, MAE 3,36 pp). A informação de ordenação sobrevive melhor que as magnitudes: a correlação de Spearman entre predito e observado é 0,54 no modelo bruto (0,66 no modelo sem tendência), e os dispositivos colocados no decil superior pelo modelo estão no decil superior verdadeiro em 19% dos casos, cerca do dobro do acaso. A curva de aprendizado ainda cai com o tamanho total da base (MAE de 4,65 pp com metade das publicações, 4,50 pp com todas), mas lentamente.",
+     "<b>Extrapolação química.</b> Retirar famílias inteiras de sítio A mostra que o modelo interpola bem entre famílias que compartilham constituintes – o triplo cátion previsto a partir do resto tem MAE 2,71 pp, contra 2,73 pp quando incluído – mas extrapola mal para absorvedores com estanho (3,97 pp contra 2,44 pp, com superestimativa média de 2,0 pp), cuja fotofísica a maioria baseada em chumbo não representa.",
+     "<b>O que o modelo aprendeu.</b> As atribuições de Shapley repartem a predição entre composição (30%), pilha do dispositivo (28%), processamento (23%), estrutura do filme e óptica (9%), ano de publicação (7%) e aditivos (4%). O ranking individual é robusto ao algoritmo (ρ = 0,98 contra XGBoost) e menos, mas ainda razoavelmente, à importância por permutação no teste temporal (ρ = 0,73). Os cinco descritores principais são a fração de FA (|SHAP| médio de 1,04 pp), o ano (0,59 pp), o resfriamento com antissolvente (0,40 pp), o HTL spiro-OMeTAD (0,36 pp) e a fração de DMSO na primeira etapa (0,35 pp). Sítios ricos em FA, antissolvente, contatos de spiro-OMeTAD e fulereno, DMSO no precursor e filmes mais espessos elevam a predição; HTL de PEDOT:PSS, ausência de HTL, substituição parcial do chumbo, fases bidimensionais e haletos ricos em Br a reduzem.",
+     "As curvas de dependência dão forma à janela de composição. A contribuição do Br é positiva até uma fração de cerca de 0,05 e fica negativa acima de 0,15–0,2, região onde o gap se abre, a segregação de haletos aparece e a perda de corrente supera o ganho de tensão. A do Cs tem máximo perto de 0,05 e decresce acima de 0,1, em linha com os 5–10% de Cs dos absorvedores de triplo cátion. A espessura sobe fortemente até 300 nm e satura entre 500 e 700 nm (ótimo da mediana por bin em 650 nm), coerente com os comprimentos de difusão de filmes de alta qualidade. A temperatura de recozimento tem um ótimo largo em torno de 100 °C, com penalidade acima de 150 °C (decomposição de cátions orgânicos), mas contribuição pequena. As interações são fracas em comparação com os efeitos principais; a mais forte acopla as duas camadas transportadoras (ETL de fulereno × spiro-OMeTAD, 0,16 pp), indicando que é a arquitetura como um todo que importa, seguida da fração de FA com o ano, o fator de tolerância e a dimensionalidade – o benefício do FA só se realiza em filmes 3D estabilizados e cresceu à medida que a comunidade aprendeu a estabilizá-los.",
+     "<b>Evidência independente de modelo.</b> As razões de chances de Mantel–Haenszel por ano (21.136 receitas de chumbo, 30 escolhas) confirmam o quadro: 21 das 30 escolhas são significativas após controle de FDR. Um sítio A rico em FA é o marcador mais forte de receita de topo (OR 5,51, IC 95% 4,95–6,13), seguido de cátions mistos no sítio A, aditivos de sais alcalinos (2,73), ETL de SnO2 (2,51), DMSO no precursor, antissolvente (2,18), spiro-OMeTAD (2,16) e presença de Br (2,11), quase sempre em pequena fração. A incorporação de Cs é enriquecida de forma mais modesta (1,57), deposição em duas etapas e aditivos de cloreto são neutros (0,99 e 0,98), e PEDOT:PSS (0,21) e contatos de carbono (0,06) são fortemente depletados entre os melhores dispositivos de qualquer ano. Os HTLs de SAM das células p–i–n recentes aparecem enriquecidos, mas não significativamente (1,26, IC 0,91–1,75), lembrando que a base acompanha a fronteira com atraso.",
+     "<b>Projeto inverso dentro do suporte dos dados.</b> Para ambas as pilhas, a busca converge para a mesma química: sítio A dominado por FA (frações de 0,92 e 0,89 nos melhores projetos), alguns por cento de Cs e de Rb ou K, fração de Br de 0,03–0,05 e, portanto, gap previsto de 1,55 eV, próximo ao do α-FAPbI3 estabilizado; filme espesso (800 nm), precursor DMF:DMSO, sem antissolvente, rota em duas etapas e recozimento brando (80 °C por 5 min no n–i–p, 90 °C por 10 min no p–i–n). As eficiências previstas são 26,1 ± 0,7% (n–i–p) e 26,8 ± 0,6% (p–i–n), coincidindo com o percentil 95 (26,0% e 26,4%) dos dispositivos com as mesmas pilhas publicados nos dois anos mais recentes da base, bem acima de suas medianas (23,1% e 23,4%). A dispersão do ensemble (~0,7 pp) mede a densidade de dados em torno do ótimo, não a reprodutibilidade laboratorial (2,47 pp). O ótimo é plano: dentro do domínio, a PCE prevista varia menos de 1 pp com as frações de Cs e Br e com recozimentos entre 90 e 150 °C. A maior parte dos candidatos propostos pelo otimizador cai fora do domínio (69% e 61%), e os melhores fora dele chegam a apenas 26,3% e 26,9%: o modelo não extrapola rumo a um novo recorde, identifica o centro da região onde boas células foram feitas. A decomposição de perdas indica J_sc em ~90–92% do valor de balanço detalhado, V_oc em 86–89% e FF em 86–88%, ou seja, a distância ao limite se divide quase igualmente entre perda não radiativa de tensão e perdas resistivas ou de recombinação no fator de preenchimento."
+    ],
+    "itens": [
+     {
+      "nome": "Imputação oculta no extrato",
+      "detalhe": "77% dos gaps = 1,60 eV; 69% das espessuras = 360 nm; 81% dos recozimentos = 100 °C; 1.304 PCEs = 12,8% (Fig. 1b, Fig. S1)"
+     },
+     {
+      "nome": "Inflação por réplicas",
+      "detalhe": "R² 0,69 (aleatório) → 0,56 (receita) → 0,46 (publicação); teto de réplicas 0,81 (Fig. 3a)"
+     },
+     {
+      "nome": "Pilha importa tanto quanto o absorvedor",
+      "detalhe": "R² agrupado 0,34 (M) → 0,44 (MD) → 0,46 (MDY)"
+     },
+     {
+      "nome": "Falha prospectiva das árvores",
+      "detalhe": "R² = 0,13 e resíduo de −8,8 pp no decil superior para publicações após 2019; 0,43 com alvo sem tendência; ridge 0,32 (Fig. 3c–e)"
+     },
+     {
+      "nome": "Extrapolação a Sn",
+      "detalhe": "MAE 3,97 pp com família retirada vs. 2,44 pp incluída; viés de +2,0 pp (Fig. S6)"
+     },
+     {
+      "nome": "Hierarquia de fatores",
+      "detalhe": "SHAP: composição 30%, pilha 28%, processamento 23%, estrutura/óptica 9%, ano 7%, aditivos 4% (Fig. 4a)"
+     },
+     {
+      "nome": "Marcadores de receitas de topo",
+      "detalhe": "OR: FA-rico 5,51; alcalinos 2,73; SnO2 2,51; antissolvente 2,18; PEDOT:PSS 0,21; carbono 0,06 (Fig. 5)"
+     },
+     {
+      "nome": "Ótimo previsto",
+      "detalhe": "Cs~0,03 FA~0,9 Pb(I~0,97Br~0,03)3, 800 nm, DMF:DMSO; 26,1 ± 0,7% (n–i–p) e 26,8 ± 0,6% (p–i–n), no nível do percentil 95 recente (Fig. 6)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O autor resume o que a Perovskite Database pode entregar com três números: R² de 0,69 com divisão aleatória, 0,46 com publicações retiradas e teto de 0,81 imposto pelo ruído de réplicas. O primeiro é o número que a maioria dos estudos reporta e o menos significativo, porque o mesmo laboratório, o mesmo lote e frequentemente o mesmo substrato aparecem dos dois lados da divisão. O segundo é a estimativa honesta de quão bem as entradas registradas preveem o resultado de um laboratório que não contribuiu para o treino. Ele indica que cerca de metade da variância entre laboratórios é explicada pelo que a literatura registra; a outra metade, somada à dispersão entre réplicas, está ligada a variáveis que a base não contém – pureza e idade dos precursores, umidade durante o spin coating, qualidade das camadas transportadoras e os inúmeros detalhes que separam um grupo que chega a 24% de outro que chega a 18% com a mesma receita.",
+     "Num campo que ainda está melhorando, modelos de árvores são limitados pelo melhor resultado que já viram e subestimam justamente as melhores células futuras. Qualquer alegação de que um modelo treinado nessa base pode identificar o recorde do ano seguinte deve ser lida à luz do R² de 0,13 do modelo bruto, de 0,43 do modelo sem tendência e de uma precisão de 19% no decil superior. O que o modelo faz de forma confiável é ordenar: correlações de Spearman de 0,54–0,66 em publicações recentes não vistas bastam para priorizar experimentos.",
+     "Dentro desses limites, o conhecimento extraído é coerente e quantitativo: família do absorvedor e pilha de camadas transportadoras dominam; antissolvente e coordenação por DMSO são as escolhas de processamento mais relevantes; recozimento e aditivos, muito discutidos em artigos individuais, pesam pouco uma vez fixado o resto. O autor enfatiza que isso não significa que sejam fisicamente irrelevantes, mas que seus valores ótimos são estreitos, conhecidos e já adotados pela maioria, de modo que deixaram de discriminar dispositivos: a base mede o valor marginal de uma escolha dada a prática corrente, não sua importância física absoluta. A janela de composição identificada – FA acima de 0,8, Cs entre 0,03 e 0,1, Br abaixo de 0,15, filmes de 500–700 nm – é aquela em que os recordes certificados dos últimos anos foram obtidos.",
+     "O trabalho fecha com cinco práticas para reuso de bases comunitárias: manter faltantes como faltantes, agrupar a validação pela fonte, incluir um teste temporal quando o campo se move, reportar o teto de réplicas junto a todo R² e estratificar associações por tempo antes de chamá-las de regras de projeto. A mensagem final é que o caminho para ir além não é uma tabela maior, mas uma mais rica."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "Há algumas inconsistências internas no pré-print que merecem atenção na leitura. O número de PCEs imputadas em 12,8% aparece como 1.304 no texto principal e na legenda da Fig. S1, mas a Tabela S1 lista 1.143 registros (2,6%) e uma razão de 6,0 em relação ao segundo valor, enquanto o texto fala em 4,3 vezes os bins vizinhos (as duas razões podem se referir a comparações diferentes, mas o leitor não tem como conciliar as contagens). A contagem de descritores também varia: o texto fala em 59+11 no conjunto M, enquanto o fluxograma da Fig. 1 menciona 92 descritores. A legenda da Fig. S8 contém um marcador não renderizado no lugar do R² do modelo substituto, justamente a quantidade que diria quão fiéis são as interações calculadas, e a legenda da Fig. S10 remete à Fig. 5 quando os mapas estão na Fig. 6. São falhas de edição, mas, num artigo cujo ponto central é a rastreabilidade de cada número, valem uma revisão.",
+     "Um ponto mais substantivo é a aparente tensão entre a interpretação e o projeto inverso. O resfriamento com antissolvente é o terceiro descritor mais importante pelo SHAP e tem OR de 2,18 nas razões de chances, enquanto a deposição em duas etapas é neutra (OR 0,99); ainda assim, todos os dez melhores projetos usam duas etapas e nenhum antissolvente. Isso pode ser coerente – na rota sequencial o antissolvente não é aplicável, e o modelo pode ter aprendido que essa rota, com DMSO, é competitiva nos anos recentes –, mas o artigo não discute essa escolha, e ela mostra como um ótimo plano pode ser decidido por pequenas diferenças dentro da incerteza. Do mesmo modo, a afirmação de que dobrar a base melhoraria o erro prospectivo em \"apenas\" cerca de 1,53 pp parece otimista diante da queda observada de 4,65 para 4,50 pp ao dobrar de metade para o total; o leitor deveria verificar como essa extrapolação da curva de aprendizado foi feita.",
+     "Há limitações intrínsecas que o próprio autor reconhece. A base descreve a interface e a passivação apenas pela identidade das camadas, sem espessuras, tratamentos ou qualidade; por isso, a decomposição de perdas atribui o déficit a V_oc e FF sem poder dizer o porquê. O gap medido existe para apenas 2,5% dos dispositivos, e o gap usado no projeto inverso vem de um ajuste quadrático à fração de Br treinado em algumas centenas de pontos. A PCE reportada mistura medidas de varredura direta e reversa, histerese e estabilidade não são consideradas, e o viés de publicação (só o que funciona é publicado) não é corrigido – o modelo aprende a distribuição das células publicadas, não das fabricadas.",
+     "A estratégia de correção da deriva é simples (subtrair a mediana anual e extrapolar linearmente) e funciona no período testado, mas pressupõe que o progresso continue linear e uniforme entre famílias; para tecnologias que amadurecem, a tendência deveria saturar, e o próprio artigo nota que a composição da deriva (novos contatos, nova passivação) é ela mesma um sinal de projeto parcialmente registrado. Por fim, o estudo trata apenas de eficiência inicial; estabilidade operacional, que é hoje o gargalo para aplicação, fica fora do escopo. Trata-se de um pré-print de autor único, ainda não revisado por pares."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem constrói modelos de ML sobre dados de materiais – experimentais ou computacionais –, a implicação mais direta é que a validação aleatória deve ser vista como um teste de vazamento, e não de generalização, sempre que houver estrutura hierárquica. Em bases de DFT, isso se traduz em agrupar por protótipo estrutural, por composição química ou por fonte de dados; em bases experimentais, por laboratório ou publicação. O teto de réplicas é uma ferramenta barata e informativa que deveria acompanhar qualquer métrica reportada, e a imputação por estatística de coluna deve ser evitada quando os modelos sabem lidar com faltantes.",
+     "Para o campo de perovskitas, o artigo sugere que a próxima fronteira em mineração da literatura não está em algoritmos mais sofisticados, mas em relatos mais completos. A metade não explicada da variância entre laboratórios está ligada a variáveis que raramente são reportadas, e a curva de aprendizado indica que mais dados do mesmo tipo trazem ganhos lentos. Padrões mínimos de relato – gap medido, espessuras de todas as camadas, condições ambientes, tratamentos de interface – teriam provavelmente mais impacto do que dobrar o número de entradas.",
+     "O trabalho também redefine o papel útil de um modelo de ML nesse contexto: não como oráculo de recordes, mas como um mapa da fronteira empírica que quantifica quão longe uma receita proposta está da região onde as previsões são confiáveis e que serve de prior calibrado para aprendizado ativo, em que cada novo experimento é escolhido por ser informativo e não apenas promissor. A capacidade de ordenar candidatos (Spearman ~0,5–0,7) é suficiente para priorização, ainda que insuficiente para predição quantitativa.",
+     "Há, finalmente, uma ponte natural com a modelagem de primeiros princípios. As regiões em que a base é mais fina e o modelo menos confiável – absorvedores de estanho e sem chumbo, novos contatos, subcélulas de tandem – são exatamente aquelas em que cálculos (estabilidade de fases, alinhamento de bandas em interfaces, energias de formação de defeitos, acoplamento elétron–fônon) podem fornecer descritores físicos que a literatura experimental ainda não cobre. Combinar descritores calculados com dados curados de dispositivos, sob protocolos de validação como os propostos aqui, é uma direção concreta que o artigo deixa aberta."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PCE",
+    "def": "eficiência de conversão de potência: razão entre potência elétrica máxima e potência luminosa incidente (tipicamente AM1.5G, 100 mW cm−2)"
+   },
+   {
+    "termo": "Vazamento (leakage)",
+    "def": "contaminação da avaliação quando informação do teste (por exemplo, réplicas da mesma receita) também aparece no treino, inflando as métricas"
+   },
+   {
+    "termo": "Validação agrupada",
+    "def": "validação cruzada em que todos os dispositivos de um mesmo grupo (receita ou publicação) ficam na mesma partição"
+   },
+   {
+    "termo": "Teto de ruído de réplicas",
+    "def": "R² máximo alcançável, 1 − σ²_within/σ²_total, dado pela dispersão entre dispositivos nominalmente idênticos"
+   },
+   {
+    "termo": "Imputação por coluna",
+    "def": "preenchimento de lacunas com a mediana ou a moda de cada coluna, que cria valores-sentinela sem significado físico"
+   },
+   {
+    "termo": "SHAP / TreeSHAP",
+    "def": "atribuição da previsão de um modelo a cada descritor segundo valores de Shapley; TreeSHAP é o algoritmo exato para árvores"
+   },
+   {
+    "termo": "Razão de chances de Mantel–Haenszel",
+    "def": "medida de associação entre uma escolha binária e um desfecho, combinada entre estratos (aqui, anos de publicação)"
+   },
+   {
+    "termo": "Fator de tolerância de Goldschmidt",
+    "def": "t = (r_A + r_X)/[√2 (r_B + r_X)], indicador geométrico da estabilidade da estrutura perovskita"
+   },
+   {
+    "termo": "Domínio de aplicabilidade",
+    "def": "região do espaço de descritores suficientemente próxima de dados reais para que as previsões sejam confiáveis"
+   },
+   {
+    "termo": "Limite de Shockley–Queisser",
+    "def": "eficiência máxima de uma junção simples sob balanço detalhado, só com recombinação radiativa, em função do gap"
+   }
+  ],
+  "perguntas": [
+   "Quais seriam os análogos, em bases de DFT de alto rendimento, do teto de réplicas e da validação agrupada por publicação? Nossas métricas usuais sobreviveriam a esses testes?",
+   "A variante sem tendência subtrai a mediana anual e extrapola linearmente. Que alternativas mais físicas ou estatísticas poderiam tratar a deriva de um campo que deve saturar?",
+   "Por que o projeto inverso escolhe deposição em duas etapas sem antissolvente, se o antissolvente é um dos descritores mais importantes? O que isso diz sobre ótimos planos e incerteza?",
+   "O autor argumenta que a base mede o valor marginal de uma escolha dada a prática corrente, não sua importância física. Como desenhar análises ou experimentos que separem essas duas coisas?",
+   "Que descritores calculados (alinhamento de bandas, energias de defeitos, estabilidade de fase) poderiam reduzir a metade inexplicada da variância, especialmente para absorvedores com Sn?",
+   "Se você fosse definir um padrão mínimo de relato para células de perovskita, quais cinco campos incluiria para tornar a base mais útil a ML?"
+  ]
+ },
+ "en": {
+  "subtitulo": "An audit of the Perovskite Database shows that imputation and naive validation inflate efficiency models; with publication-level validation, about half of the learnable signal remains.",
+  "em_uma_frase": "When whole publications are held out and the field's temporal drift is respected, ML models trained on about 49,000 perovskite cells explain only 0.46 of the efficiency variance (against 0.69 with random splitting), yet still recover design rules consistent with record cells.",
+  "numeros": [
+   {
+    "valor": "48,960",
+    "rotulo": "curated cells from 9,797 publications (2009–2026)"
+   },
+   {
+    "valor": "0.69 → 0.46",
+    "rotulo": "LightGBM R²: random split vs. whole publications held out"
+   },
+   {
+    "valor": "0.81",
+    "rotulo": "R² ceiling set by replicate noise (2.47 pp standard deviation)"
+   },
+   {
+    "valor": "0.13 → 0.43",
+    "rotulo": "prospective R² (publications after 2019): raw vs. year-detrended target"
+   },
+   {
+    "valor": "77%",
+    "rotulo": "band gaps in the pre-cleaned extract equal to 1.60 eV, a median-imputed value"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Metal-halide perovskite solar cells are perhaps the fastest rise of any photovoltaic technology. The absorber has an ABX3 structure: a large monovalent cation on the A site (methylammonium, MA; formamidinium, FA; caesium, Cs; or mixtures), a divalent metal on the B site (almost always Pb, sometimes Sn) and a halide on the X site (I, Br, Cl). As the paper recalls in its introduction, the power-conversion efficiency (PCE) went from 3.8% in dye-sensitized devices, in the work of Kojima and co-workers (2009), to certified single-junction efficiencies above 26% in little more than a decade. Physically, this stems from a rare combination: a direct gap tunable by composition, a high absorption coefficient, small effective masses, long diffusion lengths and a surprising defect tolerance, all achieved by low-temperature solution processing.",
+     "This progress, however, did not come from a single material but from a collective optimization over an enormous parameter space. The structural stability of the perovskite lattice is guided, to first approximation, by the Goldschmidt tolerance factor, t = (r_A + r_X)/[√2 (r_B + r_X)], and by the octahedral factor µ = r_B/r_X, computed from Shannon ionic radii and effective radii for molecular cations. Pure FA, for instance, has a t high enough to favour a non-photoactive hexagonal phase at room temperature; hence the strategy of mixing FA with small fractions of Cs, MA or Br to stabilize the black α (cubic/pseudocubic) phase. Halide mixing, in turn, opens the gap (Br raises E_g), but above certain fractions it induces light-driven halide segregation, which creates I-rich domains with a smaller gap and depresses the open-circuit voltage.",
+     "Beyond composition, the outcome depends on the precursor-solution chemistry and the crystallization route. Solvents such as DMF and DMSO form adducts with PbI2 and control nucleation; antisolvent quenching (dripping chlorobenzene, diethyl ether, toluene or ethyl acetate during spin coating) induces rapid supersaturation that yields dense, smooth films; sequential two-step deposition converts a PbI2 layer into perovskite with an isopropanol solution of organic salts. Finally, the cell is a stack: substrate, electron-transport layer (ETL: compact or mesoporous TiO2, SnO2, fullerenes, ZnO), absorber, hole-transport layer (HTL: spiro-OMeTAD, PTAA, PEDOT:PSS, NiOx, self-assembled monolayers – SAMs) and back contact (Au, Ag, carbon). The order defines the n–i–p (conventional) or p–i–n (inverted) architecture. Each choice interacts with the others, and details that rarely reach the methods section (precursor purity and age, glovebox humidity) weigh on the result.",
+     "The thermodynamic reference for a single junction is the Shockley–Queisser detailed-balance limit: assuming only radiative recombination and perfect absorption above the gap, one computes the maximum PCE as a function of E_g under the AM1.5G spectrum. For gaps around 1.5–1.6 eV this limit is slightly above 30% (the paper uses 31.8% as the ceiling in the range of the best devices with a measured gap). The distance between a real cell and this limit can be decomposed into current losses (J_sc), voltage losses (V_oc, dominated by non-radiative recombination) and fill-factor losses (FF, reflecting series resistance, recombination and imperfect extraction at the contacts).",
+     "In parallel, data-driven materials science has gained momentum: databases such as Materials Project and NOMAD made calculations and measurements searchable, and machine-learning (ML) models are now trained to predict properties and suggest candidates. For perovskites, the Perovskite Database Project (Jacobsson and co-workers, Nature Energy, 2021) extracted, following the FAIR principles, hundreds of fields for every published device – composition, processing, stack and J–V metrics – and now hosts more than 50,000 entries on the NOMAD infrastructure. It is a natural source for ML, and several works (the paper cites, for example, Odabaşı and Yıldırım, 2019) have already trained PCE models on data of this kind. The point of the present work is that a database extracted from the literature is not a designed experiment, and this changes what can be concluded from it."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The question the author asks is deliberately modest: what can – and what cannot – be learned about maximizing the PCE of a perovskite solar cell from the Perovskite Database alone? The answer is not trivial because the data have four structural features that violate the usual assumption of independent and identically distributed samples. First, devices arrive in clusters of near-identical replicates from the same laboratory. Second, reporting of key variables is incomplete and non-random. Third, high-performing recipes are over-represented because they are the ones that get published. Fourth, the whole efficiency distribution drifts upward over time as the community learns.",
+     "Each of these features can inflate a model's apparent accuracy and distort conclusions. The simplest example is information leakage in validation: if ten identical cells from the same paper are split at random between training and test, the model is rewarded for memorizing the recipe rather than for learning chemistry. This phenomenon is well known in data science at large (the paper cites work by Kaufman and co-workers, Kapoor and Narayanan, Roberts and co-workers, Sheridan, and Meredig and co-workers), but it is rarely quantified in perovskite efficiency models.",
+     "There is also a more prosaic and less discussed problem: preprocessing. The study started from a pre-cleaned extract of the database (43,398 records, 20 fields) that had circulated in a previous data-science study. In that extract, gaps had been filled with column medians and modes, a standard step in many pipelines. The author shows that this apparently harmless step silently replaced most band gaps, thicknesses and annealing conditions – and even part of the target variable – with fictitious values. A model trained on this learns, for instance, that a 1.60 eV gap and a 360 nm film are compatible with any efficiency, and the physical meaning of these descriptors is lost.",
+     "The relevance is twofold. For device designers, design rules extracted from inflated models can be artefacts: a choice that became common after 2018 looks beneficial simply because more recent devices are better. For those doing ML in materials, the case is an exemplary laboratory of pitfalls that recur in any database built from the literature – hierarchical structure (device within recipe within publication), non-random missing data, publication bias and temporal drift. Measuring the size of each effect, rather than merely mentioning it, is what the work sets out to do."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For the computational materials physics community, the importance of the work lies less in perovskites themselves than in the protocol. Many of us train models on aggregated databases – whether high-throughput DFT calculations or experimental properties extracted from papers – and report R² or MAE from random cross-validation. The paper shows, with numbers, that this practice can overestimate performance by about 0.23 units of R² when replicates and laboratory effects are present, and that even grouped validation does not capture the worst practical scenario, which is predicting the future of a moving field.",
+     "The work also proposes a reference number that is almost never reported: the R² ceiling set by replicate noise. If nominally identical cells from the same paper vary with a standard deviation of 2.47 pp, no model based on the same inputs can explain that scatter. Reporting R² together with this ceiling turns an isolated number into an interpretable fraction of what is, in principle, learnable. It is a simple and transferable idea: in DFT databases, the analogue would be the scatter between calculations of the same material with slightly different parameters, or between functionals.",
+     "For the perovskite field, the contribution is a quantitative and auditable synthesis of what ten years of literature actually say. Shapley attributions and year-stratified odds ratios converge on a clear hierarchy: A-site and halide composition, the choice of transport layers and antisolvent-assisted crystallization from DMSO-containing solutions concentrate the learnable signal, while annealing conditions and additives weigh little once these factors are fixed. A Bayesian search restricted to the domain covered by data rediscovers the composition of current record cells. This is not the discovery of a new material, but it is a validation that the collective knowledge is encoded in the database and can be extracted – provided the right precautions are taken.",
+     "Finally, the paper has didactic and methodological value as a model of reproducibility: every number is generated by scripts from a single results file, and the workflow is open and re-runnable. For groups dealing with community data, the five practices proposed at the end (keep missing values missing, group validation by source, include a temporal test, report the replicate ceiling and stratify associations by time) form a useful checklist."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Data.</b> Two data sets are analysed. The first is the pre-cleaned extract (43,398 records, 20 fields), used only to characterize the consequences of the original cleaning. The second is the complete open release of the Perovskite Solar Cell Database on NOMAD, retrieved through the API on 25 October 2026 as 51,651 entries from 10,250 publications (five uploads). For each entry the author extracted reference metadata (DOI, journal, date), cell geometry and architecture, the layer sequences (substrate, ETL, HTL, back contact), absorber composition, dimensionality, band gap and its stated basis, thickness, additives, the deposition procedure (number of steps, solvents and ratios, atmosphere, antisolvent, thermal and solvent annealing) and the J–V metrics (V_oc, J_sc, FF, PCE, illumination spectrum and intensity, certification).",
+     "<b>Audit of the extract.</b> For each numerical field, the author compares the number of records at the modal value with that at the second most frequent value and with the column median. A mode-to-runner-up ratio far above what rounding would produce, with the mode coinciding with the median, is the signature of imputation by column statistics. The same analysis was applied to PCE itself. Records with an imputed target were discarded, and the remaining sentinel values were converted to missing, so that the absence of information is preserved as such for tree models (which handle missing values natively) instead of becoming a fictitious measurement. The lack of correlation between sentinel indicators (pairwise correlations below 0.13, except 0.33 between annealing temperature and time, according to the supplement) shows that imputation was done field by field and that filtering complete rows cannot recover the original pattern of missingness.",
+     "<b>Curation of the full release.</b> Devices were kept if they had a reported PCE, described a single cell (not a module), AM1.5 illumination between 90 and 110 mW cm−2 or unreported, and 0% < PCE ≤ 28%. An important point: band gaps were kept only when the database states they were measured (absorption onset, Tauc plot, EQE or photoluminescence); values estimated from composition or copied from the literature – the vast majority of entries – were set to missing. Thickness and annealing temperature and time were parsed from free text and discarded outside physically plausible windows. As a consistency check, the product V_oc·J_sc·FF was compared with the reported PCE (96% within 10%; discrepancies are mostly due to FF reported in percent instead of as a fraction). The final set has 48,960 devices from 9,797 publications (2009–2026), corresponding to 22,864 distinct recipes.",
+     "<b>Descriptors.</b> Composition strings were converted into site-resolved molar fractions of the first absorber layer: on the A site, MA, FA, Cs, Rb/K/Na, guanidinium, large spacer cations and others; on the B site, Pb, Sn and others; on the X site, I, Br, Cl and others; plus the A/B and X/B ratios, the number of A-site species, and the factors t and µ computed from Shannon radii and effective radii of molecular cations (with site-averaged radii; undefined if any ion lacks a tabulated radius). Processing was encoded by the number of steps, the solvents of the first solution (DMF, DMSO, GBL, NMP, 2-methoxyethanol), the DMSO volume fraction, the use of isopropanol in the second step, the deposition method (spin coating, vapour deposition, blade/slot-die, spray, sequential two-step), use and type of antisolvent, atmosphere, solvent annealing and thermal annealing temperature and time. Additives enter as reporting flags, count, logarithm of concentration and eleven chemical families (chlorides, thiocyanates, alkali salts, SnF2, acids, ammonium spacers, Lewis bases, polymers, carbon/nanoparticles, acetates, water). The stack enters as architecture (n–i–p or p–i–n), ETL family, HTL family, back contact, substrate flexibility and logarithm of the active area.",
+     "Three nested descriptor sets were defined: M (material and processing), MD (M plus the device stack) and MDY (MD plus the publication year). Including the year is a deliberate choice: it absorbs the community's learning curve, so that the remaining attributions describe choices available to an experimentalist at a given time, rather than the mere fact that everything improved over time.",
+     "<b>Models and validation protocols.</b> The author compared a mean predictor, ridge regression (with median imputation and missingness indicators), random forest, XGBoost and LightGBM. LightGBM hyper-parameters were tuned with Optuna's tree-structured Parzen estimator (TPE), using an inner five-fold cross-validation grouped by publication, on the development set only (the final configuration has 1,200 trees, learning rate 0.0157 and 220 leaves). The primary evaluation holds out all devices published after 2019 (9,211 devices from 2,791 publications), which the model never sees. On the development set, cross-validation used three partitions of increasing stringency: random, grouped by recipe (identical composition, processing and stack strings) and grouped by publication. Confidence intervals come from bootstrapping publications.",
+     "<b>Noise ceiling.</b> The maximum attainable R² was estimated as 1 − σ²_within/σ²_total, where σ²_within is the pooled PCE variance among devices that share the same recipe within the same publication. The logic is that this scatter cannot be explained by any model of the same inputs, because the inputs are identical. The author also tested extrapolation to unseen chemistries (holding out entire A-site families) and a learning curve (subsampling publications).",
+     "<b>Detrended target.</b> Since tree ensembles cannot predict outside the range of targets seen in training, a variant was evaluated in which the model learns PCE minus the yearly median of the development set; at prediction time, the trend is extrapolated linearly from the last five development years (slope 1.01 pp per year) and added back. It is a simple correction, but it qualitatively changes the prospective performance.",
+     "<b>Interpretation.</b> Attributions were computed with TreeSHAP on the tuned MDY model refitted to all data, summarized as the mean absolute Shapley value per descriptor and per group, with pairwise interaction values computed on a subset from a compact surrogate model (400 trees with 31 leaves). The robustness of the ranking was checked against XGBoost attributions and against permutation importance on the temporal test. As a model-free complement, each recipe (median PCE per recipe) was labelled as belonging or not to the top decile of its publication year, and the association of each binary choice with that label was estimated as a Mantel–Haenszel odds ratio pooled across years, with Benjamini–Hochberg false-discovery-rate control. Stratifying by year is crucial: without it, any choice that became popular recently would appear beneficial.",
+     "<b>Inverse design.</b> An ensemble of 16 tuned LightGBM models, each trained on a bootstrap sample of publications and on the detrended target, provides a mean µ and spread σ for any candidate recipe; the median of the most recent year (21.8% in 2026) is added back, to express predictions on the scale of current practice. The search space includes the Cs fraction, the FA:MA ratio, an optional Rb/K co-cation, the Br fraction (with the gap predicted by a quadratic fit to measured gaps, R² = 0.80), thickness, annealing temperature and time, one or two steps, solvent system and DMSO fraction, antisolvent, atmosphere, solvent annealing and six additive families, for two reference stacks (n–i–p SnO2/spiro-OMeTAD/Au and p–i–n SAM/fullerene/Ag) at the most recent year. The lower confidence bound µ − σ is maximized with multivariate TPE (1,500 evaluations per stack), on realistic discrete grids (thickness in 50 nm steps, temperature in 10 °C steps, at most one additive family). The applicability domain is enforced by requiring that the mean standardized distance to the five nearest real neighbours (among 7,354 distinct design vectors) not exceed the 95th percentile of the same quantity among real recipes (1.24). Separate models for V_oc, J_sc and FF allow the losses relative to the detailed-balance limit at the predicted gap to be decomposed."
+    ],
+    "itens": [
+     {
+      "nome": "Data source",
+      "detalhe": "Perovskite Solar Cell Database (NOMAD), 51,651 entries from 10,250 publications; 48,960 devices after curation; pre-cleaned extract of 43,398 records used only for the audit"
+     },
+     {
+      "nome": "Descriptors",
+      "detalhe": "site-resolved fractions (A, B, X), Goldschmidt t and octahedral µ factors, solvents, DMSO fraction, antisolvent, atmosphere, annealing, 11 additive families, ETL/HTL/contact, architecture, area; nested sets M, MD, MDY"
+     },
+     {
+      "nome": "Models",
+      "detalhe": "mean, ridge, random forest, XGBoost, LightGBM tuned with Optuna/TPE using publication-grouped inner validation"
+     },
+     {
+      "nome": "Validation",
+      "detalhe": "5-fold random, recipe-grouped and publication-grouped; temporal test on publications after 2019 (9,211 devices); hold-out of entire A-site families; bootstrap over publications"
+     },
+     {
+      "nome": "Noise ceiling",
+      "detalhe": "R²_max = 1 − σ²_within/σ²_total, with σ_within from replicates of the same recipe in the same paper"
+     },
+     {
+      "nome": "Drift correction",
+      "detalhe": "target = PCE − yearly median; trend extrapolated from the last 5 years (1.01 pp/year)"
+     },
+     {
+      "nome": "Interpretation",
+      "detalhe": "TreeSHAP (mean |SHAP|, interactions), checks against XGBoost and permutation importance; year-stratified Mantel–Haenszel odds ratios with Benjamini–Hochberg FDR"
+     },
+     {
+      "nome": "Inverse design",
+      "detalhe": "ensemble of 16 bootstrapped LightGBM models; maximizes µ − σ with TPE (1,500 evaluations/stack); applicability domain from distance to 5 real neighbours (threshold 1.24); losses vs. Shockley–Queisser limit"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work belongs to a line of efforts to apply ML to perovskite data. The paper cites efficiency and stability models trained on literature data (Odabaşı and Yıldırım, 2019) and works coupling ML with automated or high-throughput experimentation (Hartono et al., 2020; Sun et al., 2019; Liu et al., 2022). In general, such studies report performance under random validation; the paper itself shows that, on the pre-cleaned extract, a gradient-boosting model reproduces a random-split R² of 0.54, consistent with values reported for this kind of data, and drops to 0.39 when recipes are confined to one fold.",
+     "Methodologically, the contribution engages with the general literature on leakage and non-independent validation: the paper cites the formalization of leakage in data mining (Kaufman et al., 2012), the reproducibility crisis in ML-based science (Kapoor and Narayanan, 2023), block cross-validation for data with spatial, temporal or hierarchical structure (Roberts et al., 2017), time-split validation in medicinal chemistry (Sheridan, 2013) and, in materials, extrapolation-based validation on held-out groups (Meredig et al., 2018). The merit here is to apply all these ideas simultaneously to a large database and quantify how much each one reduces the apparent performance.",
+     "With respect to the Perovskite Database itself, the study is critical without being negative. It shows that the 1.60 eV plateau in the extract is not only an imputation artefact but also a convention inherited from the database: according to the supplementary table, more than 21,000 entries have a gap stated as estimated from composition and more than 27,000 have an unknown basis, while only 1,233 devices (2.5%) have a gap flagged as measured. The author's conclusion is that the database schema already accommodates richer information; what is missing is reporting discipline.",
+     "Finally, the inverse design connects the work to the literature on Bayesian optimization and active learning in materials (the paper cites Lookman et al., 2019, and Jones, Schonlau and Welch, 1998). The difference from many ML-guided \"discovery\" studies is the explicit emphasis on the applicability domain: the optimizer is penalized for leaving the region covered by real data, and candidates outside it are reported separately. This conservative stance is consistent with the overall message that the model describes the empirical frontier rather than surpassing it."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>A pre-cleaned extract is not a clean data set.</b> In the 43,398-record extract, the mode of every numerical field coincides with the median and exceeds the second most frequent value by a factor incompatible with rounding: 77% of band gaps are 1.60 eV (about 32 times the runner-up), 69% of thicknesses are 360 nm, 81% of annealing temperatures are 100 °C and 93% of additive concentrations are 0.06. The target variable itself was imputed: the main text reports 1,304 devices with a PCE of exactly 12.8%, 4.3 times the occupancy of the neighbouring 0.1% bins. Moreover, the 41,846 devices that survive removal of imputed targets correspond to only 11,910 distinct recipes; 85% share their complete input vector with at least one other device, and the largest group has 1,234 nominally identical cells. With random splitting, the tuned LightGBM reaches R² = 0.54; with recipes confined, 0.39 (±0.04), and the MAE rises from 2.66 to 3.15 pp. Reverting the sentinels to missing barely changes these estimates, showing that the inflation comes from the replicate structure, not from the imputation. The pooled within-recipe standard deviation, 3.24 pp, bounds R² at 0.61 on this extract.",
+     "<b>The landscape of the full release.</b> The median PCE rises from 7.5% in 2012 to 21.8% in 2026 (Spearman ρ = 0.41 between year and PCE), and the 99th percentile tracks the certified record with a lag of a few years. The ordering of chemical families is the one an experimentalist would recognize: FA-based absorbers – pure α-FAPbI3 (median 20.0%, dominated by recent publications), Cs-stabilized triple cation (17.8%), FA–MA (17.6%) and Cs–FA (17.2%) – outperform MAPbI3 (12.4%, by far the most studied, with 28,686 devices), all-inorganic Cs perovskites (9.3%), tin-containing absorbers (7.9%) and low-dimensional or lead-free materials. Among devices with a measured gap, the best cluster between 1.50 and 1.65 eV, where the 99th percentile reaches 22.8% against a detailed-balance limit of 31.8%; the gap itself correlates only weakly with efficiency (ρ = −0.18), because most devices sit far below the limit for reasons unrelated to absorption. On the MA–FA–Cs ternary, the high-performing region is a narrow band with FA fraction above 0.8 and Cs below 0.15. No single descriptor correlates with PCE beyond |ρ| = 0.44: the structure of the data is multivariate.",
+     "<b>How much of the variance is learnable.</b> On the curated release, the tuned LightGBM reaches R² = 0.69 under random validation, 0.56 grouping recipes and 0.46 (±0.02) holding out entire publications. The 0.23 difference between the first and last numbers is attributed to memorizing recipes and laboratories. Within-publication replicate noise (pooled standard deviation 2.47 pp) imposes a ceiling of 0.81, so the publication-grouped model captures a little more than half of what is in principle learnable. Under this protocol, tree ensembles perform similarly (random forest 0.43, XGBoost 0.44), ridge is not far behind (0.37), and the best model's MAE is 2.90 pp against 4.27 pp for the mean predictor. Adding the device stack to the material and processing descriptors raises the grouped R² from 0.34 to 0.44, and the year brings it to 0.46: transport layers and contacts are as informative as the absorber recipe – something missing from the original extract.",
+     "<b>The prospective test exposes a qualitative failure.</b> Training on publications up to 2019 and predicting the 9,211 later devices, the training-period mean is off by 6.93 pp because the whole distribution has shifted upward. Tree ensembles, unable to extrapolate beyond the targets they have seen, systematically under-predict recent devices: the tuned LightGBM reaches R² = 0.13 (95% CI 0.06–0.19), an MAE of 4.50 pp and a median residual of −8.8 pp in the top decile – precisely the cells one would like to anticipate. Ridge, which extrapolates the linear trend in year, does better in absolute terms (R² = 0.32, MAE 3.92 pp), and LightGBM trained on the detrended target recovers most of the deficit (R² = 0.43, MAE 3.36 pp). Ranking information survives better than magnitudes: the Spearman correlation between predicted and reported is 0.54 for the raw model (0.66 for the detrended model), and devices placed in the top decile by the model are in the true top decile 19% of the time, about twice chance. The learning curve is still falling at the full size of the database (MAE 4.65 pp with half the publications, 4.50 pp with all), but slowly.",
+     "<b>Chemical extrapolation.</b> Holding out entire A-site families shows that the model interpolates well between families sharing constituents – triple cation predicted from the rest has MAE 2.71 pp, against 2.73 pp when included – but extrapolates poorly to tin-containing absorbers (3.97 pp against 2.44 pp, with a mean over-prediction of 2.0 pp), whose photophysics the lead-based majority does not represent.",
+     "<b>What the model has learned.</b> Shapley attributions apportion the prediction among composition (30%), device stack (28%), processing (23%), film structure and optics (9%), publication year (7%) and additives (4%). The individual ranking is robust to the algorithm (ρ = 0.98 against XGBoost) and less so, but still reasonably, to permutation importance on the temporal test (ρ = 0.73). The five leading descriptors are the FA fraction (mean |SHAP| of 1.04 pp), the year (0.59 pp), antisolvent quenching (0.40 pp), the spiro-OMeTAD HTL (0.36 pp) and the DMSO fraction in step 1 (0.35 pp). FA-rich A sites, antisolvent, spiro-OMeTAD and fullerene contacts, DMSO in the precursor and thicker films raise the prediction; PEDOT:PSS HTLs, absence of an HTL, partial lead substitution, two-dimensional phases and Br-rich halide sites lower it.",
+     "Dependence plots give shape to the compositional window. The Br contribution is positive up to a fraction of about 0.05 and turns negative beyond 0.15–0.2, the region where the gap opens, halide segregation sets in and the current loss outweighs the voltage gain. That of Cs peaks near 0.05 and decreases beyond 0.1, in line with the 5–10% Cs of triple-cation absorbers. Thickness rises steeply up to 300 nm and saturates between 500 and 700 nm (optimum of the binned median at 650 nm), consistent with the diffusion lengths of high-quality films. Annealing temperature has a broad optimum around 100 °C, with a penalty above 150 °C (decomposition of organic cations), but a small contribution. Interactions are weak compared with main effects; the strongest couples the two transport layers (fullerene ETL × spiro-OMeTAD, 0.16 pp), indicating that it is the architecture as a whole that matters, followed by the FA fraction with the year, the tolerance factor and dimensionality – the benefit of FA is realized only in stabilized 3D films and grew as the community learned to stabilize them.",
+     "<b>Model-free evidence.</b> Year-stratified Mantel–Haenszel odds ratios (21,136 lead recipes, 30 choices) confirm the picture: 21 of the 30 choices are significant after FDR control. An FA-rich A site is the strongest marker of a top recipe (OR 5.51, 95% CI 4.95–6.13), followed by mixed A-site cations, alkali-salt additives (2.73), SnO2 ETL (2.51), DMSO in the precursor, antisolvent (2.18), spiro-OMeTAD (2.16) and the presence of Br (2.11), almost always at a small fraction. Cs incorporation is enriched more modestly (1.57), two-step deposition and chloride additives are neutral (0.99 and 0.98), and PEDOT:PSS (0.21) and carbon contacts (0.06) are strongly depleted among the best devices of any year. SAM HTLs of recent p–i–n cells appear enriched, but not significantly (1.26, CI 0.91–1.75), a reminder that the database lags the frontier.",
+     "<b>Inverse design within the data support.</b> For both stacks, the search converges on the same chemistry: an FA-dominated A site (fractions of 0.92 and 0.89 in the best designs), a few percent of Cs and of Rb or K, a Br fraction of 0.03–0.05 and hence a predicted gap of 1.55 eV, close to that of stabilized α-FAPbI3; a thick film (800 nm), DMF:DMSO precursor, no antisolvent, a two-step route and a mild anneal (80 °C for 5 min for n–i–p, 90 °C for 10 min for p–i–n). Predicted efficiencies are 26.1 ± 0.7% (n–i–p) and 26.8 ± 0.6% (p–i–n), coinciding with the 95th percentile (26.0% and 26.4%) of devices with the same stacks published in the two most recent years of the database, well above their medians (23.1% and 23.4%). The ensemble spread (~0.7 pp) measures the data density around the optimum, not laboratory reproducibility (2.47 pp). The optimum is flat: within the domain, predicted PCE varies by less than 1 pp with Cs and Br fractions and with anneals between 90 and 150 °C. Most candidates proposed by the optimizer fall outside the domain (69% and 61%), and the best ones outside it reach only 26.3% and 26.9%: the model does not extrapolate towards a new record, it identifies the centre of the region where good cells have been made. The loss decomposition puts J_sc at ~90–92% of the detailed-balance value, V_oc at 86–89% and FF at 86–88%, i.e. the distance to the limit is split almost equally between non-radiative voltage loss and resistive or recombination losses in the fill factor."
+    ],
+    "itens": [
+     {
+      "nome": "Hidden imputation in the extract",
+      "detalhe": "77% of gaps = 1.60 eV; 69% of thicknesses = 360 nm; 81% of anneals = 100 °C; 1,304 PCEs = 12.8% (Fig. 1b, Fig. S1)"
+     },
+     {
+      "nome": "Replicate inflation",
+      "detalhe": "R² 0.69 (random) → 0.56 (recipe) → 0.46 (publication); replicate ceiling 0.81 (Fig. 3a)"
+     },
+     {
+      "nome": "The stack matters as much as the absorber",
+      "detalhe": "grouped R² 0.34 (M) → 0.44 (MD) → 0.46 (MDY)"
+     },
+     {
+      "nome": "Prospective failure of trees",
+      "detalhe": "R² = 0.13 and −8.8 pp residual in the top decile for publications after 2019; 0.43 with detrended target; ridge 0.32 (Fig. 3c–e)"
+     },
+     {
+      "nome": "Extrapolation to Sn",
+      "detalhe": "MAE 3.97 pp with family held out vs. 2.44 pp included; bias of +2.0 pp (Fig. S6)"
+     },
+     {
+      "nome": "Hierarchy of factors",
+      "detalhe": "SHAP: composition 30%, stack 28%, processing 23%, structure/optics 9%, year 7%, additives 4% (Fig. 4a)"
+     },
+     {
+      "nome": "Markers of top recipes",
+      "detalhe": "OR: FA-rich 5.51; alkali salts 2.73; SnO2 2.51; antisolvent 2.18; PEDOT:PSS 0.21; carbon 0.06 (Fig. 5)"
+     },
+     {
+      "nome": "Predicted optimum",
+      "detalhe": "Cs~0.03 FA~0.9 Pb(I~0.97Br~0.03)3, 800 nm, DMF:DMSO; 26.1 ± 0.7% (n–i–p) and 26.8 ± 0.6% (p–i–n), at the level of the recent 95th percentile (Fig. 6)"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The author summarizes what the Perovskite Database can deliver with three numbers: an R² of 0.69 with random splitting, 0.46 with publications held out and a ceiling of 0.81 set by replicate noise. The first is the number most studies report and the least meaningful, because the same laboratory, the same batch and often the same substrate appear on both sides of the split. The second is the honest estimate of how well the recorded inputs predict the outcome of a laboratory that did not contribute to training. It indicates that about half of the between-laboratory variance is explained by what the literature records; the other half, together with the replicate scatter, is tied to variables the database does not contain – precursor purity and age, humidity during spin coating, the quality of transport layers and the countless details that separate a group reaching 24% from one reaching 18% with the same recipe.",
+     "In a field that is still improving, tree models are bounded by the best outcome they have seen and under-predict precisely the best future cells. Any claim that a model trained on this database can identify next year's record should be read against the R² of 0.13 of the raw model, 0.43 of the detrended model and a top-decile precision of 19%. What the model does reliably is rank: Spearman correlations of 0.54–0.66 on unseen recent publications are enough to prioritize experiments.",
+     "Within these limits, the extracted knowledge is coherent and quantitative: absorber family and transport-layer stack dominate; antisolvent and DMSO coordination are the most relevant processing choices; annealing and additives, much discussed in individual papers, weigh little once the rest is fixed. The author stresses that this does not mean they are physically irrelevant, but that their optimal values are narrow, well known and already adopted by most groups, so that they no longer discriminate between devices: the database measures the marginal value of a choice given current practice, not its absolute physical importance. The compositional window identified – FA above 0.8, Cs between 0.03 and 0.1, Br below 0.15, films of 500–700 nm – is the one in which the certified records of recent years were set.",
+     "The work closes with five practices for reusing community databases: keep missing values missing, group validation by source, add a temporal test when the field is moving, report the replicate ceiling with every R² and stratify associations by time before calling them design rules. The final message is that the way forward is not a bigger table but a richer one."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "There are some internal inconsistencies in the preprint that deserve attention when reading. The number of PCEs imputed at 12.8% appears as 1,304 in the main text and in the caption of Fig. S1, but Table S1 lists 1,143 records (2.6%) and a ratio of 6.0 to the runner-up, whereas the text speaks of 4.3 times the neighbouring bins (the two ratios may refer to different comparisons, but the reader cannot reconcile the counts). The descriptor count also varies: the text mentions 59+11 in set M, while the flowchart of Fig. 1 mentions 92 descriptors. The caption of Fig. S8 contains an unrendered placeholder in place of the surrogate model's R², precisely the quantity that would tell how faithful the computed interactions are, and the caption of Fig. S10 refers to Fig. 5 when the maps are in Fig. 6. These are editing flaws, but in a paper whose central point is the traceability of every number, they merit a revision.",
+     "A more substantive point is the apparent tension between the interpretation and the inverse design. Antisolvent quenching is the third most important descriptor by SHAP and has an OR of 2.18, whereas two-step deposition is neutral (OR 0.99); yet all ten best designs use two steps and no antisolvent. This may be consistent – in the sequential route an antisolvent is not applicable, and the model may have learned that this route, with DMSO, is competitive in recent years – but the paper does not discuss this choice, and it shows how a flat optimum can be decided by small differences within the uncertainty. Likewise, the statement that doubling the database would improve the prospective error by \"only\" about 1.53 pp seems optimistic given the observed drop from 4.65 to 4.50 pp when going from half to all publications; readers should check how this extrapolation of the learning curve was made.",
+     "There are intrinsic limitations the author acknowledges. The database describes interfaces and passivation only through the identity of the layers, without thicknesses, treatments or quality; hence, the loss decomposition attributes the deficit to V_oc and FF without being able to say why. A measured gap exists for only 2.5% of devices, and the gap used in the inverse design comes from a quadratic fit to the Br fraction trained on a few hundred points. The reported PCE mixes forward and reverse scans, hysteresis and stability are not considered, and publication bias (only what works gets published) is not corrected – the model learns the distribution of published cells, not of fabricated ones.",
+     "The drift-correction strategy is simple (subtract the yearly median and extrapolate linearly) and works in the tested period, but it assumes that progress continues linearly and uniformly across families; for maturing technologies the trend should saturate, and the paper itself notes that the composition of the drift (new contacts, new passivation) is itself a design signal only partially recorded. Finally, the study addresses only initial efficiency; operational stability, today the bottleneck for deployment, is outside the scope. This is a single-author preprint, not yet peer reviewed."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those building ML models on materials data – experimental or computational – the most direct implication is that random validation should be seen as a leakage test, not a generalization test, whenever there is hierarchical structure. In DFT databases, this translates into grouping by structural prototype, chemical composition or data source; in experimental databases, by laboratory or publication. The replicate ceiling is a cheap and informative tool that should accompany any reported metric, and column-statistic imputation should be avoided when the models can handle missing values.",
+     "For the perovskite field, the paper suggests that the next frontier in literature mining lies not in more sophisticated algorithms but in more complete reporting. The unexplained half of the between-laboratory variance is tied to variables that are rarely reported, and the learning curve indicates that more data of the same kind bring slow gains. Minimum reporting standards – measured gap, thicknesses of all layers, ambient conditions, interface treatments – would probably have more impact than doubling the number of entries.",
+     "The work also redefines the useful role of an ML model in this context: not as an oracle of records, but as a map of the empirical frontier that quantifies how far a proposed recipe is from the region where predictions are trustworthy and that serves as a calibrated prior for active learning, in which each new experiment is chosen for being informative rather than merely promising. The ability to rank candidates (Spearman ~0.5–0.7) is sufficient for prioritization, though insufficient for quantitative prediction.",
+     "Finally, there is a natural bridge to first-principles modelling. The regions where the database is thinnest and the model least reliable – tin-based and lead-free absorbers, new contacts, tandem sub-cells – are exactly those in which calculations (phase stability, band alignment at interfaces, defect formation energies, electron–phonon coupling) can provide physical descriptors that the experimental literature does not yet cover. Combining computed descriptors with curated device data, under validation protocols like those proposed here, is a concrete direction the paper leaves open."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PCE",
+    "def": "power-conversion efficiency: ratio of maximum electrical power to incident light power (typically AM1.5G, 100 mW cm−2)"
+   },
+   {
+    "termo": "Leakage",
+    "def": "contamination of the evaluation when test information (e.g. replicates of the same recipe) also appears in training, inflating metrics"
+   },
+   {
+    "termo": "Grouped validation",
+    "def": "cross-validation in which all devices of the same group (recipe or publication) fall in the same fold"
+   },
+   {
+    "termo": "Replicate noise ceiling",
+    "def": "maximum attainable R², 1 − σ²_within/σ²_total, set by the scatter among nominally identical devices"
+   },
+   {
+    "termo": "Column-wise imputation",
+    "def": "filling gaps with each column's median or mode, which creates sentinel values with no physical meaning"
+   },
+   {
+    "termo": "SHAP / TreeSHAP",
+    "def": "attribution of a model's prediction to each descriptor via Shapley values; TreeSHAP is the exact algorithm for trees"
+   },
+   {
+    "termo": "Mantel–Haenszel odds ratio",
+    "def": "measure of association between a binary choice and an outcome, pooled across strata (here, publication years)"
+   },
+   {
+    "termo": "Goldschmidt tolerance factor",
+    "def": "t = (r_A + r_X)/[√2 (r_B + r_X)], a geometric indicator of perovskite structural stability"
+   },
+   {
+    "termo": "Applicability domain",
+    "def": "region of descriptor space close enough to real data for predictions to be trustworthy"
+   },
+   {
+    "termo": "Shockley–Queisser limit",
+    "def": "maximum efficiency of a single junction under detailed balance, with radiative recombination only, as a function of the gap"
+   }
+  ],
+  "perguntas": [
+   "What would be the analogues, in high-throughput DFT databases, of the replicate ceiling and publication-grouped validation? Would our usual metrics survive these tests?",
+   "The detrended variant subtracts the yearly median and extrapolates linearly. What more physical or statistical alternatives could handle the drift of a field that should saturate?",
+   "Why does the inverse design choose two-step deposition without antisolvent, if the antisolvent is one of the most important descriptors? What does this say about flat optima and uncertainty?",
+   "The author argues that the database measures the marginal value of a choice given current practice, not its physical importance. How could analyses or experiments be designed to separate the two?",
+   "Which computed descriptors (band alignment, defect energies, phase stability) could reduce the unexplained half of the variance, especially for Sn-containing absorbers?",
+   "If you were to define a minimum reporting standard for perovskite cells, which five fields would you include to make the database more useful for ML?"
+  ]
+ }
+}
