@@ -1,0 +1,446 @@
+{
+ "id": "10.48550/arXiv.2612.40793",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.40793",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Fotoemissão ultrarrápida indica que, no rutilo TiO2(110), a maioria dos elétrons detectados vira polaron em cerca de 17 fs, abaixo da superfície, e não permanece livre na banda de condução.",
+  "em_uma_frase": "Após excitação pelo gap direto do rutilo, a maior parte dos elétrons observados no centro da zona de Brillouin é aprisionada em 17 ± 7 fs em um estado de caráter polarônico, 0,3 eV abaixo do nível de Fermi e insensível às condições da superfície, o que enfraquece o uso das bordas de banda para prever transferência de carga.",
+  "numeros": [
+   {
+    "valor": "17 ± 7 fs",
+    "rotulo": "tempo de formação do polaron (teoria citada: 25 fs)"
+   },
+   {
+    "valor": "0,3 eV",
+    "rotulo": "energia do estado abaixo do nível de Fermi, limite inferior de E_vert"
+   },
+   {
+    "valor": "≈ 88%",
+    "rotulo": "fração dos elétrons no estado preso, em Γ, supondo elementos de matriz comparáveis"
+   },
+   {
+    "valor": "133 ± 16 fs",
+    "rotulo": "constante de tempo da estabilização posterior em energia"
+   },
+   {
+    "valor": "mais de 30 ps",
+    "rotulo": "tempo de vida do polaron (a introdução do artigo diz 300 ps)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "O dióxido de titânio (TiO2) na fase rutilo é um dos semicondutores mais estudados em fotocatálise e em eletrônica transparente, e sua face (110), a mais estável termodinamicamente, funciona como superfície modelo da área. O raciocínio usual sobre esse material é simples: um fóton com energia suficiente leva um elétron da banda de valência (VB) para a banda de condução (CB), o elétron relaxa até o mínimo da CB, difunde-se até a superfície e ali reduz um adsorbato ou passa para outro material. Nesse retrato, o que decide se a transferência é possível é o alinhamento entre as bordas de banda, obtidas por medidas estacionárias.",
+     "Esse retrato pressupõe um elétron quase livre. Em óxidos polares, porém, um portador em excesso pode distorcer a rede ao seu redor e ficar preso no poço de potencial que ele mesmo criou: forma-se um <b>polaron</b>. Duas energias o descrevem. A energia adiabática E_ad mede quanto o sistema ganha, no total, ao trocar o elétron deslocalizado pelo elétron localizado com a rede relaxada. A energia vertical E_vert mede quanto custa arrancar o elétron mantendo a rede congelada na geometria distorcida. As duas se ligam pela energia de reorganização da rede λ: E_vert = E_ad + λ. Uma medida de fotoemissão enxerga E_vert, pois a rede não tem tempo de responder à saída do elétron.",
+     "No rutilo, há amplo acordo de que os elétrons em excesso fornecidos por <i>defeitos</i>, como vacâncias de oxigênio e titânio intersticial, formam polarons. O artigo cita valores calculados de E_vert entre 0,7 e 1,3 eV para esses polarons, associados ao conhecido estado no gap situado cerca de 0,7 eV abaixo do nível de Fermi (E_F). Para elétrons <i>fotoexcitados</i> em uma rede perfeita, a teoria também prevê polarons, com energias um pouco menores: E_ad entre 0,1 e 0,19 eV e E_vert entre 0,5 e 1 eV, conforme o método. Simulações resolvidas no tempo citadas pelos autores dão um tempo de formação de 25 fs.",
+     "A técnica usada aqui é a <b>fotoemissão resolvida no tempo</b> (tr-PES). Um pulso de bombeio excita a amostra, e um pulso de sonda, atrasado de forma controlada, ejeta elétrons cuja energia cinética é medida. Diferentemente da espectroscopia óptica resolvida no tempo, que só acessa diferenças de energia, a tr-PES localiza os elétrons excitados em uma escala absoluta, referida a E_F. Isso permite separar um elétron quente, acima de E_F, de um elétron estabilizado, abaixo dele."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A pergunta do artigo é direta: depois que a luz atravessa o gap do rutilo, onde estão os elétrons, com que energia e em quanto tempo chegam lá? Os autores observam que faltavam investigações com resolução de femtossegundos da dinâmica <i>intrínseca</i>, isto é, após excitação pela primeira transição permitida por dipolo, calculada em 3,6 eV. Estudos anteriores de tr-PES haviam medido a relaxação de elétrons na CB, a excitação a partir de estados de defeito e a injeção de carga por corantes ou para adsorbatos, mas não o destino final dos elétrons gerados através do gap direto.",
+     "Os indícios de polarons fotogerados vinham sobretudo de métodos estacionários: condutividade em terahertz, ressonância paramagnética eletrônica e espectroscopia no infravermelho. Havia também sinais indiretos de formação ultrarrápida, por meio de fônons coerentes após injeção de carga por uma molécula. Para o anatásio, a absorção de raios X resolvida no tempo já fora usada para acompanhar a formação de polarons; para o rutilo, segundo os autores, não.",
+     "Observar um sinal abaixo de E_F não basta para declarar um polaron. O artigo organiza a discussão em quatro efeitos de muitos corpos que poderiam baixar a energia do elétron mesmo em um cristal sem defeitos: (a) formação de éxciton; (b) renormalização do gap, em que a blindagem adicional aproxima VB e CB; (c) fotovoltagem de superfície, em que a separação de cargas na região de carga espacial desloca as bandas; e (d) formação de polaron. O mérito do trabalho depende da qualidade com que os três primeiros são eliminados.",
+     "Há ainda duas questões de grande peso prático: em que profundidade o elétron fica preso, na superfície ou abaixo dela, e qual fração dos elétrons permanece quase livre. Um elétron preso na superfície ainda pode encontrar um adsorbato; um elétron preso abaixo dela precisa saltar termicamente até lá."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Se a maioria dos elétrons deixa a CB em dezenas de femtossegundos, a energia da borda de banda deixa de ser a grandeza certa para prever transferência de carga. A formação do polaron cobra dois preços: reduz a força motriz, porque o elétron já perdeu E_ad, e transforma uma transferência sem barreira em um processo termicamente ativado, com barreira que depende de E_ad e da energia de reorganização. Diagramas de alinhamento de bandas, muito usados para explicar misturas de rutilo com anatásio ou com metais, passariam a descrever apenas uma minoria dos portadores.",
+     "O resultado também importa para a teoria. Cálculos de polarons em TiO2 são sensíveis ao método, como mostra a própria dispersão de E_vert entre 0,5 e 1 eV. Um conjunto de observáveis medidos no mesmo cristal, com tempo de formação, energia, evolução temporal da energia e indicação de profundidade, é um alvo mais exigente do que uma única energia de ligação.",
+     "Por fim, o trabalho separa o comportamento do elétron do comportamento do buraco. Estudos de atividade fotocatalítica em filmes epitaxiais, citados pelos autores, já apontavam contribuição reduzida do interior do rutilo em relação ao anatásio, mas sem distinguir os dois portadores. A fotoemissão, por medir diretamente os elétrons excitados, isola uma das metades do problema."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O experimento usa um monocristal de rutilo TiO2(110) em ultra-alto vácuo, medido a 100 K. O cristal é preparado por ciclos de bombardeamento com íons de argônio (0,75 keV, 10 minutos) e recozimento a até 900 K, e a reconstrução é verificada por difração de elétrons de baixa energia. Esse tratamento remove oxigênio, o que dopa o cristal com elétrons (tipo n), aproxima a CB de E_F e cria um estado ocupado no gap entre 0,6 e 0,7 eV abaixo de E_F. No espectro estacionário discutido no material suplementar, o ajuste coloca esse estado em −0,63 eV, com função trabalho de 4,9 eV.",
+     "Os pulsos vêm de um amplificador regenerativo a 200 kHz que alimenta amplificadores paramétricos. A sonda tem 6,2 eV e cerca de 60 fs, obtida por quadruplicação de 1,55 eV; o bombeio é sintonizável entre 3,6 e 4,1 eV, com cerca de 25 fs. A sonda supera a função trabalho e alcança estados em torno de E_F, mas os elétrons saem com energia cinética baixa. A resolução em energia é de cerca de 80 meV, e o analisador coleta emissão normal, em uma janela de ±0,1 Å⁻¹ em torno do ponto Γ. Portanto, tudo o que o artigo quantifica diz respeito ao centro da zona de Brillouin.",
+     "Como o efeito do bombeio é fraco, o sinal é obtido por diferença: subtrai-se o espectro medido em atrasos negativos pequenos, de −200 a −2000 fs. Ganhos aparecem como intensidade positiva, e perdas de estados antes ocupados, como intensidade negativa. A Fig. S1 dá uma noção da escala: a curva de diferença precisa ser multiplicada por 100 para ser vista ao lado do espectro estacionário. Além disso, o estado de defeito é largo e se sobrepõe em energia à região de interesse, ponto a que voltaremos nas limitações.",
+     "A dinâmica dos elétrons quentes, acima de E_F, é ajustada pela soma de duas exponenciais convoluídas com a correlação cruzada f(t) dos dois pulsos. A primeira tem constante τ_hot e descreve a relaxação em energia; a segunda representa elétrons já no mínimo da CB e tem tempo de vida fixado em 10 ns, por não ser determinável na janela de 1 ps. O zero de tempo e a largura de f(t) são otimizados globalmente para todos os transientes, e o ajuste é repetido em diferentes janelas de energia.",
+     "Para o sinal abaixo de E_F, batizado de P, o modelo é g(t) = (1 − exp(−t/τ_rise)) × (P1 exp(−t/τ_decay) + P2): uma subida exponencial que alimenta uma componente que decai e outra constante. O desafio é extrair um tempo de subida menor que a resolução. A solução foi ajustar em conjunto P, integrado de −0,6 a 0 eV, e o sinal de elétrons quentes, integrado de 0,1 a 0,3 eV, que serve de referência interna para f(t). A largura a meia altura obtida é de 65 ± 8 fs. Os intervalos de confiança de 1σ vêm da superfície de χ², variando um parâmetro e reotimizando os demais, de modo que o erro de τ_rise inclui a correlação com a largura do pulso e com o zero de tempo.",
+     "A origem de P é testada por três variações independentes. A primeira é a energia do fóton de bombeio: se P nasce da transição direta, seu <b>espectro de ação</b> deve acompanhar a absorção óptica do cristal. A intensidade, normalizada pelas fluências e promediada de 30 a 150 fs, é comparada a três conjuntos de absorção da literatura. A segunda é a fluência do bombeio, variada entre 0,4 e 1 mJ/cm², para testar a renormalização do gap: se P fosse a CB deslocada, deveria descer com a fluência.",
+     "A terceira variação é a condição da superfície. A exposição a O2 (3×10⁻⁶ mbar, a 300 K) entre o bombardeamento e o recozimento controla a quantidade de vacâncias superficiais. Comparam-se uma superfície com poucas vacâncias, S_low (função trabalho de 5,1 eV), e outra com muitas, S_high (4,9 eV). O encurvamento de bandas de cada uma é avaliado pela fotovoltagem de superfície: acompanha-se a posição do estado de defeito em atrasos longos, positivos e negativos. O raciocínio é que um estado de superfície mudaria de energia entre as duas amostras, ao passo que um estado situado abaixo da região de carga espacial não mudaria.",
+     "Por fim, a fração de elétrons presos é estimada comparando intensidades integradas: P de −0,6 a 0 eV e elétrons quentes de 0 a 0,6 eV, cada um no seu máximo temporal. A conversão de intensidade em população exige supor elementos de matriz de fotoemissão comparáveis para os dois estados. Os autores dizem explicitamente que as seções de choque não podem ser determinadas de forma independente no experimento. O trabalho não traz cálculos próprios de estrutura eletrônica: toda a comparação teórica usa valores publicados."
+    ],
+    "itens": [
+     {
+      "nome": "Amostra",
+      "detalhe": "Monocristal de rutilo TiO2(110), tipo n, parcialmente reduzido; medidas a 100 K."
+     },
+     {
+      "nome": "Bombeio e sonda",
+      "detalhe": "Bombeio de 3,6 a 4,1 eV (cerca de 25 fs); sonda de 6,2 eV (cerca de 60 fs); 200 kHz; polarização p, incidência a 45°."
+     },
+     {
+      "nome": "Detecção",
+      "detalhe": "Analisador hemisférico, emissão normal, ±0,1 Å⁻¹ em torno de Γ, resolução de cerca de 80 meV."
+     },
+     {
+      "nome": "Tempo de subida",
+      "detalhe": "Ajuste global de P e dos elétrons quentes; correlação cruzada de 65 ± 8 fs; erros de 1σ pela superfície de χ²."
+     },
+     {
+      "nome": "Testes de origem",
+      "detalhe": "Energia do fóton, fluência (0,4 a 1 mJ/cm²) e densidade de vacâncias na superfície."
+     },
+     {
+      "nome": "Teoria de referência",
+      "detalhe": "Valores publicados de energia, tempo de formação e relaxação; nenhum cálculo novo."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "Na relaxação dos elétrons quentes, o trabalho dá continuidade a medidas anteriores. O grupo de Thornton havia relatado decaimento de 70 fs em E_F, compatível com os cerca de 80 fs obtidos agora, e o grupo de Petek havia encontrado tempos bem mais curtos em energias maiores. O acréscimo, segundo os autores, é a dependência sistemática do tempo de relaxação com a energia em excesso, comparada aos cálculos de Zhukov e colaboradores.",
+     "Na física de polarons, a referência teórica central é a simulação de Gao, Zhang, Zheng e Zhao, de onde vêm o tempo de 25 fs, a preferência pela região abaixo da superfície e a estabilização gradual da energia. O trabalho de Dai e Giustino é usado para sustentar que elétrons e buracos formam polarons individuais no rutilo, em vez de um éxciton autoaprisionado. A concordância com medidas estacionárias também é invocada: a espectroscopia no infravermelho do TiO2 fotoexcitado havia indicado energias de polaron de 0,3 eV.",
+     "O contraste mais interessante é com a literatura de nanopartículas e nanobastões, na qual o aprisionamento de elétrons em escala de femtossegundos a picossegundos costuma ser atribuído a defeitos ou superfícies. Aqui se propõe que um aprisionamento igualmente rápido é propriedade do próprio cristal. Os autores apresentam o estudo como a primeira medida abrangente que combina tempo, energia e profundidade para elétrons excitados pelo gap direto do rutilo. Convém ler “profundidade” com cuidado: ela é inferida da insensibilidade à superfície, não medida por um perfil."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O primeiro resultado é a <b>existência de um sinal intenso onde não deveria haver elétrons adicionais</b>. Com bombeio de 4,1 eV, o mapa de tr-PES mostra uma população fraca acima de E_F e, abaixo dele, um pico P muito mais forte, centrado em −0,3 eV e com largura de várias centenas de meV. Em equilíbrio, os estados abaixo de E_F já estão ocupados, e a 100 K a distribuição de Fermi só se alarga por poucos a dezenas de meV. O ganho de intensidade ali implica que a própria excitação criou estados novos.",
+     "O segundo resultado é a <b>relaxação dos elétrons quentes</b>. O tempo τ_hot cresce de 40 fs, a 0,4 eV de energia em excesso, para cerca de 80 fs em E_F. Os valores teóricos são um pouco menores, mas seguem a mesma tendência, que a teoria atribui ao forte acoplamento elétron-fônon.",
+     "O terceiro é a <b>partição da população</b>. As intensidades máximas são N_P = 61 e N_hot = 8, em unidades arbitrárias, ou seja, uma razão de 7,6. Sob a hipótese de elementos de matriz comparáveis, a fração em P é N_P/(N_hot + N_P), cerca de 88%. É esse número que sustenta a afirmação de que os portadores quase livres são minoria no centro da zona. Ele é uma estimativa condicionada à hipótese, e o artigo não lhe atribui barra de erro.",
+     "O quarto é a <b>origem na transição direta</b>. P só é detectado a partir de 3,71 eV, cresce de forma abrupta e atinge o máximo em torno de 4,0 eV. O comportamento acompanha razoavelmente a absorção óptica medida por outros grupos e o limiar calculado de 3,6 eV para uma rede sem defeitos. Isso torna improvável que P nasça da excitação direta de estados de defeito, que responderiam a fótons de energia menor. A Fig. 3, contudo, tem apenas cinco pontos experimentais.",
+     "O quinto é a <b>insensibilidade à superfície</b>. Os picos de S_low e S_high coincidem em posição, embora as funções trabalho difiram e apenas uma das superfícies tenha encurvamento de bandas apreciável. Espectros não normalizados de outras superfícies, no material suplementar, sugerem que também a magnitude de P se mantém, enquanto o sinal negativo N varia bastante. Como a região encurvada teria apenas 1 a 2 nm, segundo a teoria citada, e o livre caminho médio dos elétrons é de alguns nanômetros, os autores concluem que P vem de baixo da região de carga espacial.",
+     "O sexto é a <b>eliminação das alternativas</b>. Éxcitons livres ou ligados a defeitos carregados não explicam 0,3 eV, pois a energia de ligação excitônica citada para o TiO2 é de apenas 4 meV. Éxcitons de superfície e de defeito são descartados pelos dois testes anteriores. A renormalização do gap é rejeitada porque P permanece em −0,3 eV em toda a faixa de fluência. A fotovoltagem exigiria bandas encurvadas para cima em equilíbrio, e o que se observa, quando há efeito, é o oposto. Resta um estado com caráter polarônico. Os autores admitem que não podem excluir que o elétron continue ligado ao buraco por atração coulombiana, isto é, um éxciton autoaprisionado, embora essa atração deva contribuir pouco para a energia.",
+     "O sétimo é a <b>dinâmica em duas etapas</b>. O tempo de subida é τ_rise = 17 ± 7 fs, próximo dos 25 fs calculados. Depois, o centro do pico desce de −0,243 para −0,295 eV nos primeiros 300 fs, com constante de 133 ± 16 fs. A maior parte da estabilização ocorre, portanto, na etapa inicial, e a segunda acrescenta cerca de 52 meV, valor anotado na Fig. 6b. Os autores associam o processo em etapas ao envolvimento de diferentes modos de fônon, por analogia com a solvatação em líquidos polares, sem identificar os modos.",
+     "O oitavo é a <b>longevidade</b>. Parte da intensidade de P decai com constante de 465 fs, com erro superior a 50%, atribuída de forma tentativa à perda de polarons nascentes antes da estabilização completa. O restante persiste no fim da varredura longa, em 30 ps. A introdução do artigo, porém, fala em tempo de vida maior que 300 ps, valor sem apoio nos dados apresentados; o corpo do texto, a conclusão e o suplemento dizem 30 ps, e é este o limite que adotamos."
+    ],
+    "itens": [
+     {
+      "nome": "Elétrons presos são maioria em Γ",
+      "detalhe": "N_P = 61 contra N_hot = 8; cerca de 88% com elementos de matriz supostos iguais."
+     },
+     {
+      "nome": "Estado profundo",
+      "detalhe": "Pico em −0,3 eV em relação a E_F, limite inferior para E_vert."
+     },
+     {
+      "nome": "Formação ultrarrápida",
+      "detalhe": "τ_rise = 17 ± 7 fs (Fig. 6a); teoria: 25 fs."
+     },
+     {
+      "nome": "Estabilização posterior",
+      "detalhe": "De −0,243 a −0,295 eV, com constante de 133 ± 16 fs (Fig. 6c)."
+     },
+     {
+      "nome": "Origem abaixo da superfície",
+      "detalhe": "Mesma posição para funções trabalho de 5,1 e 4,9 eV (Fig. 4)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que há duas populações de elétrons após a excitação pelo gap direto do rutilo: elétrons quentes, que chegam ao mínimo da CB em 40 a 80 fs, e polarons eletrônicos, que se formam com constante de 17 fs, estabilizam-se em 133 fs e sobrevivem além de 30 ps. Os polarons são maioria no centro da zona de Brillouin e se localizam abaixo da região de carga espacial.",
+     "Como a CB precisa estar acima de E_F, os 0,3 eV medidos são apresentados como limite inferior da energia vertical de ionização. A formação do polaron ocorre antes da difusão e da transferência interfacial, o que a coloca como primeiro evento relevante depois da absorção, e não como perda secundária ao longo do caminho.",
+     "Para aplicações, a conclusão é que os elétrons gerados no interior devem contribuir menos do que se supunha para fotocorrentes interfaciais e fotocatálise. Os autores <i>especulam</i>, com essa palavra, que a excitação óptica diretamente nas interfaces tem papel importante na atividade de sistemas à base de TiO2."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A fração de 88% é o número mais citável e o mais frágil. Ela supõe elementos de matriz iguais para um estado localizado e um estado de banda, compara máximos que ocorrem em instantes diferentes e só cobre a vizinhança de Γ. Um estado localizado no espaço real se espalha no espaço recíproco, enquanto um estado de banda se concentra perto do seu mínimo; por isso, a razão em Γ não é a razão no cristal inteiro. O resumo respeita essa restrição para os portadores livres, mas a leitura rápida tende a perdê-la.",
+     "A concordância em energia com a teoria é compatibilidade, não confirmação. A previsão é de 0,5 a 1 eV em relação ao mínimo da CB; a medida é de 0,3 eV em relação a E_F. Para coincidirem, a CB teria de estar ao menos 0,2 eV acima de E_F, mas o próprio artigo a descreve como muito próxima de E_F, e sua posição não é determinada nesta amostra. Também há imprecisão ao dizer que a estabilização de 133 fs se soma aos 0,3 eV: pelos dados, o pico já parte de −0,243 eV, e os 0,3 eV incluem os 52 meV finais.",
+     "O material suplementar contém uma contradição que afeta o teste de superfície. O texto diz que S_high mostra o deslocamento por fotovoltagem e o encurvamento para baixo, e que S_low é quase plana. A legenda da Fig. S2 diz o contrário, e as cores do gráfico seguem a legenda. É provável que haja rótulos trocados, mas o leitor não tem como decidir qual versão está certa. A conclusão de que P não depende da superfície sobrevive à troca; a associação entre vacâncias, função trabalho e encurvamento, não necessariamente. O gráfico mostra ainda deslocamentos inferiores a 20 meV, e a escala de tempo aparece como dezenas de picossegundos no texto principal e centenas no suplemento.",
+     "O sinal de diferença pede cautela. O estado de defeito em torno de −0,63 eV é largo, e seu esvaziamento pelo bombeio gera o sinal negativo N, que se sobrepõe à borda inferior da janela de P. Uma recuperação parcial de N ao longo do tempo poderia alterar a forma do pico e contribuir para o deslocamento aparente de 52 meV, menor que a resolução de cerca de 80 meV, ainda que centros de pico possam ser determinados com precisão melhor que a resolução. O ajuste gaussiano mostrado não inclui N explicitamente. Essa é uma leitura nossa; o artigo argumenta que P e N são independentes, mas não discute esse efeito sobre a posição.",
+     "O tempo de 17 fs é extraído de uma resposta instrumental de 65 fs, e depende do modelo de subida exponencial simples. O erro de 7 fs é informado com cuidado, mas a concordância com 25 fs, a pouco mais de 1σ, não discrimina entre mecanismos. A varredura longa que sustenta os 30 ps foi feita, segundo a Fig. S5, com bombeio de 3,7 eV, praticamente no limiar do espectro de ação, e não nos 4,1 eV da dinâmica principal.",
+     "Por fim, o experimento não observa a distorção da rede, que é a assinatura definidora do polaron; o caráter polarônico é obtido por exclusão e por concordância com a teoria. As medidas são em vácuo, a 100 K, em cristal reduzido, e nenhuma transferência de carga é medida. As consequências para fotocatálise em água, à temperatura ambiente, são inferências razoáveis, não resultados."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem modela interfaces com TiO2, a mensagem prática é incluir o nível do polaron, e não só as bordas de banda, nos diagramas de alinhamento. Em cálculos de primeiros princípios, isso significa relaxar a rede com o elétron em excesso e usar um tratamento que não o deslocalize artificialmente, como funcionais híbridos ou correções do tipo Hubbard, verificando quanto o resultado depende dessa escolha.",
+     "Para a teoria de dinâmica de polarons, o artigo oferece alvos concretos: subida de 17 fs, estabilização de 133 fs e deslocamento de cerca de 52 meV. Uma simulação que reproduza os três, e identifique os modos de fônon de cada etapa, seria um teste mais forte do que o acordo com um único tempo. Seria igualmente útil calcular os elementos de matriz de fotoemissão para o polaron e para a CB, pois é deles que depende a fração de 88%.",
+     "Para o desenho de fotocatalisadores, o trabalho sugere duas estratégias: gerar o elétron já na interface, por transições entre estados hibridizados, ou oferecer um canal de captura interfacial que concorra com a formação do polaron em dezenas de femtossegundos. Ambas são hipóteses testáveis, e a segunda impõe uma exigência severa de velocidade.",
+     "Os próximos passos experimentais naturais são medir a posição da CB na mesma amostra, para converter 0,3 eV em um valor de E_vert; variar a energia da sonda ou o ângulo, para obter informação real de profundidade e de momento; repetir o estudo no anatásio, no qual a comparação de atividade é mais debatida; e combinar a fotoemissão com uma sonda estrutural ultrarrápida que acompanhe diretamente a distorção da rede."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Polaron",
+    "def": "Portador de carga acompanhado da distorção da rede que ele provoca e que o estabiliza."
+   },
+   {
+    "termo": "E_vert",
+    "def": "Energia vertical de ionização: custo de remover o elétron com a rede congelada; é o que a fotoemissão mede."
+   },
+   {
+    "termo": "E_ad",
+    "def": "Energia adiabática: ganho total ao formar o polaron, já descontado o custo de distorcer a rede."
+   },
+   {
+    "termo": "tr-PES",
+    "def": "Fotoemissão resolvida no tempo: um pulso excita e outro, atrasado, ejeta elétrons cuja energia é medida."
+   },
+   {
+    "termo": "Correlação cruzada",
+    "def": "Convolução temporal dos pulsos de bombeio e sonda; define a resolução temporal do experimento."
+   },
+   {
+    "termo": "Espectro de ação",
+    "def": "Intensidade de um sinal em função da energia do fóton de excitação; revela qual absorção o produz."
+   },
+   {
+    "termo": "Fotovoltagem de superfície",
+    "def": "Mudança do potencial superficial causada pela separação de elétrons e buracos na região de carga espacial."
+   },
+   {
+    "termo": "Renormalização do gap",
+    "def": "Redução do gap por blindagem e interações entre muitos portadores excitados."
+   },
+   {
+    "termo": "Éxciton autoaprisionado",
+    "def": "Par elétron-buraco ligado que também distorce a rede e fica localizado."
+   }
+  ],
+  "perguntas": [
+   "A fração de 88% resistiria a um cálculo explícito dos elementos de matriz de fotoemissão do polaron e da banda de condução?",
+   "Que experimento distinguiria um polaron eletrônico isolado de um éxciton autoaprisionado neste sistema?",
+   "A insensibilidade de P à função trabalho basta para afirmar localização abaixo da superfície, dado o livre caminho médio de poucos nanômetros?",
+   "Quanto do deslocamento de 52 meV poderia vir da sobreposição com o sinal negativo do estado de defeito?",
+   "Se a maioria dos elétrons vira polaron em dezenas de femtossegundos, como explicar a atividade fotocatalítica do rutilo e de suas misturas com anatásio?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Ultrafast photoemission indicates that in rutile TiO2(110) most detected electrons become polarons in about 17 fs, below the surface, instead of staying free in the conduction band.",
+  "em_uma_frase": "After excitation across the direct gap of rutile, most of the electrons observed at the Brillouin zone centre are trapped within 17 ± 7 fs in a state of polaronic character, 0.3 eV below the Fermi level and insensitive to surface conditions, which weakens the use of band edges to predict charge transfer.",
+  "numeros": [
+   {
+    "valor": "17 ± 7 fs",
+    "rotulo": "polaron formation time (cited theory: 25 fs)"
+   },
+   {
+    "valor": "0.3 eV",
+    "rotulo": "energy of the state below the Fermi level, a lower bound for E_vert"
+   },
+   {
+    "valor": "≈ 88%",
+    "rotulo": "fraction of electrons in the trapped state, at Γ, assuming comparable matrix elements"
+   },
+   {
+    "valor": "133 ± 16 fs",
+    "rotulo": "time constant of the subsequent energy stabilization"
+   },
+   {
+    "valor": "more than 30 ps",
+    "rotulo": "polaron lifetime (the article's introduction says 300 ps)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Titanium dioxide (TiO2) in the rutile phase is one of the most studied semiconductors in photocatalysis and transparent electronics, and its (110) face, the thermodynamically most stable one, serves as the model surface of the field. The usual reasoning about this material is simple: a photon of sufficient energy promotes an electron from the valence band (VB) to the conduction band (CB), the electron relaxes to the CB minimum, diffuses to the surface and there reduces an adsorbate or crosses into another material. In this picture, what decides whether transfer is possible is the alignment of band edges obtained from stationary measurements.",
+     "This picture presupposes a quasi-free electron. In polar oxides, however, an excess carrier can distort the lattice around it and become trapped in the potential well it has itself created: a <b>polaron</b> forms. Two energies describe it. The adiabatic energy E_ad measures how much the system gains overall by exchanging the delocalized electron for a localized one with a relaxed lattice. The vertical energy E_vert measures the cost of removing the electron while the lattice stays frozen in the distorted geometry. The two are linked by the lattice reorganization energy λ: E_vert = E_ad + λ. A photoemission measurement sees E_vert, because the lattice has no time to respond to the departing electron.",
+     "In rutile there is broad agreement that the excess electrons supplied by <i>defects</i>, such as oxygen vacancies and titanium interstitials, form polarons. The article quotes calculated E_vert values between 0.7 and 1.3 eV for these polarons, associated with the well-known gap state located about 0.7 eV below the Fermi level (E_F). For <i>photoexcited</i> electrons in a perfect lattice, theory also predicts polarons, with somewhat smaller energies: E_ad between 0.1 and 0.19 eV and E_vert between 0.5 and 1 eV, depending on the method. Time-resolved simulations cited by the authors give a formation time of 25 fs.",
+     "The technique used here is <b>time-resolved photoemission</b> (tr-PES). A pump pulse excites the sample, and a probe pulse with a controlled delay ejects electrons whose kinetic energy is measured. Unlike time-resolved optical spectroscopy, which only accesses energy differences, tr-PES places the excited electrons on an absolute scale referenced to E_F. This makes it possible to tell a hot electron, above E_F, from a stabilized electron, below it."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The article's question is direct: once light has crossed the rutile gap, where are the electrons, at what energy, and how long do they take to get there? The authors note that femtosecond-resolved investigations of the <i>intrinsic</i> dynamics were missing, that is, after excitation through the first dipole-allowed transition, calculated at 3.6 eV. Earlier tr-PES studies had measured electron relaxation in the CB, excitation out of defect states, and charge injection from dyes or into adsorbates, but not the final fate of electrons generated across the direct gap.",
+     "Evidence for photogenerated polarons came mostly from stationary methods: terahertz conductivity, electron paramagnetic resonance and infrared spectroscopy. There were also indirect signs of ultrafast formation, through coherent phonons following charge injection from a molecule. For anatase, time-resolved X-ray absorption had already been used to follow polaron formation; for rutile, according to the authors, it had not.",
+     "Observing a signal below E_F is not enough to declare a polaron. The article organizes the discussion around four many-body effects that could lower the electron energy even in a defect-free crystal: (a) exciton formation; (b) band gap renormalization, in which additional screening brings VB and CB closer; (c) surface photovoltage, in which charge separation in the space charge region shifts the bands; and (d) polaron formation. The merit of the work rests on how well the first three are eliminated.",
+     "Two further questions carry great practical weight: at what depth the electron is trapped, at the surface or below it, and what fraction of electrons remains quasi-free. An electron trapped at the surface can still meet an adsorbate; one trapped below it must hop there thermally."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "If most electrons leave the CB within tens of femtoseconds, the band-edge energy is no longer the right quantity for predicting charge transfer. Polaron formation exacts two costs: it reduces the driving force, because the electron has already lost E_ad, and it turns a barrierless transfer into a thermally activated process, with a barrier that depends on E_ad and on the reorganization energy. Band alignment diagrams, widely used to explain mixtures of rutile with anatase or with metals, would then describe only a minority of the carriers.",
+     "The result also matters for theory. Polaron calculations in TiO2 are method-sensitive, as the very spread of E_vert between 0.5 and 1 eV shows. A set of observables measured on the same crystal, comprising formation time, energy, temporal evolution of the energy and an indication of depth, is a more demanding target than a single binding energy.",
+     "Finally, the work separates electron behaviour from hole behaviour. Studies of photocatalytic activity on epitaxial films, cited by the authors, already pointed to a reduced contribution from the interior of rutile relative to anatase, but without distinguishing the two carriers. Photoemission, by directly measuring excited electrons, isolates one half of the problem."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The experiment uses a rutile TiO2(110) single crystal in ultrahigh vacuum, measured at 100 K. The crystal is prepared by cycles of argon-ion sputtering (0.75 keV, 10 minutes) and annealing at up to 900 K, and the reconstruction is checked by low-energy electron diffraction. This treatment removes oxygen, which dopes the crystal with electrons (n-type), brings the CB close to E_F and creates an occupied gap state 0.6 to 0.7 eV below E_F. In the stationary spectrum discussed in the supplementary material, the fit places this state at −0.63 eV, with a work function of 4.9 eV.",
+     "The pulses come from a regenerative amplifier at 200 kHz feeding parametric amplifiers. The probe has 6.2 eV and about 60 fs, obtained by quadrupling 1.55 eV; the pump is tunable between 3.6 and 4.1 eV, with about 25 fs. The probe exceeds the work function and reaches states around E_F, but the electrons leave with low kinetic energy. The energy resolution is about 80 meV, and the analyser collects normal emission within a window of ±0.1 Å⁻¹ around the Γ point. Everything the article quantifies therefore concerns the Brillouin zone centre.",
+     "Because the pump effect is weak, the signal is obtained as a difference: the spectrum measured at small negative delays, from −200 to −2000 fs, is subtracted. Gains appear as positive intensity, and losses from previously occupied states as negative intensity. Fig. S1 gives a sense of scale: the difference curve has to be multiplied by 100 to be visible next to the stationary spectrum. Moreover, the defect state is broad and overlaps in energy with the region of interest, a point we return to under limitations.",
+     "The dynamics of hot electrons, above E_F, are fitted with the sum of two exponentials convolved with the cross correlation f(t) of the two pulses. The first has time constant τ_hot and describes energy relaxation; the second represents electrons already at the CB minimum and has its lifetime fixed at 10 ns, since it cannot be determined within the 1 ps window. Time zero and the width of f(t) are optimized globally for all transients, and the fit is repeated in different energy windows.",
+     "For the signal below E_F, named P, the model is g(t) = (1 − exp(−t/τ_rise)) × (P1 exp(−t/τ_decay) + P2): an exponential rise feeding one component that decays and another that is constant. The challenge is to extract a rise time shorter than the resolution. The solution was to fit jointly P, integrated from −0.6 to 0 eV, and the hot-electron signal, integrated from 0.1 to 0.3 eV, which acts as an internal reference for f(t). The resulting full width at half maximum is 65 ± 8 fs. The 1σ confidence intervals come from the χ² surface, varying one parameter while re-optimizing the others, so the error on τ_rise includes the correlation with pulse width and time zero.",
+     "The origin of P is tested through three independent variations. The first is the pump photon energy: if P arises from the direct transition, its <b>action spectrum</b> should follow the optical absorption of the crystal. The intensity, normalized by the fluences and averaged from 30 to 150 fs, is compared with three absorption data sets from the literature. The second is the pump fluence, varied between 0.4 and 1 mJ/cm², to test gap renormalization: if P were the shifted CB, it should move down with fluence.",
+     "The third variation is the surface condition. Exposure to O2 (3×10⁻⁶ mbar, at 300 K) between sputtering and annealing controls the amount of surface vacancies. A surface with few vacancies, S_low (work function 5.1 eV), is compared with one with many, S_high (4.9 eV). The band bending of each is assessed through the surface photovoltage: the position of the defect state is followed at long positive and negative delays. The reasoning is that a surface state would change energy between the two samples, whereas a state located below the space charge region would not.",
+     "Finally, the fraction of trapped electrons is estimated by comparing integrated intensities: P from −0.6 to 0 eV and hot electrons from 0 to 0.6 eV, each at its own temporal maximum. Converting intensity into population requires assuming comparable photoemission matrix elements for the two states. The authors state explicitly that the cross sections cannot be determined independently in the experiment. The work contains no electronic structure calculations of its own: all theoretical comparison uses published values."
+    ],
+    "itens": [
+     {
+      "nome": "Sample",
+      "detalhe": "Rutile TiO2(110) single crystal, n-type, partly reduced; measurements at 100 K."
+     },
+     {
+      "nome": "Pump and probe",
+      "detalhe": "Pump from 3.6 to 4.1 eV (about 25 fs); probe at 6.2 eV (about 60 fs); 200 kHz; p-polarized, 45° incidence."
+     },
+     {
+      "nome": "Detection",
+      "detalhe": "Hemispherical analyser, normal emission, ±0.1 Å⁻¹ around Γ, resolution of about 80 meV."
+     },
+     {
+      "nome": "Rise time",
+      "detalhe": "Global fit of P and hot electrons; cross correlation of 65 ± 8 fs; 1σ errors from the χ² surface."
+     },
+     {
+      "nome": "Tests of origin",
+      "detalhe": "Photon energy, fluence (0.4 to 1 mJ/cm²) and surface vacancy density."
+     },
+     {
+      "nome": "Reference theory",
+      "detalhe": "Published values for energy, formation time and relaxation; no new calculations."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "On hot-electron relaxation, the work continues earlier measurements. Thornton's group had reported a 70 fs decay at E_F, compatible with the roughly 80 fs obtained now, and Petek's group had found considerably shorter times at higher energies. What is added, according to the authors, is the systematic dependence of relaxation time on excess energy, compared with the calculations of Zhukov and co-workers.",
+     "On polaron physics, the central theoretical reference is the simulation by Gao, Zhang, Zheng and Zhao, the source of the 25 fs time, the preference for the subsurface region and the gradual energy stabilization. The work of Dai and Giustino is used to support the view that electrons and holes form individual polarons in rutile rather than a self-trapped exciton. Agreement with stationary measurements is also invoked: infrared spectroscopy of photoexcited TiO2 had indicated polaron energies of 0.3 eV.",
+     "The most interesting contrast is with the literature on nanoparticles and nanorods, in which electron trapping on femtosecond to picosecond scales is usually attributed to defects or surfaces. Here the proposal is that equally fast trapping is a property of the crystal itself. The authors present the study as the first comprehensive measurement combining time, energy and depth for electrons excited across the direct gap of rutile. “Depth” should be read with care: it is inferred from insensitivity to the surface, not measured through a profile."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The first result is the <b>existence of an intense signal where there should be no additional electrons</b>. With a 4.1 eV pump, the tr-PES map shows a weak population above E_F and, below it, a much stronger peak P, centred at −0.3 eV and several hundred meV wide. In equilibrium, states below E_F are already occupied, and at 100 K the Fermi distribution is broadened by only a few to tens of meV. The gain in intensity there implies that the excitation itself created new states.",
+     "The second result is the <b>relaxation of hot electrons</b>. The time τ_hot grows from 40 fs, at 0.4 eV excess energy, to about 80 fs at E_F. The theoretical values are somewhat smaller but follow the same trend, which theory attributes to strong electron-phonon coupling.",
+     "The third is the <b>partition of the population</b>. The maximum intensities are N_P = 61 and N_hot = 8, in arbitrary units, a ratio of 7.6. Under the assumption of comparable matrix elements, the fraction in P is N_P/(N_hot + N_P), about 88%. This is the number behind the claim that quasi-free carriers are a minority at the zone centre. It is an estimate conditional on that assumption, and the article assigns it no error bar.",
+     "The fourth is the <b>origin in the direct transition</b>. P is detected only from 3.71 eV upward, rises steeply and peaks around 4.0 eV. The behaviour tracks reasonably well the optical absorption measured by other groups and the calculated 3.6 eV threshold for a defect-free lattice. This makes it unlikely that P arises from direct excitation of defect states, which would respond to lower-energy photons. Fig. 3, however, contains only five experimental points.",
+     "The fifth is the <b>insensitivity to the surface</b>. The peaks of S_low and S_high coincide in position, although the work functions differ and only one of the surfaces has appreciable band bending. Unnormalized spectra from other surfaces, in the supplementary material, suggest that the magnitude of P is also preserved, while the negative signal N varies considerably. Since the bent region would span only 1 to 2 nm, according to the cited theory, and the electron mean free path is a few nanometres, the authors conclude that P comes from below the space charge region.",
+     "The sixth is the <b>elimination of alternatives</b>. Free excitons or excitons bound to charged defects do not explain 0.3 eV, because the exciton binding energy quoted for TiO2 is only 4 meV. Surface and defect excitons are discarded by the two preceding tests. Gap renormalization is rejected because P stays at −0.3 eV over the whole fluence range. Photovoltage would require bands bent upward in equilibrium, and what is observed, when there is an effect, is the opposite. What remains is a state of polaronic character. The authors admit they cannot exclude that the electron stays bound to the hole by Coulomb attraction, that is, a self-trapped exciton, although this attraction should contribute little to the energy.",
+     "The seventh is the <b>two-step dynamics</b>. The rise time is τ_rise = 17 ± 7 fs, close to the calculated 25 fs. Afterwards the peak centre moves down from −0.243 to −0.295 eV in the first 300 fs, with a time constant of 133 ± 16 fs. Most of the stabilization therefore happens in the initial step, and the second adds about 52 meV, a value annotated in Fig. 6b. The authors associate the stepwise process with the involvement of different phonon modes, by analogy with solvation in polar liquids, without identifying the modes.",
+     "The eighth is <b>longevity</b>. Part of the P intensity decays with a time constant of 465 fs, with an error above 50%, tentatively attributed to the loss of nascent polarons before complete stabilization. The remainder persists at the end of the long scan, at 30 ps. The article's introduction, however, speaks of a lifetime longer than 300 ps, a value unsupported by the data shown; the body of the text, the conclusion and the supplement say 30 ps, and this is the bound we adopt."
+    ],
+    "itens": [
+     {
+      "nome": "Trapped electrons are the majority at Γ",
+      "detalhe": "N_P = 61 versus N_hot = 8; about 88% with matrix elements assumed equal."
+     },
+     {
+      "nome": "Deep state",
+      "detalhe": "Peak at −0.3 eV relative to E_F, a lower bound for E_vert."
+     },
+     {
+      "nome": "Ultrafast formation",
+      "detalhe": "τ_rise = 17 ± 7 fs (Fig. 6a); theory: 25 fs."
+     },
+     {
+      "nome": "Subsequent stabilization",
+      "detalhe": "From −0.243 to −0.295 eV, with a time constant of 133 ± 16 fs (Fig. 6c)."
+     },
+     {
+      "nome": "Subsurface origin",
+      "detalhe": "Same position for work functions of 5.1 and 4.9 eV (Fig. 4)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that there are two electron populations after excitation across the direct gap of rutile: hot electrons, which reach the CB minimum in 40 to 80 fs, and electron polarons, which form with a time constant of 17 fs, stabilize in 133 fs and survive beyond 30 ps. The polarons are the majority at the Brillouin zone centre and are located below the space charge region.",
+     "Since the CB must lie above E_F, the measured 0.3 eV is presented as a lower bound on the vertical ionization energy. Polaron formation takes place before diffusion and interfacial transfer, which makes it the first relevant event after absorption rather than a secondary loss along the way.",
+     "For applications, the conclusion is that electrons generated in the interior should contribute less than assumed to interfacial photocurrents and photocatalysis. The authors <i>speculate</i>, using that word, that optical excitation directly at interfaces plays an important role in the activity of TiO2-based systems."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The 88% fraction is the most quotable number and the most fragile. It assumes equal matrix elements for a localized state and a band state, compares maxima that occur at different times, and covers only the vicinity of Γ. A state localized in real space spreads out in reciprocal space, whereas a band state is concentrated near its minimum; the ratio at Γ is therefore not the ratio in the whole crystal. The abstract respects this restriction for the free carriers, but a quick reading tends to lose it.",
+     "The energy agreement with theory is compatibility, not confirmation. The prediction is 0.5 to 1 eV relative to the CB minimum; the measurement is 0.3 eV relative to E_F. For them to coincide, the CB would have to lie at least 0.2 eV above E_F, but the article itself describes it as very close to E_F, and its position is not determined for this sample. There is also some imprecision in saying that the 133 fs stabilization comes in addition to the 0.3 eV: according to the data, the peak already starts at −0.243 eV, and the 0.3 eV includes the final 52 meV.",
+     "The supplementary material contains a contradiction that affects the surface test. The text says that S_high shows the photovoltage shift and downward bending, and that S_low is nearly flat. The caption of Fig. S2 says the opposite, and the colours in the plot follow the caption. Swapped labels are likely, but the reader cannot decide which version is right. The conclusion that P does not depend on the surface survives the swap; the link between vacancies, work function and bending does not necessarily. The plot also shows shifts below 20 meV, and the timescale appears as tens of picoseconds in the main text and hundreds in the supplement.",
+     "The difference signal calls for caution. The defect state around −0.63 eV is broad, and its depletion by the pump generates the negative signal N, which overlaps with the lower edge of the P window. A partial recovery of N over time could alter the peak shape and contribute to the apparent 52 meV shift, which is smaller than the resolution of about 80 meV, even though peak centres can be determined more precisely than the resolution. The Gaussian fit shown does not include N explicitly. This is our own reading; the article argues that P and N are independent but does not discuss this effect on the position.",
+     "The 17 fs time is extracted from a 65 fs instrument response and depends on a simple exponential-rise model. The 7 fs error is carefully reported, but the agreement with 25 fs, at slightly more than 1σ, does not discriminate between mechanisms. The long scan behind the 30 ps bound was taken, according to Fig. S5, with a 3.7 eV pump, practically at the threshold of the action spectrum, and not at the 4.1 eV of the main dynamics.",
+     "Finally, the experiment does not observe the lattice distortion, which is the defining signature of a polaron; the polaronic character is obtained by exclusion and by agreement with theory. The measurements are in vacuum, at 100 K, on a reduced crystal, and no charge transfer is measured. The consequences for photocatalysis in water at room temperature are reasonable inferences, not results."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those modelling interfaces with TiO2, the practical message is to include the polaron level, and not just the band edges, in alignment diagrams. In first-principles calculations this means relaxing the lattice with the excess electron and using a treatment that does not artificially delocalize it, such as hybrid functionals or Hubbard-type corrections, while checking how much the result depends on that choice.",
+     "For polaron dynamics theory, the article offers concrete targets: a 17 fs rise, a 133 fs stabilization and a shift of about 52 meV. A simulation reproducing all three, and identifying the phonon modes of each step, would be a stronger test than agreement with a single time. It would be equally useful to compute the photoemission matrix elements for the polaron and for the CB, since the 88% fraction depends on them.",
+     "For photocatalyst design, the work suggests two strategies: generating the electron at the interface to begin with, through transitions between hybridized states, or providing an interfacial capture channel that competes with polaron formation within tens of femtoseconds. Both are testable hypotheses, and the second imposes a severe speed requirement.",
+     "The natural next experimental steps are to measure the CB position on the same sample, so as to convert 0.3 eV into a value of E_vert; to vary the probe energy or the angle, to obtain genuine depth and momentum information; to repeat the study on anatase, where the activity comparison is most debated; and to combine photoemission with an ultrafast structural probe that directly follows the lattice distortion."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Polaron",
+    "def": "A charge carrier together with the lattice distortion it causes, which stabilizes it."
+   },
+   {
+    "termo": "E_vert",
+    "def": "Vertical ionization energy: the cost of removing the electron with the lattice frozen; this is what photoemission measures."
+   },
+   {
+    "termo": "E_ad",
+    "def": "Adiabatic energy: the net gain on forming the polaron, after paying the cost of distorting the lattice."
+   },
+   {
+    "termo": "tr-PES",
+    "def": "Time-resolved photoemission: one pulse excites and a delayed one ejects electrons whose energy is measured."
+   },
+   {
+    "termo": "Cross correlation",
+    "def": "Temporal convolution of pump and probe pulses; it sets the time resolution of the experiment."
+   },
+   {
+    "termo": "Action spectrum",
+    "def": "Intensity of a signal as a function of excitation photon energy; it reveals which absorption produces it."
+   },
+   {
+    "termo": "Surface photovoltage",
+    "def": "Change of the surface potential caused by electron-hole separation in the space charge region."
+   },
+   {
+    "termo": "Band gap renormalization",
+    "def": "Reduction of the gap by screening and interactions among many excited carriers."
+   },
+   {
+    "termo": "Self-trapped exciton",
+    "def": "A bound electron-hole pair that also distorts the lattice and becomes localized."
+   }
+  ],
+  "perguntas": [
+   "Would the 88% fraction survive an explicit calculation of the photoemission matrix elements of the polaron and of the conduction band?",
+   "Which experiment would distinguish an isolated electron polaron from a self-trapped exciton in this system?",
+   "Is the insensitivity of P to the work function enough to claim subsurface localization, given a mean free path of a few nanometres?",
+   "How much of the 52 meV shift could come from overlap with the negative signal of the defect state?",
+   "If most electrons become polarons within tens of femtoseconds, how can the photocatalytic activity of rutile and of its mixtures with anatase be explained?"
+  ]
+ }
+}

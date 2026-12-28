@@ -1,0 +1,422 @@
+{
+ "id": "10.48550/arXiv.2612.32585",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.32585",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Um adaptador leve transforma potenciais interatômicos pré-treinados em energias livres que dependem de carga, temperatura eletrônica, campo e spin, e cujas derivadas dão respostas e acoplamentos.",
+  "em_uma_frase": "Com poucos valores de cada condição no treino, um potencial de fundação passa a representar uma única energia livre diferenciável, capaz de fornecer respostas e acoplamentos que modelos separados não têm, embora a precisão das derivadas dependa de quão visível é cada resposta nas energias e forças.",
+  "numeros": [
+   {
+    "valor": "7–43 meV/Å",
+    "rotulo": "erro de força na água com 0 a 20 elétrons adicionados, treinando só em 0, 6, 10 e 16"
+   },
+   {
+    "valor": "15,0× (DFT: 14,9×)",
+    "rotulo": "queda do campo no Ti interior de lâminas de BaTiO3 entre 300 e 4.000 K"
+   },
+   {
+    "valor": "45%",
+    "rotulo": "fração da variação da entropia por elétron adicionado capturada na água (incorporação nativa do MACE: 12%)"
+   },
+   {
+    "valor": "até 8%",
+    "rotulo": "desvio das intensidades das quatro bandas principais do infravermelho da água em relação ao experimento"
+   },
+   {
+    "valor": "0,71 (medido: 0,835)",
+    "rotulo": "intensidade relativa do pico (111) do bismuto após o pulso: a queda simulada é funda demais"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Um <b>potencial interatômico aprendido por máquina</b> substitui o cálculo quântico por uma função treinada: dadas as posições e as espécies químicas, a rede devolve a energia, e o gradiente da energia dá as forças. Nos últimos anos esses modelos passaram de ajustes feitos para um único material a modelos de fundação, pré-treinados em grandes bases de cálculos de teoria do funcional da densidade (DFT) e utilizáveis em boa parte da tabela periódica. O ganho prático é grande: dinâmica molecular com qualidade próxima à da DFT, em tamanhos e tempos inacessíveis ao cálculo direto.",
+     "Essa função, porém, costuma descrever só o estado fundamental: material neutro, elétrons frios, nenhum campo. Na DFT, cada uma das outras situações tem um potencial termodinâmico bem definido. Com elétrons a uma temperatura T_el, a grandeza variacional é a <b>energia livre de Mermin</b>, F = U − T_el S, com ocupações de Fermi-Dirac. Para um isolante em campo elétrico uniforme, é a <b>entalpia elétrica</b>, F = E_KS − M·E, em que M é o dipolo da célula obtido pela fase de Berry. Com elétrons adicionados, F depende do número q de elétrons extras, e sua derivada é o potencial químico.",
+     "A termodinâmica ensina que as derivadas de um potencial desse tipo são as respostas mensuráveis. A primeira derivada em relação ao campo dá a polarização, a segunda dá a polarizabilidade; a derivada em relação à temperatura eletrônica dá a entropia, e a seguinte dá o calor específico eletrônico. Derivadas mistas dão os acoplamentos: a <b>carga efetiva de Born</b>, por exemplo, é a derivada cruzada entre posição atômica e campo. Como a ordem de derivação não importa, valem as <b>relações de Maxwell</b>, que ligam respostas aparentemente distintas.",
+     "Outro ingrediente é a <b>equivariância</b>. Redes como MACE, NequIP e Allegro carregam atributos internos que se transformam como escalares (ℓ = 0), vetores (ℓ = 1) ou tensores de ordem maior quando o sistema é girado. Qualquer mecanismo que injete uma condição externa precisa respeitar essa estrutura: uma temperatura é um escalar, enquanto um campo elétrico é um vetor polar e só pode ser somado a canais com a mesma simetria."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema atacado é a fragmentação. Já existem potenciais que aceitam carga e spin (SpookyNet, UMA, eSEN), que respondem a campos elétricos (MACE-POLAR-1, Allegro-pol, MACE-Field), que dependem da temperatura eletrônica para matéria densa e morna ou sólidos excitados por laser, e que recebem o potencial do eletrodo. Segundo os autores, porém, cada condição, ou combinação de condições, exigiu até aqui um projeto próprio, com arquitetura, dados e treinamento específicos.",
+     "A consequência mais séria não é o retrabalho, e sim a perda de física. Se um modelo F1 descreve a carga e outro F2 descreve a temperatura eletrônica, a soma dos dois tem derivada cruzada exatamente nula entre as duas condições. Nenhum acoplamento pode aparecer, por melhor que cada parte seja. Só que experimentos reais raramente variam uma coisa por vez: um pulso de laser aquece os elétrons de um material que pode estar dopado ou sob campo, e uma molécula que perde um elétron também muda de spin.",
+     "A pergunta do artigo é, então, se dá para transformar um modelo de fundação já treinado em um potencial termodinâmico F(R; c), função das posições R e de um conjunto de condições c, com um acréscimo pequeno à rede e um ajuste fino em poucos valores de cada condição. Se der, as respostas saem por diferenciação automática, sem um modelo separado de dipolo, de polarizabilidade ou de calor específico."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O primeiro motivo é a proximidade com o laboratório. Baterias recebem elétrons, memórias ferroelétricas são gravadas por campo, e experimentos de bombeio e sonda levam os elétrons a milhares de kelvin enquanto a rede ainda está fria. Um potencial que aceita essas condições como entrada permite rodar a dinâmica molecular nas condições do experimento e calcular o que ele mede: absorção no infravermelho, constante dielétrica, intensidade de picos de Bragg.",
+     "O segundo é o custo. O bloco proposto acrescenta 1,5% ao tempo por passo no MACE-MatPES e no máximo 4% nas cinco redes testadas. O ajuste fino leva cerca de 1 hora de GPU A100 para o bismuto e cerca de 100 horas para a água carregada.",
+     "O terceiro é que muitos dos rótulos necessários já são produzidos e descartados. Todo cálculo de DFT com ocupações fracionárias informa o nível de Fermi e a entropia eletrônica. O artigo mostra que usar o nível de Fermi como rótulo da derivada melhora muito o potencial químico, praticamente sem custo adicional de cálculo."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O método se chama <b>DIAL</b> (<i>Differentiable Input Adapter for Learned potentials</i>). Em cada camada de interação de uma rede equivariante, um pequeno bloco modifica a mensagem agregada que chega a cada átomo. As condições escalares (elétrons adicionados q, temperatura eletrônica T_el, multiplicidade de spin M) alimentam duas redes MLP, que produzem um fator de escala γ e um deslocamento β para cada canal escalar: o canal h vira γh + β. É a modulação linear por atributos conhecida como FiLM, levada para dentro de uma rede equivariante.",
+     "O campo elétrico recebe tratamento diferente porque é um vetor. Uma terceira MLP recebe apenas o módulo ao quadrado do campo, que é um invariante, e devolve um coeficiente β1; o bloco então soma aos canais vetoriais ímpares um termo proporcional a β1 vezes o próprio campo. Como os coeficientes são invariantes e o vetor só entra em canais da mesma simetria, a rede continua equivariante quando átomos e campo giram juntos. E como o campo só aparece por E e |E|², a energia é analítica em E = 0, o que permite calcular dipolo e polarizabilidade exatamente em campo nulo.",
+     "Duas escolhas simples se revelam decisivas. A última camada de cada MLP começa em zero, de modo que o bloco nasce como a identidade e o treinamento parte exatamente do potencial pré-treinado, ideia emprestada da ControlNet. E as entradas são escalonadas: os elétrons entram como q/N, com N o número de átomos, e a temperatura entra como k_B T_el em eV. Assim, um mesmo valor de entrada descreve o mesmo estado em células de tamanhos diferentes. Todos os pesos da rede original são treinados junto com o bloco.",
+     "O alvo do treinamento é sempre o potencial termodinâmico que a DFT define na condição imposta, com suas forças. É preciso ler com cuidado o que conta como rótulo. Nenhum modelo foi treinado em polarização, cargas de Born, polarizabilidade ou calor específico. Mas os <b>níveis de Fermi</b> são rótulos em um dos modelos de água e nos de BaTiO3 dopado, e as <b>entropias eletrônicas</b> são rótulos nos modelos de água com temperatura, no modelo conjunto de água e nos modelos de bismuto das Figs. 3a e 6d-f. Já o calor específico do bismuto da Fig. 4a vem de um modelo separado, sem rótulos de entropia.",
+     "Os dados de DFT mudam de um sistema para outro. A água carregada tem 108 moléculas por célula (324 átomos), com VASP e r2SCAN, em 0, 6, 10 e 16 elétrons adicionados, num total de 6.423 quadros. A água em campo usa CP2K e revPBE-D3 em 0, 0,10, 0,20 e 0,30 V/Å. O bismuto usa células de 16 átomos com Quantum ESPRESSO, LDA e acoplamento spin-órbita. O BaTiO3 dopado usa PBEsol; as lâminas de BaTiO3, com 207 átomos, usam CP2K e PBEsol; o PbTiO3 usa LDA. As moléculas vêm da base pública OMol25.",
+     "O cuidado com a avaliação merece destaque. Os testes da água carregada são 11 trajetórias de DFT independentes, uma para cada carga par de 0 a 20 elétrons, cada qual iniciada de uma caixa recém-fundida, e seus quadros ficam a pelo menos 1,40 Å da geometria de treino mais próxima. A tabela suplementar informa essa distância para todos os conjuntos. Ela revela também que outros testes são bem mais próximos do treino: 0,06 a 0,20 Å no bismuto e 0,015 a 0,21 Å nas lâminas de BaTiO3.",
+     "As comparações usam os mesmos dados sempre que possível. Há o modelo ajustado sem a condição; a incorporação de entrada que já existe no MACE, que recebe valores brutos e começa de pesos aleatórios; a <b>DIAL-embed</b>, versão mínima que entra uma única vez na rede, mas conserva o escalonamento e o início em zero; e a soma de modelos de condição única. Há também referências cegas à geometria, nas quais a condição só soma um termo igual para todas as configurações. Essa última comparação é a mais instrutiva, porque mostra quanto do acerto é apenas a tendência média.",
+     "Para chegar ao experimento, os modelos conduzem dinâmica molecular. Na água, as cargas de Born calculadas a cada passo dão a derivada do dipolo e, por sua autocorrelação, o espectro infravermelho, com correção quântica harmônica; as flutuações do dipolo dão a constante dielétrica. No bismuto, há dois esquemas. No primeiro, a <b>entropia eletrônica é mantida constante</b> e T_el é recalculada a cada passo, sem troca de calor com a rede. No segundo, um <b>modelo de duas temperaturas</b> liga elétrons e íons por um acoplamento elétron-fônon tomado da literatura (Arnaud e Giret), pois a energia livre não contém taxas.",
+     "A incerteza é estimada com três modelos por configuração, treinados com sementes diferentes; pontos são médias e barras cobrem o intervalo entre o menor e o maior. É um procedimento útil, embora três sementes meçam a variabilidade do treinamento e não o erro sistemático da DFT. Algumas configurações têm um único modelo: as de MACE-OFF23 e NequIP na comparação entre redes e o DIAL condicionado só à carga na OMol25."
+    ],
+    "itens": [
+     {
+      "nome": "Bloco DIAL",
+      "detalhe": "MLPs escalares com camada oculta de largura 128 e ativação SiLU; MLP do campo com largura 64; escala do campo E0 = 1 V/Å; última camada iniciada em zero."
+     },
+     {
+      "nome": "Tamanho",
+      "detalhe": "100.096 parâmetros somados aos 655.534 do modelo de água (15,3%). O texto também cita 1,1%, mas em relação aos 9,06 milhões do modelo MACE-MatPES completo."
+     },
+     {
+      "nome": "Redes testadas",
+      "detalhe": "MACE-MatPES e MACE-OFF (pré-treinadas); MACE, NequIP e Allegro (treinadas do zero). No Allegro, que não troca mensagens, o bloco atua nos atributos de pares."
+     },
+     {
+      "nome": "Treinamento",
+      "detalhe": "Adam com AMSGrad, lotes de 2 quadros, 250 épocas; taxa de aprendizado 0,01 por 150 épocas e depois 0,001; pesos 1 (energia) e 100 (força), com peso de energia 1.000 na segunda etapa."
+     },
+     {
+      "nome": "Alcance do modelo",
+      "detalhe": "Raio de corte de 6,0 Å e campo receptivo de 12 Å no MACE-MatPES; não há eletrostática explícita de longo alcance."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho dá continuidade a um pré-print anterior de mesma autoria, chamado EquiFiLM, que condicionava potenciais equivariantes à carga e cujas trajetórias de água são reutilizadas aqui. O avanço está em generalizar: outras condições escalares, uma condição vetorial, pares de condições no mesmo modelo e, sobretudo, a leitura do resultado como potencial termodinâmico cujas derivadas têm significado físico.",
+     "As comparações diretas ajudam a calibrar o ganho. Contra o Allegro-pol, treinado do zero nas mesmas energias e forças, o DIAL é claramente melhor; mas o Allegro-pol pode receber rótulos de polarização que aqui não foram usados, tem 0,24 milhão de parâmetros e não tem pré-treinamento. Contra o <b>MACE-Field</b>, acoplamento de campo feito sob medida para o mesmo modelo de fundação, há empate em forças e energias. Ou seja, para o campo isolado, a vantagem do DIAL é de generalidade, não de precisão.",
+     "Para carga, o competidor é o MACE-POLAR-1M, com 15 milhões de parâmetros e eletrostática de longo alcance, pré-treinado em moléculas carregadas. Depois do mesmo ajuste fino, seu erro de força fica entre 0,54 e 1,2 vez o do DIAL, a 2,9 vezes o custo por passo. Portanto o modelo maior chega a errar cerca de metade em algumas cargas. O argumento do DIAL aqui é de custo e de ter aprendido a carga com cerca de seis mil quadros, partindo de um modelo pré-treinado só em materiais neutros."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Carga na água.</b> Treinado em quatro cargas, o DIAL mantém o erro de força entre 7 e 43 meV/Å e o de energia entre 0,04 e 1,1 meV por átomo em todas as cargas pares de 0 a 20 elétrons, incluindo 18 e 20, fora do intervalo de treino. O mesmo modelo sem a condição erra de 2,0 a 5,7 vezes mais em força e de 1,9 a 20 vezes mais em energia nas cargas não treinadas. O ganho se repete nas cinco redes: o erro mediano cai de 1,6 a 4,1 vezes em força e de 7,5 a 22 vezes em energia.",
+     "<b>Ferroeletricidade do BaTiO3 dopado.</b> Elétrons adicionados blindam a interação dipolar que sustenta o deslocamento do Ti. O modelo acompanha a queda das diferenças de energia entre as estruturas cúbica, tetragonal e ortorrômbica e a romboédrica, com erro de até 0,9 meV por fórmula unitária em qualquer densidade. Sem dopagem, dá 17,6, 8,1 e 3,2 meV, contra 18,2, 9,0 e 3,6 na DFT. E prevê, como a DFT, que o Ti volta ao centro da gaiola de oxigênio entre 0,08 e 0,10 elétron por fórmula unitária. É o colapso da polarização anunciado no resumo.",
+     "<b>Temperatura eletrônica.</b> No bismuto, com oito temperaturas de treino, o erro de energia fica entre 0,23 e 0,41 meV por átomo de 300 a 12.000 K. Fora desse intervalo a história muda, e o texto principal não comenta: na Fig. 3a, os pontos extrapolados sobem rapidamente e o erro chega à ordem de dezenas de meV por átomo em 15.000 K. Na água, a extrapolação a 17.000 K citada no texto tem erro de 1,3 meV por átomo, contra 0,09 a 0,39 até 15.000 K.",
+     "<b>Respostas como derivadas.</b> O calor específico eletrônico do bismuto, obtido só de energias e forças, difere da DFT em 2,8% em média entre 1.500 e 6.000 K. Os próprios autores avisam que um ajuste que ignora a geometria acerta essa média igualmente bem; o teste real é a variação entre células, e nele o modelo erra de 0,004 a 0,014 k_B por átomo, contra 0,024 a 0,036 da média. Na água em campo, a polarizabilidade média é 11,6 contra 11,5 eÅ²/V, enquanto a do Allegro-pol sai de 16 a 25% alta.",
+     "<b>Onde só energia e força não bastam.</b> O potencial químico da água é o contraexemplo mais claro. Treinado apenas com energias e forças em quatro cargas, o modelo erra μ em 209 meV, pior que a referência trivial de usar o nível de Fermi médio de cada carga e célula (109 meV), e recupera apenas 0,42 da inclinação Δμ/Δq. Com níveis de Fermi como rótulos e treino em todas as cargas de 2 a 20 elétrons, o erro cai para 68 meV e a inclinação chega a 0,88 da DFT. O suplemento separa os dois efeitos: as mesmas energias extras sem rótulos já levam a inclinação a 0,58 a 0,64, e os rótulos a elevam para 0,86 a 0,91.",
+     "<b>Acoplamento carga e temperatura.</b> Na água, a entropia carregada por cada elétron adicionado varia, na DFT, de −3,4 a +2,0 k_B conforme a carga e a geometria. O modelo conjunto acompanha essa variação com correlação de Pearson entre 0,80 e 0,85 em 48 passos de carga, e suas energias são de 2 a 10 vezes mais próximas da DFT que as da soma de dois modelos. A correlação, porém, conta só parte da história: a fração da variação efetivamente capturada é de 45%, contra 12% da incorporação nativa do MACE. O modelo conjunto existe onde a soma dá zero, mas ainda está longe de ser quantitativo.",
+     "<b>Acoplamento campo e temperatura.</b> É o resultado mais convincente do conjunto. Em lâminas de BaTiO3, portadores excitados através do gap blindam o campo aplicado. A fração do campo que chega ao Ti interior cai 15,0 vezes entre 300 e 4.000 K no DIAL e 14,9 vezes na DFT, enquanto o Ti da superfície mantém mais da metade do seu campo. Em oito lâminas de trajetórias independentes, a queda é de 13,7 vezes contra 12,8. Um modelo só de campo somado a um só de temperatura manteria o valor fixo em qualquer T_el.",
+     "<b>Carga e spin em moléculas.</b> Na OMol25, o modelo condicionado às duas variáveis prevê a energia de ionização vertical de moléculas não vistas com erro médio absoluto de 0,68 eV em 134 passos de carga, contra 1,57 eV da incorporação nativa do MACE e 2,11 eV do DIAL só com carga. O avanço relativo é nítido; em termos absolutos, 0,68 eV ainda é um erro grande para previsões químicas.",
+     "<b>Água contra o experimento.</b> As intensidades das quatro bandas principais do infravermelho ficam a até 8% do valor medido; com uma carga fixa por elemento, a banda de flexão sai 3,4 vezes intensa demais e a de estiramento cai a 0,46 do valor medido. A constante dielétrica é 75,4 em 300 K, contra 77,7 medida, e fica a até 6% entre 280 e 370 K. A inclinação relativa com a temperatura, (−5,14 ± 0,22) × 10⁻³ K⁻¹, é mais acentuada que a experimental, −4,59 × 10⁻³ K⁻¹. O Raman é o ponto fraco: abaixo de 2.000 cm⁻¹ as bandas saem de 2,1 a 4,8 vezes intensas demais.",
+     "<b>Bismuto após o pulso de laser.</b> As frequências medidas do modo A1g ficam mais próximas do caminho de entropia constante do que do caminho de T_el fixa, o que favorece a imagem de elétrons termalizados que não trocam calor com a rede durante uma oscilação. A dinâmica reproduz o início da queda do pico (111), mas a oscilação é lenta demais (2,4 contra 2,8 THz) e a queda é funda demais: a intensidade vai a 0,71, contra 0,835 medida. Como os níveis quase estáticos do DIAL e da DFT coincidem (0,779 e 0,778), os autores atribuem parte do desvio à própria DFT de referência."
+    ],
+    "itens": [
+     {
+      "nome": "Poucos dados bastam para energia e força",
+      "detalhe": "Com um décimo dos quadros de água, o erro nas cargas não treinadas é 26 meV/Å e 0,8 meV por átomo, contra 87 e 6,8 do modelo sem condição treinado com todos os quadros."
+     },
+     {
+      "nome": "Para derivadas, importa o número de condições",
+      "detalhe": "Na água carregada, o erro do nível de Fermi depende de quantas cargas foram treinadas, e não de quantos quadros (Extended Data Fig. 3)."
+     },
+     {
+      "nome": "Cargas de Born",
+      "detalhe": "Erro de 0,02 a 0,05 e por elemento na água e no PbTiO3, duas a três vezes menor que o do Allegro-pol e seis a dez vezes menor que o de cargas fixas (Fig. 5a)."
+     },
+     {
+      "nome": "Escala e início em zero explicam muito",
+      "detalhe": "A DIAL-embed, sem bloco por camada, captura 51% da entropia por elétron na água (DIAL: 45%) e erra 0,72 eV na ionização (DIAL: 0,68 eV)."
+     },
+     {
+      "nome": "O bloco em cada camada compensa na temperatura",
+      "detalhe": "No calor específico do bismuto a 7.500 K, fora do treino, a DIAL-embed erra de 43 a 80%, e o DIAL, de 4,5 a 10%."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O artigo sustenta bem sua tese central: um adaptador pequeno, inserido em um potencial pré-treinado e ajustado em poucos valores de carga, temperatura eletrônica, campo ou spin, produz uma energia livre única, suave e diferenciável. Dentro do intervalo de treino, e em alguns casos um pouco além dele, energias e forças acompanham a DFT com erro muito menor que o do mesmo modelo sem a condição.",
+     "As derivadas formam um quadro mais graduado. Cargas de Born, dipolo, polarizabilidade média e calor específico eletrônico saem com boa qualidade sem rótulos próprios. O potencial químico e sua inclinação só ficam aceitáveis com rótulos de nível de Fermi. O acoplamento entre carga e temperatura é capturado em parte, e a derivada da polarizabilidade que governa o Raman de baixa frequência não é bem resolvida.",
+     "Os autores oferecem uma regra simples que organiza esses casos: uma resposta sem rótulo é aprendida pelo rastro que deixa nas energias e forças, e se perde quando esse rastro é menor que o erro do modelo. Essa talvez seja a lição mais transferível do trabalho, pois permite estimar de antemão, com alguns cálculos de DFT, se uma dada resposta precisará de rótulos."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>O resumo é mais otimista que o texto.</b> Ele afirma que o DIAL captura a dinâmica de difração ultrarrápida do bismuto. O corpo do artigo mostra acerto do início do movimento e do nível quase estático da DFT, mas frequência cerca de 15% baixa e queda da intensidade (111) bem maior que a medida. No segundo experimento, o do pico (22̄0), a fração de energia absorvida é um parâmetro da comparação: a estimativa pelas constantes ópticas é 0,36, enquanto a concordância exige entre 0,57 e 0,73. O valor de cerca de 0,7 que apoia essa faixa foi inferido das mesmas intensidades de difração, de modo que não é uma confirmação independente.",
+     "<b>“Só energias e forças” pede uma nota de rodapé.</b> A frase vale para polarizabilidade e calor específico, mas o rótulo de energia em campo é a entalpia elétrica, que já contém o termo −M·E com o dipolo de Berry. A informação de polarização, portanto, está embutida nas energias, ainda que não seja rótulo separado; esta é uma leitura nossa, não uma ressalva do artigo. Além disso, vários resultados de destaque usam rótulos de derivada: níveis de Fermi no BaTiO3 dopado e entropias no bismuto da Fig. 6.",
+     "<b>Extrapolação.</b> O termo é usado para pontos pouco além do intervalo treinado: até 20 elétrons para treino até 16, 0,40 V/Å para treino até 0,30. A Fig. 3a mostra que, no bismuto, afastar-se para além de 12.000 K faz o erro crescer depressa. Na água, os Métodos dizem que as geometrias de teste foram calculadas até 20.000 K, mas as figuras e os números param em 17.000 K, sem explicação. E, no teste a 0,40 V/Å, 10 geometrias de treino vieram de um trecho anterior da mesma trajetória, o que o torna menos independente do que parece.",
+     "<b>Seleção e independência dos testes.</b> A concordância de 15,0 contra 14,9 vezes nas lâminas é uma média de três lâminas, escolhidas entre quatro por um critério de resposta na própria DFT, e elas são os últimos instantâneos das trajetórias que forneceram o treino. O critério é declarado e as doze lâminas adicionais do suplemento reforçam o resultado, mas o número 13,7 contra 12,8 é o mais representativo. Da mesma forma, as 62 geometrias do teste de potencial químico são quadros de treino recalculados: o que ficou de fora foram os rótulos, não as estruturas.",
+     "<b>Consistência não é exatidão.</b> As relações de Maxwell valem de modo exato dentro do modelo, mas isso não garante as duas faces do mesmo acoplamento. O suplemento mostra que o DIAL captura 45% da entropia por elétron, mas só 29% do deslocamento do nível de Fermi com a temperatura, seu parceiro de Maxwell; na DIAL-embed, os valores são 51% e 8%. Não há contradição, pois as duas grandezas são lidas por diferenças finitas distintas, mas o contraste mostra quanto a derivada cruzada ainda é incerta.",
+     "<b>Alcance físico.</b> F descreve elétrons em equilíbrio, com núcleos fixos e condições uniformes na célula; não há taxas nem elétrons fora do equilíbrio térmico. O modelo herda os erros do funcional, que muda de sistema para sistema. Também não há eletrostática explícita de longo alcance, o que pede cautela em interfaces e sistemas muito polares maiores que as células testadas. Por fim, o resumo fala em qualquer número de condições, mas o artigo demonstra no máximo duas ao mesmo tempo."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem usa potenciais de fundação, a implicação imediata é que uma condição externa pode ser acrescentada sem recomeçar do zero. A receita é acessível: calcular DFT em alguns valores da condição, escalonar a entrada, iniciar o adaptador em zero e treinar tudo junto. O resultado da DIAL-embed sugere começar pela versão mais simples quando a condição é apenas carga, e reservar o bloco completo para temperatura eletrônica e campo.",
+     "Para quem gera bases de dados, a mensagem é guardar mais do que energia e força. Níveis de Fermi e entropias já são calculados e servem de rótulo para derivadas. Os autores propõem recalcular as bases atuais em alguns valores de cada condição e pré-treinar um potencial termodinâmico de fundação, uma única energia livre de átomos e condições para toda a química. É uma proposta, não um resultado, e o custo desse recálculo não é estimado.",
+     "Como prática de validação, vale adotar três hábitos do artigo: comparar com referências cegas à geometria, informar a distância entre teste e treino e separar o efeito do rótulo do efeito de ter mais dados. Eles tornam visível a diferença entre um modelo que aprendeu a física e outro que aprendeu a média. O código é público, mas modelos e dados o são só em parte: os modelos listados são os de água com carga e com campo, o que ainda não cobre bismuto nem BaTiO3."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Potencial termodinâmico",
+    "def": "Função de estado cujas derivadas em relação às variáveis de controle dão as respostas do sistema."
+   },
+   {
+    "termo": "Energia livre de Mermin",
+    "def": "Extensão da DFT a elétrons com temperatura finita: F = U − T_el S."
+   },
+   {
+    "termo": "Entalpia elétrica",
+    "def": "Energia de um isolante em campo elétrico, com o termo −M·E do dipolo da célula."
+   },
+   {
+    "termo": "Carga efetiva de Born",
+    "def": "Força sobre um átomo por unidade de campo; também a variação do dipolo quando ele se desloca."
+   },
+   {
+    "termo": "Relação de Maxwell",
+    "def": "Igualdade entre derivadas cruzadas de um mesmo potencial, como ∂S/∂q = −∂μ/∂T_el."
+   },
+   {
+    "termo": "Modo A1g",
+    "def": "Vibração coerente do bismuto ao longo da distorção de Peierls, excitada pelo pulso de laser."
+   },
+   {
+    "termo": "Modelo de duas temperaturas",
+    "def": "Descrição em que elétrons e rede têm temperaturas próprias e trocam energia a uma taxa dada."
+   }
+  ],
+  "perguntas": [
+   "Capturar 45% da variação de uma derivada cruzada já justifica usar o modelo conjunto em previsões, ou apenas em tendências qualitativas?",
+   "No bismuto, que experimento ou cálculo separaria o erro do funcional LDA do erro das hipóteses de entropia constante e de perfil de deposição fixo?",
+   "A falta de eletrostática explícita de longo alcance limita o uso em interfaces eletroquímicas e em filmes mais espessos que as lâminas testadas?",
+   "Que combinação de três condições seria o teste mais exigente da afirmação de que o método aceita qualquer número delas?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A light adapter turns pretrained interatomic potentials into free energies that depend on charge, electronic temperature, field and spin, whose derivatives give responses and couplings.",
+  "em_uma_frase": "With only a few values of each condition in training, a foundation potential comes to represent a single differentiable free energy, able to supply responses and couplings that separate models lack, although the accuracy of the derivatives depends on how visible each response is in the energies and forces.",
+  "numeros": [
+   {
+    "valor": "7–43 meV/Å",
+    "rotulo": "force error in water with 0 to 20 added electrons, training only at 0, 6, 10 and 16"
+   },
+   {
+    "valor": "15.0× (DFT: 14.9×)",
+    "rotulo": "drop of the field at interior Ti in BaTiO3 slabs between 300 and 4,000 K"
+   },
+   {
+    "valor": "45%",
+    "rotulo": "fraction of the variation in entropy per added electron captured in water (MACE's native embedding: 12%)"
+   },
+   {
+    "valor": "within 8%",
+    "rotulo": "deviation of the four main infrared band intensities of water from experiment"
+   },
+   {
+    "valor": "0.71 (measured: 0.835)",
+    "rotulo": "relative intensity of the bismuth (111) peak after the pulse: the simulated drop is too deep"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "A <b>machine-learned interatomic potential</b> replaces the quantum calculation with a trained function: given positions and chemical species, the network returns the energy, and the gradient of the energy gives the forces. In recent years these models have moved from fits made for a single material to foundation models, pretrained on large databases of density functional theory (DFT) calculations and usable across much of the periodic table. The practical gain is large: molecular dynamics of near-DFT quality at sizes and times that direct calculation cannot reach.",
+     "This function, however, usually describes only the ground state: neutral material, cold electrons, no field. In DFT, each of the other situations has a well-defined thermodynamic potential. With electrons at a temperature T_el, the variational quantity is the <b>Mermin free energy</b>, F = U − T_el S, with Fermi-Dirac occupations. For an insulator in a uniform electric field, it is the <b>electric enthalpy</b>, F = E_KS − M·E, where M is the cell dipole obtained from the Berry phase. With added electrons, F depends on the number q of extra electrons, and its derivative is the chemical potential.",
+     "Thermodynamics teaches that the derivatives of such a potential are the measurable responses. The first derivative with respect to the field gives the polarization and the second gives the polarizability; the derivative with respect to electronic temperature gives the entropy, and the next one gives the electronic heat capacity. Mixed derivatives give the couplings: the <b>Born effective charge</b>, for example, is the cross-derivative between atomic position and field. Because the order of differentiation does not matter, the <b>Maxwell relations</b> hold and link responses that look unrelated.",
+     "Another ingredient is <b>equivariance</b>. Networks such as MACE, NequIP and Allegro carry internal features that transform as scalars (ℓ = 0), vectors (ℓ = 1) or higher-order tensors when the system is rotated. Any mechanism that injects an external condition must respect this structure: a temperature is a scalar, whereas an electric field is a polar vector and can only be added to channels of the same symmetry."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The problem addressed is fragmentation. There are already potentials that accept charge and spin (SpookyNet, UMA, eSEN), that respond to electric fields (MACE-POLAR-1, Allegro-pol, MACE-Field), that depend on electronic temperature for warm dense matter or laser-excited solids, and that take the electrode potential as input. According to the authors, however, each condition, or combination of conditions, has so far needed its own design, with specific architecture, data and training.",
+     "The most serious consequence is not duplicated work but lost physics. If one model F1 describes charge and another F2 describes electronic temperature, the sum of the two has an exactly zero cross-derivative between the two conditions. No coupling can appear, however good each part is. Yet real experiments rarely vary one thing at a time: a laser pulse heats the electrons of a material that may be doped or under a field, and a molecule that loses an electron also changes its spin.",
+     "The paper's question, then, is whether an already trained foundation model can be turned into a thermodynamic potential F(R; c), a function of positions R and a set of conditions c, with a small addition to the network and fine-tuning at a few values of each condition. If so, the responses follow by automatic differentiation, with no separate model for the dipole, the polarizability or the heat capacity."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The first reason is proximity to the laboratory. Batteries receive electrons, ferroelectric memories are written by a field, and pump-probe experiments drive electrons to thousands of kelvin while the lattice is still cold. A potential that takes these conditions as inputs allows molecular dynamics to run under the conditions of the experiment and to compute what it measures: infrared absorption, dielectric constant, Bragg peak intensities.",
+     "The second is cost. The proposed block adds 1.5% to the time per step on MACE-MatPES and at most 4% on the five networks tested. Fine-tuning takes about 1 A100 GPU-hour for bismuth and about 100 for charged water.",
+     "The third is that many of the labels needed are already produced and thrown away. Every DFT calculation with fractional occupations reports the Fermi level and the electronic entropy. The paper shows that using the Fermi level as a label for the derivative greatly improves the chemical potential, at practically no additional computational cost."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The method is called <b>DIAL</b> (Differentiable Input Adapter for Learned potentials). In each interaction layer of an equivariant network, a small block modifies the aggregated message reaching each atom. The scalar conditions (added electrons q, electronic temperature T_el, spin multiplicity M) feed two MLPs, which produce a scale factor γ and a shift β for every scalar channel: channel h becomes γh + β. This is the feature-wise linear modulation known as FiLM, brought inside an equivariant network.",
+     "The electric field is treated differently because it is a vector. A third MLP receives only the squared magnitude of the field, which is an invariant, and returns a coefficient β1; the block then adds to the odd-parity vector channels a term proportional to β1 times the field itself. Because the coefficients are invariant and the vector enters only channels of the same symmetry, the network remains equivariant when atoms and field rotate together. And because the field appears only through E and |E|², the energy is analytic at E = 0, which allows the dipole and polarizability to be computed exactly at zero field.",
+     "Two simple choices prove decisive. The last layer of each MLP starts at zero, so the block is born as the identity and training starts exactly from the pretrained potential, an idea borrowed from ControlNet. And the inputs are scaled: electrons enter as q/N, with N the number of atoms, and temperature enters as k_B T_el in eV. One input value therefore describes the same state in cells of different size. All weights of the original network are trained together with the block.",
+     "The training target is always the thermodynamic potential that DFT defines under the imposed condition, with its forces. What counts as a label must be read carefully. No model was trained on polarization, Born charges, polarizability or heat capacity. But <b>Fermi levels</b> are labels in one of the water models and in those of doped BaTiO3, and <b>electronic entropies</b> are labels in the water temperature models, in the joint water model and in the bismuth models of Figs. 3a and 6d-f. The bismuth heat capacity of Fig. 4a, in turn, comes from a separate model without entropy labels.",
+     "The DFT data change from one system to another. Charged water has 108 molecules per cell (324 atoms), with VASP and r2SCAN, at 0, 6, 10 and 16 added electrons, for a total of 6,423 frames. Water in a field uses CP2K and revPBE-D3 at 0, 0.10, 0.20 and 0.30 V/Å. Bismuth uses 16-atom cells with Quantum ESPRESSO, LDA and spin-orbit coupling. Doped BaTiO3 uses PBEsol; the BaTiO3 slabs, with 207 atoms, use CP2K and PBEsol; PbTiO3 uses LDA. The molecules come from the public OMol25 data set.",
+     "The care taken with evaluation deserves mention. The charged-water tests are 11 independent DFT trajectories, one for each even charge from 0 to 20 electrons, each started from a freshly melted box, and their frames lie at least 1.40 Å from the nearest training geometry. The supplementary table reports this distance for all sets. It also reveals that other tests are much closer to training: 0.06 to 0.20 Å in bismuth and 0.015 to 0.21 Å in the BaTiO3 slabs.",
+     "Comparisons use the same data whenever possible. There is the model fine-tuned without the condition; the input embedding that already exists in MACE, which takes raw values and starts from random weights; <b>DIAL-embed</b>, a minimal version that enters the network only once but keeps the scaling and the zero start; and the sum of single-condition models. There are also geometry-blind baselines, in which the condition only adds a term that is the same for every configuration. This last comparison is the most instructive, because it shows how much of the agreement is just the average trend.",
+     "To reach experiment, the models drive molecular dynamics. In water, the Born charges computed at every step give the derivative of the dipole and, through its autocorrelation, the infrared spectrum, with a harmonic quantum correction; dipole fluctuations give the dielectric constant. In bismuth there are two schemes. In the first, the <b>electronic entropy is held constant</b> and T_el is recomputed at each step, with no heat exchange with the lattice. In the second, a <b>two-temperature model</b> links electrons and ions through an electron-phonon coupling taken from the literature (Arnaud and Giret), since the free energy contains no rates.",
+     "Uncertainty is estimated with three models per configuration, trained with different seeds; points are means and bars span the range from lowest to highest. This is a useful procedure, although three seeds measure training variability and not the systematic error of DFT. Some configurations have a single model: those of MACE-OFF23 and NequIP in the comparison across networks, and the DIAL model conditioned on charge alone on OMol25."
+    ],
+    "itens": [
+     {
+      "nome": "DIAL block",
+      "detalhe": "Scalar MLPs with one hidden layer of width 128 and SiLU activation; field MLP of width 64; field scale E0 = 1 V/Å; last layer initialized to zero."
+     },
+     {
+      "nome": "Size",
+      "detalhe": "100,096 parameters added to the 655,534 of the water model (15.3%). The text also quotes 1.1%, but relative to the 9.06 million of the full MACE-MatPES checkpoint."
+     },
+     {
+      "nome": "Networks tested",
+      "detalhe": "MACE-MatPES and MACE-OFF (pretrained); MACE, NequIP and Allegro (trained from scratch). In Allegro, which has no message passing, the block acts on pair features."
+     },
+     {
+      "nome": "Training",
+      "detalhe": "Adam with AMSGrad, batches of 2 frames, 250 epochs; learning rate 0.01 for 150 epochs and then 0.001; weights 1 (energy) and 100 (force), with energy weight 1,000 in the second stage."
+     },
+     {
+      "nome": "Model range",
+      "detalhe": "Cutoff of 6.0 Å and receptive field of 12 Å on MACE-MatPES; there is no explicit long-range electrostatics."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work continues an earlier preprint by the same authors, called EquiFiLM, which conditioned equivariant potentials on charge and whose water trajectories are reused here. The advance lies in generalizing: other scalar conditions, a vector condition, pairs of conditions in the same model and, above all, the reading of the result as a thermodynamic potential whose derivatives have physical meaning.",
+     "Direct comparisons help calibrate the gain. Against Allegro-pol, trained from scratch on the same energies and forces, DIAL is clearly better; but Allegro-pol can take polarization labels that were not used here, has 0.24 million parameters and has no pretraining. Against <b>MACE-Field</b>, a field coupling purpose-built on the same foundation model, forces and energies are tied. In other words, for the field alone, DIAL's advantage is generality, not accuracy.",
+     "For charge, the competitor is MACE-POLAR-1M, with 15 million parameters and long-range electrostatics, pretrained on charged molecules. After the same fine-tuning, its force error lies between 0.54 and 1.2 times DIAL's, at 2.9 times the cost per step. The larger model therefore errs by about half as much at some charges. DIAL's argument here is cost, and having learned charge from about six thousand frames, starting from a model pretrained only on neutral materials."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>Charge in water.</b> Trained at four charges, DIAL keeps the force error between 7 and 43 meV/Å and the energy error between 0.04 and 1.1 meV per atom at all even charges from 0 to 20 electrons, including 18 and 20, outside the training range. The same model without the condition errs by 2.0 to 5.7 times more in force and 1.9 to 20 times more in energy at the untrained charges. The gain is repeated on all five networks: the median error falls 1.6 to 4.1-fold in force and 7.5 to 22-fold in energy.",
+     "<b>Ferroelectricity of doped BaTiO3.</b> Added electrons screen the dipolar interaction that sustains the Ti displacement. The model follows the drop in the energy differences between the cubic, tetragonal and orthorhombic structures and the rhombohedral one, with an error of up to 0.9 meV per formula unit at any density. Without doping it gives 17.6, 8.1 and 3.2 meV, against 18.2, 9.0 and 3.6 in DFT. And it predicts, as DFT does, that Ti returns to the centre of the oxygen cage between 0.08 and 0.10 electrons per formula unit. This is the polarization collapse announced in the abstract.",
+     "<b>Electronic temperature.</b> In bismuth, with eight training temperatures, the energy error stays between 0.23 and 0.41 meV per atom from 300 to 12,000 K. Outside this range the story changes, and the main text does not comment on it: in Fig. 3a the extrapolated points rise quickly and the error reaches the order of tens of meV per atom at 15,000 K. In water, the 17,000 K extrapolation quoted in the text has an error of 1.3 meV per atom, against 0.09 to 0.39 up to 15,000 K.",
+     "<b>Responses as derivatives.</b> The electronic heat capacity of bismuth, obtained from energies and forces only, differs from DFT by 2.8% on average between 1,500 and 6,000 K. The authors themselves warn that a fit ignoring the geometry matches this average equally well; the real test is the variation between cells, and there the model errs by 0.004 to 0.014 k_B per atom, against 0.024 to 0.036 for the mean. In water under a field, the mean polarizability is 11.6 against 11.5 eÅ²/V, while that of Allegro-pol comes out 16 to 25% high.",
+     "<b>Where energy and force alone are not enough.</b> The chemical potential of water is the clearest counterexample. Trained only on energies and forces at four charges, the model misses μ by 209 meV, worse than the trivial baseline of using the mean Fermi level of each charge and cell (109 meV), and recovers only 0.42 of the slope Δμ/Δq. With Fermi levels as labels and training at every charge from 2 to 20 electrons, the error drops to 68 meV and the slope reaches 0.88 of DFT. The supplement separates the two effects: the same extra energies without labels already bring the slope to 0.58 to 0.64, and the labels raise it to 0.86 to 0.91.",
+     "<b>Charge-temperature coupling.</b> In water, the entropy carried by each added electron ranges, in DFT, from −3.4 to +2.0 k_B depending on charge and geometry. The joint model follows this variation with a Pearson correlation between 0.80 and 0.85 over 48 charge steps, and its energies are 2 to 10 times closer to DFT than those of the sum of two models. The correlation, however, tells only part of the story: the fraction of the variation actually captured is 45%, against 12% for MACE's native embedding. The joint model gives an answer where the sum gives zero, but it is still far from quantitative.",
+     "<b>Field-temperature coupling.</b> This is the most convincing result of the set. In BaTiO3 slabs, carriers excited across the gap screen the applied field. The fraction of the field reaching interior Ti falls 15.0-fold between 300 and 4,000 K in DIAL and 14.9-fold in DFT, while surface Ti keeps more than half of its field. On eight slabs from independent trajectories, the drop is 13.7-fold against 12.8. A field-only model added to a temperature-only model would keep the value fixed at any T_el.",
+     "<b>Charge and spin in molecules.</b> On OMol25, the model conditioned on both variables predicts the vertical ionization energy of unseen molecules with a mean absolute error of 0.68 eV over 134 charge steps, against 1.57 eV for MACE's native embedding and 2.11 eV for DIAL with charge alone. The relative advance is clear; in absolute terms, 0.68 eV is still a large error for chemical predictions.",
+     "<b>Water against experiment.</b> The intensities of the four main infrared bands lie within 8% of the measured values; with one fixed charge per element, the bend band comes out 3.4 times too intense and the stretch band falls to 0.46 of the measured value. The dielectric constant is 75.4 at 300 K, against 77.7 measured, and stays within 6% between 280 and 370 K. The relative slope with temperature, (−5.14 ± 0.22) × 10⁻³ K⁻¹, is steeper than the experimental one, −4.59 × 10⁻³ K⁻¹. Raman is the weak point: below 2,000 cm⁻¹ the bands come out 2.1 to 4.8 times too intense.",
+     "<b>Bismuth after the laser pulse.</b> The measured frequencies of the A1g mode lie closer to the constant-entropy path than to the fixed-T_el path, which favours the picture of thermalized electrons that exchange no heat with the lattice during an oscillation. The dynamics reproduces the onset of the drop of the (111) peak, but the oscillation is too slow (2.4 against 2.8 THz) and the drop too deep: the intensity goes to 0.71, against 0.835 measured. Because the quasi-static levels of DIAL and DFT coincide (0.779 and 0.778), the authors attribute part of the deviation to the reference DFT itself."
+    ],
+    "itens": [
+     {
+      "nome": "Little data is enough for energy and force",
+      "detalhe": "With a tenth of the water frames, the error at untrained charges is 26 meV/Å and 0.8 meV per atom, against 87 and 6.8 for the model without the condition trained on all frames."
+     },
+     {
+      "nome": "For derivatives, the number of conditions matters",
+      "detalhe": "In charged water, the Fermi-level error depends on how many charges were trained, not on how many frames (Extended Data Fig. 3)."
+     },
+     {
+      "nome": "Born charges",
+      "detalhe": "Error of 0.02 to 0.05 e per element in water and PbTiO3, two to three times smaller than Allegro-pol and six to ten times smaller than fixed charges (Fig. 5a)."
+     },
+     {
+      "nome": "Scaling and zero start explain a lot",
+      "detalhe": "DIAL-embed, without a block in every layer, captures 51% of the entropy per electron in water (DIAL: 45%) and errs by 0.72 eV on ionization (DIAL: 0.68 eV)."
+     },
+     {
+      "nome": "The block in every layer pays off for temperature",
+      "detalhe": "On the heat capacity of bismuth at 7,500 K, outside training, DIAL-embed errs by 43 to 80% and DIAL by 4.5 to 10%."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The paper supports its central thesis well: a small adapter, inserted into a pretrained potential and fine-tuned at a few values of charge, electronic temperature, field or spin, yields a single, smooth and differentiable free energy. Within the training range, and in some cases a little beyond it, energies and forces follow DFT with an error much smaller than that of the same model without the condition.",
+     "The derivatives form a more graded picture. Born charges, dipole, mean polarizability and electronic heat capacity come out with good quality without labels of their own. The chemical potential and its slope become acceptable only with Fermi-level labels. The coupling between charge and temperature is partly captured, and the polarizability derivative that governs low-frequency Raman is not well resolved.",
+     "The authors offer a simple rule that organizes these cases: a response without a label is learned through the trace it leaves in energies and forces, and is lost when that trace is smaller than the model's error. This may be the most transferable lesson of the work, because it allows one to estimate in advance, with a few DFT calculations, whether a given response will need labels."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>The abstract is more optimistic than the text.</b> It states that DIAL captures the ultrafast diffraction dynamics of bismuth. The body of the paper shows agreement for the onset of the motion and for the quasi-static DFT level, but a frequency about 15% low and a drop of the (111) intensity much larger than measured. In the second experiment, that of the (22̄0) peak, the absorbed energy fraction is a parameter of the comparison: the estimate from optical constants is 0.36, whereas agreement requires between 0.57 and 0.73. The value of about 0.7 that supports this range was inferred from the same diffraction intensities, so it is not an independent confirmation.",
+     "<b>“Energies and forces alone” calls for a footnote.</b> The phrase holds for polarizability and heat capacity, but the energy label in a field is the electric enthalpy, which already contains the −M·E term with the Berry dipole. Polarization information is therefore embedded in the energies, even though it is not a separate label; this is our reading, not a caveat made in the paper. In addition, several headline results use derivative labels: Fermi levels in doped BaTiO3 and entropies in the bismuth of Fig. 6.",
+     "<b>Extrapolation.</b> The term is used for points slightly beyond the trained range: up to 20 electrons for training up to 16, 0.40 V/Å for training up to 0.30. Fig. 3a shows that, in bismuth, moving further beyond 12,000 K makes the error grow fast. In water, the Methods say the test geometries were computed up to 20,000 K, but the figures and numbers stop at 17,000 K, without explanation. And in the 0.40 V/Å test, 10 training geometries came from an earlier stretch of the same trajectory, which makes it less independent than it looks.",
+     "<b>Test selection and independence.</b> The 15.0 against 14.9-fold agreement in the slabs is an average over three slabs, chosen among four by a criterion on the DFT response itself, and they are the last snapshots of the trajectories that supplied the training data. The criterion is stated and the twelve additional slabs in the supplement strengthen the result, but 13.7 against 12.8 is the more representative number. Likewise, the 62 geometries of the chemical-potential test are recomputed training frames: what was held out were the labels, not the structures.",
+     "<b>Consistency is not accuracy.</b> The Maxwell relations hold exactly within the model, but this does not guarantee both faces of the same coupling. The supplement shows that DIAL captures 45% of the entropy per electron but only 29% of the shift of the Fermi level with temperature, its Maxwell partner; for DIAL-embed, the values are 51% and 8%. There is no contradiction, since the two quantities are read through different finite differences, but the contrast shows how uncertain the cross-derivative still is.",
+     "<b>Physical scope.</b> F describes electrons in equilibrium, with fixed nuclei and conditions uniform over the cell; there are no rates and no electrons out of thermal equilibrium. The model inherits the errors of the functional, which changes from system to system. There is also no explicit long-range electrostatics, which calls for caution in interfaces and strongly polar systems larger than the cells tested. Finally, the abstract speaks of any number of conditions, but the paper demonstrates at most two at a time."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For users of foundation potentials, the immediate implication is that an external condition can be added without starting over. The recipe is accessible: compute DFT at a few values of the condition, scale the input, initialize the adapter at zero and train everything together. The DIAL-embed result suggests starting with the simplest version when the condition is charge alone, and reserving the full block for electronic temperature and field.",
+     "For those who generate databases, the message is to store more than energy and force. Fermi levels and entropies are already computed and serve as labels for derivatives. The authors propose recomputing current databases at a few values of each condition and pretraining a foundation thermodynamic potential, a single free energy of atoms and conditions across chemistry. This is a proposal, not a result, and the cost of the recomputation is not estimated.",
+     "As validation practice, three habits of the paper are worth adopting: comparing with geometry-blind baselines, reporting the distance between test and training, and separating the effect of the label from the effect of having more data. They make visible the difference between a model that learned the physics and one that learned the average. The code is public, but models and data are only partly so: the models listed are those of water with charge and with field, which does not yet cover bismuth or BaTiO3."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Thermodynamic potential",
+    "def": "State function whose derivatives with respect to the control variables give the system's responses."
+   },
+   {
+    "termo": "Mermin free energy",
+    "def": "Extension of DFT to electrons at finite temperature: F = U − T_el S."
+   },
+   {
+    "termo": "Electric enthalpy",
+    "def": "Energy of an insulator in an electric field, including the −M·E term of the cell dipole."
+   },
+   {
+    "termo": "Born effective charge",
+    "def": "Force on an atom per unit field; also the change in dipole when the atom moves."
+   },
+   {
+    "termo": "Maxwell relation",
+    "def": "Equality between cross-derivatives of one potential, such as ∂S/∂q = −∂μ/∂T_el."
+   },
+   {
+    "termo": "A1g mode",
+    "def": "Coherent vibration of bismuth along the Peierls distortion, excited by the laser pulse."
+   },
+   {
+    "termo": "Two-temperature model",
+    "def": "Description in which electrons and lattice have their own temperatures and exchange energy at a given rate."
+   }
+  ],
+  "perguntas": [
+   "Does capturing 45% of the variation of a cross-derivative justify using the joint model for predictions, or only for qualitative trends?",
+   "In bismuth, which experiment or calculation would separate the error of the LDA functional from the error of the constant-entropy and fixed-deposition-profile assumptions?",
+   "Does the lack of explicit long-range electrostatics limit use in electrochemical interfaces and in films thicker than the slabs tested?",
+   "Which combination of three conditions would be the most demanding test of the claim that the method accepts any number of them?"
+  ]
+ }
+}

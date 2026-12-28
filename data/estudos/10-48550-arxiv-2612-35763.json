@@ -1,0 +1,500 @@
+{
+ "id": "10.48550/arXiv.2612.35763",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.35763",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Uma quantidade geométrica barata, a métrica quântica na borda de banda, ordena o brilho dos éxcitons em monocamadas e aponta candidatos além dos dicalcogenetos de metais de transição.",
+  "em_uma_frase": "O peso de um éxciton é limitado pela métrica quântica das transições que o formam, e essa métrica, calculada sem interação elétron-buraco em uma janela de 0,1 eV acima do gap direto, ordena o brilho acessível termicamente obtido com GW-BSE.",
+  "numeros": [
+   {
+    "valor": "ρ = 0,90",
+    "rotulo": "correlação de Spearman entre a métrica quântica de borda (janela de 0,1 eV) e o peso excitônico acessível termicamente"
+   },
+   {
+    "valor": "2702 → 55",
+    "rotulo": "monocamadas do banco MC2D e lista final dinamicamente estável"
+   },
+   {
+    "valor": "25 espectros",
+    "rotulo": "cálculos GW-BSE com spin-órbita, em 23 monocamadas (22 da lista mais o MoS₂)"
+   },
+   {
+    "valor": "1,4 a 2,1 ×",
+    "rotulo": "peso acessível termicamente de ZrNCl, HfBrN e PbTe em relação ao MoS₂"
+   },
+   {
+    "valor": "50–77%",
+    "rotulo": "fração do limite atingida pelo éxciton ligado mais forte em bordas dispersivas (6–19% em bordas planas)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "A busca por monocamadas semicondutoras que emitam luz com eficiência começou com o MoS₂. Seu gap é indireto no cristal volumoso e passa a direto na monocamada, e a forte fotoluminescência que resulta disso transformou os dicalcogenetos de metais de transição (TMDs) na referência da optoeletrônica bidimensional. O artigo parte de uma constatação simples: fora dos TMDs, encontrar bons emissores de uma camada continua sendo um problema aberto, apesar de os bancos de dados de materiais 2D já conterem milhares de estruturas.",
+     "O critério usual de triagem é o <b>gap fundamental direto</b>, porque elétron e buraco podem se recombinar sem a ajuda de um fônon. Esse critério, porém, trata apenas da posição dos extremos de banda. O brilho depende também dos elementos de matriz ópticos: uma transição direta pode ser proibida por simetria e, portanto, escura. O artigo lembra os casos do Cu₂O e do GaP na fase wurtzita. No sentido oposto, um material de gap levemente indireto pode absorver e emitir pela transição direta mínima se ela estiver a poucos k_BT do gap fundamental. Esses casos <b>quase diretos</b> costumam ser descartados logo no início das triagens de alto rendimento.",
+     "Em duas dimensões há um ingrediente adicional: a blindagem dielétrica é fraca, e a resposta óptica de borda é dominada por <b>éxcitons</b>, pares elétron-buraco ligados por centenas de meV. O que decide o brilho não é a transição entre bandas isolada, mas a força de oscilador dos éxcitons de baixa energia. A ferramenta de referência para calculá-la é a combinação de GW, que corrige as energias de quasipartícula, com a equação de Bethe-Salpeter (BSE), que inclui a interação elétron-buraco. O custo dessa combinação impede seu uso direto em um conjunto grande de materiais.",
+     "O outro pilar do trabalho é a <b>geometria quântica</b>. Os estados de Bloch mudam conforme o vetor de onda k varia, e o tensor geométrico quântico mede essa mudança. Sua parte imaginária dá a curvatura de Berry, bem conhecida em materiais topológicos, e sua parte real é a <b>métrica quântica</b>, uma espécie de distância entre estados vizinhos no espaço recíproco. A métrica interbandas é o quadrado do dipolo de transição, ou seja, a mesma quantidade que controla a absorção óptica. Trabalhos anteriores citados no artigo já usavam essa relação para interpretar a absorção, inclusive com elétrons interagentes, e para limitar a constante dielétrica de isolantes. Para éxcitons, o papel da métrica havia sido estudado em modelos topológicos e em semicondutores orgânicos."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A pergunta central é direta: uma quantidade barata, obtida no nível de partículas independentes, consegue prever quais monocamadas terão éxcitons brilhantes? Se a resposta for positiva, a etapa cara de GW-BSE pode ser reservada para poucos candidatos. O artigo afirma que, em materiais 2D inorgânicos reais, ainda não se sabia se a métrica quântica se correlaciona com a força de oscilador dos éxcitons, nem como, e menos ainda com o brilho dos éxcitons acessíveis termicamente, que são os relevantes para a emissão.",
+     "A candidata natural a descritor seria a <b>condutância óptica de folha</b>, que soma as transições verticais em cada energia de fóton. Ela é observável e simples de calcular, mas mistura dois fatores de origem distinta: quantas transições existem na janela de energia, isto é, a densidade conjunta de estados (JDOS), e quão forte é cada uma, isto é, a métrica. Um material com bandas quase planas pode ter condutância de borda alta apenas por acumular muitas transições fracas. A dúvida é se esse tipo de brilho sobrevive quando a interação elétron-buraco é ligada.",
+     "Há também uma dificuldade conceitual. O dipolo de um éxciton é uma <b>soma coerente</b> de dipolos de muitas transições, cada uma com amplitude e fase próprias, dadas pelo autovetor da BSE. Os termos podem se reforçar ou se cancelar. Por isso, o peso do éxciton não é a soma das métricas das transições que o compõem, e não é evidente que a métrica deva ordenar os brilhos. O trabalho precisa mostrar que existe um limite rigoroso e, separadamente, que na prática esse limite é informativo.",
+     "Por fim, existe a questão da escala de energia. A métrica pode ser calculada em uma transição, na zona de Brillouin inteira ou em uma janela acima do gap direto mínimo. Janelas diferentes captam éxcitons diferentes: as estreitas favorecem o estado mais baixo, e as largas incluem estados excitados da série. Definir qual janela responde a qual pergunta é parte essencial do problema, porque o emissor e o absorvedor ideais não são necessariamente o mesmo material."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O ganho prático é um filtro ordenado por física, e não apenas pelo tipo de gap. A métrica de borda sai de um hamiltoniano de Wannier com acoplamento spin-órbita, etapa já automatizada em fluxos de alto rendimento. Se ela ordena o brilho excitônico, bancos de dados inteiros podem ser reordenados antes de qualquer cálculo de muitos corpos, e o esforço de GW-BSE vai para os casos com maior chance de sucesso.",
+     "O trabalho também separa duas noções de brilho que costumam ser confundidas. Uma é o peso do <b>éxciton ligado mais forte</b>, que um experimento de absorção normalmente detecta primeiro. A outra é o <b>peso acessível termicamente</b>, uma média de Boltzmann que privilegia os níveis mais baixos e se aproxima do que interessa para a luminescência. Um material pode absorver muito e emitir pouco se o nível mais baixo for escuro e o primeiro nível brilhante estiver longe demais para ser populado a temperatura ambiente. O artigo traz exemplos dos dois comportamentos.",
+     "Para a teoria, o resultado dá à métrica quântica um papel quantitativo em semicondutores comuns, sem exigir topologia não trivial. A desigualdade obtida relaciona um observável de muitos corpos a uma propriedade geométrica das funções de onda de um corpo, com um fator que mede a extensão do envelope excitônico no espaço recíproco. Isso oferece uma linguagem comum a quem trabalha com funções de Wannier, geometria de bandas e espectroscopia de éxcitons.",
+     "Por último, há uma lista concreta de materiais para testar. Entre os nomes destacados estão ZrNCl, HfBrN e PbTe na faixa visível, e TiNCl, Tl₂O, La₂GeI₂ e KCdAs no infravermelho. São compostos de famílias químicas diferentes, o que amplia o repertório para além dos calcogenetos de Mo e W."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Triagem estrutural.</b> O ponto de partida são 2702 monocamadas relaxadas do banco Materials Cloud 2D (MC2D). Os filtros são aplicados em sequência: até 12 átomos na célula (restam 1370), ausência de magnetismo conhecido (1170), exfoliação fácil (683) e pertencimento a um de 92 protótipos estruturais selecionados (469). A exfoliabilidade é medida pela energia de ligação entre camadas, abaixo de 30 meV/Å² com DF2-C09 ou de 35 meV/Å² com rVV10. A escolha dos protótipos combina frequência no banco, estabilidade dinâmica dos membros, existência de monocamada já realizada e, em alguns casos, o julgamento dos autores sobre a chance de síntese.",
+     "<b>Triagem eletrônica e vibracional.</b> O gap é chamado direto quando a diferença entre o gap direto mínimo e o fundamental é de até 1 meV, quase direto quando ela fica entre 1 e 60 meV, e indireto acima disso. Das 469 estruturas, 148 passam nesse critério e 132 têm cálculos completos da monocamada e do cristal de origem (73 diretas e 59 quase diretas). Os fônons convergem para 119 delas, das quais 75 são estáveis, sem ramo abaixo de −0,05 THz. Retirando 19 já estudadas como monocamadas ópticas, entre elas os seis dicalcogenetos de Mo e W, e o LuOBr, cuja projeção orbital não convergiu, chega-se às 55 finais.",
+     "<b>Estrutura eletrônica.</b> A etapa escalar-relativística usa Quantum ESPRESSO com o funcional PBEsol e os pseudopotenciais SSSP 1.3, organizada em fluxos AiiDA. Um cuidado técnico merece registro: a posição do nível de Fermi é verificada pela contagem de elétrons, pois o alargamento do tipo <i>cold smearing</i> pode dar um potencial químico não único em gaps estreitos. De 300 cálculos de bandas, 70 precisaram de alargamento menor. A etapa totalmente relativística usa PBE não colinear com acoplamento spin-órbita e pseudopotenciais PseudoDojo 0.4, complementados por um pseudopotencial de La da família SG15 e por outro de Yb gerado pelos autores.",
+     "<b>Hamiltonianos de Wannier.</b> As funções de Wannier são construídas com o Wannier90 pelo método de desemaranhamento por projetabilidade, em sua extensão para espinores. O erro médio absoluto das bandas interpoladas tem mediana de 1,1 meV e vai de 0,07 a 19 meV no conjunto. Os autores fazem uma ressalva correta: um erro pequeno nas energias não valida, por si só, os elementos de matriz ópticos. Com esses modelos, a busca do gap é refeita na zona de Brillouin completa, e não apenas ao longo do caminho de alta simetria.",
+     "<b>Decomposição da resposta óptica.</b> A condutância de folha é a condutividade multiplicada pela altura da célula. No nível de partículas independentes, ela é uma soma de Kubo em que cada transição entra com sua energia Δ_cv vezes a métrica g = |ê · A_vc(k)|², em que A_vc é a conexão de Berry interbandas e ê é a direção do campo. Na média sobre uma janela Δ acima do gap direto mínimo, a condutância de borda se fatora exatamente em energia média × JDOS média × métrica média. Essa fatoração vale para as somas sem alargamento; com a gaussiana de 10 meV usada nos espectros, é apenas aproximada. A malha tem espaçamento de 0,01 Å⁻¹, e a janela padrão é de 0,1 eV, cerca de 4 k_BT a 300 K.",
+     "<b>O limite para o éxciton.</b> O peso W_S de um nível excitônico é definido como a área de seu pico na parte imaginária da polarizabilidade de folha, em eV Å. Ele é proporcional ao quadrado do dipolo D_S, soma coerente de amplitudes A_S vezes conexões de Berry. Pela desigualdade triangular, seguida da de Cauchy-Schwarz, obtém-se W_S menor ou igual a (e²/4) κ_S² ⟨g⟩_S. Aqui ⟨g⟩_S é a métrica média das transições que formam o éxciton, ponderada pelo módulo do envelope, e κ_S² mede a extensão do envelope no espaço recíproco. A dedução não faz aproximações além da própria forma do estado excitônico, de modo que qualquer autovetor normalizado deve obedecer ao limite.",
+     "<b>Quão perto do limite?</b> A razão entre o peso e o limite é decomposta em dois fatores entre 0 e 1. O primeiro, η_phase, mede o alinhamento de fase entre amplitudes e dipolos. O segundo, η_uni, mede quão uniforme é a métrica sob o envelope. Para calculá-los, os autores reconstroem e diagonalizam o hamiltoniano da BSE a partir dos dados gravados por cada cálculo. As energias reconstruídas concordam com as do código original dentro de 0,6 meV.",
+     "<b>GW-BSE.</b> São calculados 25 espectros de 23 monocamadas (22 da lista mais o MoS₂), com o código Yambo e spin-órbita. TiNCl e TeRhCl, anisotrópicos, são tratados nas duas direções do plano. As energias de quasipartícula vêm de G₀W₀ sobre PBE, com aproximação de polo de plasmon e corte coulombiano para lâminas, e a BSE é resolvida na aproximação de Tamm-Dancoff. A exceção é o KCdAs, que recebe uma iteração GW₀ e mantém o bloco de acoplamento. As malhas vão de 9 × 9 no InTeI a 30 × 30 no MoS₂, no Tl₂O e no KCdAs. Só entram éxcitons de momento zero, em monocamadas suspensas no vácuo.",
+     "<b>Estatística.</b> O brilho é resumido por ⟨W⟩_300K, a média de Boltzmann dos pesos com a degenerescência de cada nível. As correlações são avaliadas pelo coeficiente de Spearman ρ, que testa a ordenação, e pelo de Pearson dos logaritmos, r_log, que testa uma lei de potência. Os intervalos de 95% vêm de <i>bootstrap</i> com 4000 reamostragens dos 23 materiais, mantendo juntas as duas direções de um mesmo composto. O suplemento acrescenta o Pearson linear, r_lin, dominado pelos poucos materiais de métrica maior."
+    ],
+    "itens": [
+     {
+      "nome": "Base de dados",
+      "detalhe": "MC2D, 2702 monocamadas relaxadas; filtros de tamanho, magnetismo, exfoliabilidade e protótipo até 469 estruturas"
+     },
+     {
+      "nome": "Classes de gap",
+      "detalhe": "direto até 1 meV de diferença; quase direto entre 1 e 60 meV; indireto acima de 60 meV"
+     },
+     {
+      "nome": "DFT escalar-relativística",
+      "detalhe": "Quantum ESPRESSO, PBEsol, SSSP 1.3, espaçamento de k de 0,15 Å⁻¹, cold smearing de 0,02 Ry"
+     },
+     {
+      "nome": "DFT com spin-órbita",
+      "detalhe": "PBE não colinear, PseudoDojo 0.4; SG15 para La; pseudopotencial de Yb gerado com ONCVPSP"
+     },
+     {
+      "nome": "Óptica de partículas independentes",
+      "detalhe": "soma de Kubo com hamiltoniano e matrizes de posição de Wannier; malha de 0,01 Å⁻¹; gaussiana de 10 meV; janela de 0,1 eV"
+     },
+     {
+      "nome": "Fônons",
+      "detalhe": "DFPT com tratamento coulombiano 2D; estável quando nenhum ramo fica abaixo de −0,05 THz"
+     },
+     {
+      "nome": "GW-BSE",
+      "detalhe": "Yambo, G₀W₀ com polo de plasmon, corte coulombiano de lâmina, Tamm-Dancoff; KCdAs com uma iteração GW₀ e bloco de acoplamento"
+     },
+     {
+      "nome": "Estatística",
+      "detalhe": "Spearman, Pearson dos logaritmos e intervalos de 95% por bootstrap com 4000 reamostragens"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O artigo dialoga com três linhas de pesquisa. A primeira é a das triagens de alto rendimento de emissores e absorvedores, que normalmente começam pelo gap direto. Alguns estudos citados já calculam elementos de matriz e encontram grandes variações do acoplamento de borda entre materiais de gap direto. A diferença aqui é dupla: os casos quase diretos são mantidos, e o descritor de partículas independentes é confrontado com GW-BSE em 23 monocamadas.",
+     "A segunda linha é a da geometria quântica da resposta óptica. A leitura da absorção como métrica interbandas já estava estabelecida em trabalhos citados pelos autores, assim como os limites geométricos para isolantes. O passo novo é levar a métrica para dentro do problema excitônico em materiais inorgânicos reais, com um limite por nível e uma verificação estatística. O limite em si usa desigualdades elementares; a contribuição está em identificar o termo geométrico, isolar o fator de extensão κ_S² e mostrar que a combinação é útil.",
+     "A terceira linha é a teoria clássica de éxcitons de Wannier. No caso de uma transição permitida em um único par de bandas, a igualdade do limite recupera a fórmula de Elliott, em que o peso é o quadrado do dipolo na borda vezes a densidade de probabilidade de encontrar elétron e buraco no mesmo ponto. Quando o dipolo na borda se anula, o peso passa para estados do tipo p. A formulação com a métrica generaliza essa imagem para envelopes que cobrem regiões extensas da zona e vários pares de bandas.",
+     "O trabalho também dá outro peso a um tema familiar, o aninhamento de bandas (<i>band nesting</i>). Bandas de valência e condução paralelas aumentam a JDOS e, com ela, a condutância de partículas independentes. Nos dados do artigo, esse aumento não se converte em emissão: a JDOS de borda é anticorrelacionada com o brilho térmico. Assim, a condutância de borda, que parecia o descritor mais natural, perde para um de seus próprios fatores."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Classificação com spin-órbita.</b> Na zona completa, das 55 monocamadas, 35 são diretas, 17 quase diretas e três passam a indiretas. Pela condutância de borda, 40 são brilhantes (a partir de 5 µS), oito fracas e sete escuras (abaixo de 0,10 µS). O MoS₂, com 62 µS, ficaria em décimo lugar. No topo estão La₂GeI₂ e Tl₂O, com 235 e 217 µS, seguidos por Nb₃SBr₇, Ta₃TeI₇ e Ta₃SeI₇, com 121, 111 e 108 µS. Há materiais de gap direto praticamente escuros, como o LaIO, com 0,004 µS, o que confirma que o gap direto não garante brilho.",
+     "<b>Dois caminhos para uma borda brilhante.</b> A métrica de borda varia mais de sete ordens de grandeza no conjunto, enquanto a JDOS varia cerca de duas. Por isso, a métrica é o fator decisivo da condutância de borda. O Tl₂O tem métrica 50 vezes maior que a mediana. Já o Ta₃SeI₇ chega ao quinto lugar por outra via: JDOS 14 vezes maior que a mediana e métrica menor que o dobro dela. O Mg(AlSe₂)₂ ilustra o caso oposto, com métrica 3,1 vezes a mediana e JDOS de apenas 0,23 da mediana.",
+     "<b>O contraste que resolve a questão.</b> A comparação entre Ta₃SeI₇ e TiNCl é o exemplo mais instrutivo. O primeiro tem condutância ao longo de x 1,5 vez maior, mas métrica de apenas 0,29 Å², contra 14,2 Å² do segundo. Com a interação elétron-buraco incluída, os éxcitons mais baixos do Ta₃SeI₇ são escuros e localizados, do tipo Frenkel, enquanto o TiNCl tem um éxciton forte em 1,13 eV. O peso acessível termicamente do TiNCl é 900 vezes maior. A ordem dos brilhos segue a métrica, e não a condutância.",
+     "<b>A correlação.</b> Nos 25 espectros, a métrica na janela de 0,1 eV se correlaciona com ⟨W⟩_300K com ρ = 0,90 e r_log = 0,85; o intervalo de 95% de ρ vai de 0,69 a 0,97. A condutância ao longo do campo dá ρ = 0,44, com intervalo de −0,09 a 0,78, compatível com zero. A JDOS dá ρ = −0,46, com intervalo de −0,74 a −0,12. Os pesos cobrem quase seis décadas, de modo que o descritor funciona sobretudo para separar materiais muito diferentes entre si.",
+     "<b>O papel da janela.</b> Para o brilho térmico, as correlações são estáveis entre 0,02 e 0,1 eV e caem em janelas mais largas: ρ = 0,83 em 0,5 eV e 0,57 em 2 eV. Para o éxciton ligado mais forte, ρ sobe de 0,78 para 0,82 entre 0,02 e 0,1 eV e depois satura, e r_log melhora entre 0,1 e 0,2 eV. A interpretação é física: a janela estreita enxerga o estado do tipo 1s, e a mais larga inclui estados de ordem superior, que em alguns materiais são os mais intensos.",
+     "<b>Por que funciona.</b> Como G₀W₀ corrige energias, mas mantém as funções de onda da DFT, a métrica média do éxciton e a métrica de borda são duas médias da mesma função de k. A média de ⟨g⟩_S sobre todos os níveis ligados se correlaciona com a métrica da janela de 0,5 eV com ρ = 0,94 e r_log = 0,96. O cálculo barato estima, portanto, o termo geométrico do limite, sem conhecer o envelope.",
+     "<b>O limite na prática.</b> Todos os 5107 níveis abaixo do gap de quasipartícula respeitam a desigualdade. Entre os éxcitons ligados mais fortes, os materiais de bordas dispersivas, como ZrNCl, HfBrN, TiNCl, La₂GeI₂ e Tl₂O, atingem de 50 a 77% do limite; os de bordas planas, como o Ta₃SeI₇, ficam entre 6 e 19%. A diferença vem da fase: η_phase varia de 0,09 a 1,0 e acompanha a fração do limite com ρ = 0,97, enquanto η_uni fica entre 0,50 e 0,91 e não se correlaciona com ela. Uma borda plana espalha o éxciton por 210 a 2000 transições, contra 10 a 30 em uma borda dispersiva, e os dipolos deixam de somar em fase.",
+     "<b>Um diagnóstico para o éxciton escuro.</b> Um modelo de duas bandas parabólicas prevê que a razão entre as métricas nas janelas de 0,1 e 0,5 eV seja 1 para uma borda permitida, 1/5 para uma proibida em primeira ordem e 1/25 em segunda ordem. Nos dados, cinco dos 25 espectros têm razão menor que 0,5 (LaIO, TeRhCl em x e em y, NbI₂O e TiNCl em y). Em todos eles o nível mais baixo é escuro, e o primeiro brilhante fica de 121 a 435 meV acima. A regra sinaliza bordas proibidas, mas não todo atraso do nível brilhante: InTeI e Nb₃SBr₇ têm razão alta e, ainda assim, seu primeiro nível brilhante está 127 e 618 meV acima do mais baixo.",
+     "<b>Candidatos no visível.</b> ZrNCl, HfBrN e PbTe têm a janela de borda concentrada em um pequeno bolsão em Γ, com métrica alta, e peso acessível termicamente de 1,4 a 2,1 vezes o do MoS₂. ZrNCl e HfBrN respondem a uma única polarização no plano; o PbTe é isotrópico. HgI₂, CuBr e InTeI são apresentados como absorvedores: seus pesos térmicos são 38%, 4,1% e 1,3% do valor do MoS₂, mas o HgI₂ absorve 16% da luz em 2,63 eV e o InTeI 30% em 3,1 eV, contra 9% e 13% nos éxcitons A e B do MoS₂.",
+     "<b>Candidatos no infravermelho.</b> O maior peso térmico do conjunto é o do KCdAs, 0,68 eV Å, com éxciton em 0,16 eV. Em seguida vêm TiNCl, com 0,48 eV Å, e La₂GeI₂, com 0,28 eV Å; Tl₂O tem 0,27 eV Å. Em La₂GeI₂ e Tl₂O, os éxcitons ligados mais fortes estão em 0,70 e 1,21 eV, apenas 15 e 27 meV acima dos níveis mais baixos, distância que pode ser vencida termicamente.",
+     "<b>Sensibilidade aos pseudopotenciais.</b> O suplemento mostra que as energias absolutas dependem muito das camadas de semicaroço. No InTeI, os gaps de quasipartícula são 2,95, 3,52 e 3,81 eV em três conjuntos, embora os gaps de DFT concordem dentro de 7 meV. No HfBrN, incluir a camada 4f do Hf na valência reduz o gap de 3,91 para 2,90 eV. As energias de ligação mudam pouco: no InTeI, ficam entre 0,83 e 0,86 eV. O espectro se desloca quase rigidamente com o gap."
+    ],
+    "itens": [
+     {
+      "nome": "Métrica ordena o brilho",
+      "detalhe": "ρ = 0,90 e r_log = 0,85 entre a métrica na janela de 0,1 eV e ⟨W⟩_300K, em 25 espectros (Fig. 4b)"
+     },
+     {
+      "nome": "Condutância ordena mal",
+      "detalhe": "ρ = 0,44, com intervalo de 95% de −0,09 a 0,78 (Fig. 4c)"
+     },
+     {
+      "nome": "Bordas planas não ajudam",
+      "detalhe": "JDOS com ρ = −0,46; Ta₃SeI₇ tem peso térmico 240 vezes menor que o do MoS₂"
+     },
+     {
+      "nome": "Limite respeitado",
+      "detalhe": "5107 níveis conferidos; 50 a 77% do limite em bordas dispersivas, 6 a 19% em bordas planas (Fig. 4f)"
+     },
+     {
+      "nome": "Regra do éxciton escuro",
+      "detalhe": "cinco espectros com razão de métricas menor que 0,5, todos com nível mais baixo escuro"
+     },
+     {
+      "nome": "Emissores no visível",
+      "detalhe": "ZrNCl, HfBrN e PbTe, com 1,4 a 2,1 vezes o peso térmico do MoS₂ (Tabela 1 e Fig. 5)"
+     },
+     {
+      "nome": "Efeito da monocamada",
+      "detalhe": "19 de 132 pares passam de gap indireto no cristal para direto na monocamada, como o MoS₂"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O trabalho estabelece duas afirmações de natureza diferente. A primeira é exata: o peso de cada éxciton é limitado pela métrica quântica das transições que o formam, multiplicada pela extensão de seu envelope. A segunda é empírica: a métrica de borda, calculada sem interação elétron-buraco em uma janela de 0,1 eV, ordena o peso acessível termicamente com ρ = 0,90 em 25 espectros. A primeira dá sentido físico à segunda, mas não a garante, pois um limite superior não impede que o éxciton fique muito abaixo dele.",
+     "A consequência prática é trocar o descritor. A condutância de borda mistura intensidade e número de transições, e é o segundo fator que engana, porque bordas planas acumulam transições cujos dipolos se cancelam na soma coerente. Olhar apenas para a métrica remove essa contaminação. O gap direto continua útil como critério, mas é insuficiente quando aplicado sozinho.",
+     "A triagem resulta em uma lista curta e verificável: ZrNCl, HfBrN e PbTe no visível, e TiNCl, Tl₂O, La₂GeI₂ e KCdAs no infravermelho. Os autores os apresentam como candidatos para validação experimental, e não como emissores demonstrados. Essa distinção importa, porque nenhum cálculo do artigo trata da eficiência de emissão."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>Alcance do modelo físico.</b> Os próprios autores delimitam o escopo: monocamadas suspensas, energias em G₀W₀, sem blindagem do substrato, sem éxcitons de momento finito, sem relaxação de portadores e sem perdas não radiativas. Para emissão, essas ausências pesam. Em materiais quase diretos ou indiretos, éxcitons de momento finito podem ficar abaixo dos calculados e drenar a população. O caso mais delicado é o La₂GeI₂, destacado como candidato no infravermelho, cujo gap com spin-órbita é indireto por 73 meV, acima do limiar de 60 meV adotado na triagem.",
+     "<b>Amostra e escolha da janela.</b> A correlação se apoia em 23 materiais, e o texto não explica como os 22 da lista foram escolhidos entre os 55. A dependência com a janela é examinada nos mesmos dados que sustentam a conclusão, sem conjunto de validação separado. Além disso, os intervalos de confiança de ρ para as janelas de 0,1 eV (0,69 a 0,97) e de 0,5 eV (0,57 a 0,95) se sobrepõem bastante. A vantagem da janela estreita é fisicamente plausível, mas estatisticamente modesta. TiBrN e ZrBrN, para os quais os autores preveem éxcitons brilhantes sem tê-los calculado, seriam um bom teste cego.",
+     "<b>O descritor alternativo não é inútil.</b> O texto diz que a condutância tem pouco poder preditivo, com base em ρ = 0,44. O mesmo conjunto dá r_log = 0,67 para o brilho térmico. Para o éxciton ligado mais forte, a condutância tem ρ = 0,60 e, no Pearson linear, supera a métrica de 0,1 eV (0,79 contra 0,27). Também no Pearson linear, a janela de 0,5 eV supera a de 0,1 eV para o brilho térmico (0,97 contra 0,84). A conclusão do resumo vale, portanto, para a ordenação do peso térmico, e não para qualquer medida de brilho.",
+     "<b>Diferenças internas a registrar.</b> O resumo fala em 55 monocamadas de gap direto ou quase direto, mas, com spin-órbita, três delas são indiretas (La₂GeI₂, InSiTe₃ e TlPt₂Se₃). O texto principal diz que em ZrNCl e HfBrN um nível brilhante está 16 e 14 meV acima do mais baixo, perto dos 12 meV do MoS₂. Pela definição de primeiro nível brilhante da Tabela 1, o suplemento lista 2,439 e 2,440 eV para o ZrNCl e 2,174 e 2,176 eV para o HfBrN, ou seja, separações bem menores. Os valores do texto correspondem aproximadamente ao éxciton ligado mais forte (2,455 e 2,187 eV), enquanto os 12 meV do MoS₂ correspondem ao primeiro brilhante. A comparação mistura dois critérios.",
+     "<b>Comparação com o MoS₂.</b> Os pesos da Tabela 1 são dados para uma direção do campo. ZrNCl e HfBrN só respondem ao longo de x, enquanto o MoS₂ é isotrópico no plano. Uma média simples sobre as duas direções, conta que não aparece no artigo, reduziria à metade os pesos de 0,19 e 0,18 eV Å e os deixaria abaixo do 0,13 eV Å do MoS₂. A vantagem desses dois materiais vale para luz polarizada no eixo brilhante. O PbTe, isotrópico, não tem essa ressalva.",
+     "<b>Heterogeneidade técnica.</b> Os 25 cálculos usam famílias diferentes de pseudopotenciais, e as energias absolutas podem mudar em cerca de 1 eV, como no HfBrN. Isso afeta a atribuição de um material à faixa visível: no InTeI, o primeiro éxciton brilhante vai de 2,17 a 3,10 eV conforme o conjunto. O suplemento afirma que a ordenação de brilho é estável, mas o teste detalhado com três conjuntos é feito em um único material. O KCdAs, primeiro da lista, foi tratado em um nível de teoria diferente dos demais e tem gap de DFT de apenas 0,137 eV, regime em que as funções de onda do PBE merecem desconfiança."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem faz triagem computacional, a recomendação é concreta: calcular a métrica quântica em uma janela estreita acima do gap direto mínimo, na zona completa e com spin-órbita, e usá-la para ordenar os candidatos antes de GW-BSE. Comparar as janelas de 0,1 e 0,5 eV acrescenta, quase sem custo, um alerta para bordas proibidas. Como os hamiltonianos de Wannier já são produzidos em série, a métrica pode se tornar um campo rotineiro de bancos de dados 2D.",
+     "O estudo também sugere separar as buscas por aplicação. Para emissores, importa o peso térmico, e a janela estreita é a escolha adequada. Para absorvedores, importa o conjunto de éxcitons fortes, e janelas um pouco mais largas, em torno de 0,2 eV, informam melhor. Para fotovoltaicos, os autores alertam que a ordenação de borda diz pouco sobre a absorção em banda larga: MgPS₃ e HfS₃, escuros na borda, chegam a 0,8 e 0,2 mS a 2 eV acima de seus gaps diretos.",
+     "No plano teórico, o fator de fase é o próximo alvo. A métrica dá o teto, mas é o alinhamento entre amplitudes e dipolos que decide quanto dele é aproveitado, e hoje isso só se conhece depois de resolver a BSE. Um estimador barato de κ_S² e de η_phase, talvez a partir da dispersão de borda e da JDOS, poderia transformar a ordenação em previsão quantitativa. Também falta verificar o que ocorre quando as funções de onda mudam, como em esquemas GW autoconsistentes, já que a justificativa depende de mantê-las iguais às da DFT.",
+     "Do lado experimental, medidas de absorção polarizada e de fotoluminescência em ZrNCl, HfBrN e PbTe testariam a proposta de forma direta, sobretudo se comparadas ao MoS₂ nas mesmas condições. A dependência com o número de camadas é outra frente aberta: o modelo de Wannier do TeRhCl mostra que retirar os acoplamentos entre camadas basta para tornar o gap direto, mas a métrica de borda continua pequena e os éxcitons de baixa energia, escuros. É um bom lembrete de que gap direto e brilho são propriedades distintas."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Métrica quântica",
+    "def": "parte real do tensor geométrico quântico; entre duas bandas, é o quadrado do dipolo de transição, em Å²"
+   },
+   {
+    "termo": "Conexão de Berry interbandas",
+    "def": "elemento de matriz A_vc(k) que mede como os estados de valência e condução se misturam quando k varia"
+   },
+   {
+    "termo": "Condutância óptica de folha",
+    "def": "condutividade multiplicada pela altura da célula; descreve a absorção de um material atomicamente fino"
+   },
+   {
+    "termo": "JDOS",
+    "def": "densidade conjunta de estados; número de transições verticais por energia e por área"
+   },
+   {
+    "termo": "Quase direto",
+    "def": "neste artigo, gap direto mínimo entre 1 e 60 meV acima do gap fundamental"
+   },
+   {
+    "termo": "Peso do éxciton (W_S)",
+    "def": "área do pico excitônico na parte imaginária da polarizabilidade de folha, em eV Å"
+   },
+   {
+    "termo": "⟨W⟩_300K",
+    "def": "média de Boltzmann dos pesos excitônicos a 300 K, usada como medida de brilho"
+   },
+   {
+    "termo": "GW-BSE",
+    "def": "correção de quasipartícula GW seguida da equação de Bethe-Salpeter para a interação elétron-buraco"
+   },
+   {
+    "termo": "Envelope excitônico",
+    "def": "distribuição das amplitudes do éxciton entre as transições no espaço recíproco"
+   },
+   {
+    "termo": "Correlação de Spearman (ρ)",
+    "def": "coeficiente que compara a ordenação de duas grandezas, sem supor relação linear"
+   }
+  ],
+  "perguntas": [
+   "Se o limite é apenas superior, o que faz com que a métrica ordene tão bem o brilho? Quanto disso vem da grande faixa de valores coberta pela amostra?",
+   "A janela de 0,1 eV deveria ser fixa ou acompanhar a temperatura e a energia de ligação de cada material?",
+   "Como incluir éxcitons de momento finito sem perder o baixo custo que torna o descritor atraente?",
+   "A comparação com o MoS₂ deveria usar a melhor polarização ou a média no plano? O que muda na lista de candidatos?",
+   "Que estimativa simples de κ_S² ou do alinhamento de fase poderia ser acrescentada à métrica?",
+   "Qual experimento, em qual material da lista, seria o teste mais severo da proposta?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A cheap geometric quantity, the band-edge quantum metric, ranks exciton brightness in monolayers and points to candidates beyond the transition-metal dichalcogenides.",
+  "em_uma_frase": "The weight of an exciton is bounded by the quantum metric of the transitions that form it, and this metric, computed without the electron-hole interaction in a 0.1 eV window above the direct gap, ranks the thermally accessible brightness obtained with GW-BSE.",
+  "numeros": [
+   {
+    "valor": "ρ = 0.90",
+    "rotulo": "Spearman correlation between the band-edge quantum metric (0.1 eV window) and the thermally accessible exciton weight"
+   },
+   {
+    "valor": "2702 → 55",
+    "rotulo": "monolayers in the MC2D database and final dynamically stable shortlist"
+   },
+   {
+    "valor": "25 spectra",
+    "rotulo": "GW-BSE calculations with spin-orbit coupling, for 23 monolayers (22 from the shortlist plus MoS₂)"
+   },
+   {
+    "valor": "1.4 to 2.1 ×",
+    "rotulo": "thermally accessible weight of ZrNCl, HfBrN and PbTe relative to MoS₂"
+   },
+   {
+    "valor": "50–77%",
+    "rotulo": "fraction of the bound reached by the strongest bound exciton at dispersive edges (6–19% at flat edges)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "The search for semiconducting monolayers that emit light efficiently began with MoS₂. Its gap is indirect in the bulk crystal and becomes direct in the monolayer, and the strong photoluminescence that follows made the transition-metal dichalcogenides (TMDs) the reference for two-dimensional optoelectronics. The paper starts from a simple observation: beyond the TMDs, finding good single-layer emitters is still an open problem, even though 2D materials databases already contain thousands of structures.",
+     "The usual screening criterion is a <b>direct fundamental gap</b>, because the electron and hole can then recombine without the help of a phonon. That criterion, however, only concerns the position of the band extrema. Brightness also depends on the optical matrix elements: a direct transition can be symmetry-forbidden and therefore dark. The paper recalls the cases of Cu₂O and wurtzite GaP. Conversely, a material with a slightly indirect gap can absorb and emit through its minimum direct transition if that lies only a few k_BT above the fundamental gap. These <b>quasi-direct</b> cases are usually discarded at the very start of high-throughput screening.",
+     "Two dimensions add another ingredient: dielectric screening is weak, and the optical edge response is dominated by <b>excitons</b>, electron-hole pairs bound by hundreds of meV. What decides brightness is not the isolated interband transition but the oscillator strength of the low-energy excitons. The reference tool for computing it combines GW, which corrects the quasiparticle energies, with the Bethe-Salpeter equation (BSE), which includes the electron-hole interaction. The cost of this combination rules out its direct use on a large set of materials.",
+     "The other pillar of the work is <b>quantum geometry</b>. Bloch states change as the wavevector k varies, and the quantum geometric tensor measures that change. Its imaginary part gives the Berry curvature, well known from topological materials, and its real part is the <b>quantum metric</b>, a kind of distance between neighboring states in reciprocal space. The interband metric is the squared transition dipole, that is, the same quantity that controls optical absorption. Earlier work cited in the paper already used this relation to interpret absorption, including with interacting electrons, and to bound the dielectric constant of insulators. For excitons, the role of the metric had been studied in topological models and in organic semiconductors."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The central question is direct: can a cheap quantity, obtained at the independent-particle level, predict which monolayers will have bright excitons? If so, the expensive GW-BSE step can be reserved for a few candidates. The paper states that in real inorganic 2D materials it was not yet known whether, or how, the quantum metric correlates with the exciton oscillator strength, and even less with the brightness of the thermally accessible excitons, which are the ones relevant to emission.",
+     "The natural candidate for a descriptor would be the <b>optical sheet conductance</b>, which sums the vertical transitions at each photon energy. It is observable and simple to compute, but it mixes two factors of different origin: how many transitions exist in the energy window, that is, the joint density of states (JDOS), and how strong each one is, that is, the metric. A material with nearly flat bands can have a high edge conductance merely by accumulating many weak transitions. The question is whether that kind of brightness survives once the electron-hole interaction is switched on.",
+     "There is also a conceptual difficulty. The dipole of an exciton is a <b>coherent sum</b> of the dipoles of many transitions, each with its own amplitude and phase, given by the BSE eigenvector. The terms can reinforce or cancel one another. The exciton weight is therefore not the sum of the metrics of its constituent transitions, and it is not obvious that the metric should rank brightness. The work has to show that a rigorous bound exists and, separately, that the bound is informative in practice.",
+     "Finally, there is the question of the energy scale. The metric can be computed for one transition, over the whole Brillouin zone, or in a window above the minimum direct gap. Different windows capture different excitons: narrow ones favor the lowest state, and wide ones include excited states of the series. Deciding which window answers which question is an essential part of the problem, because the ideal emitter and the ideal absorber are not necessarily the same material."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The practical gain is a filter ranked by physics rather than by gap type alone. The edge metric comes out of a Wannier Hamiltonian with spin-orbit coupling, a step already automated in high-throughput workflows. If it ranks excitonic brightness, entire databases can be reordered before any many-body calculation, and the GW-BSE effort goes to the cases most likely to succeed.",
+     "The work also separates two notions of brightness that are often confused. One is the weight of the <b>strongest bound exciton</b>, which an absorption experiment would normally detect first. The other is the <b>thermally accessible weight</b>, a Boltzmann average that favors the lowest levels and is closer to what matters for luminescence. A material can absorb strongly and emit weakly if its lowest level is dark and the first bright level lies too far above it to be populated at room temperature. The paper contains examples of both behaviors.",
+     "For theory, the result gives the quantum metric a quantitative role in ordinary semiconductors, with no need for nontrivial topology. The inequality relates a many-body observable to a geometric property of one-body wavefunctions, with a factor that measures the extent of the exciton envelope in reciprocal space. This offers a common language to people working on Wannier functions, band geometry and exciton spectroscopy.",
+     "Lastly, there is a concrete list of materials to test. The highlighted names include ZrNCl, HfBrN and PbTe in the visible range, and TiNCl, Tl₂O, La₂GeI₂ and KCdAs in the infrared. They belong to different chemical families, which widens the repertoire beyond the Mo and W chalcogenides."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Structural screening.</b> The starting point is 2702 relaxed monolayers from the Materials Cloud 2D database (MC2D). The filters are applied in sequence: up to 12 atoms per cell (1370 remain), no known magnetism (1170), easy exfoliation (683) and membership in one of 92 selected structural prototypes (469). Exfoliability is measured by the interlayer binding energy, below 30 meV/Å² with DF2-C09 or 35 meV/Å² with rVV10. The choice of prototypes combines frequency in the database, dynamical stability of the members, the existence of an already realized monolayer and, in a few cases, the authors' judgment of how promising synthesis is.",
+     "<b>Electronic and vibrational screening.</b> A gap is called direct when the difference between the minimum direct gap and the fundamental gap is at most 1 meV, quasi-direct when it lies between 1 and 60 meV, and indirect above that. Of the 469 structures, 148 pass this criterion and 132 have complete calculations for the monolayer and its bulk parent (73 direct and 59 quasi-direct). Phonons converge for 119 of them, of which 75 are stable, with no branch below −0.05 THz. Removing 19 already studied as optical monolayers, among them the six Mo and W dichalcogenides, and LuOBr, whose orbital projection did not converge, leaves the final 55.",
+     "<b>Electronic structure.</b> The scalar-relativistic stage uses Quantum ESPRESSO with the PBEsol functional and SSSP 1.3 pseudopotentials, organized in AiiDA workflows. One technical precaution deserves mention: the position of the Fermi level is checked against the electron count, since <i>cold smearing</i> can give a non-unique chemical potential in narrow gaps. Of 300 band calculations, 70 needed a smaller smearing. The fully relativistic stage uses noncollinear PBE with spin-orbit coupling and PseudoDojo 0.4 pseudopotentials, supplemented by a La pseudopotential from the SG15 family and a Yb one generated by the authors.",
+     "<b>Wannier Hamiltonians.</b> The Wannier functions are built with Wannier90 through the projectability-disentanglement method, in its spinor extension. The mean absolute error of the interpolated bands has a median of 1.1 meV and ranges from 0.07 to 19 meV across the set. The authors add a proper caveat: a small error in the energies does not by itself validate the optical matrix elements. With these models, the gap search is repeated over the full Brillouin zone rather than only along the high-symmetry path.",
+     "<b>Decomposing the optical response.</b> The sheet conductance is the conductivity multiplied by the cell height. At the independent-particle level it is a Kubo sum in which each transition enters with its energy Δ_cv times the metric g = |ê · A_vc(k)|², where A_vc is the interband Berry connection and ê is the field direction. Averaged over a window Δ above the minimum direct gap, the edge conductance factorizes exactly into mean energy × mean JDOS × mean metric. The factorization holds for the unbroadened sums; with the 10 meV Gaussian used in the spectra, it is only approximate. The mesh has a spacing of 0.01 Å⁻¹, and the standard window is 0.1 eV, about 4 k_BT at 300 K.",
+     "<b>The bound on the exciton.</b> The weight W_S of an exciton level is defined as the area of its peak in the imaginary part of the sheet polarizability, in eV Å. It is proportional to the square of the dipole D_S, a coherent sum of amplitudes A_S times Berry connections. The triangle inequality followed by Cauchy-Schwarz gives W_S less than or equal to (e²/4) κ_S² ⟨g⟩_S. Here ⟨g⟩_S is the average metric of the transitions that form the exciton, weighted by the modulus of the envelope, and κ_S² measures the extent of the envelope in reciprocal space. The derivation makes no approximation beyond the form of the exciton state itself, so any normalized eigenvector must obey the bound.",
+     "<b>How close to the bound?</b> The ratio of the weight to the bound is decomposed into two factors between 0 and 1. The first, η_phase, measures the phase alignment between amplitudes and dipoles. The second, η_uni, measures how uniform the metric is under the envelope. To compute them, the authors rebuild and diagonalize the BSE Hamiltonian from the data stored by each calculation. The rebuilt energies agree with those of the original code within 0.6 meV.",
+     "<b>GW-BSE.</b> The authors compute 25 spectra for 23 monolayers (22 from the shortlist plus MoS₂), with the Yambo code and spin-orbit coupling. TiNCl and TeRhCl, which are anisotropic, are treated along both in-plane directions. The quasiparticle energies come from G₀W₀ on top of PBE, with the plasmon-pole approximation and a slab Coulomb cutoff, and the BSE is solved in the Tamm-Dancoff approximation. The exception is KCdAs, which receives one GW₀ iteration and keeps the coupling block. Meshes range from 9 × 9 for InTeI to 30 × 30 for MoS₂, Tl₂O and KCdAs. Only zero-momentum excitons in free-standing monolayers are included.",
+     "<b>Statistics.</b> Brightness is summarized by ⟨W⟩_300K, the Boltzmann average of the weights with the degeneracy of each level. Correlations are assessed by the Spearman coefficient ρ, which tests the ranking, and by the Pearson coefficient of the logarithms, r_log, which tests for a power law. The 95% intervals come from a <i>bootstrap</i> with 4000 resamples of the 23 materials, keeping the two directions of the same compound together. The supplement adds the linear Pearson coefficient, r_lin, dominated by the few materials with the largest metric."
+    ],
+    "itens": [
+     {
+      "nome": "Database",
+      "detalhe": "MC2D, 2702 relaxed monolayers; filters on size, magnetism, exfoliability and prototype down to 469 structures"
+     },
+     {
+      "nome": "Gap classes",
+      "detalhe": "direct up to 1 meV of offset; quasi-direct between 1 and 60 meV; indirect above 60 meV"
+     },
+     {
+      "nome": "Scalar-relativistic DFT",
+      "detalhe": "Quantum ESPRESSO, PBEsol, SSSP 1.3, k spacing of 0.15 Å⁻¹, cold smearing of 0.02 Ry"
+     },
+     {
+      "nome": "DFT with spin-orbit coupling",
+      "detalhe": "noncollinear PBE, PseudoDojo 0.4; SG15 for La; Yb pseudopotential generated with ONCVPSP"
+     },
+     {
+      "nome": "Independent-particle optics",
+      "detalhe": "Kubo sum with Wannier Hamiltonian and position matrices; 0.01 Å⁻¹ mesh; 10 meV Gaussian; 0.1 eV window"
+     },
+     {
+      "nome": "Phonons",
+      "detalhe": "DFPT with 2D Coulomb treatment; stable when no branch lies below −0.05 THz"
+     },
+     {
+      "nome": "GW-BSE",
+      "detalhe": "Yambo, G₀W₀ with plasmon pole, slab Coulomb cutoff, Tamm-Dancoff; KCdAs with one GW₀ iteration and the coupling block"
+     },
+     {
+      "nome": "Statistics",
+      "detalhe": "Spearman, Pearson of the logarithms and 95% bootstrap intervals with 4000 resamples"
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The paper speaks to three lines of research. The first is the high-throughput screening of emitters and absorbers, which normally starts from the direct gap. Some of the cited studies already compute matrix elements and find large variations in edge coupling among direct-gap materials. The difference here is twofold: quasi-direct cases are kept, and the independent-particle descriptor is confronted with GW-BSE in 23 monolayers.",
+     "The second line is the quantum geometry of the optical response. Reading absorption as an interband metric was already established in work cited by the authors, as were geometric bounds for insulators. The new step is to bring the metric into the excitonic problem in real inorganic materials, with a bound for each level and a statistical check. The bound itself uses elementary inequalities; the contribution lies in identifying the geometric term, isolating the extent factor κ_S² and showing that the combination is useful.",
+     "The third line is the classic theory of Wannier excitons. For an allowed transition in a single band pair, equality in the bound recovers the Elliott formula, in which the weight is the squared edge dipole times the probability density of finding the electron and hole at the same point. When the edge dipole vanishes, the weight moves to p-like states. The metric formulation generalizes this picture to envelopes that cover extended regions of the zone and several band pairs.",
+     "The work also puts a familiar topic, <i>band nesting</i>, in a different light. Parallel valence and conduction bands increase the JDOS and, with it, the independent-particle conductance. In the paper's data this increase does not translate into emission: the edge JDOS is anticorrelated with thermal brightness. The edge conductance, which looked like the most natural descriptor, thus loses to one of its own factors."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>Classification with spin-orbit coupling.</b> Over the full zone, 35 of the 55 monolayers are direct, 17 are quasi-direct and three become indirect. By edge conductance, 40 are bright (5 µS or more), eight are weak and seven are dark (below 0.10 µS). MoS₂, at 62 µS, would rank tenth. At the top are La₂GeI₂ and Tl₂O, with 235 and 217 µS, followed by Nb₃SBr₇, Ta₃TeI₇ and Ta₃SeI₇, with 121, 111 and 108 µS. Some direct-gap materials are practically dark, such as LaIO at 0.004 µS, which confirms that a direct gap does not guarantee brightness.",
+     "<b>Two routes to a bright edge.</b> The edge metric varies by more than seven orders of magnitude across the set, while the JDOS varies by about two. The metric is therefore the decisive factor in the edge conductance. Tl₂O has a metric 50 times the median. Ta₃SeI₇ reaches fifth place by another route: a JDOS 14 times the median and a metric less than twice the median. Mg(AlSe₂)₂ illustrates the opposite case, with a metric 3.1 times the median and a JDOS of only 0.23 of the median.",
+     "<b>The contrast that settles the question.</b> The comparison between Ta₃SeI₇ and TiNCl is the most instructive example. The former has a conductance along x that is 1.5 times larger, but a metric of only 0.29 Å², against 14.2 Å² for the latter. With the electron-hole interaction included, the lowest excitons of Ta₃SeI₇ are dark and localized, Frenkel-like, whereas TiNCl has a strong exciton at 1.13 eV. The thermally accessible weight of TiNCl is 900 times larger. The order of brightness follows the metric, not the conductance.",
+     "<b>The correlation.</b> Over the 25 spectra, the metric in the 0.1 eV window correlates with ⟨W⟩_300K with ρ = 0.90 and r_log = 0.85; the 95% interval of ρ runs from 0.69 to 0.97. The conductance along the field gives ρ = 0.44, with an interval from −0.09 to 0.78, compatible with zero. The JDOS gives ρ = −0.46, with an interval from −0.74 to −0.12. The weights span nearly six decades, so the descriptor works above all to separate materials that are very different from one another.",
+     "<b>The role of the window.</b> For thermal brightness, the correlations are stable between 0.02 and 0.1 eV and fall in wider windows: ρ = 0.83 at 0.5 eV and 0.57 at 2 eV. For the strongest bound exciton, ρ rises from 0.78 to 0.82 between 0.02 and 0.1 eV and then saturates, and r_log improves between 0.1 and 0.2 eV. The interpretation is physical: the narrow window sees the 1s-like state, and the wider one includes higher-order states, which in some materials are the most intense.",
+     "<b>Why it works.</b> Because G₀W₀ corrects the energies but keeps the DFT wavefunctions, the exciton's average metric and the edge metric are two averages of the same function of k. The average of ⟨g⟩_S over all bound levels correlates with the metric of the 0.5 eV window with ρ = 0.94 and r_log = 0.96. The cheap calculation therefore estimates the geometric term of the bound without knowing the envelope.",
+     "<b>The bound in practice.</b> All 5107 levels below the quasiparticle gap satisfy the inequality. Among the strongest bound excitons, materials with dispersive edges, such as ZrNCl, HfBrN, TiNCl, La₂GeI₂ and Tl₂O, reach 50 to 77% of the bound; those with flat edges, such as Ta₃SeI₇, stay between 6 and 19%. The difference comes from the phase: η_phase varies from 0.09 to 1.0 and tracks the fraction of the bound with ρ = 0.97, while η_uni stays between 0.50 and 0.91 and is uncorrelated with it. A flat edge spreads the exciton over 210 to 2000 transitions, against 10 to 30 for a dispersive edge, and the dipoles no longer add up in phase.",
+     "<b>A diagnostic for the dark exciton.</b> A model with two parabolic bands predicts that the ratio of the metrics in the 0.1 and 0.5 eV windows is 1 for an allowed edge, 1/5 for a first-order forbidden one and 1/25 at second order. In the data, five of the 25 spectra have a ratio below 0.5 (LaIO, TeRhCl along x and along y, NbI₂O and TiNCl along y). In all of them the lowest level is dark, and the first bright one lies 121 to 435 meV above it. The rule flags forbidden edges, but not every delayed bright level: InTeI and Nb₃SBr₇ have a high ratio, and yet their first bright level lies 127 and 618 meV above the lowest one.",
+     "<b>Candidates in the visible.</b> ZrNCl, HfBrN and PbTe have their edge window concentrated in a small pocket at Γ, with a high metric, and a thermally accessible weight 1.4 to 2.1 times that of MoS₂. ZrNCl and HfBrN respond to a single in-plane polarization; PbTe is isotropic. HgI₂, CuBr and InTeI are presented as absorbers: their thermal weights are 38%, 4.1% and 1.3% of the MoS₂ value, but HgI₂ absorbs 16% of the light at 2.63 eV and InTeI 30% at 3.1 eV, against 9% and 13% at the A and B excitons of MoS₂.",
+     "<b>Candidates in the infrared.</b> The largest thermal weight in the set belongs to KCdAs, 0.68 eV Å, with an exciton at 0.16 eV. TiNCl follows with 0.48 eV Å and La₂GeI₂ with 0.28 eV Å; Tl₂O has 0.27 eV Å. In La₂GeI₂ and Tl₂O, the strongest bound excitons lie at 0.70 and 1.21 eV, only 15 and 27 meV above the lowest levels, a distance that can be bridged thermally.",
+     "<b>Sensitivity to pseudopotentials.</b> The supplement shows that the absolute energies depend strongly on the semicore shells. For InTeI, the quasiparticle gaps are 2.95, 3.52 and 3.81 eV with three sets, although the DFT gaps agree within 7 meV. For HfBrN, including the Hf 4f shell in the valence lowers the gap from 3.91 to 2.90 eV. The binding energies change little: for InTeI they stay between 0.83 and 0.86 eV. The spectrum shifts almost rigidly with the gap."
+    ],
+    "itens": [
+     {
+      "nome": "Metric ranks brightness",
+      "detalhe": "ρ = 0.90 and r_log = 0.85 between the metric in the 0.1 eV window and ⟨W⟩_300K, over 25 spectra (Fig. 4b)"
+     },
+     {
+      "nome": "Conductance ranks poorly",
+      "detalhe": "ρ = 0.44, with a 95% interval from −0.09 to 0.78 (Fig. 4c)"
+     },
+     {
+      "nome": "Flat edges do not help",
+      "detalhe": "JDOS with ρ = −0.46; Ta₃SeI₇ has a thermal weight 240 times below that of MoS₂"
+     },
+     {
+      "nome": "Bound satisfied",
+      "detalhe": "5107 levels checked; 50 to 77% of the bound at dispersive edges, 6 to 19% at flat edges (Fig. 4f)"
+     },
+     {
+      "nome": "Dark-exciton rule",
+      "detalhe": "five spectra with a metric ratio below 0.5, all with a dark lowest level"
+     },
+     {
+      "nome": "Visible emitters",
+      "detalhe": "ZrNCl, HfBrN and PbTe, with 1.4 to 2.1 times the thermal weight of MoS₂ (Table 1 and Fig. 5)"
+     },
+     {
+      "nome": "Monolayer effect",
+      "detalhe": "19 of 132 pairs change from an indirect gap in the bulk to a direct one in the monolayer, as MoS₂ does"
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The work establishes two claims of different kinds. The first is exact: the weight of each exciton is bounded by the quantum metric of the transitions that form it, multiplied by the extent of its envelope. The second is empirical: the edge metric, computed without the electron-hole interaction in a 0.1 eV window, ranks the thermally accessible weight with ρ = 0.90 over 25 spectra. The first gives the second its physical meaning but does not guarantee it, since an upper bound does not prevent an exciton from falling far below it.",
+     "The practical consequence is a change of descriptor. The edge conductance mixes the strength and the number of transitions, and it is the second factor that misleads, because flat edges accumulate transitions whose dipoles cancel in the coherent sum. Looking at the metric alone removes this contamination. The direct gap remains useful as a criterion, but it is insufficient on its own.",
+     "The screening produces a short, testable list: ZrNCl, HfBrN and PbTe in the visible, and TiNCl, Tl₂O, La₂GeI₂ and KCdAs in the infrared. The authors present them as candidates for experimental validation, not as demonstrated emitters. The distinction matters, because no calculation in the paper addresses emission efficiency."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>Scope of the physical model.</b> The authors themselves define the scope: free-standing monolayers, G₀W₀ energies, no substrate screening, no finite-momentum excitons, no carrier relaxation and no nonradiative losses. For emission, these omissions matter. In quasi-direct or indirect materials, finite-momentum excitons may lie below the computed ones and drain the population. The most delicate case is La₂GeI₂, highlighted as an infrared candidate, whose gap with spin-orbit coupling is indirect by 73 meV, above the 60 meV threshold adopted in the screening.",
+     "<b>Sample and choice of window.</b> The correlation rests on 23 materials, and the text does not explain how the 22 from the shortlist were chosen among the 55. The dependence on the window is examined on the same data that support the conclusion, with no separate validation set. In addition, the confidence intervals of ρ for the 0.1 eV window (0.69 to 0.97) and the 0.5 eV window (0.57 to 0.95) overlap considerably. The advantage of the narrow window is physically plausible but statistically modest. TiBrN and ZrBrN, for which the authors expect bright excitons without having computed them, would make a good blind test.",
+     "<b>The alternative descriptor is not useless.</b> The text says the conductance has little predictive power, on the basis of ρ = 0.44. The same set gives r_log = 0.67 for thermal brightness. For the strongest bound exciton, the conductance has ρ = 0.60 and, in the linear Pearson coefficient, beats the 0.1 eV metric (0.79 against 0.27). Also in the linear Pearson coefficient, the 0.5 eV window beats the 0.1 eV one for thermal brightness (0.97 against 0.84). The conclusion in the abstract therefore holds for ranking the thermal weight, not for every measure of brightness.",
+     "<b>Internal differences to note.</b> The abstract speaks of 55 monolayers with direct or quasi-direct gaps, but with spin-orbit coupling three of them are indirect (La₂GeI₂, InSiTe₃ and TlPt₂Se₃). The main text says that in ZrNCl and HfBrN a bright level lies 16 and 14 meV above the lowest one, close to the 12 meV of MoS₂. Under the definition of first bright level in Table 1, the supplement lists 2.439 and 2.440 eV for ZrNCl and 2.174 and 2.176 eV for HfBrN, that is, much smaller separations. The values in the text correspond approximately to the strongest bound exciton (2.455 and 2.187 eV), whereas the 12 meV of MoS₂ corresponds to the first bright one. The comparison mixes two criteria.",
+     "<b>Comparison with MoS₂.</b> The weights in Table 1 are given for one field direction. ZrNCl and HfBrN respond only along x, whereas MoS₂ is isotropic in the plane. A simple average over the two directions, which is not a calculation made in the paper, would halve the weights of 0.19 and 0.18 eV Å and place them below the 0.13 eV Å of MoS₂. The advantage of these two materials holds for light polarized along the bright axis. PbTe, being isotropic, does not carry this caveat.",
+     "<b>Technical heterogeneity.</b> The 25 calculations use different pseudopotential families, and the absolute energies can change by about 1 eV, as in HfBrN. This affects whether a material is assigned to the visible range: for InTeI, the first bright exciton goes from 2.17 to 3.10 eV depending on the set. The supplement states that the brightness ranking is stable, but the detailed test with three sets is done on a single material. KCdAs, first on the list, was treated at a different level of theory from the rest and has a DFT gap of only 0.137 eV, a regime in which PBE wavefunctions should be viewed with caution."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those who do computational screening, the recommendation is concrete: compute the quantum metric in a narrow window above the minimum direct gap, over the full zone and with spin-orbit coupling, and use it to rank candidates before GW-BSE. Comparing the 0.1 and 0.5 eV windows adds, at almost no cost, a warning for forbidden edges. Since Wannier Hamiltonians are already produced in bulk, the metric could become a routine field in 2D databases.",
+     "The study also suggests separating searches by application. For emitters, the thermal weight matters, and the narrow window is the right choice. For absorbers, the set of strong excitons matters, and slightly wider windows, around 0.2 eV, are more informative. For photovoltaics, the authors warn that the edge ranking says little about broadband absorption: MgPS₃ and HfS₃, dark at the edge, reach 0.8 and 0.2 mS at 2 eV above their direct gaps.",
+     "On the theory side, the phase factor is the next target. The metric gives the ceiling, but the alignment between amplitudes and dipoles decides how much of it is used, and today this is known only after solving the BSE. A cheap estimator of κ_S² and η_phase, perhaps from the edge dispersion and the JDOS, could turn the ranking into a quantitative prediction. It also remains to be checked what happens when the wavefunctions change, as in self-consistent GW schemes, since the justification depends on keeping them equal to the DFT ones.",
+     "On the experimental side, polarized absorption and photoluminescence measurements on ZrNCl, HfBrN and PbTe would test the proposal directly, especially if compared with MoS₂ under the same conditions. The dependence on the number of layers is another open front: the Wannier model of TeRhCl shows that removing the interlayer couplings is enough to make the gap direct, but the edge metric remains small and the low-energy excitons dark. It is a good reminder that a direct gap and brightness are distinct properties."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Quantum metric",
+    "def": "real part of the quantum geometric tensor; between two bands it is the squared transition dipole, in Å²"
+   },
+   {
+    "termo": "Interband Berry connection",
+    "def": "matrix element A_vc(k) that measures how valence and conduction states mix as k varies"
+   },
+   {
+    "termo": "Optical sheet conductance",
+    "def": "conductivity multiplied by the cell height; describes absorption in an atomically thin material"
+   },
+   {
+    "termo": "JDOS",
+    "def": "joint density of states; number of vertical transitions per energy and per area"
+   },
+   {
+    "termo": "Quasi-direct",
+    "def": "in this paper, a minimum direct gap between 1 and 60 meV above the fundamental gap"
+   },
+   {
+    "termo": "Exciton weight (W_S)",
+    "def": "area of the exciton peak in the imaginary part of the sheet polarizability, in eV Å"
+   },
+   {
+    "termo": "⟨W⟩_300K",
+    "def": "Boltzmann average of the exciton weights at 300 K, used as the measure of brightness"
+   },
+   {
+    "termo": "GW-BSE",
+    "def": "GW quasiparticle correction followed by the Bethe-Salpeter equation for the electron-hole interaction"
+   },
+   {
+    "termo": "Exciton envelope",
+    "def": "distribution of the exciton amplitudes over the transitions in reciprocal space"
+   },
+   {
+    "termo": "Spearman correlation (ρ)",
+    "def": "coefficient that compares the ranking of two quantities without assuming a linear relation"
+   }
+  ],
+  "perguntas": [
+   "If the bound is only an upper one, what makes the metric rank brightness so well? How much of it comes from the wide range of values covered by the sample?",
+   "Should the 0.1 eV window be fixed, or should it follow the temperature and the binding energy of each material?",
+   "How could finite-momentum excitons be included without losing the low cost that makes the descriptor attractive?",
+   "Should the comparison with MoS₂ use the best polarization or the in-plane average? What changes in the list of candidates?",
+   "What simple estimate of κ_S² or of the phase alignment could be added to the metric?",
+   "Which experiment, on which material from the list, would be the most severe test of the proposal?"
+  ]
+ }
+}

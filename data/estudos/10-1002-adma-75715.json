@@ -1,0 +1,480 @@
+{
+ "id": "10.1002/adma.75715",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2601.05413",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "No CrSBr, o tempo de vida do éxciton cai de 11 para 7 ps na virada magnética, contra a previsão BSE para éxcitons livres; os autores atribuem isso à localização.",
+  "em_uma_frase": "No CrSBr a 2 K, passar da fase antiferromagnética para a ferromagnética encurta o tempo de vida do éxciton em quase 40%, o oposto do que a equação de Bethe-Salpeter prevê para o éxciton livre, e a explicação proposta é que a emissão vem de éxcitons localizados por desordem, cujo volume cresce na fase ferromagnética.",
+  "numeros": [
+   {
+    "valor": "11,1 → 7,1 ps",
+    "rotulo": "tempo de vida do éxciton nas fases AFM e FM a 2 K, com troca abrupta em B = 0,35 T ao longo do eixo b (±0,3 ps em cada valor)"
+   },
+   {
+    "valor": "fator 3,2",
+    "rotulo": "redução calculada (BSE) da força de oscilador do éxciton mais baixo na fase FM, tendência oposta à medida"
+   },
+   {
+    "valor": "40 e 32 meV",
+    "rotulo": "energias de localização ajustadas nas fases AFM e FM, respectivamente"
+   },
+   {
+    "valor": "16 meV",
+    "rotulo": "redução medida da energia de emissão do éxciton na transição AFM–FM"
+   },
+   {
+    "valor": "0,67 e 0,73 m0",
+    "rotulo": "massa do éxciton na direção Γ → Y (eixo b) nas fases AFM e FM, por BSE em momento finito"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Semicondutores magnéticos em camadas reúnem no mesmo cristal duas propriedades que costumam ser estudadas separadamente: ordem de spin de longo alcance e resposta óptica dominada por éxcitons. O <b>CrSBr</b> é um caso especialmente conveniente. É estável ao ar, tem temperatura de Néel T_N = 132 K no cristal volumétrico e pode ser levado do estado antiferromagnético (AFM) ao ferromagnético (FM) com campos magnéticos moderados. No estado AFM, camadas vizinhas têm magnetizações opostas; no estado FM, todas apontam na mesma direção.",
+     "Um <b>éxciton</b> é o par elétron-buraco ligado pela atração coulombiana. No CrSBr, a literatura citada pelo artigo descreve um éxciton de tipo Wannier-Mott com forte interação de troca com os íons magnéticos de Cr, usado inclusive como sonda de mágnons coerentes. O material também é muito anisotrópico no plano: os elétrons se movem com facilidade ao longo do eixo b e com dificuldade ao longo do eixo a. Por isso ele é descrito como quase unidimensional, mesmo no cristal volumétrico, e trabalhos anteriores indicam que a dimensionalidade dos elétrons de condução muda de quase 1D para 2D na passagem de AFM para FM.",
+     "O <b>tempo de vida radiativo</b> mede quanto tempo o par leva para se recombinar emitindo um fóton. Ele é inversamente proporcional à <b>força de oscilador</b>, que expressa o acoplamento do éxciton com a luz. Para um éxciton livre em um cristal, há uma restrição adicional: só estados com momento de centro de massa dentro do <b>cone de luz</b> podem emitir, porque o momento precisa ser conservado. Quando a temperatura sobe, os éxcitons ocupam estados com momento maior, fora desse cone, e o tempo de vida médio aumenta. A forma desse aumento depende da dimensão do sistema; em uma dimensão, a teoria usada no artigo prevê crescimento com a raiz quadrada da temperatura.",
+     "A desordem muda esse quadro. Um defeito ou uma flutuação de potencial pode prender o centro de massa do éxciton. Um éxciton localizado não tem momento bem definido e, portanto, não precisa satisfazer a mesma condição do cone de luz. Sua força de oscilador passa a depender do volume em que o centro de massa está espalhado: quanto maior esse volume, mais células unitárias emitem em fase e mais rápida é a recombinação.",
+     "Do lado teórico, o tratamento padrão de éxcitons em sólidos combina a teoria do funcional da densidade (DFT), que fornece estados de uma partícula, com a <b>equação de Bethe-Salpeter (BSE)</b>, que acrescenta a interação elétron-buraco. O resultado inclui energias, forças de oscilador e funções de onda. É importante lembrar, porém, que o cálculo usual trata um cristal perfeito e periódico. A BSE descreve bem o éxciton livre, mas não contém defeitos, rugosidade ou variações de espessura, a menos que sejam colocados explicitamente na célula de simulação."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Se a transição magnética altera a função de onda do éxciton, ela deveria alterar também o tempo de vida. Essa consequência simples havia sido pouco testada. Os autores citam medidas de THz que encontraram 15 ps no cristal volumétrico e um tempo muito menor, de 0,5 ps, na monocamada, além de medidas de fotoluminescência resolvida no tempo com cerca de 20 ps em camadas volumétricas. Esses estudos foram feitos em campo magnético nulo. Não abordavam, portanto, o tempo radiativo em fases magnéticas diferentes, e na monocamada os canais não radiativos não podiam ser excluídos.",
+     "Existe também uma ambiguidade nas medidas de intensidade. A fotoluminescência integrada do CrSBr muda na transição AFM–FM, e trabalhos anteriores ligaram essa mudança a uma alteração da função de onda. Só que a intensidade depende de várias grandezas ao mesmo tempo: quanta luz foi absorvida, que fração dos pares recombina sem emitir e quão forte é a transição. No experimento deste artigo, por exemplo, a excitação está em torno de 1,77 eV, e estados excitados do éxciton se deslocam muito com o campo justamente na faixa de 1,7 a 1,9 eV. A absorção do laser pode então variar com o campo sem que nada tenha mudado no éxciton emissor.",
+     "O tempo de vida é uma sonda mais direta, porque a curva de decaimento não depende da quantidade absoluta de luz absorvida, ao menos em regime de baixa excitação. Ainda assim, ele não separa por si só os canais radiativo e não radiativo. A pergunta do artigo tem, assim, duas partes: o tempo de vida acompanha a ordem magnética? E, se acompanha, a causa é a força de oscilador intrínseca, a recombinação não radiativa, a relaxação de energia ou a localização?",
+     "A segunda parte ficou mais interessante porque experimento e teoria discordam no <b>sinal</b> do efeito. O experimento encontra emissão mais rápida na fase FM. O cálculo de BSE encontra força de oscilador maior na fase AFM e, portanto, emissão mais rápida na AFM."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para quem mede, o trabalho oferece um exemplo de controle magnético da dinâmica do éxciton no mesmo cristal, sem trocar amostra, substrato ou dopagem. Uma redução de quase 40% com apenas 0,35 T, ao longo do eixo de fácil magnetização, é grande para um parâmetro que costuma ser fixado pela qualidade do material.",
+     "Para quem calcula, a lição é outra: concordar com a energia do pico não garante concordar com a dinâmica. O cálculo reproduz o sentido do deslocamento para o vermelho entre AFM e FM, mas prevê a tendência errada para o tempo de vida observado. Isso mostra o risco de converter diretamente a força de oscilador de um cristal ideal em tempo de vida de uma amostra real, principalmente em sistemas de dimensionalidade reduzida, nos quais a desordem pesa mais.",
+     "O estudo também dá um papel concreto à temperatura como ferramenta de diagnóstico. Medir o tempo de vida apenas a 2 K deixaria várias explicações abertas. A curva de aumento com a temperatura, observada nas duas fases, é o que permite aos autores argumentar contra a recombinação não radiativa e a favor de uma população térmica de estados que não emitem."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Amostras.</b> Os cristais de CrSBr foram crescidos por transporte químico de vapor a partir de Cr, S e Br em proporção estequiométrica, com pequeno excesso de Br (5%) como agente de transporte. Depois de uma reação prévia até 700 °C ao longo de duas semanas, o tubo passou por um forno de duas zonas, com a zona de origem levada lentamente a 940 °C e a de crescimento resfriada a 800 °C na etapa final. Os flocos foram esfoliados mecanicamente sobre SiO2/Si com 290 nm de óxido, em substrato limpo com solventes e plasma de oxigênio. O artigo não menciona encapsulamento.",
+     "<b>Espessura.</b> A espessura foi obtida por microscopia de força atômica. O texto principal usa flocos de 8 nm, cerca de 36 nm e cerca de 70 nm; o suplemento mostra ainda um de 47 nm. Os valores de 36 e 70 nm são médias. O laser tem cerca de 3 μm de diâmetro e pode iluminar regiões de espessura diferente. No floco de 70 nm, uma borda possivelmente levantada do substrato pode ter exagerado o valor, e o limite inferior indicado no suplemento é 51 nm. Os autores não observam correlação entre tempo de vida e espessura no intervalo de 30 a 70 nm, com variação de no máximo 10% entre flocos.",
+     "<b>Medidas ópticas.</b> A excitação usa pulsos de 100 fs a 80 MHz, com energia de 1,771 eV e potência de aproximadamente 1 mW nas medidas integradas no tempo; nas resolvidas no tempo, a potência foi menor, mas o valor não é informado. A geometria é confocal ao longo do eixo c, com abertura numérica 0,5, dentro de um criostato magneto-óptico capaz de chegar a 6 T. Excitação e detecção são polarizadas linearmente ao longo do eixo b, a direção em que os éxcitons do CrSBr emitem. O campo é aplicado nos eixos a e b em geometria Voigt e no eixo c em geometria Faraday.",
+     "<b>Extração do tempo de vida.</b> O sinal resolvido no tempo é integrado entre 1,3 e 1,4 eV, com a justificativa de que todas as linhas do espectro apresentam praticamente a mesma dinâmica. A curva é ajustada com um decaimento exponencial único convoluído com a resposta gaussiana do instrumento. A resolução total é de cerca de 3 ps, e o parâmetro de largura usado na fórmula é σ ≈ 4,3 ps. A convolução é necessária aqui, já que o tempo de vida na fase FM, de 7,1 ps, não está muito acima da resolução. O detector usado na medida temporal não é identificado na seção de métodos.",
+     "<b>Estado fundamental.</b> Os cálculos de DFT foram feitos com o Quantum ESPRESSO e o funcional PBE, com pseudopotenciais de norma conservada, corte de 120 Ry para ondas planas e de 480 Ry para a densidade. A malha de pontos k é 12 × 10 × 5 na fase FM e 12 × 10 × 3 na AFM, cuja célula é dobrada na direção de empilhamento para acomodar camadas com spins opostos. As interações de van der Waals entram pela correção Grimme-D2. O spin é colinear e o acoplamento spin-órbita foi omitido, depois de um teste que indicou efeito desprezível sobre o primeiro pico excitônico.",
+     "<b>Geometria e parâmetros de Hubbard.</b> As estruturas foram relaxadas sem correção de Hubbard, porque a versão do código não oferecia forças com o termo J. Os parâmetros de rede obtidos, a = 3,52 Å, b = 4,73 Å e c = 8,05 Å, são iguais nas duas fases e diferem cerca de 1% do experimento. Para a estrutura eletrônica, os autores usam U = 2,5 eV e J = 1,2 eV, escolhidos para imitar a forma das bandas da monocamada FM em HSE06 e para reduzir a separação das bandas de condução em Γ, que medidas ópticas sugerem ser de cerca de 35 meV. São, portanto, <b>parâmetros calibrados</b>, não calculados a partir de primeiros princípios.",
+     "<b>Bethe-Salpeter.</b> A BSE foi resolvida com o código Yambo. Em vez de um cálculo GW, aplica-se um deslocamento rígido (<i>scissor</i>) de 0,32 eV às duas fases, fixado para que o primeiro pico AFM caia em 1,36 eV, como no experimento. O gap de quasipartícula resultante é 1,64 eV na fase AFM e 1,50 eV na FM. A resposta dielétrica usa 300 bandas por canal de spin na fase AFM e 150 na FM, com corte de 3 Ry, e o núcleo da BSE inclui seis bandas de valência e seis de condução. Como a célula AFM é maior, seu espectro foi reescalado pela razão dos volumes para permitir a comparação.",
+     "Dessa escolha decorre um ponto de leitura importante. A energia absoluta do pico AFM <b>não é uma previsão</b>, pois foi usada no ajuste do deslocamento rígido. O que o cálculo prevê, dados U, J e o mesmo deslocamento nas duas fases, são as diferenças entre AFM e FM: variação do gap, da energia de ligação, da força de oscilador e da massa.",
+     "<b>Forma e massa do éxciton.</b> A extensão espacial foi obtida fixando o buraco perto de um átomo de S ou de Cr e ajustando a densidade do elétron a uma exponencial anisotrópica. A massa na direção Γ → Y veio da curvatura da energia do éxciton em momento finito, com diferença finita central e malhas adicionais de 16 × 12 e 12 × 20 no plano, para alcançar pontos mais próximos de Γ. O valor citado no texto principal corresponde ao menor passo da tabela suplementar, 0,066 Å⁻¹.",
+     "<b>Modelo do tempo de vida.</b> Para interpretar a temperatura, os autores usam um modelo desenvolvido para fios quânticos, que soma éxcitons livres em 1D e éxcitons localizados em equilíbrio térmico. A Eq. 2 tem quatro parâmetros por fase: a densidade efetiva de centros de localização N_D ao longo de b, a energia de localização E_loc, o tempo do éxciton localizado τ_loc e o tempo intrínseco do éxciton livre τ_0. A baixa temperatura, o termo exponencial domina e o tempo de vida tende simplesmente a τ_loc. Ao aquecer, os éxcitons escapam para estados livres, em boa parte fora do cone de luz, e o tempo de vida cresce.",
+     "Esse limite merece atenção porque define o que o ajuste pode ou não demonstrar. Os valores de baixa temperatura, 11,7 ps na fase AFM e 7,5 ps na FM, entram como os próprios parâmetros τ_loc. O modelo descreve a ativação térmica a partir desses pontos, mas <b>não calcula por que</b> τ_loc é menor na fase FM. A explicação pelo volume de localização é um argumento físico acrescentado ao ajuste, e não um resultado dele."
+    ],
+    "itens": [
+     {
+      "nome": "Fotoluminescência resolvida no tempo",
+      "detalhe": "Pulsos de 100 fs, 80 MHz, excitação em 1,771 eV, polarização ao longo de b, resolução total de cerca de 3 ps; ajuste exponencial único convoluído com a resposta instrumental."
+     },
+     {
+      "nome": "Campo e temperatura",
+      "detalhe": "Campos de até 3 T nas medidas apresentadas, ao longo de a, b (Voigt) e c (Faraday); de 2 K até acima de T_N = 132 K, com séries em campo a 2, 96 e 140 K."
+     },
+     {
+      "nome": "DFT+U+J",
+      "detalhe": "Quantum ESPRESSO v7.3.1, PBE, Grimme-D2, U = 2,5 eV e J = 1,2 eV, corte de 120 Ry, malhas 12 × 10 × 5 (FM) e 12 × 10 × 3 (AFM), sem spin-órbita."
+     },
+     {
+      "nome": "BSE",
+      "detalhe": "Yambo v5.3, deslocamento rígido de 0,32 eV nas duas fases, seis bandas de valência e seis de condução por spin, corte dielétrico de 3 Ry."
+     },
+     {
+      "nome": "Éxciton em momento finito",
+      "detalhe": "Massa em Γ → Y por diferença finita central, com quatro passos entre 0,066 e 0,221 Å⁻¹ na Tabela S2."
+     },
+     {
+      "nome": "Modelo livre + localizado em 1D",
+      "detalhe": "Eq. 2, com N_D, E_loc, τ_loc e τ_0 por fase; índice de refração n = 4,5 e energia do éxciton de 1,3 eV na estimativa dos tempos radiativos."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se apoia em três linhas anteriores. A primeira mostrou que a óptica do CrSBr responde à ordem magnética, com deslocamento do éxciton na transição AFM–FM. O valor de 16 meV medido aqui e o campo de 0,35 T ao longo de b estão, segundo os autores, de acordo com essa literatura. A segunda estabeleceu o caráter quase 1D do material. A terceira mediu a dinâmica dos éxcitons, mas em campo nulo. A novidade é cruzar as três: dinâmica em função do campo e da temperatura, com cálculo de éxcitons nas duas fases.",
+     "Os tempos aqui medidos, de 11 ps na fase AFM, são da mesma ordem dos 15 ps por THz e dos cerca de 20 ps por fotoluminescência citados na introdução, embora menores. O artigo não discute a origem dessa diferença entre trabalhos. Se a localização por desordem controla o tempo de vida, como se propõe, seria natural esperar variação entre cristais e métodos de preparo; ao mesmo tempo, os autores relatam pouca variação entre os flocos que mediram.",
+     "Há divergência na literatura sobre a origem das várias linhas do espectro de fotoluminescência. Trabalhos citados as associam a separação de bandas ou a estados de <b>éxciton-poláriton</b>. Os autores preferem outra leitura: o pico em 1,37 eV é o éxciton 1s e os picos de energia menor são réplicas de fônon. O argumento é que todas as linhas têm o mesmo deslocamento em campo e quase a mesma dinâmica.",
+     "O arcabouço teórico para a temperatura vem de poços e fios quânticos de semicondutores convencionais. Transportá-lo para um cristal magnético em camadas é uma escolha engenhosa, justificada pela dispersão do éxciton, quase plana em Γ–X e dispersiva em Γ–Y. Mas um cristal de dezenas de nanômetros não é um fio isolado: há muitas cadeias e camadas adjacentes, e seu acoplamento óptico coletivo não aparece na Eq. 2."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>O tempo de vida acompanha a magnetização.</b> A 2 K, com o campo ao longo de b, o tempo de vida troca abruptamente de 11,1 ± 0,3 ps para 7,1 ± 0,3 ps em 0,35 T, o mesmo campo em que o pico de emissão se desloca. Com o campo ao longo do eixo difícil c, a mudança é gradual e chega ao mesmo valor de 7,1 ps perto de 1,7 T, ficando constante depois da saturação. O fato de caminhos diferentes levarem ao mesmo ponto final é o argumento mais forte a favor da ordem magnética, e não do campo em si, como variável de controle.",
+     "<b>O efeito desaparece com a ordem.</b> A 96 K, ainda abaixo de T_N, o tempo de vida cai de 25 para 17 ps para campos até 1,2 T. A 140 K, na fase paramagnética, a variação é de apenas 6% entre 0 e 3 T, e o espectro não muda de forma nem de posição.",
+     "<b>O tempo de vida cresce com a temperatura.</b> Nas duas fases, ele fica quase constante até cerca de 50 K na Fig. 4(d) e depois aumenta de modo não linear, chegando a perto de 50 ps na fase AFM junto a T_N. A recombinação não radiativa ativada termicamente teria o efeito oposto. Além disso, a emissão integrada permanece aproximadamente igual até 150 K. Com esses dois fatos, os autores consideram desprezível a perda não radiativa abaixo de 100 K.",
+     "A relaxação lenta de energia também é examinada. Se os éxcitons demorassem a chegar aos estados emissores, o decaimento mediria essa demora. Mas a relaxação tende a acelerar com a temperatura, o que encurtaria o sinal, ao contrário do observado. Um estudo citado encontra relaxação no primeiro picossegundo na fase AFM. A conclusão é que o decaimento reflete recombinação radiativa de éxcitons já termalizados.",
+     "<b>A BSE prevê a tendência oposta.</b> No cálculo, a força de oscilador do éxciton mais baixo é 3,2 vezes menor na fase FM. A causa apontada é a reorganização das bandas polarizadas em spin perto de Γ, que enfraquece as transições dominantes na fase AFM. Convertidas em tempo intrínseco do éxciton livre, as forças calculadas dão 4,3 ps para AFM e 14 ps para FM. O experimento, porém, encontra o decaimento mais curto justamente na FM.",
+     "<b>O envelope do éxciton quase não muda.</b> A função de onda calculada se estende cerca de 5 Å ao longo de a e 20 Å ao longo de b, com diferença de até 5% entre as fases, no ajuste com o buraco perto do S. A mudança da força de oscilador vem então sobretudo da parte de Bloch das funções de elétron e buraco, e não da probabilidade de os dois se encontrarem. Esse resultado é relevante para a interpretação: o volume que cresceria na fase FM não é o do movimento relativo elétron-buraco, mas o da região em que o éxciton como um todo está preso.",
+     "<b>Energias e massas.</b> O éxciton mais baixo aparece em 1,36 eV na fase AFM e 1,25 eV na FM. O gap direto diminui 0,14 eV e a energia de ligação é 0,03 eV maior na AFM; as três diferenças são coerentes entre si. O sinal do deslocamento concorda com o experimento, mas a magnitude não: a diferença calculada entre 1,36 e 1,25 eV é várias vezes maior que os 16 meV medidos. O texto registra a concordância qualitativa e não comenta essa distância. As massas em Γ → Y são semelhantes, 0,67 m0 na AFM e 0,73 m0 na FM.",
+     "<b>O ajuste com localização descreve as curvas.</b> Os parâmetros são, na fase AFM, N_D = 0,5 × 10⁴ cm⁻¹, E_loc = 40 meV, τ_loc = 11,7 ps e τ_0 = 10 ps; na fase FM, N_D = 2 × 10⁴ cm⁻¹, E_loc = 32 meV, τ_loc = 7,5 ps e τ_0 = 32 ps. Os valores de τ_0 são maiores que os da BSE, mas preservam aproximadamente a mesma razão entre as fases. Há aqui uma sutileza interessante: o éxciton <i>livre</i> continua mais lento na fase FM, como previsto; é o éxciton <i>localizado</i> que é mais rápido.",
+     "A imagem física proposta é a seguinte. Na fase AFM, o alinhamento oposto dos spins dificulta o movimento entre camadas e o éxciton fica comprimido ao longo de c. Na fase FM, essa barreira diminui, o éxciton preso se espalha por um volume maior, fica menos ligado ao defeito e ganha força de oscilador. Isso explicaria simultaneamente a energia de localização menor e o decaimento mais rápido. A imagem é coerente, mas a expansão ao longo de c não foi medida nem calculada para um éxciton localizado."
+    ],
+    "itens": [
+     {
+      "nome": "Troca abrupta a 2 K",
+      "detalhe": "11,1 ± 0,3 para 7,1 ± 0,3 ps em B = 0,35 T ao longo de b (Fig. 3b)."
+     },
+     {
+      "nome": "Mesmo valor final em outra geometria",
+      "detalhe": "Com B ao longo de c, queda gradual até 7,1 ps e platô após a saturação perto de 1,7 T (Fig. 4a)."
+     },
+     {
+      "nome": "Efeito ligado à ordem",
+      "detalhe": "25 para 17 ps a 96 K; apenas 6% de variação a 140 K entre 0 e 3 T (Figs. 4b e 4c)."
+     },
+     {
+      "nome": "Força de oscilador na direção oposta",
+      "detalhe": "BSE dá valor 3,2 vezes menor na fase FM; tempos intrínsecos calculados de 4,3 ps (AFM) e 14 ps (FM)."
+     },
+     {
+      "nome": "Éxciton quase 1D nas duas fases",
+      "detalhe": "Extensão de cerca de 5 Å em a e 20 Å em b; bandas planas em Γ–X e dispersivas em Γ–Y (Fig. 5)."
+     },
+     {
+      "nome": "Localização mais fraca na fase FM",
+      "detalhe": "E_loc passa de 40 para 32 meV e N_D de 0,5 × 10⁴ para 2 × 10⁴ cm⁻¹ no ajuste da Eq. 2 (Tabela I)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O resultado experimental central é sólido e simples: em flocos de CrSBr de dezenas de nanômetros, a 2 K, o tempo de vida do éxciton cai de 11 para 7 ps quando a ordem passa de AFM para FM. A mudança segue a magnetização em mais de uma geometria, persiste abaixo da temperatura de Néel e praticamente some na fase paramagnética.",
+     "A interpretação é construída por eliminação e por modelo. O aumento do tempo de vida com a temperatura e a emissão integrada quase constante pesam contra a recombinação não radiativa e contra a relaxação lenta. A BSE para éxcitons livres prevê o sinal oposto. Resta, na leitura dos autores, a emissão de éxcitons localizados, com energias de localização na faixa de 30 a 40 meV e volume maior na fase FM.",
+     "O artigo conclui que efeitos de localização são essenciais a baixa temperatura e precisam entrar em estudos futuros do CrSBr. Essa recomendação é bem sustentada. A afirmação mais específica, de que o aumento do volume de localização é a causa da troca, é a hipótese mais plausível entre as discutidas, mas ainda depende de demonstração direta."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>O mecanismo é inferido, não calculado.</b> O resumo diz que a relação entre volume de localização e troca do tempo de vida foi mostrada experimental e teoricamente. No corpo do artigo, porém, a BSE trata apenas o cristal perfeito, e a parte teórica da localização é um ajuste fenomenológico em que τ_loc é parâmetro livre. Não há cálculo de éxciton preso a defeito, identificação do defeito nem medida do volume. A formulação do resumo é mais forte que a evidência apresentada.",
+     "<b>Muitos parâmetros para poucos pontos.</b> São quatro parâmetros por fase. Na fase FM, a Fig. 4(d) mostra poucas temperaturas abaixo de T_N, e a mais alta delas é próxima de 96 K; é nessa região que a ativação térmica começa a aparecer. A Tabela I não traz incertezas. Assim, a diferença entre 40 e 32 meV, e sobretudo o fator de quatro em N_D, devem ser lidos como estimativas. Os próprios autores reconhecem que as curvas não descrevem os dados acima de 132 K e que o número de parâmetros dificulta a análise da fase paramagnética.",
+     "<b>Há uma diferença entre fórmulas.</b> O texto escreve o tempo do éxciton livre como a raiz de πk_BT/E_1 multiplicada por τ_0. O limite da Eq. 2 sem centros de localização, no entanto, dá a raiz de k_BT/(πE_1) multiplicada por τ_0, isto é, um valor π vezes menor. Refazendo a conta com os parâmetros do artigo, a curva tracejada da Fig. 4(d) segue a versão da Eq. 2. Isso sugere um erro de digitação na expressão do texto, mas importa porque o argumento para exigir τ_0 de pelo menos 10 ps depende desse limite superior.",
+     "<b>“Ligeiramente maior” merece ressalva.</b> Os autores descrevem os τ_0 ajustados como ligeiramente maiores que os da BSE. Os números são 10 contra 4,3 ps na fase AFM e 32 contra 14 ps na FM, mais que o dobro nos dois casos. A razão entre fases é preservada, mas o valor absoluto não. Também a energia cinética máxima no cone de luz, dada como 38 μeV na AFM, sai maior, perto de 50 μeV, quando refeita com os valores declarados de 1,3 eV, n = 4,5 e 0,67 m0; o artigo não esclarece a diferença.",
+     "<b>O cálculo tem escolhas que afetam a comparação.</b> U e J foram calibrados, o <i>scissor</i> é igual nas duas fases e a energia do pico AFM foi imposta. O artigo não mostra como o fator 3,2 muda com U e J, embora a força de oscilador dependa da ordem e da composição das bandas. A diferença de energia calculada entre as fases é muito maior que a medida, sinal de que o efeito da ordem magnética sobre as bandas pode estar superestimado. Se estiver, a mudança da força de oscilador também pode estar.",
+     "<b>As massas não estão plenamente convergidas.</b> Na Tabela S2, a massa varia de forma não monotônica com o passo: na FM, vai de 0,728 a 0,709, 0,969 e 1,215 m0. A diferença entre as fases é pequena e chega a trocar de sinal, já que no passo de 0,133 Å⁻¹ a massa AFM é maior que a FM. O valor de cerca de 0,7 m0 é uma estimativa aceitável para as duas fases, mas o ordenamento entre elas não deve ser superinterpretado.",
+     "<b>Controles experimentais que faltam.</b> O artigo não apresenta dependência com a potência, que ajudaria a excluir interação entre éxcitons, nem medida absoluta de rendimento quântico. Emissão integrada constante com a temperatura é um indício, não uma prova, de eficiência alta. Além disso, a intensidade integrada <i>diminui</i> na transição para a fase FM; os autores apontam a variação da absorção em torno de 1,77 eV como explicação possível, mas não a quantificam. Os efeitos de poláriton no próprio floco também não são discutidos na análise do tempo de vida.",
+     "<b>Detalhes menores.</b> A queda é descrita como “quase 40%” em um trecho e como 36% em outro; os dois são compatíveis com 11,1 e 7,1 ps. A 96 K, a passagem de 25 para 17 ps é indicada como 30%, enquanto os valores arredondados dão 32%. O tempo de vida de baixa temperatura aparece como 11,1 e 7,1 ps na medida em campo e como 11,7 e 7,5 ps no ajuste em temperatura. Nada disso altera a mensagem, mas convém citar sempre a origem do número. Por fim, este estudo se baseia no pré-print; a versão publicada pode ter corrigido alguns desses pontos."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "A primeira implicação é metodológica. Quando um cálculo de BSE discorda do tempo de vida medido, a causa pode não ser a aproximação de muitos corpos, mas o estado escolhido para a comparação. Em amostras com desordem e a baixa temperatura, o emissor relevante pode ser um éxciton preso, ausente da célula periódica ideal. Uma comparação justa exige regime em que os éxcitons sejam livres, ou um modelo que inclua a localização explicitamente.",
+     "Isso abre um caminho claro para a teoria. Supercélulas com defeitos, como vacâncias, poderiam testar se há estados com energia de localização próxima de 30 a 40 meV. Outra opção é tratar o centro de massa do éxciton em um potencial desordenado, usando as massas da BSE como entrada e permitindo tunelamento entre camadas dependente da ordem magnética. O teste decisivo seria obter τ_loc menor na fase FM sem ajustá-lo.",
+     "Do lado experimental, a hipótese gera previsões verificáveis. Se a desordem controla o tempo de vida, amostras com densidade de defeitos diferente deveriam mostrar tempos e ativação térmica diferentes. Se o volume cresce ao longo de c, a troca deveria enfraquecer em flocos muito finos e mudar na bicamada, enquanto na monocamada a ordem entre camadas deixa de existir. Em amostras suficientemente limpas, a tendência poderia até <b>se inverter</b>, aproximando-se da previsão para éxcitons livres.",
+     "Para aplicações, o trabalho mostra que a taxa de emissão no CrSBr pode ser alterada por um campo pequeno ao longo de b, mas que essa resposta provavelmente depende da amostra. Um dispositivo baseado nela precisaria controlar a desordem, não apenas a ordem magnética."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Éxciton",
+    "def": "Par elétron-buraco ligado pela atração coulombiana, que domina a emissão de luz em muitos semicondutores em camadas."
+   },
+   {
+    "termo": "AFM / FM",
+    "def": "Ordens antiferromagnética, com camadas vizinhas de magnetização oposta no CrSBr, e ferromagnética, com todas as camadas alinhadas."
+   },
+   {
+    "termo": "Temperatura de Néel (T_N)",
+    "def": "Temperatura acima da qual a ordem antiferromagnética desaparece; 132 K no CrSBr volumétrico."
+   },
+   {
+    "termo": "Força de oscilador",
+    "def": "Medida do acoplamento de uma transição com a luz; quanto maior, mais curto o tempo de vida radiativo."
+   },
+   {
+    "termo": "Cone de luz",
+    "def": "Faixa de momentos em que um éxciton livre pode emitir um fóton conservando energia e momento."
+   },
+   {
+    "termo": "Éxciton localizado",
+    "def": "Éxciton cujo centro de massa está preso por um defeito ou flutuação de potencial, sem momento bem definido."
+   },
+   {
+    "termo": "BSE",
+    "def": "Equação de Bethe-Salpeter, que inclui a interação elétron-buraco e fornece energias, funções de onda e forças de oscilador dos éxcitons."
+   },
+   {
+    "termo": "Scissor",
+    "def": "Deslocamento rígido das bandas de condução usado para corrigir o gap subestimado pela DFT."
+   },
+   {
+    "termo": "DFT+U+J",
+    "def": "DFT com correção de Hubbard (U) e de troca intra-atômica (J) para elétrons d localizados, aqui os do Cr."
+   },
+   {
+    "termo": "Fotoluminescência resolvida no tempo",
+    "def": "Técnica que mede como a emissão decai após um pulso curto de luz, dando acesso ao tempo de vida."
+   }
+  ],
+  "perguntas": [
+   "O ajuste da Eq. 2 demonstra a localização ou apenas mostra que ela é compatível com os dados? Que outro modelo com a mesma quantidade de parâmetros poderia descrever a Fig. 4(d)?",
+   "Como calcular τ_loc nas duas fases sem ajustá-lo ao experimento: supercélula com defeito, potencial desordenado para o centro de massa ou outra estratégia?",
+   "A diferença calculada entre 1,36 e 1,25 eV é muito maior que os 16 meV medidos. Quanto isso enfraquece a confiança no fator 3,2 da força de oscilador?",
+   "A emissão integrada constante até 150 K basta para excluir recombinação não radiativa? Que medida adicional seria mais convincente?",
+   "Em um cristal com pouquíssimos defeitos, o tempo de vida seria mais curto na fase AFM, como prevê a BSE? Como testar isso na prática?",
+   "Efeitos de poláriton no próprio floco poderiam produzir uma dependência com o campo parecida, e a ausência de correlação com a espessura é suficiente para descartá-los?"
+  ]
+ },
+ "en": {
+  "subtitulo": "In CrSBr, the exciton lifetime drops from 11 to 7 ps at the magnetic switch, against the BSE prediction for free excitons; the authors attribute this to localization.",
+  "em_uma_frase": "In CrSBr at 2 K, going from the antiferromagnetic to the ferromagnetic phase shortens the exciton lifetime by almost 40%, the opposite of what the Bethe-Salpeter equation predicts for the free exciton, and the proposed explanation is that the emission comes from disorder-localized excitons whose volume grows in the ferromagnetic phase.",
+  "numeros": [
+   {
+    "valor": "11.1 → 7.1 ps",
+    "rotulo": "exciton lifetime in the AFM and FM phases at 2 K, switching abruptly at B = 0.35 T along the b-axis (±0.3 ps on each value)"
+   },
+   {
+    "valor": "factor of 3.2",
+    "rotulo": "calculated (BSE) reduction of the lowest exciton's oscillator strength in the FM phase, a trend opposite to the measured one"
+   },
+   {
+    "valor": "40 and 32 meV",
+    "rotulo": "fitted localization energies in the AFM and FM phases, respectively"
+   },
+   {
+    "valor": "16 meV",
+    "rotulo": "measured reduction of the exciton emission energy at the AFM–FM transition"
+   },
+   {
+    "valor": "0.67 and 0.73 m0",
+    "rotulo": "exciton mass along Γ → Y (b-axis) in the AFM and FM phases, from finite-momentum BSE"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Layered magnetic semiconductors combine in one crystal two properties that are usually studied separately: long-range spin order and an optical response dominated by excitons. <b>CrSBr</b> is an especially convenient case. It is air-stable, has a Néel temperature T_N = 132 K in the bulk, and can be driven from the antiferromagnetic (AFM) to the ferromagnetic (FM) state with moderate magnetic fields. In the AFM state, neighboring layers have opposite magnetizations; in the FM state, they all point in the same direction.",
+     "An <b>exciton</b> is an electron-hole pair bound by Coulomb attraction. In CrSBr, the literature cited by the paper describes a Wannier-Mott exciton with a strong exchange interaction with the magnetic Cr ions, which has even been used as a probe of coherent magnons. The material is also highly anisotropic in the plane: electrons move easily along the b-axis and with difficulty along the a-axis. It is therefore described as quasi-one-dimensional even in the bulk, and earlier work indicates that the dimensionality of the conduction electrons changes from quasi-1D to 2D on going from AFM to FM.",
+     "The <b>radiative lifetime</b> measures how long the pair takes to recombine by emitting a photon. It is inversely proportional to the <b>oscillator strength</b>, which expresses how strongly the exciton couples to light. A free exciton in a crystal faces an additional constraint: only states whose center-of-mass momentum lies inside the <b>light cone</b> can emit, because momentum must be conserved. As the temperature rises, excitons occupy states with larger momentum, outside this cone, and the average lifetime increases. The form of this increase depends on the dimensionality of the system; in one dimension, the theory used in the paper predicts growth with the square root of temperature.",
+     "Disorder changes this picture. A defect or a potential fluctuation can trap the exciton's center of mass. A localized exciton has no well-defined momentum and therefore does not have to satisfy the same light-cone condition. Its oscillator strength now depends on the <b>localization volume</b>, that is, on the region over which the center of mass is spread: the larger it is, the more unit cells emit in phase and the faster the recombination.",
+     "On the theory side, the standard treatment of excitons in solids combines density functional theory (DFT), which provides single-particle states, with the <b>Bethe-Salpeter equation (BSE)</b>, which adds the electron-hole interaction. The output includes energies, oscillator strengths and wavefunctions. It is important to remember, however, that the usual calculation treats a perfect periodic crystal. The BSE describes the free exciton well, but it contains no defects, roughness or thickness variations unless they are placed explicitly in the simulation cell."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "If the magnetic transition alters the exciton wavefunction, it should also alter the lifetime. This simple consequence had been little tested. The authors cite THz measurements that found 15 ps in the bulk and a much shorter time, 0.5 ps, in the monolayer, as well as time-resolved photoluminescence measurements giving about 20 ps in bulk layers. These studies were performed at zero magnetic field. They therefore did not address the radiative lifetime in different magnetic phases, and in the monolayer non-radiative channels could not be excluded.",
+     "There is also an ambiguity in intensity measurements. The integrated photoluminescence of CrSBr changes at the AFM–FM transition, and earlier work linked this change to a modification of the wavefunction. But the intensity depends on several quantities at once: how much light was absorbed, what fraction of the pairs recombines without emitting, and how strong the transition is. In the experiment reported here, for example, the excitation is around 1.77 eV, and excited exciton states shift strongly with field precisely in the 1.7 to 1.9 eV range. Absorption of the laser may then vary with field without anything having changed in the emitting exciton.",
+     "The lifetime is a more direct probe, because the decay curve does not depend on the absolute amount of light absorbed, at least at low excitation. Even so, it does not by itself separate the radiative and non-radiative channels. The paper's question thus has two parts: does the lifetime follow the magnetic order? And, if it does, is the cause the intrinsic oscillator strength, non-radiative recombination, energy relaxation or localization?",
+     "The second part became more interesting because experiment and theory disagree on the <b>sign</b> of the effect. The experiment finds faster emission in the FM phase. The BSE calculation finds a larger oscillator strength in the AFM phase and hence faster emission there."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For experimentalists, the work offers an example of magnetic control of exciton dynamics within the same crystal, without changing the sample, substrate or doping. A reduction of almost 40% with only 0.35 T along the easy magnetic axis is large for a parameter that is usually set by material quality.",
+     "For those who calculate, the lesson is different: agreeing with the peak energy does not guarantee agreement with the dynamics. The calculation reproduces the direction of the redshift between AFM and FM, but it predicts the wrong trend for the observed lifetime. This shows the risk of converting the oscillator strength of an ideal crystal directly into the lifetime of a real sample, particularly in systems of reduced dimensionality, where disorder weighs more heavily.",
+     "The study also gives temperature a concrete role as a diagnostic tool. Measuring the lifetime only at 2 K would leave several explanations open. The rise with temperature, observed in both phases, is what allows the authors to argue against non-radiative recombination and in favor of a thermal population of states that do not emit."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Samples.</b> The CrSBr crystals were grown by chemical vapor transport from stoichiometric Cr, S and Br, with a small excess of Br (5%) as the transport agent. After a pre-reaction up to 700 °C over two weeks, the tube went through a two-zone furnace, with the source zone slowly taken to 940 °C and the growth zone cooled to 800 °C in the final stage. The flakes were mechanically exfoliated onto SiO2/Si with 290 nm of oxide, on a substrate cleaned with solvents and an oxygen plasma. The paper does not mention encapsulation.",
+     "<b>Thickness.</b> Thickness was obtained by atomic force microscopy. The main text uses flakes of 8 nm, about 36 nm and about 70 nm; the supplement also shows one of 47 nm. The 36 and 70 nm values are averages. The laser spot is about 3 μm in diameter and may illuminate regions of different thickness. In the 70 nm flake, an edge possibly lifted off the substrate may have exaggerated the value, and the lower limit given in the supplement is 51 nm. The authors observe no correlation between lifetime and thickness in the 30 to 70 nm range, with flake-to-flake variation of at most 10%.",
+     "<b>Optical measurements.</b> Excitation uses 100 fs pulses at 80 MHz, with an energy of 1.771 eV and a power of approximately 1 mW in the time-integrated measurements; in the time-resolved ones the power was lower, but the value is not given. The geometry is confocal along the c-axis, with a numerical aperture of 0.5, inside a magneto-optical cryostat capable of reaching 6 T. Excitation and detection are linearly polarized along the b-axis, the direction in which CrSBr excitons emit. The field is applied along the a- and b-axes in Voigt geometry and along the c-axis in Faraday geometry.",
+     "<b>Extracting the lifetime.</b> The time-resolved signal is integrated between 1.3 and 1.4 eV, on the grounds that all lines in the spectrum show virtually the same dynamics. The curve is fitted with a single exponential decay convolved with the Gaussian instrument response. The total resolution is about 3 ps, and the width parameter used in the formula is σ ≈ 4.3 ps. The convolution is needed here, since the FM lifetime of 7.1 ps is not far above the resolution. The detector used for the time-resolved measurement is not identified in the methods section.",
+     "<b>Ground state.</b> The DFT calculations were performed with Quantum ESPRESSO and the PBE functional, with norm-conserving pseudopotentials, a 120 Ry plane-wave cutoff and a 480 Ry density cutoff. The k-point mesh is 12 × 10 × 5 in the FM phase and 12 × 10 × 3 in the AFM phase, whose cell is doubled along the stacking direction to accommodate layers with opposite spins. Van der Waals interactions enter through the Grimme-D2 correction. Spin is collinear and spin-orbit coupling was omitted, after a test indicating a negligible effect on the first excitonic peak.",
+     "<b>Geometry and Hubbard parameters.</b> The structures were relaxed without a Hubbard correction, because the code version did not provide forces with the J term. The resulting lattice parameters, a = 3.52 Å, b = 4.73 Å and c = 8.05 Å, are the same in both phases and differ by about 1% from experiment. For the electronic structure, the authors use U = 2.5 eV and J = 1.2 eV, chosen to mimic the shape of the FM monolayer bands in HSE06 and to reduce the conduction-band splitting at Γ, which optical measurements suggest is about 35 meV. They are therefore <b>calibrated parameters</b>, not computed from first principles.",
+     "<b>Bethe-Salpeter.</b> The BSE was solved with the Yambo code. Instead of a GW calculation, a rigid <i>scissor</i> shift of 0.32 eV is applied to both phases, set so that the first AFM peak falls at 1.36 eV, as in experiment. The resulting quasiparticle gap is 1.64 eV in the AFM phase and 1.50 eV in the FM phase. The dielectric response uses 300 bands per spin channel in the AFM phase and 150 in the FM phase, with a 3 Ry cutoff, and the BSE kernel includes six valence and six conduction bands. Because the AFM cell is larger, its spectrum was rescaled by the volume ratio to allow comparison.",
+     "An important reading note follows from this choice. The absolute energy of the AFM peak <b>is not a prediction</b>, since it was used to set the rigid shift. What the calculation predicts, given U, J and the same shift in both phases, are the differences between AFM and FM: changes in the gap, binding energy, oscillator strength and mass.",
+     "<b>Exciton shape and mass.</b> The spatial extent was obtained by fixing the hole near an S or a Cr atom and fitting the electron density to an anisotropic exponential. The mass along Γ → Y came from the curvature of the exciton energy at finite momentum, using a central finite difference and additional in-plane meshes of 16 × 12 and 12 × 20 to reach points closer to Γ. The value quoted in the main text corresponds to the smallest step in the supplementary table, 0.066 Å⁻¹.",
+     "<b>Lifetime model.</b> To interpret the temperature dependence, the authors use a model developed for quantum wires, which combines 1D free excitons and localized excitons in thermal equilibrium. Eq. 2 has four parameters per phase: the effective density of localization centers N_D along b, the localization energy E_loc, the localized-exciton time τ_loc and the intrinsic free-exciton time τ_0. At low temperature the exponential term dominates and the lifetime simply tends to τ_loc. On warming, excitons escape to free states, largely outside the light cone, and the lifetime grows.",
+     "This limit deserves attention because it defines what the fit can and cannot demonstrate. The low-temperature values, 11.7 ps in the AFM phase and 7.5 ps in the FM phase, enter as the τ_loc parameters themselves. The model describes thermal activation starting from these points, but it <b>does not calculate why</b> τ_loc is shorter in the FM phase. The localization-volume explanation is a physical argument added to the fit, not a result of it."
+    ],
+    "itens": [
+     {
+      "nome": "Time-resolved photoluminescence",
+      "detalhe": "100 fs pulses, 80 MHz, excitation at 1.771 eV, polarization along b, total resolution of about 3 ps; single-exponential fit convolved with the instrument response."
+     },
+     {
+      "nome": "Field and temperature",
+      "detalhe": "Fields up to 3 T in the measurements shown, along a, b (Voigt) and c (Faraday); from 2 K to above T_N = 132 K, with field series at 2, 96 and 140 K."
+     },
+     {
+      "nome": "DFT+U+J",
+      "detalhe": "Quantum ESPRESSO v7.3.1, PBE, Grimme-D2, U = 2.5 eV and J = 1.2 eV, 120 Ry cutoff, 12 × 10 × 5 (FM) and 12 × 10 × 3 (AFM) meshes, no spin-orbit coupling."
+     },
+     {
+      "nome": "BSE",
+      "detalhe": "Yambo v5.3, rigid 0.32 eV shift in both phases, six valence and six conduction bands per spin, 3 Ry dielectric cutoff."
+     },
+     {
+      "nome": "Finite-momentum exciton",
+      "detalhe": "Mass along Γ → Y by central finite difference, with four steps between 0.066 and 0.221 Å⁻¹ in Table S2."
+     },
+     {
+      "nome": "1D free + localized model",
+      "detalhe": "Eq. 2, with N_D, E_loc, τ_loc and τ_0 for each phase; refractive index n = 4.5 and exciton energy of 1.3 eV in the estimate of the radiative times."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work builds on three earlier lines. The first showed that the optics of CrSBr responds to magnetic order, with an exciton shift at the AFM–FM transition. The 16 meV measured here and the 0.35 T field along b agree, according to the authors, with that literature. The second established the quasi-1D character of the material. The third measured exciton dynamics, but at zero field. The novelty is to bring the three together: dynamics as a function of field and temperature, with exciton calculations in both phases.",
+     "The times measured here, 11 ps in the AFM phase, are of the same order as the 15 ps from THz and the roughly 20 ps from photoluminescence cited in the introduction, although shorter. The paper does not discuss the origin of this difference between studies. If disorder localization controls the lifetime, as proposed, variation between crystals and preparation methods would be natural to expect; at the same time, the authors report little variation among the flakes they measured.",
+     "The literature diverges on the origin of the multiple lines in the photoluminescence spectrum. Cited works associate them with band splitting or with <b>exciton-polariton</b> states. The authors prefer another reading: the 1.37 eV peak is the 1s exciton and the lower-energy peaks are phonon replicas. The argument is that all lines show the same shift in field and nearly the same dynamics.",
+     "The theoretical framework for the temperature dependence comes from quantum wells and wires of conventional semiconductors. Carrying it over to a layered magnetic crystal is an ingenious choice, justified by the exciton dispersion, which is nearly flat along Γ–X and dispersive along Γ–Y. But a crystal tens of nanometers thick is not an isolated wire: there are many adjacent chains and layers, and their collective optical coupling does not appear in Eq. 2."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>The lifetime follows the magnetization.</b> At 2 K, with the field along b, the lifetime switches abruptly from 11.1 ± 0.3 ps to 7.1 ± 0.3 ps at 0.35 T, the same field at which the emission peak shifts. With the field along the hard c-axis, the change is gradual and reaches the same value of 7.1 ps near 1.7 T, remaining constant after saturation. That different paths lead to the same end point is the strongest argument for magnetic order, rather than the field itself, as the control variable.",
+     "<b>The effect disappears with the order.</b> At 96 K, still below T_N, the lifetime falls from 25 to 17 ps for fields up to 1.2 T. At 140 K, in the paramagnetic phase, the change is only 6% between 0 and 3 T, and the spectrum changes neither in shape nor in position.",
+     "<b>The lifetime grows with temperature.</b> In both phases it stays nearly constant up to about 50 K in Fig. 4(d) and then increases non-linearly, approaching 50 ps in the AFM phase near T_N. Thermally activated non-radiative recombination would have the opposite effect. In addition, the integrated emission remains approximately the same up to 150 K. On these two facts, the authors consider non-radiative loss negligible below 100 K.",
+     "Slow energy relaxation is also examined. If excitons took long to reach the emitting states, the decay would measure that delay. But relaxation tends to speed up with temperature, which would shorten the signal, contrary to observation. A cited study finds relaxation within the first picosecond in the AFM phase. The conclusion is that the decay reflects radiative recombination of already thermalized excitons.",
+     "<b>The BSE predicts the opposite trend.</b> In the calculation, the oscillator strength of the lowest exciton is 3.2 times smaller in the FM phase. The cause given is the reordering of the spin-polarized bands near Γ, which weakens the transitions that dominate in the AFM phase. Converted into an intrinsic free-exciton time, the calculated strengths give 4.3 ps for AFM and 14 ps for FM. Experiment, however, finds the shorter decay precisely in the FM phase.",
+     "<b>The exciton envelope barely changes.</b> The calculated wavefunction extends about 5 Å along a and 20 Å along b, with a difference of up to 5% between phases, in the fit with the hole near S. The change in oscillator strength therefore comes mainly from the Bloch part of the electron and hole functions, not from the probability of the two meeting. This result matters for the interpretation: the volume that would grow in the FM phase is not that of the relative electron-hole motion, but that of the region in which the exciton as a whole is trapped.",
+     "<b>Energies and masses.</b> The lowest exciton appears at 1.36 eV in the AFM phase and 1.25 eV in the FM phase. The direct gap decreases by 0.14 eV and the binding energy is 0.03 eV larger in the AFM phase; the three differences are mutually consistent. The sign of the shift agrees with experiment, but the magnitude does not: the calculated difference between 1.36 and 1.25 eV is several times larger than the measured 16 meV. The text notes the qualitative agreement and does not comment on this gap. The masses along Γ → Y are similar, 0.67 m0 in the AFM phase and 0.73 m0 in the FM phase.",
+     "<b>The fit with localization describes the curves.</b> The parameters are, in the AFM phase, N_D = 0.5 × 10⁴ cm⁻¹, E_loc = 40 meV, τ_loc = 11.7 ps and τ_0 = 10 ps; in the FM phase, N_D = 2 × 10⁴ cm⁻¹, E_loc = 32 meV, τ_loc = 7.5 ps and τ_0 = 32 ps. The τ_0 values are larger than those from the BSE but preserve approximately the same ratio between phases. There is an interesting subtlety here: the <i>free</i> exciton is still slower in the FM phase, as predicted; it is the <i>localized</i> exciton that is faster.",
+     "The proposed physical picture is as follows. In the AFM phase, the opposite spin alignment hinders motion between layers and the exciton is squeezed along c. In the FM phase this barrier is lowered, the trapped exciton spreads over a larger volume, becomes less bound to the defect and gains oscillator strength. This would explain both the smaller localization energy and the faster decay. The picture is coherent, but the expansion along c was neither measured nor calculated for a localized exciton."
+    ],
+    "itens": [
+     {
+      "nome": "Abrupt switch at 2 K",
+      "detalhe": "11.1 ± 0.3 to 7.1 ± 0.3 ps at B = 0.35 T along b (Fig. 3b)."
+     },
+     {
+      "nome": "Same final value in another geometry",
+      "detalhe": "With B along c, gradual drop to 7.1 ps and a plateau after saturation near 1.7 T (Fig. 4a)."
+     },
+     {
+      "nome": "Effect tied to the order",
+      "detalhe": "25 to 17 ps at 96 K; only 6% change at 140 K between 0 and 3 T (Figs. 4b and 4c)."
+     },
+     {
+      "nome": "Oscillator strength in the opposite direction",
+      "detalhe": "BSE gives a value 3.2 times smaller in the FM phase; calculated intrinsic times of 4.3 ps (AFM) and 14 ps (FM)."
+     },
+     {
+      "nome": "Quasi-1D exciton in both phases",
+      "detalhe": "Extent of about 5 Å along a and 20 Å along b; bands flat along Γ–X and dispersive along Γ–Y (Fig. 5)."
+     },
+     {
+      "nome": "Weaker localization in the FM phase",
+      "detalhe": "E_loc goes from 40 to 32 meV and N_D from 0.5 × 10⁴ to 2 × 10⁴ cm⁻¹ in the Eq. 2 fit (Table I)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The central experimental result is solid and simple: in CrSBr flakes tens of nanometers thick, at 2 K, the exciton lifetime drops from 11 to 7 ps when the order goes from AFM to FM. The change follows the magnetization in more than one geometry, persists below the Néel temperature and practically vanishes in the paramagnetic phase.",
+     "The interpretation is built by elimination and by modeling. The increase of the lifetime with temperature and the nearly constant integrated emission weigh against non-radiative recombination and slow relaxation. The BSE for free excitons predicts the opposite sign. What remains, in the authors' reading, is emission from localized excitons, with localization energies in the 30 to 40 meV range and a larger volume in the FM phase.",
+     "The paper concludes that localization effects are essential at low temperature and must be considered in future studies of CrSBr. That recommendation is well supported. The more specific claim, that the increase in localization volume causes the switch, is the most plausible of the hypotheses discussed but still awaits direct demonstration."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>The mechanism is inferred, not calculated.</b> The abstract says that the link between localization volume and the lifetime switch was shown both experimentally and theoretically. In the body of the paper, however, the BSE treats only the perfect crystal, and the theoretical part on localization is a phenomenological fit in which τ_loc is a free parameter. There is no calculation of a defect-bound exciton, no identification of the defect and no measurement of the volume. The abstract's wording is stronger than the evidence presented.",
+     "<b>Many parameters for few points.</b> There are four parameters per phase. In the FM phase, Fig. 4(d) shows few temperatures below T_N, the highest of them close to 96 K; that is the region where thermal activation starts to appear. Table I gives no uncertainties. The difference between 40 and 32 meV, and above all the factor of four in N_D, should therefore be read as estimates. The authors themselves acknowledge that the curves do not describe the data above 132 K and that the number of parameters complicates the analysis of the paramagnetic phase.",
+     "<b>There is a mismatch between formulas.</b> The text writes the free-exciton time as the square root of πk_BT/E_1 multiplied by τ_0. The limit of Eq. 2 without localization centers, however, gives the square root of k_BT/(πE_1) multiplied by τ_0, that is, a value π times smaller. Redoing the arithmetic with the paper's parameters, the dashed curve in Fig. 4(d) follows the Eq. 2 version. This suggests a typo in the inline expression, but it matters because the argument for requiring τ_0 of at least 10 ps depends on this upper bound.",
+     "<b>“Slightly larger” calls for a caveat.</b> The authors describe the fitted τ_0 values as slightly larger than those from the BSE. The numbers are 10 against 4.3 ps in the AFM phase and 32 against 14 ps in the FM phase, more than double in both cases. The ratio between phases is preserved, but the absolute value is not. Likewise, the maximum kinetic energy in the light cone, given as 38 μeV in the AFM phase, comes out larger, near 50 μeV, when recomputed from the stated values of 1.3 eV, n = 4.5 and 0.67 m0; the paper does not clarify the difference.",
+     "<b>The calculation involves choices that affect the comparison.</b> U and J were calibrated, the scissor is the same in both phases and the AFM peak energy was imposed. The paper does not show how the factor of 3.2 changes with U and J, although the oscillator strength depends on the ordering and composition of the bands. The calculated energy difference between phases is much larger than the measured one, a sign that the effect of magnetic order on the bands may be overestimated. If so, the change in oscillator strength may be too.",
+     "<b>The masses are not fully converged.</b> In Table S2, the mass varies non-monotonically with the step: in the FM phase it goes from 0.728 to 0.709, 0.969 and 1.215 m0. The difference between phases is small and even changes sign, since at the 0.133 Å⁻¹ step the AFM mass is larger than the FM one. A value of about 0.7 m0 is an acceptable estimate for both phases, but their ordering should not be overinterpreted.",
+     "<b>Missing experimental controls.</b> The paper presents no power dependence, which would help exclude exciton-exciton interactions, nor an absolute quantum-yield measurement. Integrated emission that is constant with temperature is an indication, not proof, of high efficiency. Moreover, the integrated intensity <i>decreases</i> at the transition to the FM phase; the authors point to the change in absorption around 1.77 eV as a possible explanation but do not quantify it. Polariton effects in the flake itself are also not discussed in the lifetime analysis.",
+     "<b>Minor details.</b> The drop is described as “almost 40%” in one passage and as 36% in another; both are compatible with 11.1 and 7.1 ps. At 96 K, the change from 25 to 17 ps is quoted as 30%, whereas the rounded values give 32%. The low-temperature lifetime appears as 11.1 and 7.1 ps in the field measurement and as 11.7 and 7.5 ps in the temperature fit. None of this alters the message, but the origin of each number should always be cited. Finally, this study is based on the preprint; the published version may have corrected some of these points."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "The first implication is methodological. When a BSE calculation disagrees with the measured lifetime, the cause may not be the many-body approximation but the state chosen for comparison. In disordered samples at low temperature, the relevant emitter may be a trapped exciton, absent from the ideal periodic cell. A fair comparison requires a regime in which excitons are free, or a model that includes localization explicitly.",
+     "This opens a clear path for theory. Supercells with defects, such as vacancies, could test whether there are states with localization energies close to 30 to 40 meV. Another option is to treat the exciton's center of mass in a disordered potential, using the BSE masses as input and allowing interlayer tunneling that depends on the magnetic order. The decisive test would be to obtain a shorter τ_loc in the FM phase without fitting it.",
+     "On the experimental side, the hypothesis yields testable predictions. If disorder controls the lifetime, samples with different defect densities should show different lifetimes and thermal activation. If the volume grows along c, the switch should weaken in very thin flakes and change in the bilayer, while in the monolayer interlayer order no longer exists. In sufficiently clean samples, the trend might even <b>reverse</b>, approaching the prediction for free excitons.",
+     "For applications, the work shows that the emission rate in CrSBr can be changed by a small field along b, but that this response probably depends on the sample. A device based on it would need to control disorder, not only magnetic order."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Exciton",
+    "def": "Electron-hole pair bound by Coulomb attraction, which dominates light emission in many layered semiconductors."
+   },
+   {
+    "termo": "AFM / FM",
+    "def": "Antiferromagnetic order, with neighboring layers of opposite magnetization in CrSBr, and ferromagnetic order, with all layers aligned."
+   },
+   {
+    "termo": "Néel temperature (T_N)",
+    "def": "Temperature above which antiferromagnetic order disappears; 132 K in bulk CrSBr."
+   },
+   {
+    "termo": "Oscillator strength",
+    "def": "Measure of how strongly a transition couples to light; the larger it is, the shorter the radiative lifetime."
+   },
+   {
+    "termo": "Light cone",
+    "def": "Range of momenta in which a free exciton can emit a photon while conserving energy and momentum."
+   },
+   {
+    "termo": "Localized exciton",
+    "def": "Exciton whose center of mass is trapped by a defect or potential fluctuation, without a well-defined momentum."
+   },
+   {
+    "termo": "BSE",
+    "def": "Bethe-Salpeter equation, which includes the electron-hole interaction and yields exciton energies, wavefunctions and oscillator strengths."
+   },
+   {
+    "termo": "Scissor",
+    "def": "Rigid shift of the conduction bands used to correct the gap underestimated by DFT."
+   },
+   {
+    "termo": "DFT+U+J",
+    "def": "DFT with Hubbard (U) and intra-atomic exchange (J) corrections for localized d electrons, here those of Cr."
+   },
+   {
+    "termo": "Time-resolved photoluminescence",
+    "def": "Technique that measures how emission decays after a short light pulse, giving access to the lifetime."
+   }
+  ],
+  "perguntas": [
+   "Does the Eq. 2 fit demonstrate localization, or does it only show that localization is compatible with the data? What other model with the same number of parameters could describe Fig. 4(d)?",
+   "How could τ_loc be calculated in both phases without fitting it to experiment: a defect supercell, a disordered potential for the center of mass, or another strategy?",
+   "The calculated difference between 1.36 and 1.25 eV is much larger than the measured 16 meV. How much does this weaken confidence in the factor of 3.2 in oscillator strength?",
+   "Is constant integrated emission up to 150 K enough to exclude non-radiative recombination? What additional measurement would be more convincing?",
+   "In a crystal with very few defects, would the lifetime be shorter in the AFM phase, as the BSE predicts? How could this be tested in practice?",
+   "Could polariton effects in the flake itself produce a similar field dependence, and is the lack of correlation with thickness enough to rule them out?"
+  ]
+ }
+}

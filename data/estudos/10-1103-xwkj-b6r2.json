@@ -1,0 +1,498 @@
+{
+ "id": "10.1103/xwkj-b6r2",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2608.27722",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Amostrar a zona de Brillouin e desdobrar forças leva supercélulas de 512 átomos ao limite diluído, corrigindo deslocamentos, luminescência e diagramas de configuração de defeitos.",
+  "em_uma_frase": "Convertendo o deslocamento atômico de uma supercélula modesta em uma diferença de forças de curto alcance e projetando-a em fônons de toda a zona de Brillouin, obtém-se a cauda elástica de um defeito isolado, que aumenta ΔQ e reduz a frequência do modo aceitador.",
+  "numeros": [
+   {
+    "valor": "0,694 → 0,768 amu^1/2 Å",
+    "rotulo": "ΔQ do centro NV no diamante: 512 átomos → limite diluído (BvK)"
+   },
+   {
+    "valor": "32,3 → 28,3 meV",
+    "rotulo": "frequência do modo aceitador do centro T no Si: 512 átomos → limite diluído"
+   },
+   {
+    "valor": "≈ 1%",
+    "rotulo": "diferença em ΔQ entre as células de 512 e 8000 átomos com malha q de Nq = 16 (só em Γ: ≈ 20%)"
+   },
+   {
+    "valor": "5,3 Å",
+    "rotulo": "raio que contém 99% da diferença de forças no modelo de transição interna"
+   },
+   {
+    "valor": "3,67 vs. 3,49",
+    "rotulo": "fator de Huang-Rhys total do NV: cálculo contra experimento"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Defeitos pontuais e impurezas controlam boa parte do comportamento elétrico e óptico de semicondutores e isolantes, e nos últimos anos passaram também a ser explorados como plataforma para computação, comunicação e sensoriamento quânticos. O exemplo mais conhecido é o <b>centro NV</b> do diamante, um nitrogênio substitucional vizinho a uma vacância. O <b>centro T</b> do silício, um complexo que contém carbono e hidrogênio, é uma alternativa mais recente em um hospedeiro de enorme importância tecnológica. Nos dois casos, o que interessa é uma transição entre estados eletrônicos do defeito, e essa transição nunca é puramente eletrônica: quando a densidade de carga muda, os átomos em volta sentem outras forças e a rede se rearranja.",
+     "Esse rearranjo é descrito pelo vetor de deslocamento ponderado por massa, ΔQ. Para cada átomo I e direção α, ΔQ_Iα é a raiz da massa vezes a diferença entre as posições de equilíbrio do estado excitado e do fundamental. O módulo ΔQ, medido em amu^1/2 Å, resume em um único número o quanto a rede se distorce. Junto com a diferença de energia ΔE e com as frequências vibracionais, ele alimenta praticamente toda a teoria de transições em defeitos: a forma do espectro de luminescência, a fração de luz emitida sem fônons e as taxas de captura não radiativa de portadores.",
+     "A representação mais usada é o <b>diagrama de coordenada de configuração</b> (CCD). Nele, as muitas dimensões da superfície de energia potencial são reduzidas a uma só, a direção de ΔQ, e cada estado eletrônico vira uma parábola. A vibração fictícia que liga as duas geometrias de equilíbrio chama-se <b>modo aceitador</b>, com frequência Ω_g no estado fundamental e Ω_e no excitado. A redução funciona bem quando o acoplamento elétron-fônon é forte. Ela não corresponde a um fônon verdadeiro: o modo aceitador é uma mistura de muitos fônons do sistema.",
+     "Do lado computacional, o procedimento padrão é a DFT em <b>supercélula</b>: coloca-se um defeito em uma caixa de algumas centenas de átomos com condições periódicas de contorno. O que se quer, porém, é o <b>limite diluído</b>, isto é, um defeito isolado em um cristal infinito. A distância entre os dois é o problema dos efeitos de tamanho finito. Para as energias, a comunidade dedicou décadas a esquemas de correção, sobretudo para defeitos carregados, depois estendidos às transições verticais, em que só a blindagem eletrônica tem tempo de responder. Para os deslocamentos atômicos, como notam os autores, a atenção foi comparativamente pequena."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Os deslocamentos atômicos convergem devagar com o tamanho da supercélula porque são de longo alcance. O defeito empurra os primeiros vizinhos, estes empurram os seguintes, e assim por diante. Na elasticidade, uma perturbação localizada de forças produz deslocamentos que caem com o inverso do quadrado da distância, uma lei de potência, sem escala característica. Uma caixa com 512 átomos não contém essa cauda: segundo o artigo, a DFT explícita só enxerga deslocamentos a menos de 20 Å do defeito. Além disso, a periodicidade impõe um vínculo artificial aos átomos próximos da fronteira da célula, que ficam presos entre o defeito e sua imagem.",
+     "Cada átomo distante se move muito pouco, mas eles são muitos, e se movem de forma coerente em ondas longas. Em linguagem de fônons, a cauda corresponde aos <b>modos acústicos de baixa frequência</b>. Uma supercélula pequena amostrada só no ponto Γ simplesmente não possui esses modos. A consequência visível está na luminescência: perto da linha de zero fônon existe uma banda lateral acústica, observada nos experimentos, que os cálculos em células típicas não reproduzem. É por isso que os autores tratam o acoplamento acústico como a marca registrada do limite diluído.",
+     "A solução estabelecida é o método de <b>embedding</b> de Alkauskas e colaboradores, refinado por Razinkovas e colaboradores. Ele troca deslocamentos por forças, preenche com zeros uma supercélula enorme e inverte ali a relação harmônica. O gargalo é construir e diagonalizar a matriz dinâmica dessa célula, que com frequência precisa ter mais de 10.000 átomos. Os autores mostram no centro T que, mesmo com células embutidas crescentes, a convergência do embedding com amostragem só em Γ é lenta.",
+     "Há ainda uma questão de fundamento que ficava implícita. Tanto o embedding quanto o novo método supõem que a <b>diferença de forças</b> entre os dois estados eletrônicos é de curto alcance e já está convergida na célula pequena. Se isso falhar, preencher com zeros fora dela é um erro. O artigo formula então duas perguntas: como chegar ao limite diluído sem matrizes gigantes, e em que tipos de transição a hipótese de forças localizadas é de fato justificada."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "A primeira razão é prática. Se uma única supercélula de 512 átomos, combinada com uma malha de pontos q, basta para obter ΔQ no limite diluído, então espectros de luminescência com banda lateral acústica deixam de exigir a diagonalização de matrizes gigantes. Cada ponto q é independente dos demais, o que torna o cálculo trivialmente paralelo e com memória modesta. Isso interessa tanto a quem estuda um defeito em detalhe quanto a quem compara muitos candidatos a emissores quânticos.",
+     "A segunda é conceitual. A literatura já reconhecia que o tamanho de ΔQ depende da supercélula. O artigo chama atenção para algo menos discutido: a <b>direção</b> de ΔQ também muda, e com ela a frequência do modo aceitador. Um CCD calculado em célula pequena tem, portanto, dois erros simultâneos, um na separação entre as parábolas e outro na curvatura delas.",
+     "A terceira é a sensibilidade das grandezas derivadas. A taxa de transição não radiativa depende exponencialmente da barreira definida pelo cruzamento entre as duas superfícies, de modo que uma variação da ordem de 10% na frequência pode ter efeito considerável. O artigo não calcula essas taxas, mas entrega os ingredientes geométricos e vibracionais que faltavam para fazê-lo no limite diluído.",
+     "Por fim, a análise das forças serve a quem já usa embedding. Ao separar transições internas, mudanças de estado de carga e transições de éxciton ligado, o trabalho oferece um critério físico, baseado nos multipolos da diferença de densidade, para decidir quando confiar em uma célula modesta e quando desconfiar dela."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O ponto de partida é a aproximação harmônica. A superfície de energia é descrita pela matriz dinâmica Φ, a segunda derivada da energia em relação às posições, dividida pelas raízes das massas. Diagonalizar Φ fornece os autovetores η_jq e as frequências ω_jq dos fônons. Quando o alcance das interações cabe na supercélula, a matriz em um ponto q qualquer é obtida por <b>interpolação de Fourier</b> da matriz em Γ: cada elemento é multiplicado pela fase e^(iq·(R_I − R_J)), com a diferença de posições tomada como o vetor mais curto sob condições periódicas. Se há vários vetores mais curtos equivalentes, faz-se a média das fases. Nenhum cálculo de DFT adicional é necessário para os pontos q fora de Γ.",
+     "O segundo passo, herdado do embedding, é trocar deslocamentos por forças: ΔF = Φ(0) ΔQ. Essa ΔF é a força que, em uma superfície harmônica, geraria o deslocamento calculado. A troca é vantajosa por uma assimetria. Com interações de primeiros vizinhos, aplicar Φ a um deslocamento localizado dá forças localizadas; já aplicar Φ^(−1) a forças localizadas dá deslocamentos de longo alcance, que decaem como r^(−2). Logo, ΔF é a grandeza mais compacta e, por isso, a mais adequada para ser transportada de uma célula pequena para um cristal grande. Os autores ressaltam que esse argumento mostra apenas que ΔF é <i>mais</i> localizada que ΔQ, não que seja localizada o bastante.",
+     "O passo novo é o <b>desdobramento de forças</b> (force unfolding). Amostrar a zona de Brillouin com uma malha Nq × Nq × Nq equivale a amostrar só Γ em uma supercélula Nq × Nq × Nq vezes maior, a chamada <b>supercélula de Born-von Kármán</b> (BvK). O autovetor de cada fônon é repetido em todas as imagens e recebe uma fase que depende de q, formando ν_jq. A diferença de forças, ao contrário, é mantida em uma única imagem e zerada nas demais. A leitura física é a de um defeito excitado isolado em meio a imagens que permanecem no estado fundamental. A projeção resulta em τ_jq = (1/ω²_jq) Σ ν*_jq,Iα ΔF_Iα, o deslocamento de cada modo. Como a força só é diferente de zero em uma imagem, a soma corre apenas sobre os átomos da célula original, e a célula BvK nunca precisa ser construída.",
+     "Com os τ_jq em mãos, tudo o mais é soma sobre modos e pontos q. O módulo do deslocamento vem de ΔQ² = Σ w_q |τ_jq|², com w_q o peso do ponto q. O padrão completo no espaço real, átomo por átomo, vem de uma transformada de Fourier inversa. Para esse padrão, os autores usam a malha completa e exploram apenas a simetria de reversão temporal; as grandezas que dependem só de módulos podem usar toda a simetria pontual. As arbitrariedades de fase (do diagonalizador, da origem e da escolha da imagem) cancelam-se nos observáveis.",
+     "O apêndice B explica por que alternativas aparentemente naturais falham. Tratar ΔQ ou ΔF como um objeto de ponto Γ, repetido em todas as imagens, faz só Γ contribuir, e a malha q nada acrescenta. Os autores atribuem a essa leitura a afirmação de Razinkovas e colaboradores de que calcular os fônons em toda a zona não resolveria o problema. Tratar ΔQ como modo local melhora a densidade de estados de fônons, mas perde a cauda. Usar as forças sem a fase correta as repete em cada imagem e impede o acúmulo dos deslocamentos longos. Manter ΔQ, e não ΔF, em uma única imagem força os deslocamentos distantes a zero. Só a combinação de força em uma imagem com autovetores com fase preserva a física acústica.",
+     "Para testar a localização de ΔF, o artigo recorre ao teorema de Hellmann-Feynman. Com as duas forças avaliadas na mesma geometria, os termos íon-íon se cancelam e resta a interação de cada íon com a diferença de densidade eletrônica δn(r). Os autores então substituem δn real por <b>densidades-modelo gaussianas</b>, representadas em uma malha de 200 × 200 × 200, e calculam as forças nos íons do centro T com contorno periódico e com contorno aberto. São três modelos: um dipolo (duas gaussianas de sinais opostos, separadas por 1 Å, com σ_d = 0,5 Å) para transições internas; uma gaussiana única para mudança de carga; e duas gaussianas concêntricas, com σ_d = 0,5 Å e σ_BE = 3,0 Å, para o éxciton ligado. O valor de 3,0 Å foi escolhido para que o estado hidrogenoide coubesse na supercélula.",
+     "A luminescência é calculada com a função geradora de Alkauskas e colaboradores, generalizada para incluir pontos q e temperatura. Cada modo contribui com um <b>fator de Huang-Rhys</b> parcial S_jq = w_q ω_jq |τ_jq|²/(2ħ), o número médio de fônons daquela frequência emitidos na transição. A soma é S_tot, e e^(−S_tot) é o fator de Debye-Waller, a fração de luz na linha de zero fônon. As funções delta são alargadas por lorentzianas em todos os modos. Para o NV, a meia-largura varia linearmente de 2,0 meV em frequência zero a 0,5 meV na frequência máxima; para o centro T, de 0,25 a 0,1 meV. O alargamento homogêneo é de 0,4 meV para o NV e 1,18 µeV para o centro T.",
+     "Para o CCD, a frequência do modo aceitador é uma média das frequências ao quadrado ponderada pelos deslocamentos: Ω_A² = Σ w_q ω²_jq |τ_jq|² / ΔQ². Essa expressão generaliza para pontos q uma fórmula anterior dos autores e dispensa diferenças finitas ao longo de ΔQ. Em todo o trabalho vale a <b>aproximação de modos iguais</b>, com os fônons do estado fundamental usados para os dois estados. Em luminescência, isso é a escolha natural, porque o estado fundamental é o final.",
+     "Os cálculos de DFT foram feitos com o VASP em supercélulas de 512 átomos (4 × 4 × 4 células cúbicas convencionais), com o ponto Γ para a estrutura eletrônica e relaxação até forças abaixo de 1 meV/Å. O diamante foi tratado com HSE06 e o silício com PBE0 com 13,6% de troca exata, fração escolhida empiricamente porque aproxima do experimento as energias de transição do centro T. O estado excitado do NV foi obtido por ΔSCF com ocupações de baixa simetria. O estado excitado do centro T, um éxciton ligado grande demais para a célula, foi aproximado pela geometria do estado de carga negativo.",
+     "A matriz dinâmica não foi calculada diretamente com o funcional híbrido, o que seria muito caro. Os autores usam um <b>potencial interatômico de aprendizado de máquina</b> (MLIP), o modelo fundacional MACE mace-omat-0-medium, refinado para cada defeito com os dados da própria relaxação atômica (28 configurações para o NV e 12 para o centro T), 10 configurações perturbadas do cristal perfeito e configurações adicionais. No centro T, foram incluídas explicitamente configurações deslocadas ao longo dos 8 modos vibracionais locais previstos pelo modelo. O procedimento está implementado no código aberto lineshape_tools."
+    ],
+    "itens": [
+     {
+      "nome": "Código e base",
+      "detalhe": "VASP 6.4.3 com PAW; corte de ondas planas de 400 eV (Si) e 520 eV (diamante)."
+     },
+     {
+      "nome": "Funcionais",
+      "detalhe": "HSE06 (mistura 0,25; blindagem 0,2 Å⁻¹) para o diamante; PBE0 com 13,6% de troca exata para o Si."
+     },
+     {
+      "nome": "Supercélula",
+      "detalhe": "512 átomos, ponto Γ na parte eletrônica, forças abaixo de 1 meV/Å, parâmetros de rede fixos nos valores calculados do cristal."
+     },
+     {
+      "nome": "Malha de fônons",
+      "detalhe": "Até 16 × 16 × 16 pontos q, equivalente a mais de 2 milhões de átomos na supercélula BvK."
+     },
+     {
+      "nome": "Estados excitados",
+      "detalhe": "NV: ΔSCF com distorção de Jahn-Teller. Centro T: geometria do estado de carga negativo no lugar do éxciton ligado."
+     },
+     {
+      "nome": "Matriz dinâmica",
+      "detalhe": "MACE mace-omat-0-medium refinado por defeito, em precisão de 64 bits, com lineshape_tools v0.2."
+     },
+     {
+      "nome": "Corte radial de forças",
+      "detalhe": "Só no centro T: corte em 9 Å, ou suave, com as forças levadas linearmente a zero entre 8 e 9 Å."
+     },
+     {
+      "nome": "Dados experimentais",
+      "detalhe": "NV: espectro da literatura, comparado a 10 K. Centro T: fotoluminescência a 4,2 K em ²⁸Si isotopicamente purificado, com resolução de 12,4 µeV."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O antecedente direto é a linha de trabalhos sobre luminescência do NV iniciada por Alkauskas e colaboradores em 2014 e refinada por Razinkovas e colaboradores em 2021. Foi ali que se estabeleceu a troca de deslocamentos por forças e o preenchimento com zeros em células maiores. O novo método aceita essa ideia inteira e muda apenas onde o cristal grande é representado: em vez de uma célula gigante em Γ, uma célula pequena em muitos pontos q. Os dois caminhos podem até ser combinados, e é essa combinação que os autores usam como teste de convergência.",
+     "Outros grupos atacaram o custo da matriz dinâmica por vias distintas. Alguns inserem a matriz do defeito na do cristal perfeito, outros supõem interações de curto alcance para obter matrizes esparsas. Os próprios autores haviam mostrado que um MLIP refinado pode fornecer a matriz da célula grande sem essa montagem ad hoc. Aqui o MLIP continua presente, mas para a célula de 512 átomos, o que reduz a dimensão das matrizes a diagonalizar.",
+     "A ideia de usar interpolação de fônons não surgiu isolada. Os autores informam que, durante a redação, tomaram conhecimento de um pré-print de Santha e Thiering, de 2026, com abordagem semelhante para a luminescência do NV. O que distingue o presente artigo é a análise da localização das forças por tipo de transição, a aplicação ao centro T e a extensão aos CCDs.",
+     "Há também um diálogo com as correções de carga para transições verticais. Kumagai propôs em 2023 que a curvatura dos CCDs fosse corrigida em materiais polares, pela diferença entre as permissividades estática e de alta frequência, o que tende a <i>aumentar</i> a frequência do modo aceitador. O efeito descrito aqui tem outra origem, o acoplamento acústico, aparece mesmo em Si e diamante, onde aquela correção se anula, e atua no sentido contrário. Os autores especulam que um cancelamento fortuito entre os dois ajude a explicar o sucesso de cálculos antigos em células pequenas de materiais polares."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O primeiro resultado é a <b>convergência rápida com a malha q</b>. Na célula de 512 átomos do centro T, ΔQ calculado só em Γ é cerca de 20% menor que o valor da célula de 8000 átomos com a malha q convergida. Ao aumentar Nq, a curva sobe depressa e se estabiliza (Fig. 4). Já o embedding convencional, só em Γ, cresce lentamente com o número de átomos e, pela leitura da Fig. 2, ainda está alguns por cento abaixo da referência em 8000 átomos.",
+     "O segundo é que <b>os fônons da célula pequena já bastam</b>. Uma objeção natural é que, na célula BvK, o defeito se repete em todas as imagens e perturba os fônons do cristal. Para isolar esse efeito, os autores embutem a mesma ΔF em células maiores e aplicam em cada uma a malha q convergida. Como a força é idêntica em todos os casos, só muda a descrição dos fônons. O ΔQ da menor célula, de 512 átomos, fica a cerca de 1% do valor da célula de 8000 átomos com Nq = 16. O erro que dominava era, portanto, a falta de modos de comprimento de onda longo, e não a qualidade dos modos disponíveis.",
+     "O terceiro é o <b>mapa dos deslocamentos no espaço real</b>. Com a malha 16 × 16 × 16, o método atribui deslocamentos a átomos a até 300 Å do defeito, contra menos de 20 Å na DFT explícita e menos de 100 Å no embedding. A menos de 5 Å do defeito, os valores coincidem com os da DFT, como deveriam. Perto da fronteira da célula, os átomos se deslocam mais na descrição BvK, livres do vínculo periódico. Surgem três picos entre 30 e 50 Å. São resolvidos deslocamentos da ordem de 10^(−6) amu^1/2 Å, fora do alcance de qualquer relaxação direta por DFT.",
+     "A cauda segue uma lei de potência com <b>expoente de cerca de 2,64</b>, ajustado entre 100 e 174 Å. O limite superior é metade do tamanho da célula BvK, escolhido para excluir a região contaminada pelas imagens. O valor é maior que o 2 esperado para forças localizadas simples, e os autores o interpretam como sinal de um campo de deformação mais complexo que o de uma inclusão puramente volumétrica. A interpretação fica nesse nível: não há decomposição multipolar elástica nem estimativa de incerteza do ajuste.",
+     "O quarto achado é a <b>classificação das transições pelo alcance das forças</b>. No modelo dipolar, que os autores consideram o pior caso para transições internas, 99% da magnitude da diferença de forças está contida em 5,3 Å, com contorno periódico ou aberto. No modelo de éxciton ligado, o raio é o mesmo (coincidência, dizem eles) e o decaimento é exponencial. Na mudança de carga, o monopolo estraga o quadro: o raio que contém 99% é de 9,3 Å com contorno periódico e de 13,1 Å com contorno aberto, e as forças periódicas ficam sistematicamente menores longe do defeito. Para esses casos, a recomendação é usar a maior supercélula possível.",
+     "Daí sai uma receita prática. Um éxciton ligado costuma ser simulado pela geometria do defeito carregado, já que o estado hidrogenoide não cabe na célula. Perto do defeito, as forças dos dois modelos coincidem; longe, a do estado carregado tem uma cauda espúria de monopolo. Os autores propõem então um <b>corte radial</b> nas forças. No centro T, o corte deixa intactos os deslocamentos próximos e reduz um pouco os distantes, com similaridade de cosseno de 0,96 entre os dois padrões.",
+     "O quinto são os <b>espectros de luminescência</b>. O fator S_tot converge mais depressa que ΔQ, porque cada contribuição é proporcional à frequência e os modos acústicos pesam pouco: com a malha q, a menor célula já está a uma fração de por cento do valor convergido. Para o NV, o espectro reproduz bem o experimento, inclusive o acoplamento acústico junto à linha de zero fônon, com S_tot de 3,67 contra 3,49 no experimento. Para o centro T, o cálculo sem corte exagera o acoplamento acústico, e o corte em 9 Å corrige isso quase sem alterar os modos de frequência mais alta. A versão suave, entre 8 e 9 Å, melhora um pouco mais a concordância. O NV, transição interna, não apresenta o excesso, o que sustenta o diagnóstico da cauda de monopolo.",
+     "O sexto achado diz respeito aos <b>CCDs no limite diluído</b>. Para o NV, ΔQ passa de 0,694 para 0,768 amu^1/2 Å e a frequência do modo aceitador cai de 65,4 para 59,3 meV. Para o centro T, ΔQ vai de 0,664 para 0,762 amu^1/2 Å e a frequência, de 32,3 para 28,3 meV. O artigo resume a queda como aproximadamente 10%; pelas nossas contas com a tabela, são cerca de 9% no NV e 12% no centro T. A explicação é direta: a frequência é uma média ponderada pelos deslocamentos, e incluir modos acústicos puxa essa média para baixo. As parábolas ficam, ao mesmo tempo, mais afastadas e mais abertas."
+    ],
+    "itens": [
+     {
+      "nome": "Malha q substitui célula gigante",
+      "detalhe": "512 átomos com Nq = 16 ficam a cerca de 1% do valor com 8000 átomos; só em Γ, o erro é de cerca de 20% (Fig. 2)."
+     },
+     {
+      "nome": "Cauda de longo alcance",
+      "detalhe": "Deslocamentos até 300 Å, com decaimento de expoente próximo de 2,64 ajustado entre 100 e 174 Å (Fig. 5)."
+     },
+     {
+      "nome": "Transições internas: forças locais",
+      "detalhe": "99% da diferença de forças dentro de 5,3 Å no modelo dipolar, nos dois tipos de contorno (Fig. 6)."
+     },
+     {
+      "nome": "Mudança de carga: caso delicado",
+      "detalhe": "Raio de 99% de 9,3 Å (periódico) contra 13,1 Å (aberto); convergência mais lenta com a célula (Fig. 7)."
+     },
+     {
+      "nome": "Éxciton ligado: corte radial",
+      "detalhe": "Cortar em 9 Å as forças do estado carregado remove o acoplamento acústico espúrio do centro T (Figs. 9, 10 e 13)."
+     },
+     {
+      "nome": "Espectro do NV",
+      "detalhe": "Bom acordo com o experimento a 10 K; S_tot de 3,67 contra 3,49 (Fig. 12)."
+     },
+     {
+      "nome": "Modo aceitador mais mole",
+      "detalhe": "De 65,4 para 59,3 meV no NV e de 32,3 para 28,3 meV no centro T (Tabela I, Fig. 14)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que a amostragem da zona de Brillouin dá acesso direto aos deslocamentos de um defeito no limite diluído. Basta calcular ΔQ em uma supercélula modesta, convertê-lo em uma diferença de forças harmônica e desdobrar essa força na supercélula BvK. Em relação ao embedding, o método converge muito mais depressa com o tamanho da célula, só diagonaliza matrizes pequenas e paraleliza naturalmente sobre os pontos q.",
+     "Sobre os fundamentos, a conclusão é graduada. Para transições internas, a diferença de forças é suficientemente localizada em células típicas. Para éxcitons ligados também, desde que se tome cuidado extra, isto é, desde que a cauda do estado carregado usado como aproximação seja removida. Para mudanças de estado de carga, a localização é mais fraca e a recomendação é usar células maiores, com a ressalva de que, em acoplamento forte, os detalhes finos costumam ser apagados no espectro.",
+     "Nas aplicações, os espectros do NV e do centro T concordam bem com o experimento e captam o acoplamento acústico. Os CCDs passam a ter tanto ΔQ quanto a frequência do modo aceitador no limite diluído, esta reduzida pelos modos acústicos. As extensões anunciadas são o tratamento de materiais polares com correções não analíticas, o uso de tempos de vida reais de fônons no alargamento e o cálculo de taxas de captura não radiativa."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "O ponto mais delicado é o <b>centro T</b>. O corte radial tem motivação física clara, mas os valores de 8 e 9 Å não são derivados: a versão suave foi adotada empiricamente, por melhorar um pouco o acordo com o espectro. O efeito em ΔQ não é pequeno. Sem corte, a Fig. 4 indica um valor convergido de cerca de 0,83 amu^1/2 Å (leitura nossa do gráfico), enquanto a Tabela I, com corte, traz 0,762. O próprio artigo avisa que os dois diferem. A correção pelo corte é, portanto, comparável em tamanho à correção de limite diluído que se quer medir, e falta um teste de sensibilidade ao raio.",
+     "Isso afeta a leitura da própria tabela. O valor de 512 átomos do centro T, 0,664, coincide com o ponto de Nq = 1 da Fig. 4, que não usa corte. A comparação com 0,762 mistura, ao que tudo indica, dois efeitos de sinais opostos: a cauda acústica, que aumenta ΔQ, e o corte, que o diminui. Do mesmo modo, a afirmação do resumo de que células modestas bastam para éxcitons ligados deve ser lida junto com a condição que aparece na conclusão, a de cuidado extra. E o mapa de deslocamentos com expoente 2,64 foi obtido com as forças sem corte, as mesmas que a Seção VI considera incorretas a longa distância. O artigo não informa o expoente com corte.",
+     "A demonstração da localização das forças baseia-se em <b>gaussianas-modelo</b>, não em densidades reais. Os autores justificam a escolha pelas complicações de pseudopotenciais e interações não locais, e deixam o cálculo com δn verdadeira para o futuro. Os modelos capturam os multipolos, mas não a resposta dos demais elétrons, isto é, a blindagem dielétrica do hospedeiro. Além disso, no éxciton ligado, σ_BE = 3,0 Å foi escolhido para caber na célula, de modo que o raio de 5,3 Å é ilustrativo, e não uma previsão para o centro T.",
+     "O alcance de 300 Å também pede cautela. A célula BvK continua periódica, e os próprios autores restringem o ajuste a 174 Å porque, além daí, há contaminação pelas imagens. Os deslocamentos mais distantes existem no cálculo, mas não são todos valores limpos do limite diluído. Há ainda um detalhe na argumentação do decaimento: o texto usa Φ proporcional a q para chegar a r^(−2). Na teoria elástica usual, a matriz dinâmica acústica cresce com q², e o r^(−2) surge porque as forças somam zero e atuam como dipolos. A lei final é a mesma, mas o caminho impresso merece discussão.",
+     "Outras aproximações são declaradas. O método é harmônico, embora os autores argumentem que os deslocamentos grandes, próximos ao defeito, são preservados da DFT. Os modos são supostos iguais nos dois estados. O efeito Jahn-Teller do NV não é tratado por completo, e S_tot fica acima do experimento. Materiais polares ficam de fora, porque exigiriam cargas efetivas de Born da célula com defeito. A matriz dinâmica vem de um MLIP refinado com poucas configurações, e o artigo remete a validação ao trabalho anterior. O teste sistemático de convergência é mostrado apenas para o centro T.",
+     "Por fim, dois lembretes de leitura. O estudo usa o pré-print; a versão publicada pode ter mudanças. E há pequenos deslizes internos: o fluxograma da Fig. 15 remete luminescência e CCD às Seções V e VI, quando no texto elas são VI e VII, e o apêndice A fala em \"algumas\" configurações adicionais de treino e, logo depois, em 30 por defeito."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem calcula luminescência de defeitos, a implicação imediata é que a amostragem em q deve entrar no fluxo padrão. O custo adicional é a diagonalização de matrizes pequenas, e o ganho é a banda acústica junto à linha de zero fônon. Para grandezas menos sensíveis, como S_tot, o benefício é menor em termos relativos; para ΔQ e para a forma fina do espectro, é decisivo.",
+     "Para a comunidade de recombinação não radiativa, o trabalho levanta uma questão incômoda. Resultados de CCD em células pequenas concordaram com experimentos, mas agora se sabe que ΔQ e a frequência do modo aceitador ainda não estavam no limite diluído. Um ΔQ maior e uma frequência menor alteram, ambos, o cruzamento das parábolas. Recalcular casos bem caracterizados com os valores diluídos mostrará se o acordo anterior resiste ou se dependia de cancelamento de erros, como os autores suspeitam para materiais polares.",
+     "Para o tratamento de éxcitons ligados, o recado é olhar para a física da transição antes de confiar na aproximação. Usar a geometria do defeito carregado continua sendo útil, mas ela traz uma cauda de forças que a transição real não tem. Um excesso de intensidade acústica perto da linha de zero fônon pode ser sinal desse artefato, e não de acoplamento genuíno. Um critério independente do experimento para o raio de corte tornaria a receita preditiva.",
+     "Há também uma lição sobre MLIPs. Refinar um modelo fundacional com os dados que a relaxação já produz torna acessível a matriz dinâmica completa com qualidade de funcional híbrido, segundo os autores, a um custo que eles consideram desprezível. Com isso, o gargalo se desloca dos fônons para a descrição do estado excitado e da diferença de forças, que continuam dependendo da DFT e de seus funcionais.",
+     "Os próximos passos naturais são a extensão a hospedeiros polares, onde as correções não analíticas são padrão para cristais, mas caras para células com defeito, e o uso de tempos de vida calculados no lugar de larguras ajustadas. Seria valioso, ainda, testar a hipótese de forças localizadas com densidades reais e em hospedeiros de dimensionalidade reduzida, onde a elasticidade e a blindagem de longo alcance são diferentes. Este último ponto é uma extrapolação nossa, que o artigo não aborda."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Limite diluído",
+    "def": "Situação de um defeito isolado em um cristal infinito, sem interação com outros defeitos ou imagens periódicas."
+   },
+   {
+    "termo": "ΔQ",
+    "def": "Vetor de deslocamento atômico ponderado pela raiz das massas entre as geometrias de equilíbrio de dois estados; seu módulo é dado em amu^1/2 Å."
+   },
+   {
+    "termo": "Supercélula de Born-von Kármán",
+    "def": "Célula Nq × Nq × Nq vezes maior cuja amostragem em Γ equivale a amostrar a célula original com uma malha Nq × Nq × Nq."
+   },
+   {
+    "termo": "Embedding",
+    "def": "Método que transfere a diferença de forças para uma supercélula muito maior, preenchida com zeros, e ali recalcula os deslocamentos."
+   },
+   {
+    "termo": "Matriz dinâmica",
+    "def": "Segundas derivadas da energia em relação às posições, normalizadas pelas massas; seus autovalores são os quadrados das frequências dos fônons."
+   },
+   {
+    "termo": "Modo aceitador",
+    "def": "Modo efetivo unidimensional ao longo de ΔQ, usado no diagrama de coordenada de configuração; não é um fônon real do sistema."
+   },
+   {
+    "termo": "Fator de Huang-Rhys",
+    "def": "Número médio de fônons emitidos na transição; mede a força do acoplamento elétron-fônon."
+   },
+   {
+    "termo": "Linha de zero fônon",
+    "def": "Emissão sem criação de fônons; sua fração da luz total é o fator de Debye-Waller, e^(−S_tot)."
+   },
+   {
+    "termo": "Éxciton ligado",
+    "def": "Par elétron-buraco em que um portador está no defeito e o outro orbita em um estado hidrogenoide extenso."
+   },
+   {
+    "termo": "Aproximação de modos iguais",
+    "def": "Hipótese de que os estados fundamental e excitado têm os mesmos fônons."
+   }
+  ],
+  "perguntas": [
+   "O corte radial de 8 a 9 Å melhora o espectro do centro T. Como definir esse raio sem recorrer ao experimento, por exemplo a partir do tamanho do estado hidrogenoide ou de cálculos em supercélulas maiores?",
+   "As densidades-modelo ignoram a resposta dos demais elétrons. A blindagem do hospedeiro encurtaria ou apenas reescalaria a cauda da diferença de forças em cada um dos três casos?",
+   "O expoente ajustado é 2,64, e não 2. Isso reflete a física do centro T, a anisotropia do silício, a janela do ajuste ou a cauda espúria das forças sem corte? Que teste separaria essas hipóteses?",
+   "Com ΔQ maior e frequência menor, em que direção muda a taxa de captura não radiativa? A resposta depende do regime de acoplamento e do valor de ΔE?",
+   "Em um material polar, as correções não analíticas aos fônons e a correção de carga do modo aceitador descrevem a mesma física ou efeitos que precisam ser somados?",
+   "A diferença entre S_tot de 3,67 e 3,49 vem do funcional, do efeito Jahn-Teller ou da aproximação harmônica? Como separar essas contribuições?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Sampling the Brillouin zone and unfolding forces takes 512-atom supercells to the dilute limit, correcting defect displacements, luminescence and configuration coordinate diagrams.",
+  "em_uma_frase": "By converting the atomic displacement of a modest supercell into a short-ranged force difference and projecting it onto phonons across the whole Brillouin zone, one obtains the elastic tail of an isolated defect, which increases ΔQ and lowers the accepting-mode frequency.",
+  "numeros": [
+   {
+    "valor": "0.694 → 0.768 amu^1/2 Å",
+    "rotulo": "ΔQ of the NV center in diamond: 512 atoms → dilute limit (BvK)"
+   },
+   {
+    "valor": "32.3 → 28.3 meV",
+    "rotulo": "accepting-mode frequency of the T center in Si: 512 atoms → dilute limit"
+   },
+   {
+    "valor": "≈ 1%",
+    "rotulo": "difference in ΔQ between the 512- and 8000-atom cells with an Nq = 16 q-grid (Γ only: ≈ 20%)"
+   },
+   {
+    "valor": "5.3 Å",
+    "rotulo": "radius containing 99% of the force difference in the internal-transition model"
+   },
+   {
+    "valor": "3.67 vs. 3.49",
+    "rotulo": "total Huang-Rhys factor of the NV: calculation against experiment"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Point defects and impurities control much of the electrical and optical behaviour of semiconductors and insulators, and in recent years they have also been explored as a platform for quantum computing, communication and sensing. The best-known example is the <b>NV center</b> in diamond, a substitutional nitrogen next to a vacancy. The <b>T center</b> in silicon, a complex containing carbon and hydrogen, is a more recent alternative in a host of enormous technological importance. In both cases the object of interest is a transition between electronic states of the defect, and that transition is never purely electronic: when the charge density changes, the surrounding atoms feel different forces and the lattice rearranges.",
+     "This rearrangement is described by the mass-weighted displacement vector ΔQ. For each atom I and direction α, ΔQ_Iα is the square root of the mass times the difference between the equilibrium positions of the excited and ground states. The magnitude ΔQ, measured in amu^1/2 Å, condenses into a single number how much the lattice distorts. Together with the energy difference ΔE and the vibrational frequencies, it feeds practically the whole theory of defect transitions: the shape of the luminescence spectrum, the fraction of light emitted without phonons, and the nonradiative carrier-capture rates.",
+     "The most widely used representation is the <b>configuration coordinate diagram</b> (CCD). There, the many dimensions of the potential energy surface are reduced to one, the direction of ΔQ, and each electronic state becomes a parabola. The fictitious vibration connecting the two equilibrium geometries is called the <b>accepting mode</b>, with frequency Ω_g in the ground state and Ω_e in the excited state. The reduction works well when electron-phonon coupling is strong. It does not correspond to a true phonon: the accepting mode is a mixture of many phonons of the system.",
+     "On the computational side, the standard procedure is <b>supercell</b> DFT: a defect is placed in a box of a few hundred atoms with periodic boundary conditions. What one wants, however, is the <b>dilute limit</b>, that is, an isolated defect in an infinite crystal. The distance between the two is the finite-size problem. For energies, the community spent decades developing correction schemes, above all for charged defects, later extended to vertical transitions, in which only electronic screening has time to respond. For the atomic displacements, as the authors note, attention has been comparatively scarce."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Atomic displacements converge slowly with supercell size because they are long-ranged. The defect pushes its nearest neighbours, these push the next ones, and so on. In elasticity, a localized force perturbation produces displacements that fall as the inverse square of the distance, a power law with no characteristic scale. A box of 512 atoms does not contain this tail: according to the paper, explicit DFT only sees displacements less than 20 Å from the defect. In addition, periodicity imposes an artificial constraint on atoms near the cell boundary, which are trapped between the defect and its image.",
+     "Each distant atom moves very little, but there are many of them, and they move coherently in long waves. In phonon language, the tail corresponds to <b>low-frequency acoustic modes</b>. A small supercell sampled only at Γ simply does not possess these modes. The visible consequence is in luminescence: next to the zero-phonon line there is an acoustic sideband, observed in experiments, which calculations in typical cells do not reproduce. This is why the authors treat acoustic coupling as the hallmark of the dilute limit.",
+     "The established solution is the <b>embedding</b> method of Alkauskas and coworkers, refined by Razinkovas and coworkers. It trades displacements for forces, pads a huge supercell with zeros and inverts the harmonic relation there. The bottleneck is building and diagonalizing the dynamical matrix of that cell, which often needs more than 10,000 atoms. The authors show for the T center that, even with growing embedded cells, the convergence of embedding with Γ-only sampling is slow.",
+     "There is also a foundational question that had remained implicit. Both embedding and the new method assume that the <b>force difference</b> between the two electronic states is short-ranged and already converged in the small cell. If this fails, padding with zeros outside it is an error. The paper therefore poses two questions: how to reach the dilute limit without gigantic matrices, and for which types of transition the assumption of localized forces is actually justified."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The first reason is practical. If a single 512-atom supercell, combined with a q-point grid, is enough to obtain ΔQ in the dilute limit, then luminescence spectra with an acoustic sideband no longer require diagonalizing gigantic matrices. Each q-point is independent of the others, which makes the calculation trivially parallel and modest in memory. This matters both to those who study one defect in detail and to those who compare many candidate quantum emitters.",
+     "The second is conceptual. The literature already recognized that the size of ΔQ depends on the supercell. The paper draws attention to something less discussed: the <b>direction</b> of ΔQ also changes, and with it the accepting-mode frequency. A CCD computed in a small cell therefore carries two simultaneous errors, one in the separation between the parabolas and another in their curvature.",
+     "The third is the sensitivity of derived quantities. The nonradiative transition rate depends exponentially on the barrier set by the crossing between the two surfaces, so a change of order 10% in the frequency may have a considerable effect. The paper does not compute those rates, but it delivers the geometric and vibrational ingredients that were missing to do so in the dilute limit.",
+     "Finally, the force analysis is useful to those who already use embedding. By separating internal transitions, changes in charge state and bound-exciton transitions, the work offers a physical criterion, based on the multipoles of the density difference, for deciding when to trust a modest cell and when to be wary of it."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The starting point is the harmonic approximation. The energy surface is described by the dynamical matrix Φ, the second derivative of the energy with respect to positions, divided by the square roots of the masses. Diagonalizing Φ gives the phonon eigenvectors η_jq and frequencies ω_jq. When the range of the interactions fits within the supercell, the matrix at any point q is obtained by <b>Fourier interpolation</b> of the matrix at Γ: each element is multiplied by the phase e^(iq·(R_I − R_J)), with the position difference taken as the shortest vector under periodic boundary conditions. If there are several equivalent shortest vectors, their phases are averaged. No additional DFT calculation is needed for q-points away from Γ.",
+     "The second step, inherited from embedding, is to trade displacements for forces: ΔF = Φ(0) ΔQ. This ΔF is the force that, on a harmonic surface, would generate the computed displacement. The trade is advantageous because of an asymmetry. With nearest-neighbour interactions, applying Φ to a localized displacement gives localized forces; applying Φ^(−1) to localized forces, however, gives long-range displacements that decay as r^(−2). Hence ΔF is the more compact quantity and, for that reason, the better suited to being carried from a small cell to a large crystal. The authors stress that this argument only shows that ΔF is <i>more</i> localized than ΔQ, not that it is localized enough.",
+     "The new step is <b>force unfolding</b>. Sampling the Brillouin zone with an Nq × Nq × Nq grid is equivalent to Γ-only sampling of a supercell Nq × Nq × Nq times larger, the so-called <b>Born-von Kármán</b> (BvK) supercell. Each phonon eigenvector is repeated in all images and acquires a q-dependent phase, forming ν_jq. The force difference, by contrast, is kept in a single image and set to zero in the others. The physical reading is that of one isolated excited defect among images that remain in the ground state. The projection yields τ_jq = (1/ω²_jq) Σ ν*_jq,Iα ΔF_Iα, the displacement of each mode. Because the force is nonzero in only one image, the sum runs only over atoms of the original cell, and the BvK cell never has to be built.",
+     "With the τ_jq in hand, everything else is a sum over modes and q-points. The displacement magnitude comes from ΔQ² = Σ w_q |τ_jq|², with w_q the weight of the q-point. The full real-space pattern, atom by atom, comes from an inverse Fourier transform. For this pattern the authors use the full grid and exploit only time-reversal symmetry; quantities that depend only on magnitudes can use the full point-group symmetry. The phase ambiguities (from the diagonalizer, the origin and the choice of image) cancel in the observables.",
+     "Appendix B explains why seemingly natural alternatives fail. Treating ΔQ or ΔF as a Γ-point object, repeated in all images, makes only Γ contribute, and the q-grid adds nothing. The authors attribute to this reading the statement by Razinkovas and coworkers that computing phonons over the whole zone would not solve the problem. Treating ΔQ as a local mode improves the phonon density of states but loses the tail. Using the forces without the correct phase repeats them in every image and prevents long-range displacements from building up. Keeping ΔQ, rather than ΔF, in a single image forces the distant displacements to zero. Only the combination of a force in one image with phase-carrying eigenvectors preserves the acoustic physics.",
+     "To test the localization of ΔF, the paper turns to the Hellmann-Feynman theorem. With both forces evaluated at the same geometry, the ion-ion terms cancel and what remains is the interaction of each ion with the electron-density difference δn(r). The authors then replace the real δn with <b>Gaussian model densities</b>, represented on a 200 × 200 × 200 grid, and compute the forces on the ions of the T center with periodic and with open boundary conditions. There are three models: a dipole (two Gaussians of opposite sign, separated by 1 Å, with σ_d = 0.5 Å) for internal transitions; a single Gaussian for a change in charge state; and two concentric Gaussians, with σ_d = 0.5 Å and σ_BE = 3.0 Å, for the bound exciton. The value of 3.0 Å was chosen so that the hydrogenic state would fit within the supercell.",
+     "Luminescence is computed with the generating function of Alkauskas and coworkers, generalized to include q-points and temperature. Each mode contributes a partial <b>Huang-Rhys factor</b> S_jq = w_q ω_jq |τ_jq|²/(2ħ), the average number of phonons of that frequency emitted in the transition. Their sum is S_tot, and e^(−S_tot) is the Debye-Waller factor, the fraction of light in the zero-phonon line. The delta functions are broadened by Lorentzians for all modes. For the NV, the half-width varies linearly from 2.0 meV at zero frequency to 0.5 meV at the maximum frequency; for the T center, from 0.25 to 0.1 meV. The homogeneous broadening is 0.4 meV for the NV and 1.18 µeV for the T center.",
+     "For the CCD, the accepting-mode frequency is an average of the squared frequencies weighted by the displacements: Ω_A² = Σ w_q ω²_jq |τ_jq|² / ΔQ². This expression generalizes to q-points an earlier formula by the authors and dispenses with finite differences along ΔQ. The <b>equal-mode approximation</b> holds throughout, with the ground-state phonons used for both states. For luminescence this is the natural choice, since the ground state is the final one.",
+     "The DFT calculations were done with VASP in 512-atom supercells (4 × 4 × 4 conventional cubic cells), with the Γ point for the electronic structure and relaxation until forces fell below 1 meV/Å. Diamond was treated with HSE06 and silicon with PBE0 with 13.6% exact exchange, a fraction chosen empirically because it brings the T-center transition energies closer to experiment. The NV excited state was obtained by ΔSCF with low-symmetry occupations. The T-center excited state, a bound exciton too large for the cell, was approximated by the geometry of the negative charge state.",
+     "The dynamical matrix was not computed directly with the hybrid functional, which would be very expensive. The authors use a <b>machine-learning interatomic potential</b> (MLIP), the MACE foundation model mace-omat-0-medium, fine-tuned for each defect with the data from the atomic relaxation itself (28 configurations for the NV and 12 for the T center), 10 perturbed configurations of the perfect crystal, and additional configurations. For the T center, configurations displaced along the 8 local vibrational modes predicted by the model were explicitly included. The procedure is implemented in the open code lineshape_tools."
+    ],
+    "itens": [
+     {
+      "nome": "Code and basis",
+      "detalhe": "VASP 6.4.3 with PAW; plane-wave cutoff of 400 eV (Si) and 520 eV (diamond)."
+     },
+     {
+      "nome": "Functionals",
+      "detalhe": "HSE06 (mixing 0.25; screening 0.2 Å⁻¹) for diamond; PBE0 with 13.6% exact exchange for Si."
+     },
+     {
+      "nome": "Supercell",
+      "detalhe": "512 atoms, Γ point for the electronic part, forces below 1 meV/Å, lattice parameters fixed at the computed bulk values."
+     },
+     {
+      "nome": "Phonon grid",
+      "detalhe": "Up to 16 × 16 × 16 q-points, equivalent to more than 2 million atoms in the BvK supercell."
+     },
+     {
+      "nome": "Excited states",
+      "detalhe": "NV: ΔSCF with a Jahn-Teller distortion. T center: geometry of the negative charge state in place of the bound exciton."
+     },
+     {
+      "nome": "Dynamical matrix",
+      "detalhe": "MACE mace-omat-0-medium fine-tuned per defect, in 64-bit precision, with lineshape_tools v0.2."
+     },
+     {
+      "nome": "Radial force cutoff",
+      "detalhe": "T center only: cutoff at 9 Å, or smooth, with the forces taken linearly to zero between 8 and 9 Å."
+     },
+     {
+      "nome": "Experimental data",
+      "detalhe": "NV: literature spectrum, compared at 10 K. T center: photoluminescence at 4.2 K in isotopically purified ²⁸Si, with 12.4 µeV resolution."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The direct precursor is the line of work on NV luminescence started by Alkauskas and coworkers in 2014 and refined by Razinkovas and coworkers in 2021. That is where the trade of displacements for forces and the zero-padding in larger cells were established. The new method accepts this idea in full and changes only where the large crystal is represented: instead of a giant cell at Γ, a small cell at many q-points. The two routes can even be combined, and that combination is what the authors use as a convergence test.",
+     "Other groups attacked the cost of the dynamical matrix along different routes. Some insert the defect matrix into that of the perfect crystal, others assume short-range interactions to obtain sparse matrices. The authors themselves had shown that a fine-tuned MLIP can supply the large-cell matrix without this ad hoc assembly. Here the MLIP is still present, but for the 512-atom cell, which reduces the dimension of the matrices to be diagonalized.",
+     "The idea of using phonon interpolation did not arise in isolation. The authors state that, during preparation of the manuscript, they became aware of a 2026 preprint by Santha and Thiering with a similar approach to NV luminescence. What sets the present paper apart is the analysis of force localization by transition type, the application to the T center and the extension to CCDs.",
+     "There is also a dialogue with charge corrections for vertical transitions. Kumagai proposed in 2023 that the curvature of CCDs should be corrected in polar materials, owing to the difference between the static and high-frequency permittivities, which tends to <i>increase</i> the accepting-mode frequency. The effect described here has another origin, acoustic coupling, appears even in Si and diamond, where that correction vanishes, and acts in the opposite direction. The authors speculate that a fortuitous cancellation between the two helps explain the success of older calculations in small cells of polar materials."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The first result is <b>fast convergence with the q-grid</b>. In the 512-atom cell of the T center, ΔQ computed at Γ only is about 20% smaller than the value for the 8000-atom cell with the converged q-grid. As Nq increases, the curve rises quickly and levels off (Fig. 4). Conventional Γ-only embedding, by contrast, grows slowly with the number of atoms and, reading Fig. 2, is still a few per cent below the reference at 8000 atoms.",
+     "The second is that <b>the small-cell phonons are already good enough</b>. A natural objection is that, in the BvK cell, the defect is repeated in every image and perturbs the crystal phonons. To isolate this effect, the authors embed the same ΔF in larger cells and apply the converged q-grid to each of them. Since the force is identical in all cases, only the phonon description changes. The ΔQ of the smallest cell, with 512 atoms, lies within about 1% of the 8000-atom value with Nq = 16. The dominant error was therefore the absence of long-wavelength modes, not the quality of the available ones.",
+     "The third is the <b>real-space map of displacements</b>. With the 16 × 16 × 16 grid, the method assigns displacements to atoms up to 300 Å from the defect, against less than 20 Å in explicit DFT and less than 100 Å in embedding. Within 5 Å of the defect the values coincide with DFT, as they should. Near the cell boundary, atoms move further in the BvK description, free from the periodic constraint. Three peaks appear between 30 and 50 Å. Displacements of order 10^(−6) amu^1/2 Å are resolved, beyond the reach of any direct DFT relaxation.",
+     "The tail follows a power law with an <b>exponent of about 2.64</b>, fitted between 100 and 174 Å. The upper limit is half the size of the BvK cell, chosen to exclude the region contaminated by the images. The value is larger than the 2 expected for simple localized forces, and the authors interpret it as a sign of a strain field more complex than that of a purely volumetric inclusion. The interpretation stops there: there is no elastic multipole decomposition and no uncertainty estimate for the fit.",
+     "The fourth finding is the <b>classification of transitions by the range of the forces</b>. In the dipolar model, which the authors regard as the worst case for internal transitions, 99% of the force-difference magnitude is contained within 5.3 Å, with either periodic or open boundaries. In the bound-exciton model the radius is the same (a coincidence, they say) and the decay is exponential. For a change in charge state, the monopole spoils the picture: the radius containing 99% is 9.3 Å with periodic boundaries and 13.1 Å with open ones, and the periodic forces are consistently lower far from the defect. For these cases the recommendation is to use the largest possible supercell.",
+     "A practical recipe follows. A bound exciton is usually simulated through the geometry of the charged defect, since the hydrogenic state does not fit in the cell. Close to the defect, the forces of the two models agree; far away, those of the charged state have a spurious monopole tail. The authors therefore propose a <b>radial cutoff</b> on the forces. For the T center, the cutoff leaves nearby displacements intact and slightly reduces the distant ones, with a cosine similarity of 0.96 between the two patterns.",
+     "The fifth is the <b>luminescence spectra</b>. The factor S_tot converges faster than ΔQ, because each contribution is proportional to the frequency and acoustic modes weigh little: with the q-grid, the smallest cell is already within a fraction of a per cent of the converged value. For the NV, the spectrum reproduces experiment well, including the acoustic coupling next to the zero-phonon line, with S_tot of 3.67 against 3.49 in experiment. For the T center, the calculation without a cutoff exaggerates the acoustic coupling, and the 9 Å cutoff corrects this with almost no change to the higher-frequency modes. The smooth version, between 8 and 9 Å, improves agreement slightly further. The NV, an internal transition, does not show the excess, which supports the diagnosis of the monopole tail.",
+     "The sixth finding concerns <b>dilute-limit CCDs</b>. For the NV, ΔQ goes from 0.694 to 0.768 amu^1/2 Å and the accepting-mode frequency drops from 65.4 to 59.3 meV. For the T center, ΔQ goes from 0.664 to 0.762 amu^1/2 Å and the frequency from 32.3 to 28.3 meV. The paper summarizes the drop as approximately 10%; by our arithmetic from the table, it is about 9% for the NV and 12% for the T center. The explanation is direct: the frequency is an average weighted by the displacements, and including acoustic modes pulls that average down. The parabolas become, at the same time, further apart and wider."
+    ],
+    "itens": [
+     {
+      "nome": "A q-grid replaces the giant cell",
+      "detalhe": "512 atoms with Nq = 16 lie within about 1% of the 8000-atom value; at Γ only, the error is about 20% (Fig. 2)."
+     },
+     {
+      "nome": "Long-range tail",
+      "detalhe": "Displacements out to 300 Å, decaying with an exponent near 2.64 fitted between 100 and 174 Å (Fig. 5)."
+     },
+     {
+      "nome": "Internal transitions: local forces",
+      "detalhe": "99% of the force difference within 5.3 Å in the dipolar model, for both boundary conditions (Fig. 6)."
+     },
+     {
+      "nome": "Change in charge state: the delicate case",
+      "detalhe": "99% radius of 9.3 Å (periodic) against 13.1 Å (open); slower convergence with cell size (Fig. 7)."
+     },
+     {
+      "nome": "Bound exciton: radial cutoff",
+      "detalhe": "Cutting the charged-state forces at 9 Å removes the spurious acoustic coupling of the T center (Figs. 9, 10 and 13)."
+     },
+     {
+      "nome": "NV spectrum",
+      "detalhe": "Good agreement with experiment at 10 K; S_tot of 3.67 against 3.49 (Fig. 12)."
+     },
+     {
+      "nome": "Softer accepting mode",
+      "detalhe": "From 65.4 to 59.3 meV for the NV and from 32.3 to 28.3 meV for the T center (Table I, Fig. 14)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that Brillouin-zone sampling gives direct access to the displacements of a defect in the dilute limit. It suffices to compute ΔQ in a modest supercell, convert it into a harmonic force difference and unfold that force in the BvK supercell. Relative to embedding, the method converges much faster with cell size, diagonalizes only small matrices and parallelizes naturally over q-points.",
+     "On the foundations, the conclusion is graded. For internal transitions, the force difference is sufficiently localized in typical cells. For bound excitons too, provided extra care is taken, that is, provided the tail of the charged state used as an approximation is removed. For changes in charge state, localization is weaker and the recommendation is to use larger cells, with the caveat that, under strong coupling, fine details tend to be washed out in the spectrum.",
+     "In the applications, the NV and T-center spectra agree well with experiment and capture the acoustic coupling. CCDs now have both ΔQ and the accepting-mode frequency in the dilute limit, the latter reduced by acoustic modes. The announced extensions are the treatment of polar materials with non-analytical corrections, the use of genuine phonon lifetimes in the broadening, and the calculation of nonradiative capture rates."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The most delicate point is the <b>T center</b>. The radial cutoff has a clear physical motivation, but the values of 8 and 9 Å are not derived: the smooth version was adopted empirically, because it slightly improves agreement with the spectrum. Its effect on ΔQ is not small. Without a cutoff, Fig. 4 indicates a converged value of about 0.83 amu^1/2 Å (our reading of the plot), whereas Table I, with the cutoff, gives 0.762. The paper itself warns that the two differ. The cutoff correction is thus comparable in size to the dilute-limit correction one wants to measure, and a test of sensitivity to the radius is missing.",
+     "This affects how the table itself is read. The 512-atom value for the T center, 0.664, coincides with the Nq = 1 point of Fig. 4, which uses no cutoff. The comparison with 0.762 apparently mixes two effects of opposite sign: the acoustic tail, which increases ΔQ, and the cutoff, which decreases it. Likewise, the abstract's statement that modest cells are sufficient for bound excitons should be read together with the condition that appears in the conclusion, that of extra care. And the displacement map with exponent 2.64 was obtained with the uncut forces, the same ones Section VI regards as incorrect at long distance. The paper does not report the exponent with the cutoff.",
+     "The demonstration of force localization rests on <b>model Gaussians</b>, not on real densities. The authors justify the choice by the complications of pseudopotentials and nonlocal interactions, and leave the calculation with the true δn for the future. The models capture the multipoles, but not the response of the remaining electrons, that is, the dielectric screening of the host. Moreover, for the bound exciton, σ_BE = 3.0 Å was chosen to fit in the cell, so the 5.3 Å radius is illustrative and not a prediction for the T center.",
+     "The 300 Å reach also calls for caution. The BvK cell is still periodic, and the authors themselves restrict the fit to 174 Å because beyond that there is contamination by the images. The most distant displacements exist in the calculation, but they are not all clean dilute-limit values. There is also a detail in the decay argument: the text uses Φ proportional to q to arrive at r^(−2). In standard elastic theory, the acoustic dynamical matrix grows as q², and the r^(−2) arises because the forces sum to zero and act as dipoles. The final law is the same, but the printed route deserves discussion.",
+     "Other approximations are stated openly. The method is harmonic, although the authors argue that the large displacements close to the defect are preserved from DFT. Modes are assumed equal in the two states. The Jahn-Teller effect of the NV is not fully treated, and S_tot lies above experiment. Polar materials are left out, because they would require Born effective charges of the defective cell. The dynamical matrix comes from an MLIP fine-tuned on few configurations, and the paper refers to earlier work for validation. The systematic convergence test is shown only for the T center.",
+     "Finally, two reading notes. This study uses the preprint; the published version may contain changes. And there are small internal slips: the flowchart in Fig. 15 refers luminescence and the CCD to Sections V and VI, whereas in the text they are VI and VII, and Appendix A speaks of \"a few\" additional training configurations and, shortly afterwards, of 30 per defect."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those who compute defect luminescence, the immediate implication is that q-sampling should enter the standard workflow. The extra cost is the diagonalization of small matrices, and the gain is the acoustic band next to the zero-phonon line. For less sensitive quantities, such as S_tot, the benefit is smaller in relative terms; for ΔQ and the fine shape of the spectrum, it is decisive.",
+     "For the nonradiative recombination community, the work raises an uncomfortable question. CCD results in small cells agreed with experiments, but it is now known that ΔQ and the accepting-mode frequency were not yet in the dilute limit. A larger ΔQ and a lower frequency both alter the crossing of the parabolas. Recomputing well-characterized cases with the dilute values will show whether the earlier agreement holds or depended on error cancellation, as the authors suspect for polar materials.",
+     "For the treatment of bound excitons, the message is to look at the physics of the transition before trusting the approximation. Using the geometry of the charged defect remains useful, but it brings a force tail that the real transition does not have. Excess acoustic intensity near the zero-phonon line may signal this artefact rather than genuine coupling. A criterion for the cutoff radius independent of experiment would make the recipe predictive.",
+     "There is also a lesson about MLIPs. Fine-tuning a foundation model on the data that the relaxation already produces makes the full dynamical matrix accessible with hybrid-functional quality, according to the authors, at a cost they regard as negligible. The bottleneck thereby shifts from the phonons to the description of the excited state and of the force difference, which still depend on DFT and its functionals.",
+     "The natural next steps are the extension to polar hosts, where non-analytical corrections are standard for crystals but expensive for defective cells, and the use of computed lifetimes in place of chosen widths. It would also be valuable to test the localized-force assumption with real densities and in hosts of reduced dimensionality, where elasticity and long-range screening are different. This last point is our own extrapolation, which the paper does not address."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Dilute limit",
+    "def": "Situation of an isolated defect in an infinite crystal, without interaction with other defects or periodic images."
+   },
+   {
+    "termo": "ΔQ",
+    "def": "Vector of atomic displacements, weighted by the square root of the masses, between the equilibrium geometries of two states; its magnitude is given in amu^1/2 Å."
+   },
+   {
+    "termo": "Born-von Kármán supercell",
+    "def": "Cell Nq × Nq × Nq times larger whose Γ sampling is equivalent to sampling the original cell with an Nq × Nq × Nq grid."
+   },
+   {
+    "termo": "Embedding",
+    "def": "Method that transfers the force difference to a much larger, zero-padded supercell and recomputes the displacements there."
+   },
+   {
+    "termo": "Dynamical matrix",
+    "def": "Second derivatives of the energy with respect to positions, normalized by the masses; its eigenvalues are the squared phonon frequencies."
+   },
+   {
+    "termo": "Accepting mode",
+    "def": "Effective one-dimensional mode along ΔQ, used in the configuration coordinate diagram; it is not a real phonon of the system."
+   },
+   {
+    "termo": "Huang-Rhys factor",
+    "def": "Average number of phonons emitted in the transition; it measures the strength of electron-phonon coupling."
+   },
+   {
+    "termo": "Zero-phonon line",
+    "def": "Emission without phonon creation; its fraction of the total light is the Debye-Waller factor, e^(−S_tot)."
+   },
+   {
+    "termo": "Bound exciton",
+    "def": "Electron-hole pair in which one carrier sits on the defect and the other orbits in an extended hydrogenic state."
+   },
+   {
+    "termo": "Equal-mode approximation",
+    "def": "Assumption that the ground and excited states have the same phonons."
+   }
+  ],
+  "perguntas": [
+   "The 8 to 9 Å radial cutoff improves the T-center spectrum. How could this radius be set without recourse to experiment, for instance from the size of the hydrogenic state or from calculations in larger supercells?",
+   "The model densities ignore the response of the remaining electrons. Would the host's screening shorten the tail of the force difference or merely rescale it in each of the three cases?",
+   "The fitted exponent is 2.64, not 2. Does this reflect the physics of the T center, the anisotropy of silicon, the fitting window or the spurious tail of the uncut forces? What test would separate these hypotheses?",
+   "With a larger ΔQ and a lower frequency, in which direction does the nonradiative capture rate change? Does the answer depend on the coupling regime and on the value of ΔE?",
+   "In a polar material, do the non-analytical corrections to the phonons and the charge correction to the accepting mode describe the same physics, or effects that must be added?",
+   "Does the difference between S_tot of 3.67 and 3.49 come from the functional, the Jahn-Teller effect or the harmonic approximation? How could these contributions be separated?"
+  ]
+ }
+}

@@ -1,5 +1,14 @@
 [
  {
+  "semana": "2026-12-28",
+  "titulo": "2026-12-28",
+  "manchete": {
+   "pt": "Onde os elétrons decidem parar",
+   "en": "Where electrons decide to stop"
+  },
+  "arquivo": "data/revistas/2026-12-28.json"
+ },
+ {
   "semana": "2026-12-21",
   "titulo": "21 a 25 de dezembro",
   "manchete": {

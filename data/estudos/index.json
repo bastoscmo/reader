@@ -1,6 +1,176 @@
 {
  "estudos": [
   {
+   "id": "10.48550/arXiv.2612.40793",
+   "slug": "10-48550-arxiv-2612-40793",
+   "arquivo": "10-48550-arxiv-2612-40793.json",
+   "semana": "2026-12-28",
+   "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO₂(110) Surface",
+   "authors": "Xiang Zhang, Lukas Gierster, Julia St\\\"ahler",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.40793",
+   "tema": "Pré-print · Polarons em TiO₂",
+   "tema_en": "Preprint · Polarons in TiO₂",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40793",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.35763",
+   "slug": "10-48550-arxiv-2612-35763",
+   "arquivo": "10-48550-arxiv-2612-35763.json",
+   "semana": "2026-12-28",
+   "title": "Quantum-metric-driven search for bright excitons in two-dimensional semiconductors",
+   "authors": "Binbin Liu, Nicola Marzari",
+   "journal": "arXiv cond-mat.mes-hall",
+   "url": "https://arxiv.org/abs/2612.35763",
+   "tema": "Pré-print · Éxcitons 2D",
+   "tema_en": "Preprint · 2D excitons",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.35763",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.32585",
+   "slug": "10-48550-arxiv-2612-32585",
+   "arquivo": "10-48550-arxiv-2612-32585.json",
+   "semana": "2026-12-28",
+   "title": "Foundation force fields as thermodynamic potentials",
+   "authors": "Samuel Sahel-Schackis, Ken-ichi Nomura, Aiichiro Nakano, Matthias F. Kling, Thomas Linker",
+   "journal": "arXiv physics.comp-ph",
+   "url": "https://arxiv.org/abs/2612.32585",
+   "tema": "Pré-print · Potenciais de ML",
+   "tema_en": "Preprint · ML potentials",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.32585",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.48550/arXiv.2612.32269",
+   "slug": "10-48550-arxiv-2612-32269",
+   "arquivo": "10-48550-arxiv-2612-32269.json",
+   "semana": "2026-12-28",
+   "title": "Temperature-dependent exciton binding energies of halide perovskites from first principles",
+   "authors": "Kostas Fykouras, Linn Leppert",
+   "journal": "arXiv cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.32269",
+   "tema": "Pré-print · Perovskitas GW-BSE",
+   "tema_en": "Preprint · GW-BSE perovskites",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2612.32269",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/xwkj-b6r2",
+   "slug": "10-1103-xwkj-b6r2",
+   "arquivo": "10-1103-xwkj-b6r2.json",
+   "semana": "2026-12-28",
+   "title": "Dilute-limit defect displacements enabled by Brillouin-zone sampling",
+   "authors": "Mark E. Turiansky, John L. Lyons, and Noam Bernstein",
+   "journal": "Phys. Rev. Materials",
+   "url": "https://doi.org/10.1103/xwkj-b6r2",
+   "tema": "Defeitos no limite diluído",
+   "tema_en": "Dilute-limit defects",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2608.27722",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/wr21-7sz1",
+   "slug": "10-1103-wr21-7sz1",
+   "arquivo": "10-1103-wr21-7sz1.json",
+   "semana": "2026-12-28",
+   "title": "Machine-learning-assisted reconstruction of local electronic structure of nonuniformly strained MoS₂",
+   "authors": "Soumyadip Hazra, Sraboni Dey, Arijit Kayal, Narendra Shah, Renjith Nadarajan, and Joy Mitra",
+   "journal": "Phys. Rev. Applied",
+   "url": "https://doi.org/10.1103/wr21-7sz1",
+   "tema": "MoS₂ com rugas",
+   "tema_en": "Wrinkled MoS₂",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2603.29298",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1103/jw3d-3l9q",
+   "slug": "10-1103-jw3d-3l9q",
+   "arquivo": "10-1103-jw3d-3l9q.json",
+   "semana": "2026-12-28",
+   "title": "Charge-density-wave phase transitions in monolayer 1T−TaS₂ from universal machine learning molecular dynamics",
+   "authors": "Valentina Nesterova, Tribhuwan Pandey, Tom Berlijn, Fariborz Kargar, Lucas Lindsay, and Konstantin Klyukin",
+   "journal": "Phys. Rev. Materials",
+   "url": "https://doi.org/10.1103/jw3d-3l9q",
+   "tema": "Onda de carga em TaS₂",
+   "tema_en": "Charge density wave in TaS₂",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2607.22316",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1088/2053-1583/aece17",
+   "slug": "10-1088-2053-1583-aece17",
+   "arquivo": "10-1088-2053-1583-aece17.json",
+   "semana": "2026-12-28",
+   "title": "Spin- and angle-resolved photoelectron spectroscopy study of bismuthene and its precursor phase",
+   "authors": "Niclas Tilgner, Andres David Peña Unigarro, Susanne Wolff, Mats Leandersson, Craig Polley, Fabian Göhler, Sibylle Gemming, Thomas Seyller and Philip Schädlich",
+   "journal": "2D Materials",
+   "url": "https://doi.org/10.1088/2053-1583/aece17",
+   "tema": "Bismuteno por spin-ARPES",
+   "tema_en": "Bismuthene by spin-ARPES",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2608.00526",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1063/5.0360607",
+   "slug": "10-1063-5-0360607",
+   "arquivo": "10-1063-5-0360607.json",
+   "semana": "2026-12-28",
+   "title": "Stabilization of Stone–Wales defects in metal-supported graphene",
+   "authors": "Robert H. Mason, Manuka M. S. Sinharage, Hansika I. Sirikumara, Sabrina Nilufar and Thushari Jayasekera",
+   "journal": "J. Appl. Phys.",
+   "url": "https://doi.org/10.1063/5.0360607",
+   "tema": "Defeitos em grafeno",
+   "tema_en": "Defects in graphene",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2607.06057",
+    "versao": "pré-print"
+   }
+  },
+  {
+   "id": "10.1002/adma.75715",
+   "slug": "10-1002-adma-75715",
+   "arquivo": "10-1002-adma-75715.json",
+   "semana": "2026-12-28",
+   "title": "Magnetic Switching of Exciton Lifetime in CrSBr",
+   "authors": "Ina V. Kalitukha, \nIlya A. Akimov, \nMikhail O. Nestoklon, \nTorsten Geirsson, \nAlejandro Molina‐Sánchez, \nEyüp Yalcin, \nClaudia Ruppert, \nDaniel A. Mayoh, \nGeetha Balakrishnan, \nMuthumalai Karuppasamy, \nZdeněk Sofer, \nYadong Wang, \nDaniel J. Gillard, \nXuerong Hu, \nAlexander I. Tartakovskii, \nManfred Bayer",
+   "journal": "Adv. Mater.",
+   "url": "https://doi.org/10.1002/adma.75715",
+   "tema": "Éxcitons em ímã 2D",
+   "tema_en": "Excitons in a 2D magnet",
+   "fonte": {
+    "tipo": "arXiv",
+    "url": "https://arxiv.org/abs/2601.05413",
+    "versao": "pré-print"
+   }
+  },
+  {
    "id": "10.48550/arXiv.2612.28770",
    "slug": "10-48550-arxiv-2612-28770",
    "arquivo": "10-48550-arxiv-2612-28770.json",

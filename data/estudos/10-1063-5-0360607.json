@@ -1,0 +1,490 @@
+{
+ "id": "10.1063/5.0360607",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2607.06057",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Cálculos DFT mostram que Al(111) e Cu(111) reduzem a barreira para criar defeitos de Stone-Wales no grafeno, sem eliminar a barreira que impede sua cura espontânea.",
+  "em_uma_frase": "O contato com alumínio ou cobre torna o defeito de Stone-Wales mais fácil de criar e menos custoso em energia, e a barreira de cura, embora menor, ainda é de alguns elétron-volts; os valores para o cobre, porém, têm uma inconsistência interna no pré-print.",
+  "numeros": [
+   {
+    "valor": "9,9 → 7,65 eV",
+    "rotulo": "energia de ativação do defeito: grafeno isolado → sobre Al(111)"
+   },
+   {
+    "valor": "5,8 → 5,10 eV",
+    "rotulo": "energia de formação: grafeno isolado → sobre Al(111) (Tabela I; o resumo fala em aumento)"
+   },
+   {
+    "valor": "2,34–3,62 eV",
+    "rotulo": "energia de restauração nos quatro sistemas com metal (4,1 eV no grafeno isolado)"
+   },
+   {
+    "valor": "3,31 → 2,16 Å",
+    "rotulo": "menor distância Al–grafeno: folha perfeita → com defeito"
+   },
+   {
+    "valor": "1,29 → 1,40 Å",
+    "rotulo": "comprimento da ligação girada: grafeno isolado → sobre Al(111)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "O grafeno é uma rede bidimensional de carbonos com hibridização sp2, conhecida pela alta resistência mecânica e pela alta mobilidade eletrônica. Na prática, nenhuma amostra é perfeita, e o artigo lembra dois lados dessa história: não se consegue sintetizar grafeno livre de defeitos, e o grafeno totalmente perfeito também não é adequado para muitas aplicações.",
+     "Entre os defeitos possíveis, o de <b>Stone-Wales</b> (SW) tem um lugar especial porque não envolve perda nem adição de átomos. Ele pode ser visto como a rotação de 90° de uma única ligação C–C no plano da folha: quatro hexágonos vizinhos se transformam em dois pentágonos e dois heptágonos, daí o nome defeito 5-7-7-5. É um defeito topológico, já que o número de átomos é o mesmo e o que muda é a conectividade da rede. Vários trabalhos citados pelos autores (Ertekin e colaboradores; Yazyev e Louie; Banhart e colaboradores) sugerem ainda que uma distorção ondulada para fora do plano pode ajudar a estabilizá-lo.",
+     "A estabilidade desse defeito é descrita por três energias, todas lidas no mesmo gráfico de energia total em função do ângulo de rotação θ do dímero. A <b>energia de ativação</b> E_a é a diferença entre o estado de transição e o grafeno perfeito, isto é, o custo de criar o defeito. A <b>energia de formação</b> E_f é a diferença entre o grafeno com o defeito e o grafeno perfeito, ou seja, a penalidade termodinâmica. A <b>energia de restauração</b> E_r é a diferença entre o estado de transição e o defeito, a barreira que o sistema precisa vencer para se curar.",
+     "As três grandezas não são independentes. Pela própria definição, E_a = E_f + E_r: subir do grafeno perfeito até o topo da barreira equivale a subir até o defeito e, dele, até o topo. Essa identidade simples é um teste de coerência que qualquer leitor pode aplicar a uma tabela de energias, e será decisiva mais adiante.",
+     "No grafeno isolado, os números são grandes. Os autores obtêm E_f = 5,8 eV, dentro da faixa de 4,6 a 5,8 eV que atribuem à literatura, com E_a = 9,9 eV e E_r = 4,1 eV. A leitura usual é que o defeito é muito difícil de formar termicamente, e por isso é relatado em condições de alta temperatura ou irradiação; uma vez formado, também é difícil de desfazer. É nesse sentido que se fala em <b>defeito terminal</b>: não porque seja o estado de menor energia, mas porque fica preso atrás de uma barreira alta."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "A maior parte das contas de referência sobre defeitos SW trata a folha isolada. O grafeno usado em aplicações, porém, quase sempre toca alguma coisa, e muitas vezes essa coisa é um metal: um contato elétrico, um substrato de crescimento ou a matriz de um compósito. O problema do artigo é saber como o contato com o metal altera o perfil de energia do defeito, isto é, se o metal torna o defeito mais fácil de criar, mais estável ou mais fácil de curar.",
+     "A motivação concreta vem dos <b>compósitos de matriz metálica</b> (MMCs) reforçados com grafeno, desejados onde é preciso um material forte e leve em condições extremas, como sistemas de transmissão elétrica e infraestrutura de construção. A dificuldade de síntese é conhecida: a formação de ligações diferentes na interface metal/grafeno pode causar aglomeração e separação de fases da matriz. Os autores lembram que defeitos resultantes da interação metal-carbono são apontados como fator crucial para que o grafeno funcione como reforço.",
+     "O contato com o carbono defeituoso é também uma questão de química local. Segundo a literatura citada, as ligações C–C associadas ao defeito SW são mais reativas que as do grafeno perfeito, e átomos metálicos isolados se estabilizam de preferência nos sítios ocos do defeito. É natural esperar, então, que uma superfície metálica inteira interaja mais com a região defeituosa do que com a rede hexagonal, e que essa interação reduza o custo energético do defeito.",
+     "Mas há um efeito concorrente. Metais também podem catalisar a cura. O artigo cita W. W. Wang e colaboradores, para quem adátomos de metais de transição reduzem a barreira de restauração a 2,9 eV, e C. Wang e colaboradores, para quem um adátomo de carbono a leva a 0,86 eV. A mesma interação que ajuda a formar o defeito pode, portanto, ajudar a desfazê-lo. O resultado líquido depende de quanto cada uma das três energias muda, e só um cálculo do perfil completo permite responder."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O primeiro motivo é prático. Se a presença do metal reduz a barreira de criação e mantém uma barreira de cura suficiente, a interface pode ser usada como ferramenta de <b>engenharia de defeitos</b>. O artigo observa que o grafeno com defeitos SW controlados desperta interesse por reforçar compósitos de matriz metálica e por aplicações como sensores de gás e armazenamento de energia. Ao mesmo tempo, avisa que o defeito pode ser benéfico ou prejudicial conforme a propriedade desejada. Nos dois casos é preciso saber em que condições ele aparece.",
+     "O segundo motivo é conceitual. Grafeno sobre metal costuma ser discutido em termos de alinhamento de níveis, dopagem e distância de equilíbrio, quase sempre com a folha perfeita. O trabalho lembra que a interface pode mudar também a <b>energética de defeitos</b> da camada bidimensional, ou seja, que energias de formação e barreiras calculadas para a folha isolada não podem ser transferidas sem cuidado para a folha apoiada. Esse alerta vale para outros materiais 2D em contato com metais.",
+     "O terceiro motivo é metodológico. O estudo compara, com o mesmo protocolo geral, dois metais e duas geometrias: o grafeno apoiado e o grafeno em sanduíche, este último como imitação simples do interior de um compósito. São quatro interfaces mais a referência isolada, um conjunto pequeno, mas suficiente para perguntar se a tendência é geral ou específica de um metal."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "Os cálculos são de teoria do funcional da densidade (DFT) com ondas planas e pseudopotenciais, no pacote Quantum ESPRESSO. A troca e correlação é tratada na aproximação de gradiente generalizado (GGA) com correções de van der Waals. O texto não diz qual GGA nem qual esquema de dispersão foi usado, uma omissão relevante: em interfaces grafeno/metal, a distância de equilíbrio e a energia de ligação da folha perfeita vêm em boa parte da dispersão, e esquemas diferentes podem dar resultados diferentes.",
+     "Para justificar a escolha, os autores recorrem a Adamska e colaboradores, que teriam encontrado resultados essencialmente idênticos com GGA e com a aproximação de densidade local (LDA) em interfaces metal-grafeno. O argumento é útil para as propriedades da interface perfeita, mas o artigo não mostra o mesmo teste para a grandeza que interessa aqui, a barreira de rotação de uma ligação C–C em contato com o metal.",
+     "Os parâmetros numéricos informados são: corte de energia cinética de 40 Ry para as funções de onda, malha de pontos k de Monkhorst-Pack de 6 × 6 × 1, relaxação atômica até forças menores que 0,01 eV/Å e critério de convergência da energia total de 10⁻⁶ eV. Não há testes de convergência no texto, nem indicação do tipo de pseudopotencial, do corte da densidade de carga ou do alargamento das ocupações, que é necessário em sistemas metálicos.",
+     "A construção das interfaces começa pelo descasamento de rede. No <b>alumínio</b>, a constante de rede otimizada do cristal é 4,05 Å, o que dá 2,86 Å no plano da superfície (111), cerca de 16% maior que os 2,46 Å do grafeno. Forçar uma correspondência 1×1 criaria deformação excessiva. A solução é alinhar uma supercélula √3 × √3 do Al(111), chamada R3 no artigo, com uma célula 2×2 do grafeno, o que reduz o descasamento a cerca de 0,8%. O arranjo já havia sido usado em cálculos anteriores de interfaces Al/grafeno.",
+     "A célula final do sistema com Al tem grafeno 4×4 sobre 2×2 células R3, com 32 átomos de C e 12 átomos de Al na interface. No <b>cobre</b>, cuja superfície (111) tem constante de 2,56 Å, os autores aceitam a correspondência direta 1×1, com deformação de cerca de 4%, e trabalham com 32 átomos de C e 16 de Cu na interface. Nos dois casos é o grafeno que se deforma para acompanhar o metal. A consequência é importante: a folha está quase sem deformação sobre o Al, mas sob tração apreciável sobre o Cu.",
+     "Para cada metal há duas geometrias. Na configuração <b>apoiada</b> (AlGr e CuGr), o grafeno fica sobre a superfície, com pelo menos 12 Å de vácuo para evitar interação entre imagens periódicas. Na configuração em <b>sanduíche</b> (AlGrAl e CuGrCu), o grafeno fica entre camadas de metal, para imitar um compósito de matriz metálica. Nela, a dimensão da célula perpendicular à folha é otimizada com o grafeno perfeito. O texto não informa o número de camadas metálicas; a Figura 2 mostra quatro planos atômicos, rotulados A, B, C e A, nos sistemas apoiados.",
+     "O <b>perfil de energia</b> é obtido girando um dímero C–C passo a passo, de θ = 0° a 180°. Os extremos representam o grafeno perfeito e θ = 90° representa o defeito SW. A cada passo, a direção da ligação é mantida fixa no ângulo escolhido. É, portanto, uma varredura com vínculo ao longo de uma coordenada definida de antemão, e não uma busca de caminho de energia mínima, como a feita pelo método da banda elástica (NEB). O máximo da curva é tomado como estado de transição.",
+     "Há uma diferença de protocolo que merece atenção. No grafeno isolado, o comprimento da ligação girada é ajustado para minimizar a energia em cada ângulo. No grafeno sobre metal, esse comprimento é mantido fixo durante toda a rotação, com a justificativa de que o encurtamento é bem menos pronunciado nesse caso. O valor fixado não é informado. A referência e os sistemas de interesse são, então, tratados com graus de liberdade diferentes. Como um vínculo adicional só pode manter ou elevar a energia num dado ângulo, relaxar o comprimento tenderia a baixar a curva dos sistemas com metal, mas o tamanho do efeito não foi quantificado.",
+     "A energia de formação é definida como E_f = E_sistema − E_metal/grafeno, em que o primeiro termo é a energia total da configuração totalmente otimizada com o defeito e o segundo é a do mesmo sistema com o grafeno na rede hexagonal. É uma boa definição: como o número de átomos é o mesmo dos dois lados, não são necessários potenciais químicos nem referências externas. Note que a referência é o grafeno já apoiado e já deformado, de modo que E_f mede o custo do defeito naquele ambiente, e não a energia de ligação da folha ao metal.",
+     "Para a análise eletrônica, os autores calculam a <b>densidade de transferência de carga</b> Δρ = ρ_sistema − ρ_metal − ρ_grafeno, com as densidades das partes isoladas calculadas exatamente nas mesmas posições atômicas do sistema completo, sem nova otimização. O resultado aparece como isossuperfícies e como média planar ao longo da normal à folha. Não há integração dessa curva nem análise de cargas atômicas, de modo que a discussão é qualitativa.",
+     "Por fim, a estrutura do defeito é resumida por descritores geométricos na Tabela I: a menor distância metal-grafeno d_s, a largura W_SW e o comprimento L_SW da região defeituosa, a ondulação R_SW e o comprimento d_C–C da ligação girada. Eles ajudam a distinguir o efeito do contato com o metal do efeito da deformação imposta à folha."
+    ],
+    "itens": [
+     {
+      "nome": "Código e método",
+      "detalhe": "DFT com ondas planas e pseudopotenciais no Quantum ESPRESSO."
+     },
+     {
+      "nome": "Troca e correlação",
+      "detalhe": "GGA com correções de van der Waals; o funcional e o esquema de dispersão não são especificados."
+     },
+     {
+      "nome": "Parâmetros numéricos",
+      "detalhe": "Corte de 40 Ry; malha k de 6 × 6 × 1; forças menores que 0,01 eV/Å; energia total convergida em 10⁻⁶ eV."
+     },
+     {
+      "nome": "Interface com Al(111)",
+      "detalhe": "Grafeno 4×4 sobre 2×2 células R3; 32 C e 12 Al na interface; descasamento de cerca de 0,8%."
+     },
+     {
+      "nome": "Interface com Cu(111)",
+      "detalhe": "Correspondência 1×1; 32 C e 16 Cu na interface; grafeno deformado em cerca de 4%."
+     },
+     {
+      "nome": "Geometrias",
+      "detalhe": "Grafeno apoiado, com pelo menos 12 Å de vácuo, e grafeno em sanduíche, com a altura da célula otimizada para a folha perfeita."
+     },
+     {
+      "nome": "Coordenada de reação",
+      "detalhe": "Rotação do dímero de 0° a 180° com direção fixa em cada passo; comprimento da ligação ajustado só no grafeno isolado."
+     },
+     {
+      "nome": "Análise de carga",
+      "detalhe": "Δρ entre o sistema e as partes isoladas em geometria congelada; isossuperfícies e média planar."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "A descrição do defeito SW pelas três energias segue a linha de Li, Reich e Robertson, que o artigo usa como referência para o grafeno isolado. Os valores encontrados aqui para a folha livre ficam, segundo os autores, dentro das faixas publicadas; a energia de formação coincide com o extremo superior da faixa citada. Essa concordância valida o protocolo de rotação para o grafeno isolado, mas não diretamente para os sistemas com metal, em que o comprimento da ligação foi tratado de outra forma.",
+     "O antecedente mais próximo é o trabalho de B. P. Klein e colaboradores sobre o cobre. Eles compararam as moléculas azupireno, que contém o motivo de anéis 5-7-7-5, e pireno, só com anéis de seis membros, como modelos do grafeno com e sem defeito. O azupireno liga-se mais fortemente ao Cu(111), com transferência localizada de elétrons do metal e menor distância à superfície. Cálculos do mesmo grupo para o grafeno com um único defeito sobre Cu(111) também indicaram ligação mais forte que a da folha perfeita.",
+     "O que o artigo acrescenta a esse quadro é a <b>cinética</b>. Saber que o defeito se liga mais ao metal explica por que a energia de formação deve cair, mas não diz nada sobre a altura das barreiras de criação e de cura. O trabalho calcula o perfil inteiro, inclui o alumínio, metal de interesse direto para compósitos leves, e acrescenta a geometria em sanduíche.",
+     "Há um paralelo útil no siliceno. O artigo cita estudos em que a barreira de ativação do defeito SW cai de cerca de 2,4 eV na folha livre para cerca de 1,6 eV sobre Ag(111). A tendência é a mesma relatada aqui, embora o siliceno seja um material bem mais fácil de deformar.",
+     "O contraponto são os trabalhos de cura. Quando W. W. Wang e colaboradores relatam que adátomos de metais de transição reduzem a barreira de restauração a 2,9 eV, isso é apresentado como promoção da cura do grafeno. No presente artigo, as barreiras de restauração tabeladas, de 2,34 a 2,55 eV em três dos quatro sistemas com metal, são ainda menores e, mesmo assim, interpretadas como altas o bastante para impedir a cura espontânea. As duas leituras são compatíveis se a temperatura for diferente, mas a comparação mostra que a palavra terminal depende das condições."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "O resultado central é a <b>redução da energia de ativação</b>. No grafeno isolado, a barreira é de 9,9 eV e aparece com o dímero girado de 45° a 50°. Sobre Al(111) ela cai para 7,65 eV, o que o texto descreve como redução de cerca de 22%; sobre Cu(111), para 7,71 eV; no sanduíche de cobre, para 7,73 eV. O sanduíche de alumínio fica acima dos demais, com 8,42 eV. O artigo fala em redução comparável nos outros três sistemas, mas, pela conta feita aqui com a Tabela I, a queda no AlGrAl é de cerca de 15%, visivelmente menor.",
+     "O segundo resultado é a <b>energia de formação</b>, e aqui o artigo se contradiz. O resumo afirma que o substrato metálico leva a um aumento de cerca de 12% na energia de formação. A Tabela I mostra o contrário: de 5,8 eV no grafeno isolado para 5,10 eV no AlGr, 4,80 eV no AlGrAl, 4,35 eV no CuGr e 4,39 eV no CuGrCu. O corpo do texto diz que o defeito no grafeno sobre Al é cerca de 12% mais estável, o que concorda com a tabela. A lógica do argumento também exige redução, já que um aumento de E_f não favoreceria a formação. Tudo indica um erro de redação do resumo, mas quem ler só o resumo sairá com o sinal trocado.",
+     "O terceiro resultado é a <b>energia de restauração</b>. Ela passa de 4,1 eV no grafeno isolado para 2,55 eV no AlGr, 3,62 eV no AlGrAl, 2,36 eV no CuGr e 2,34 eV no CuGrCu. O artigo resume a queda como cerca de 35% e, no corpo do texto, a associa ao grafeno sobre Al. As contas com a tabela dão cerca de 38% para o AlGr, 42% a 43% para os dois sistemas com cobre e apenas 12% para o sanduíche de alumínio. No AlGr, portanto, a barreira de cura cai, em termos relativos, mais que a de criação: o metal facilita criar o defeito, mas facilita ainda mais desfazê-lo. Os valores tabelados do cobre sugerem o mesmo, com a ressalva do próximo parágrafo.",
+     "O teste de coerência E_a = E_f + E_r revela um segundo problema. A soma fecha no grafeno isolado (5,8 + 4,1 = 9,9), no AlGr (5,10 + 2,55 = 7,65) e no AlGrAl (4,80 + 3,62 = 8,42). Nos dois sistemas com cobre ela não fecha, e a diferença é de exatamente 1,00 eV: no CuGr, 4,35 + 2,36 dá 6,71 eV, e não 7,71 eV; no CuGrCu, 4,39 + 2,34 dá 6,73 eV, e não 7,73 eV. Pelo menos um dos valores de cada linha está errado. Se o erro estiver só em E_f, os valores corretos seriam 5,35 e 5,39 eV; se estiver só em E_r, seriam 3,36 e 3,34 eV.",
+     "A Figura 4 não resolve a dúvida por completo. Numa leitura visual, os mínimos em 90° no painel do cobre ficam perto de 4,8 eV para o grafeno apoiado e de 4,5 eV para o sanduíche, valores intermediários entre os da tabela e os que resultariam da correção de E_f. Os máximos, por outro lado, são compatíveis com os E_a tabelados. Já no painel do alumínio os mínimos concordam bem com a tabela. A tendência de queda de E_f resiste a qualquer dessas alternativas, mas a comparação quantitativa entre Al e Cu fica em aberto até que os dados sejam esclarecidos. Pode ser que a versão publicada na revista tenha corrigido esses pontos; este estudo leu apenas o pré-print.",
+     "Sobre a <b>dependência com o metal</b>, os autores concluem que ela é fraca. A afirmação se sustenta bem para a barreira de ativação dos sistemas apoiados, 7,65 eV contra 7,71 eV. É menos óbvia para as outras grandezas: pela tabela, E_f difere em 0,75 eV entre AlGr e CuGr, e o próprio efeito de confinar o grafeno é distinto, pois o sanduíche eleva a barreira no alumínio e quase não a altera no cobre. Uma formulação mais cuidadosa seria que a direção do efeito é comum aos dois metais, mas a magnitude depende do metal e da geometria.",
+     "A <b>estrutura</b> muda de forma clara. A menor distância entre o alumínio e o grafeno cai de 3,31 Å na folha perfeita para 2,16 Å com o defeito; no cobre, de 2,91 Å para 2,56 Å. A redução sobre o Al é grande e sugere passagem de um contato fraco, dominado por dispersão, para uma ligação local mais forte na região defeituosa. A Figura 3 mostra que os dois átomos do dímero girado são os que mais se aproximam do alumínio, com deslocamentos verticais de −0,58 e −0,84 Å em relação à média, contra −0,21 Å para ambos no cobre.",
+     "O comprimento da ligação girada conta a mesma história. No grafeno isolado ela encurta bastante, para 1,29 Å na Tabela I e na Figura 3, enquanto o texto corrido fala em cerca de 1,28 Å. Sobre o metal, o texto menciona cerca de 1,40 Å para Al e Cu; a tabela traz 1,40 Å no Al, mas 1,37 e 1,36 Å no Cu. Uma interpretação plausível é que os carbonos do dímero, ao interagir com o metal, compartilham parte de sua densidade eletrônica com a superfície e deixam de formar entre si uma ligação tão curta. Essa leitura é nossa; o artigo diz apenas que as interações na interface influenciam os detalhes estruturais.",
+     "A <b>ondulação</b> é o descritor que mais distingue os sistemas. R_SW é praticamente nula no grafeno isolado (0,01 Å), chega a 1,48 Å no AlGr e 1,07 Å no AlGrAl, e fica em 0,40 Å no CuGr e 0,04 Å no CuGrCu. O sanduíche de cobre mantém a folha quase plana e mesmo assim tem barreira de ativação igual, na prática, à do cobre apoiado. Isso indica que a ondulação acompanha a interação com o metal, mas não é condição necessária para a queda da barreira.",
+     "As dimensões laterais do defeito trazem uma pista sobre a deformação. No cobre, W_SW e L_SW crescem de 5,31 e 6,80 Å para 5,54 e 7,06 Å, aumento da mesma ordem dos 4% de deformação impostos à folha. No alumínio, encolhem um pouco, para 5,18 e 6,74 Å. As ligações vizinhas mais longas também passam de 1,46 Å na folha livre para 1,55 Å sobre o cobre. Parte do que muda no sistema com Cu pode, portanto, vir da tração e não do contato químico, uma separação que o artigo não faz.",
+     "Por fim, a <b>transferência de carga</b>. Para o grafeno perfeito, os autores descrevem uma transferência desprezível sobre os dois metais. Com o defeito, a redistribuição aumenta, e no alumínio surge um acúmulo de carga bem localizado entre o dímero e o átomo metálico mais próximo. As médias planares confirmam oscilações mais amplas com o defeito, na escala de 0,0005 e/Å. Nos sanduíches, o texto relata acúmulo ao redor do grafeno e depleção no metal. A leitura visual das isossuperfícies, porém, é menos direta, sobretudo no cobre, em que há regiões de depleção bem visíveis junto à folha. Sem carga integrada, a direção e o tamanho da transferência líquida não ficam estabelecidos."
+    ],
+    "itens": [
+     {
+      "nome": "Barreira de criação menor",
+      "detalhe": "De 9,9 eV no grafeno isolado para 7,65 eV no AlGr, 7,71 eV no CuGr, 7,73 eV no CuGrCu e 8,42 eV no AlGrAl (Tabela I, Fig. 4)."
+     },
+     {
+      "nome": "Energia de formação menor, e não maior",
+      "detalhe": "De 5,8 eV para 5,10 eV no AlGr e 4,80 eV no AlGrAl; o resumo fala em aumento de cerca de 12%, ao contrário da tabela e do texto."
+     },
+     {
+      "nome": "Barreira de cura reduzida",
+      "detalhe": "De 4,1 eV para valores entre 2,34 e 3,62 eV; os autores a consideram ainda suficiente contra a cura espontânea."
+     },
+     {
+      "nome": "Linhas do cobre não fecham",
+      "detalhe": "E_f + E_r fica 1,00 eV abaixo de E_a no CuGr e no CuGrCu."
+     },
+     {
+      "nome": "O defeito se aproxima do metal",
+      "detalhe": "Distância mínima de 3,31 para 2,16 Å no Al e de 2,91 para 2,56 Å no Cu (Fig. 2)."
+     },
+     {
+      "nome": "Ondulação forte só no alumínio",
+      "detalhe": "R_SW de 1,48 Å no AlGr e 0,40 Å no CuGr, contra 0,01 Å no grafeno isolado."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que a formação de defeitos de Stone-Wales é energeticamente mais favorável no grafeno em contato com metal do que no grafeno isolado, com tendência semelhante quando a folha fica entre duas camadas metálicas. O efeito é atribuído, com linguagem prudente, à transferência de carga reforçada entre o grafeno defeituoso e o substrato: o texto da conclusão diz que ele está provavelmente associado a ela.",
+     "O segundo ponto é a permanência. A barreira de restauração diminui, mas continua na casa de alguns elétron-volts, e os autores a consideram suficiente para impedir a cura espontânea. O cenário proposto é que processos de alta energia, como a irradiação, criem os defeitos e que o contato com o metal os deixe na estrutura como defeitos terminais.",
+     "Nossa avaliação é que a parte qualitativa está bem apoiada: todas as leituras possíveis dos dados mostram E_a, E_f e E_r menores com o metal. A parte quantitativa pede cautela, porque o resumo traz o sinal errado para E_f e as linhas do cobre na Tabela I não satisfazem a identidade entre as três energias. Também convém lembrar que mais favorável não significa favorável: o defeito ainda custa mais de 4 eV e a barreira de criação passa de 7 eV em todos os casos, de modo que a formação térmica espontânea continua improvável."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "A limitação principal é a <b>coordenada de reação</b>. Girar um dímero com ângulo imposto dá uma estimativa da barreira, não a garantia de um ponto de sela. Além disso, o comprimento da ligação foi otimizado na referência e congelado nos sistemas com metal. A curva do AlGr na Figura 4 mostra uma pequena irregularidade perto do segundo máximo, que não é igual ao primeiro. Isso pode refletir a perda de simetria causada pelo substrato ou saltos entre configurações relaxadas distintas. Um cálculo NEB, com verificação do estado de transição por análise vibracional, resolveria a questão.",
+     "A segunda é a mistura entre <b>deformação e química</b>. Sobre o cobre, o grafeno está esticado em cerca de 4%, e a tração por si só pode alterar as energias do defeito. O artigo não informa se a referência isolada foi calculada também na rede esticada. Falta o controle mais simples possível: o perfil do grafeno livre com a mesma constante de rede de cada interface. Sem ele, não se sabe quanto da redução observada no Cu pertence ao metal.",
+     "A terceira é o <b>tamanho da célula</b>. Um defeito em 32 átomos de carbono é uma concentração muito alta, e o defeito SW tem campo elástico extenso. As imagens periódicas interagem, e a ondulação, importante no alumínio, fica restrita aos comprimentos de onda que cabem na célula. No sanduíche há um vínculo a mais: a altura da célula foi otimizada para a folha perfeita, de modo que o defeito não pode afastar as camadas metálicas. Isso pode contribuir para a diferença entre AlGr e AlGrAl. Células maiores são o teste natural.",
+     "A quarta é a <b>atribuição à transferência de carga</b>. O artigo mostra que a redistribuição de carga aumenta junto com a estabilização, mas correlação não é mecanismo. O defeito também se aproxima do metal, ondula e muda seus comprimentos de ligação. Uma decomposição da energia em parcelas de deformação e de interação, somada a uma análise de cargas atômicas e à densidade de estados projetada, diria se a origem é eletrostática, covalente ou de dispersão.",
+     "A quinta é a conclusão sobre <b>defeitos terminais</b>, que é dada sem taxa nem temperatura. A probabilidade de vencer uma barreira varia de modo exponencial com a razão entre ela e a energia térmica. Uma barreira de restauração perto de 2,4 eV é proibitiva em temperatura ambiente, mas pode deixar de ser nas temperaturas altas usadas no processamento de compósitos ou no crescimento de grafeno. Uma estimativa de Arrhenius com frequências vibracionais calculadas daria ao leitor a janela de temperatura em que o defeito sobrevive.",
+     "Por fim, há questões de <b>reprodutibilidade e consistência interna</b>. Faltam o nome do funcional, o esquema de van der Waals, os pseudopotenciais, o alargamento, o número de camadas metálicas e testes de convergência. Somam-se a isso o sinal de E_f no resumo, a soma das energias do cobre e pequenas divergências, como 1,28 contra 1,29 Å. A ondulação R_SW é definida de um modo no texto e de outro na legenda da tabela: ora altura da região do defeito, ora ondulação da camada. Nada disso invalida a tendência, mas recomenda conferir a versão publicada antes de reutilizar os números."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem modela interfaces, a mensagem é que o substrato deve entrar na conta de defeitos desde o início. As diferenças encontradas, de mais de 2 eV na barreira de ativação dos sistemas apoiados, são grandes demais para serem tratadas como correção. Modelos de crescimento, de irradiação ou de falha mecânica que usem barreiras do grafeno isolado podem errar por muito a densidade de defeitos em amostras apoiadas.",
+     "Para os compósitos, o trabalho sugere que a região de contato entre o grafeno e a matriz é um lugar propício a defeitos SW, e que eles ancoram a folha com mais força, sobretudo no alumínio. Isso é potencialmente bom para transferir carga mecânica, mas o artigo não calcula nenhuma propriedade mecânica. A ligação entre a energética do defeito e a resistência do compósito continua como hipótese a testar, por exemplo com cálculos de cisalhamento da interface com e sem defeito.",
+     "Do lado experimental, a previsão mais direta é comparativa: sob a mesma dose de irradiação, o grafeno apoiado em Al ou Cu deveria acumular mais defeitos SW do que o grafeno suspenso, e um aquecimento posterior deveria curá-los em temperatura menor. A microscopia de alta resolução e a espectroscopia Raman são ferramentas naturais para esse teste, desde que se separem os defeitos SW das vacâncias, que a irradiação também produz.",
+     "Do lado computacional, os próximos passos são claros: repetir os perfis com NEB e células maiores, isolar o efeito da deformação, comparar esquemas de dispersão e estender o conjunto a metais que interagem mais fortemente com o carbono. Potenciais interatômicos de aprendizado de máquina treinados em cálculos DFT dessas interfaces permitiriam acompanhar ondulação e temperatura em escalas inacessíveis à DFT direta. Como ponto de partida, o artigo oferece uma tendência convincente e um bom exercício de leitura crítica: antes de citar uma energia, vale somar as colunas da tabela."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Defeito de Stone-Wales",
+    "def": "Defeito topológico criado pela rotação de 90° de uma ligação C–C, que troca quatro hexágonos por dois pentágonos e dois heptágonos."
+   },
+   {
+    "termo": "Energia de ativação (E_a)",
+    "def": "Diferença de energia entre o estado de transição e o grafeno perfeito; custo para criar o defeito."
+   },
+   {
+    "termo": "Energia de formação (E_f)",
+    "def": "Diferença de energia entre o sistema com o defeito e o mesmo sistema sem ele."
+   },
+   {
+    "termo": "Energia de restauração (E_r)",
+    "def": "Diferença de energia entre o estado de transição e o defeito; barreira que impede a cura."
+   },
+   {
+    "termo": "Defeito terminal",
+    "def": "Defeito que permanece na estrutura porque a barreira para desfazê-lo é alta demais nas condições de uso."
+   },
+   {
+    "termo": "Compósito de matriz metálica",
+    "def": "Material em que um metal contínuo é reforçado por outra fase, aqui o grafeno."
+   },
+   {
+    "termo": "Descasamento de rede",
+    "def": "Diferença entre os parâmetros de rede de dois cristais em contato, que gera deformação na célula comum."
+   },
+   {
+    "termo": "Densidade de transferência de carga (Δρ)",
+    "def": "Densidade do sistema completo menos as densidades das partes isoladas na mesma geometria."
+   },
+   {
+    "termo": "NEB",
+    "def": "Método da banda elástica, que busca o caminho de energia mínima entre dois estados e localiza o ponto de sela."
+   }
+  ],
+  "perguntas": [
+   "Que valores da Tabela I para o cobre devem estar errados, e que evidência da Figura 4 ajuda a decidir?",
+   "Como separar, com o menor número de cálculos, o efeito da deformação de 4% do efeito do contato químico com o Cu(111)?",
+   "Manter o comprimento da ligação fixo só nos sistemas com metal pode mudar a conclusão sobre a barreira? Em que direção?",
+   "Se adátomos metálicos com barreira de 2,9 eV são vistos como promotores da cura, por que barreiras menores sobre as superfícies seriam sinal de defeito terminal?",
+   "Por que o confinamento em sanduíche altera a barreira no alumínio e quase não a altera no cobre?",
+   "Que análise eletrônica mostraria que a transferência de carga é a causa da estabilização, e não apenas algo que a acompanha?"
+  ]
+ },
+ "en": {
+  "subtitulo": "DFT calculations show that Al(111) and Cu(111) lower the barrier to creating Stone-Wales defects in graphene, without removing the barrier that prevents their spontaneous healing.",
+  "em_uma_frase": "Contact with aluminium or copper makes the Stone-Wales defect easier to create and less costly in energy, and the healing barrier, although lower, is still a few electronvolts; the copper values, however, have an internal inconsistency in the preprint.",
+  "numeros": [
+   {
+    "valor": "9.9 → 7.65 eV",
+    "rotulo": "activation energy of the defect: free-standing graphene → on Al(111)"
+   },
+   {
+    "valor": "5.8 → 5.10 eV",
+    "rotulo": "formation energy: free-standing graphene → on Al(111) (Table I; the abstract speaks of an increase)"
+   },
+   {
+    "valor": "2.34–3.62 eV",
+    "rotulo": "restoration energy in the four metal systems (4.1 eV in free-standing graphene)"
+   },
+   {
+    "valor": "3.31 → 2.16 Å",
+    "rotulo": "shortest Al–graphene distance: pristine sheet → with defect"
+   },
+   {
+    "valor": "1.29 → 1.40 Å",
+    "rotulo": "length of the rotated bond: free-standing graphene → on Al(111)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Graphene is a two-dimensional network of sp2-hybridized carbon, known for its high mechanical strength and high electron mobility. In practice no sample is perfect, and the article recalls both sides of this story: defect-free graphene cannot be synthesized, and fully pristine graphene is not suitable for many applications either.",
+     "Among the possible defects, the <b>Stone-Wales</b> (SW) defect holds a special place because it involves neither loss nor addition of atoms. It can be seen as the 90° rotation of a single C–C bond in the plane of the sheet: four neighbouring hexagons turn into two pentagons and two heptagons, hence the name 5-7-7-5 defect. It is a topological defect, since the number of atoms is unchanged and what changes is the connectivity of the network. Several works cited by the authors (Ertekin and co-workers; Yazyev and Louie; Banhart and co-workers) further suggest that a wave-like out-of-plane distortion may help to stabilize it.",
+     "The stability of this defect is described by three energies, all read from the same plot of total energy versus the dimer rotation angle θ. The <b>activation energy</b> E_a is the difference between the transition state and pristine graphene, that is, the cost of creating the defect. The <b>formation energy</b> E_f is the difference between graphene with the defect and pristine graphene, the thermodynamic penalty. The <b>restoration energy</b> E_r is the difference between the transition state and the defect, the barrier the system must overcome to heal itself.",
+     "The three quantities are not independent. By definition, E_a = E_f + E_r: climbing from pristine graphene to the top of the barrier is the same as climbing to the defect and from there to the top. This simple identity is a consistency test that any reader can apply to a table of energies, and it will be decisive later.",
+     "In free-standing graphene the numbers are large. The authors obtain E_f = 5.8 eV, within the range of 4.6 to 5.8 eV they attribute to the literature, with E_a = 9.9 eV and E_r = 4.1 eV. The usual reading is that the defect is very hard to form thermally, and is therefore reported under high temperature or irradiation; once formed, it is also hard to undo. This is the sense of the expression <b>terminal defect</b>: not that it is the lowest-energy state, but that it is trapped behind a high barrier."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Most reference calculations on SW defects treat the isolated sheet. Graphene used in applications, however, is almost always touching something, and that something is often a metal: an electrical contact, a growth substrate or the matrix of a composite. The article's problem is how contact with the metal changes the energy profile of the defect, that is, whether the metal makes the defect easier to create, more stable or easier to heal.",
+     "The concrete motivation comes from graphene-reinforced <b>metal matrix composites</b> (MMCs), desirable where a strong and lightweight material is needed under extreme conditions, such as electrical transmission systems and building infrastructure. The synthesis difficulty is well known: the formation of different bonds at the metal/graphene interface can cause agglomeration and phase separation of the matrix. The authors recall that defects resulting from metal-carbon interactions are regarded as a crucial factor for graphene to act as an effective reinforcement.",
+     "Contact with defective carbon is also a matter of local chemistry. According to the cited literature, the C–C bonds associated with the SW defect are more reactive than those of pristine graphene, and isolated metal atoms preferentially stabilize at the hollow sites of the defect. It is thus natural to expect that an entire metal surface would interact more with the defective region than with the hexagonal network, and that this interaction would lower the energy cost of the defect.",
+     "There is a competing effect, though. Metals can also catalyse healing. The article cites W. W. Wang and co-workers, for whom transition-metal adatoms reduce the restoration barrier to 2.9 eV, and C. Wang and co-workers, for whom a carbon adatom brings it down to 0.86 eV. The same interaction that helps to form the defect may therefore help to undo it. The net outcome depends on how much each of the three energies changes, and only a calculation of the full profile can answer that."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The first reason is practical. If the presence of the metal lowers the creation barrier while keeping a sufficient healing barrier, the interface can be used as a <b>defect engineering</b> tool. The article notes that graphene with controlled SW defects attracts interest for strengthening metal matrix composites and for applications such as gas sensors and energy storage. At the same time, it warns that the defect may be beneficial or detrimental depending on the target property. In both cases one needs to know under which conditions it appears.",
+     "The second reason is conceptual. Graphene on metals is usually discussed in terms of level alignment, doping and equilibrium distance, almost always with a perfect sheet. The work is a reminder that the interface may also change the <b>defect energetics</b> of the two-dimensional layer, meaning that formation energies and barriers computed for the isolated sheet cannot be carried over uncritically to the supported sheet. This warning holds for other 2D materials in contact with metals.",
+     "The third reason is methodological. The study compares, with the same general protocol, two metals and two geometries: supported graphene and sandwiched graphene, the latter as a simple imitation of the interior of a composite. That makes four interfaces plus the free-standing reference, a small set, yet enough to ask whether the trend is general or specific to one metal."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The calculations use density functional theory (DFT) with plane waves and pseudopotentials, in the Quantum ESPRESSO package. Exchange and correlation is treated in the generalized gradient approximation (GGA) with van der Waals corrections. The text does not say which GGA or which dispersion scheme was used, a relevant omission: at graphene/metal interfaces, the equilibrium distance and binding energy of the pristine sheet come largely from dispersion, and different schemes may give different results.",
+     "To justify the choice, the authors rely on Adamska and co-workers, who reportedly found essentially identical results with GGA and with the local density approximation (LDA) for metal-graphene interfaces. The argument is useful for properties of the pristine interface, but the article does not show the same test for the quantity of interest here, the rotation barrier of a C–C bond in contact with the metal.",
+     "The numerical parameters reported are: a kinetic-energy cutoff of 40 Ry for the wave functions, a Monkhorst-Pack k-point mesh of 6 × 6 × 1, atomic relaxation until forces were less than 0.01 eV/Å, and a total-energy convergence threshold of 10⁻⁶ eV. The text shows no convergence tests, nor does it state the type of pseudopotential, the charge-density cutoff or the smearing of the occupations, which is needed in metallic systems.",
+     "Building the interfaces starts from the lattice mismatch. For <b>aluminium</b>, the optimized bulk lattice constant is 4.05 Å, which gives 2.86 Å in the plane of the (111) surface, about 16% larger than the 2.46 Å of graphene. Forcing a 1×1 match would create excessive strain. The solution is to align a √3 × √3 supercell of Al(111), called R3 in the article, with a 2×2 graphene cell, which reduces the mismatch to about 0.8%. This arrangement had already been used in earlier calculations of Al/graphene interfaces.",
+     "The final cell for the Al system has 4×4 graphene on 2×2 R3 cells, with 32 C atoms and 12 Al atoms at the interface. For <b>copper</b>, whose (111) surface has a lattice constant of 2.56 Å, the authors accept the direct 1×1 match, with a strain of about 4%, and work with 32 C atoms and 16 Cu atoms at the interface. In both cases it is graphene that is strained to follow the metal. The consequence is important: the sheet is almost unstrained on Al, but under appreciable tension on Cu.",
+     "For each metal there are two geometries. In the <b>supported</b> configuration (AlGr and CuGr), graphene lies on the surface, with at least 12 Å of vacuum to avoid interaction between periodic images. In the <b>sandwich</b> configuration (AlGrAl and CuGrCu), graphene lies between metal layers, to mimic a metal matrix composite. There, the cell dimension perpendicular to the sheet is optimized with pristine graphene. The text does not state the number of metal layers; Figure 2 shows four atomic planes, labelled A, B, C and A, in the supported systems.",
+     "The <b>energy profile</b> is obtained by rotating a C–C dimer step by step, from θ = 0° to 180°. The end points represent pristine graphene and θ = 90° represents the SW defect. At each step, the direction of the bond is kept fixed at the chosen angle. This is therefore a constrained scan along a predefined coordinate, not a minimum-energy-path search such as the one performed by the nudged elastic band (NEB) method. The maximum of the curve is taken as the transition state.",
+     "There is a difference in protocol that deserves attention. In free-standing graphene, the length of the rotated bond is adjusted to minimize the energy at each angle. In graphene on metal, that length is kept fixed throughout the rotation, on the grounds that the shortening is much less pronounced in this case. The fixed value is not reported. The reference and the systems of interest are therefore treated with different degrees of freedom. Since an additional constraint can only maintain or raise the energy at a given angle, relaxing the length would tend to lower the curve of the metal systems, but the size of the effect was not quantified.",
+     "The formation energy is defined as E_f = E_system − E_metal/graphene, where the first term is the total energy of the fully optimized configuration with the defect and the second is that of the same system with graphene in its honeycomb network. It is a good definition: since the number of atoms is the same on both sides, no chemical potentials or external references are needed. Note that the reference is graphene already supported and already strained, so that E_f measures the cost of the defect in that environment, not the binding energy of the sheet to the metal.",
+     "For the electronic analysis, the authors compute the <b>charge-transfer density</b> Δρ = ρ_system − ρ_metal − ρ_graphene, with the densities of the isolated parts calculated at exactly the same atomic positions as in the full system, without further optimization. The result is shown as isosurfaces and as a planar average along the normal to the sheet. There is no integration of this curve and no atomic-charge analysis, so the discussion is qualitative.",
+     "Finally, the structure of the defect is summarized by geometric descriptors in Table I: the shortest metal-graphene distance d_s, the width W_SW and length L_SW of the defective region, the ripple R_SW and the length d_C–C of the rotated bond. They help to distinguish the effect of contact with the metal from the effect of the strain imposed on the sheet."
+    ],
+    "itens": [
+     {
+      "nome": "Code and method",
+      "detalhe": "Plane-wave pseudopotential DFT in Quantum ESPRESSO."
+     },
+     {
+      "nome": "Exchange and correlation",
+      "detalhe": "GGA with van der Waals corrections; the functional and the dispersion scheme are not specified."
+     },
+     {
+      "nome": "Numerical parameters",
+      "detalhe": "40 Ry cutoff; 6 × 6 × 1 k-point mesh; forces less than 0.01 eV/Å; total energy converged to 10⁻⁶ eV."
+     },
+     {
+      "nome": "Al(111) interface",
+      "detalhe": "4×4 graphene on 2×2 R3 cells; 32 C and 12 Al at the interface; mismatch of about 0.8%."
+     },
+     {
+      "nome": "Cu(111) interface",
+      "detalhe": "1×1 match; 32 C and 16 Cu at the interface; graphene strained by about 4%."
+     },
+     {
+      "nome": "Geometries",
+      "detalhe": "Supported graphene, with at least 12 Å of vacuum, and sandwiched graphene, with the cell height optimized for the pristine sheet."
+     },
+     {
+      "nome": "Reaction coordinate",
+      "detalhe": "Dimer rotation from 0° to 180° with fixed direction at each step; bond length adjusted only in free-standing graphene."
+     },
+     {
+      "nome": "Charge analysis",
+      "detalhe": "Δρ between the system and the isolated parts at frozen geometry; isosurfaces and planar average."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The description of the SW defect through the three energies follows the line of Li, Reich and Robertson, which the article uses as its reference for free-standing graphene. The values found here for the free sheet lie, according to the authors, within published ranges; the formation energy coincides with the upper end of the quoted range. This agreement validates the rotation protocol for free-standing graphene, but not directly for the metal systems, where the bond length was treated differently.",
+     "The closest precedent is the work of B. P. Klein and co-workers on copper. They compared the molecules azupyrene, which contains the 5-7-7-5 ring motif, and pyrene, with six-membered rings only, as models of graphene with and without the defect. Azupyrene binds more strongly to Cu(111), with localized electron transfer from the metal and a shorter distance to the surface. Calculations by the same group for graphene with a single defect on Cu(111) also indicated stronger binding than for the pristine sheet.",
+     "What the article adds to this picture is <b>kinetics</b>. Knowing that the defect binds more strongly to the metal explains why the formation energy should drop, but says nothing about the height of the creation and healing barriers. The work computes the whole profile, includes aluminium, a metal of direct interest for lightweight composites, and adds the sandwich geometry.",
+     "There is a useful parallel in silicene. The article cites studies in which the activation barrier of the SW defect falls from about 2.4 eV in the free sheet to about 1.6 eV on Ag(111). The trend is the same as reported here, although silicene is a much easier material to deform.",
+     "The counterpoint is the work on healing. When W. W. Wang and co-workers report that transition-metal adatoms reduce the restoration barrier to 2.9 eV, this is presented as promoting the healing of graphene. In the present article, the tabulated restoration barriers, from 2.34 to 2.55 eV in three of the four metal systems, are even lower and are nevertheless interpreted as high enough to prevent spontaneous healing. The two readings are compatible if the temperature differs, but the comparison shows that the word terminal depends on conditions."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "The central result is the <b>reduction of the activation energy</b>. In free-standing graphene the barrier is 9.9 eV and occurs with the dimer rotated by 45° to 50°. On Al(111) it falls to 7.65 eV, which the text describes as a reduction of about 22%; on Cu(111), to 7.71 eV; in the copper sandwich, to 7.73 eV. The aluminium sandwich stays above the others, at 8.42 eV. The article speaks of a comparable reduction in the other three systems but, by the arithmetic done here from Table I, the drop in AlGrAl is about 15%, visibly smaller.",
+     "The second result is the <b>formation energy</b>, and here the article contradicts itself. The abstract states that the metal substrate leads to an increase of about 12% in the formation energy. Table I shows the opposite: from 5.8 eV in free-standing graphene to 5.10 eV in AlGr, 4.80 eV in AlGrAl, 4.35 eV in CuGr and 4.39 eV in CuGrCu. The body of the text says that the defect in graphene on Al is about 12% more stable, which agrees with the table. The logic of the argument also requires a reduction, since an increase in E_f would not favour formation. Everything points to a wording error in the abstract, but anyone reading only the abstract will come away with the wrong sign.",
+     "The third result is the <b>restoration energy</b>. It goes from 4.1 eV in free-standing graphene to 2.55 eV in AlGr, 3.62 eV in AlGrAl, 2.36 eV in CuGr and 2.34 eV in CuGrCu. The article summarizes the drop as about 35% and, in the body of the text, associates it with graphene on Al. Arithmetic from the table gives about 38% for AlGr, 42% to 43% for the two copper systems and only 12% for the aluminium sandwich. In AlGr, then, the healing barrier falls more, in relative terms, than the creation barrier: the metal makes the defect easier to create, but even easier to undo. The tabulated copper values suggest the same, with the caveat of the next paragraph.",
+     "The consistency test E_a = E_f + E_r reveals a second problem. The sum closes for free-standing graphene (5.8 + 4.1 = 9.9), for AlGr (5.10 + 2.55 = 7.65) and for AlGrAl (4.80 + 3.62 = 8.42). For the two copper systems it does not close, and the difference is exactly 1.00 eV: in CuGr, 4.35 + 2.36 gives 6.71 eV, not 7.71 eV; in CuGrCu, 4.39 + 2.34 gives 6.73 eV, not 7.73 eV. At least one of the values in each row is wrong. If the error is only in E_f, the correct values would be 5.35 and 5.39 eV; if it is only in E_r, they would be 3.36 and 3.34 eV.",
+     "Figure 4 does not fully settle the question. By visual reading, the minima at 90° in the copper panel lie near 4.8 eV for supported graphene and 4.5 eV for the sandwich, values intermediate between those in the table and those that would follow from correcting E_f. The maxima, on the other hand, are compatible with the tabulated E_a. In the aluminium panel, by contrast, the minima agree well with the table. The downward trend in E_f survives any of these alternatives, but the quantitative comparison between Al and Cu remains open until the data are clarified. The version published in the journal may have corrected these points; this study read only the preprint.",
+     "On <b>metal dependence</b>, the authors conclude that it is weak. The statement holds well for the activation barrier of the supported systems, 7.65 eV versus 7.71 eV. It is less obvious for the other quantities: according to the table, E_f differs by 0.75 eV between AlGr and CuGr, and the very effect of confining graphene is distinct, since the sandwich raises the barrier in aluminium and barely changes it in copper. A more careful formulation would be that the direction of the effect is common to both metals, but its magnitude depends on the metal and on the geometry.",
+     "The <b>structure</b> changes clearly. The shortest distance between aluminium and graphene falls from 3.31 Å in the pristine sheet to 2.16 Å with the defect; on copper, from 2.91 Å to 2.56 Å. The reduction on Al is large and suggests a change from a weak contact, dominated by dispersion, to a stronger local bond in the defective region. Figure 3 shows that the two atoms of the rotated dimer are the ones that come closest to the aluminium, with vertical displacements of −0.58 and −0.84 Å relative to the average, against −0.21 Å for both on copper.",
+     "The length of the rotated bond tells the same story. In free-standing graphene it shortens considerably, to 1.29 Å in Table I and Figure 3, whereas the running text speaks of about 1.28 Å. On the metal, the text mentions about 1.40 Å for both Al and Cu; the table gives 1.40 Å on Al, but 1.37 and 1.36 Å on Cu. A plausible interpretation is that the dimer carbons, by interacting with the metal, share part of their electron density with the surface and no longer form such a short bond with each other. This reading is ours; the article says only that interactions at the interface influence the structural details.",
+     "The <b>ripple</b> is the descriptor that best distinguishes the systems. R_SW is practically zero in free-standing graphene (0.01 Å), reaches 1.48 Å in AlGr and 1.07 Å in AlGrAl, and stays at 0.40 Å in CuGr and 0.04 Å in CuGrCu. The copper sandwich keeps the sheet almost flat and still has an activation barrier practically equal to that of supported copper. This indicates that rippling accompanies the interaction with the metal but is not a necessary condition for the drop in the barrier.",
+     "The lateral dimensions of the defect carry a clue about strain. On copper, W_SW and L_SW grow from 5.31 and 6.80 Å to 5.54 and 7.06 Å, an increase of the same order as the 4% strain imposed on the sheet. On aluminium they shrink slightly, to 5.18 and 6.74 Å. The longest neighbouring bonds also go from 1.46 Å in the free sheet to 1.55 Å on copper. Part of what changes in the Cu system may therefore come from tension and not from chemical contact, a separation the article does not make.",
+     "Finally, <b>charge transfer</b>. For pristine graphene, the authors describe negligible transfer on both metals. With the defect, redistribution increases, and on aluminium a well-localized charge accumulation appears between the dimer and the nearest metal atom. The planar averages confirm wider oscillations with the defect, on the scale of 0.0005 e/Å. In the sandwiches, the text reports accumulation around graphene and depletion at the metal. Visual reading of the isosurfaces is less direct, however, especially for copper, where depletion regions are clearly visible next to the sheet. Without integrated charge, the direction and size of the net transfer are not established."
+    ],
+    "itens": [
+     {
+      "nome": "Lower creation barrier",
+      "detalhe": "From 9.9 eV in free-standing graphene to 7.65 eV in AlGr, 7.71 eV in CuGr, 7.73 eV in CuGrCu and 8.42 eV in AlGrAl (Table I, Fig. 4)."
+     },
+     {
+      "nome": "Lower, not higher, formation energy",
+      "detalhe": "From 5.8 eV to 5.10 eV in AlGr and 4.80 eV in AlGrAl; the abstract speaks of an increase of about 12%, contrary to the table and the text."
+     },
+     {
+      "nome": "Reduced healing barrier",
+      "detalhe": "From 4.1 eV to values between 2.34 and 3.62 eV; the authors consider it still sufficient against spontaneous healing."
+     },
+     {
+      "nome": "Copper rows do not close",
+      "detalhe": "E_f + E_r is 1.00 eV below E_a in CuGr and CuGrCu."
+     },
+     {
+      "nome": "The defect moves closer to the metal",
+      "detalhe": "Shortest distance from 3.31 to 2.16 Å on Al and from 2.91 to 2.56 Å on Cu (Fig. 2)."
+     },
+     {
+      "nome": "Strong rippling only on aluminium",
+      "detalhe": "R_SW of 1.48 Å in AlGr and 0.40 Å in CuGr, against 0.01 Å in free-standing graphene."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that Stone-Wales defect formation is energetically more favourable in graphene in contact with a metal than in free-standing graphene, with a similar tendency when the sheet lies between two metal layers. The effect is attributed, in cautious language, to enhanced charge transfer between defective graphene and the substrate: the text of the conclusion says it is likely associated with it.",
+     "The second point is persistence. The restoration barrier decreases but remains at a few electronvolts, and the authors consider it sufficient to prevent spontaneous healing. The proposed scenario is that high-energy processes, such as irradiation, create the defects and that contact with the metal leaves them in the structure as terminal defects.",
+     "Our assessment is that the qualitative part is well supported: every possible reading of the data shows lower E_a, E_f and E_r with the metal. The quantitative part calls for caution, because the abstract carries the wrong sign for E_f and the copper rows in Table I do not satisfy the identity linking the three energies. It is also worth remembering that more favourable does not mean favourable: the defect still costs more than 4 eV and the creation barrier exceeds 7 eV in every case, so spontaneous thermal formation remains unlikely."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "The main limitation is the <b>reaction coordinate</b>. Rotating a dimer with an imposed angle gives an estimate of the barrier, not a guarantee of a saddle point. Moreover, the bond length was optimized in the reference and frozen in the metal systems. The AlGr curve in Figure 4 shows a small irregularity near the second maximum, which is not equal to the first. This may reflect the loss of symmetry caused by the substrate or jumps between distinct relaxed configurations. A NEB calculation, with the transition state verified by vibrational analysis, would settle the matter.",
+     "The second is the mixing of <b>strain and chemistry</b>. On copper, graphene is stretched by about 4%, and tension alone may change the defect energies. The article does not say whether the free-standing reference was also computed on the stretched lattice. The simplest possible control is missing: the profile of free graphene with the same lattice constant as each interface. Without it, one cannot know how much of the reduction observed on Cu belongs to the metal.",
+     "The third is <b>cell size</b>. One defect in 32 carbon atoms is a very high concentration, and the SW defect has an extended elastic field. Periodic images interact, and rippling, important on aluminium, is restricted to the wavelengths that fit in the cell. In the sandwich there is one more constraint: the cell height was optimized for the pristine sheet, so the defect cannot push the metal layers apart. This may contribute to the difference between AlGr and AlGrAl. Larger cells are the natural test.",
+     "The fourth is the <b>attribution to charge transfer</b>. The article shows that charge redistribution increases together with stabilization, but correlation is not mechanism. The defect also moves closer to the metal, ripples and changes its bond lengths. A decomposition of the energy into strain and interaction parts, together with an atomic-charge analysis and the projected density of states, would tell whether the origin is electrostatic, covalent or dispersive.",
+     "The fifth is the conclusion on <b>terminal defects</b>, which is given with neither rate nor temperature. The probability of overcoming a barrier varies exponentially with the ratio between it and the thermal energy. A restoration barrier near 2.4 eV is prohibitive at room temperature, but may no longer be so at the high temperatures used in composite processing or graphene growth. An Arrhenius estimate with computed vibrational frequencies would give the reader the temperature window in which the defect survives.",
+     "Finally, there are issues of <b>reproducibility and internal consistency</b>. Missing are the name of the functional, the van der Waals scheme, the pseudopotentials, the smearing, the number of metal layers and convergence tests. To these add the sign of E_f in the abstract, the sum of the copper energies and small discrepancies, such as 1.28 versus 1.29 Å. The ripple R_SW is defined one way in the text and another in the table caption: in one place the height of the defect region, in the other the ripple of the layer. None of this invalidates the trend, but it is advisable to check the published version before reusing the numbers."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those who model interfaces, the message is that the substrate must be part of the defect calculation from the start. The differences found, more than 2 eV in the activation barrier of the supported systems, are too large to be treated as a correction. Models of growth, irradiation or mechanical failure that use free-standing graphene barriers may be far off in the defect density of supported samples.",
+     "For composites, the work suggests that the contact region between graphene and the matrix is a favourable place for SW defects, and that these anchor the sheet more strongly, especially on aluminium. This is potentially good for transferring mechanical load, but the article does not compute any mechanical property. The link between defect energetics and composite strength remains a hypothesis to be tested, for example with interface shear calculations with and without the defect.",
+     "On the experimental side, the most direct prediction is comparative: under the same irradiation dose, graphene supported on Al or Cu should accumulate more SW defects than suspended graphene, and subsequent heating should heal them at a lower temperature. High-resolution microscopy and Raman spectroscopy are natural tools for this test, provided SW defects are separated from vacancies, which irradiation also produces.",
+     "On the computational side, the next steps are clear: repeat the profiles with NEB and larger cells, isolate the effect of strain, compare dispersion schemes and extend the set to metals that interact more strongly with carbon. Machine-learning interatomic potentials trained on DFT calculations of these interfaces would make it possible to follow rippling and temperature at scales out of reach for direct DFT. As a starting point, the article offers a convincing trend and a good exercise in critical reading: before quoting an energy, it is worth adding up the columns of the table."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Stone-Wales defect",
+    "def": "Topological defect created by the 90° rotation of a C–C bond, which replaces four hexagons with two pentagons and two heptagons."
+   },
+   {
+    "termo": "Activation energy (E_a)",
+    "def": "Energy difference between the transition state and pristine graphene; the cost of creating the defect."
+   },
+   {
+    "termo": "Formation energy (E_f)",
+    "def": "Energy difference between the system with the defect and the same system without it."
+   },
+   {
+    "termo": "Restoration energy (E_r)",
+    "def": "Energy difference between the transition state and the defect; the barrier that prevents healing."
+   },
+   {
+    "termo": "Terminal defect",
+    "def": "Defect that remains in the structure because the barrier to undo it is too high under the conditions of use."
+   },
+   {
+    "termo": "Metal matrix composite",
+    "def": "Material in which a continuous metal is reinforced by another phase, here graphene."
+   },
+   {
+    "termo": "Lattice mismatch",
+    "def": "Difference between the lattice parameters of two crystals in contact, which produces strain in the common cell."
+   },
+   {
+    "termo": "Charge-transfer density (Δρ)",
+    "def": "Density of the full system minus the densities of the isolated parts at the same geometry."
+   },
+   {
+    "termo": "NEB",
+    "def": "Nudged elastic band method, which searches for the minimum-energy path between two states and locates the saddle point."
+   }
+  ],
+  "perguntas": [
+   "Which copper values in Table I are likely to be wrong, and what evidence from Figure 4 helps to decide?",
+   "How could one separate, with the fewest calculations, the effect of the 4% strain from the effect of chemical contact with Cu(111)?",
+   "Could keeping the bond length fixed only in the metal systems change the conclusion about the barrier? In which direction?",
+   "If metal adatoms with a barrier of 2.9 eV are seen as promoters of healing, why would lower barriers on the surfaces be a sign of a terminal defect?",
+   "Why does sandwich confinement change the barrier in aluminium and barely change it in copper?",
+   "What electronic analysis would show that charge transfer is the cause of the stabilization, and not merely something that accompanies it?"
+  ]
+ }
+}

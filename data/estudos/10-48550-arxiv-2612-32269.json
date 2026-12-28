@@ -1,0 +1,410 @@
+{
+ "id": "10.48550/arXiv.2612.32269",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2612.32269",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "GW e BSE sobre estruturas de dinâmica molecular mostram que massas maiores e blindagem por fônons quase se cancelam na energia de ligação de éxcitons em CsPbBr3 e MAPbBr3.",
+  "em_uma_frase": "Corrigido o erro de tamanho, o aquecimento eleva pouco a energia de ligação por aumento das massas, a blindagem da rede polar estática compensa esse aumento e os fônons termicamente ocupados o transformam em queda.",
+  "numeros": [
+   {
+    "valor": "24,3 ± 6,8 meV/100 K",
+    "rotulo": "inclinação do gap G0W0 de CsPbBr3 após a correção de tamanho (experimento: 23,6–24,9)"
+   },
+   {
+    "valor": "22% e 20%",
+    "rotulo": "aumento térmico da massa reduzida em CsPbBr3 (10–250 K) e MAPbBr3 (10–150 K)"
+   },
+   {
+    "valor": "+5 a +8 meV",
+    "rotulo": "aumento de E_b por faixa de temperatura só com blindagem eletrônica, após a correção de tamanho"
+   },
+   {
+    "valor": "−1, +3 e +4 meV",
+    "rotulo": "variação de E_b nas três faixas com blindagem de rede estática"
+   },
+   {
+    "valor": "−18, −5 e −22 meV",
+    "rotulo": "variação de E_b com fônons LO ocupados (o último valor é só indicativo)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "As perovskitas de haleto de chumbo combinam absorção óptica intensa, fabricação simples e uma rede cristalina extraordinariamente macia. Quando um fóton é absorvido perto da borda de absorção, o elétron e o buraco criados se atraem e podem formar um <b>éxciton</b>, um estado ligado cuja energia de ligação, E_b, é a energia necessária para separá-lo em portadores livres. Se E_b é muito menor que a energia térmica, os pares se dissociam espontaneamente e o material funciona bem como absorvedor fotovoltaico; se é grande, os éxcitons sobrevivem e dominam a óptica e a recombinação. Nas perovskitas de haleto de chumbo, E_b é comparável à energia térmica à temperatura ambiente, justamente o regime em que o valor exato e a sua variação com a temperatura fazem diferença.",
+     "O modelo mais simples de éxciton é o hidrogenoide (Wannier-Mott): E_b = µ Ry/ε∞², em que µ é a massa reduzida do par em unidades da massa do elétron livre, Ry = 13,6 eV e ε∞ é a constante dielétrica eletrônica. A fórmula mostra duas alavancas. Bandas mais planas (µ maior) aumentam E_b; blindagem mais forte (ε∞ maior) a reduz, e com expoente dois.",
+     "Em materiais polares há uma terceira alavanca: a própria rede. Fônons ativos no infravermelho, em especial os <b>ópticos longitudinais (LO)</b>, criam polarização macroscópica e blindam a interação elétron-buraco, reduzindo E_b. Essa blindagem não é instantânea: depende da relação entre a energia do fônon, ω_LO, e a energia de ligação. Se o éxciton é muito mais fortemente ligado que ω_LO, os íons não conseguem acompanhar o movimento interno do par e a blindagem iônica é apenas parcial; por isso não basta trocar ε∞ pela constante estática ε0 no modelo hidrogenoide.",
+     "O padrão de primeiros princípios para esse problema é a teoria de perturbação de muitos corpos. A aproximação <b>GW</b> corrige os níveis da DFT e fornece o gap de quasipartícula; a <b>equação de Bethe-Salpeter (BSE)</b> resolve em seguida o problema do par elétron-buraco interagente. Na forma usual, porém, a interação é blindada apenas pelos elétrons e os átomos ficam congelados. Temperatura, vibrações e polarização iônica precisam ser acrescentadas, e o modo de fazê-lo é o centro do debate recente.",
+     "A dificuldade adicional é a <b>anarmonicidade</b>. Nas perovskitas de haleto, os octaedros de chumbo e haleto giram e se inclinam com grande amplitude, de modo que a estrutura média pode não representar nenhuma configuração instantânea. Nas híbridas, como MAPbBr3, há ainda o movimento do cátion orgânico metilamônio. Além disso, ao contrário da maioria dos semicondutores convencionais, cujo gap diminui ao aquecer, o gap dessas perovskitas aumenta. Expansões harmônicas em torno de uma única estrutura de referência são, portanto, um ponto de partida questionável."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema concreto é que não há consenso sobre quanto vale E_b em CsPbBr3 e MAPbBr3 nem sobre o sinal de sua variação com a temperatura. Para CsPbBr3, os autores reúnem medidas de reflexão, emissão por espalhamento éxciton-éxciton e transmitância a baixa temperatura que dão 18–24 meV, e magneto-refletividade combinada com espectroscopia de dois fótons que dá 33 meV. Ajustes de Elliott da absorção indicam aumento de cerca de 15 meV entre 100 e 300 K, enquanto um modelo de flutuação de bandas, com desordem e acoplamento a fônons LO, leva a uma E_b que quase não depende da temperatura.",
+     "Para MAPbBr3 o quadro é parecido. Ajustes de Elliott dão 36–41 meV, crescentes com a temperatura; outra análise de Elliott, entre 170 e 290 K, encontra aumento aproximadamente linear do gap e de E_b, mais íngreme na fase tetragonal que na cúbica; e ajustes de espectros de fotocorrente em microfitas monocristalinas dão 39 meV a baixa temperatura, com queda ao aquecer. Mesma família de modelo, mesmo composto, tendências opostas.",
+     "A raiz do problema é que E_b não é medida diretamente nesses experimentos: ela é um parâmetro de ajuste, determinado junto com o gap E_g a partir da forma da borda de absorção. À medida que a temperatura sobe, a ressonância excitônica se alarga e se funde ao contínuo, e pequenas mudanças no modelo deslocam peso entre E_b e E_g. Um cálculo independente, que forneça a tendência de cada ingrediente, pode restringir essa análise.",
+     "Do lado teórico, faltava uma peça. Os cálculos de primeiros princípios que incluem blindagem por fônons a temperatura finita partem de uma única estrutura estática e harmônica; os cálculos que incluem flutuações anarmônicas por dinâmica molecular tratavam, em geral, do gap, não do éxciton. A pergunta do artigo é direta: se a estrutura eletrônica for calculada sobre configurações anarmônicas realistas e a blindagem polar for incluída, E_b sobe, desce ou fica parada, e por quê?"
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Primeiro, pela interpretação de experimentos. O valor de E_b decide se se deve pensar em éxcitons ou em portadores livres, e entra em estimativas de dissociação, recombinação e desempenho de dispositivos. Se a tendência térmica publicada depende mais do modelo de ajuste que da física, comparações entre laboratórios ficam comprometidas. O artigo oferece dois vínculos úteis: a inclinação do gap com a temperatura e o crescimento da massa reduzida.",
+     "Segundo, pela decomposição física. Em vez de entregar apenas um número final, o trabalho separa três contribuições: massas efetivas que crescem com a temperatura, blindagem de uma rede polar sem fônons termicamente ocupados e blindagem adicional pelos fônons ocupados. Elas têm sinais diferentes e quase se cancelam. Um quase cancelamento explica por que pequenas diferenças de método, teórico ou experimental, podem inverter a tendência aparente.",
+     "Terceiro, por uma lição metodológica que vai além das perovskitas: supercélulas pequenas podem dar uma dependência térmica qualitativamente enganosa. A célula 2 × 2 × 2, tamanho atraente por ser acessível a GW e BSE com spin-órbita, superestima a inclinação do gap por um fator de 2 a 5 em relação ao experimento. Quem combina dinâmica molecular com espectroscopia de muitos corpos precisa tratar esse erro explicitamente."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O fluxo tem quatro etapas: gerar configurações atômicas a temperatura finita com dinâmica molecular (MD) acelerada por aprendizado de máquina; calcular gap, constante dielétrica e E_b com G0W0 e BSE em cada configuração de uma célula pequena; corrigir o erro de tamanho com DFT em uma célula maior; e acrescentar <i>a posteriori</i> a blindagem pela rede polar, em dois níveis de aproximação.",
+     "As simulações de MD foram feitas no VASP, no ensemble NPT, em 10, 50, 100, 150, 200, 250, 300 e 400 K, com o funcional SCAN. As supercélulas 2 × 2 × 2 têm 40 átomos (CsPbBr3) e 96 átomos (MAPbBr3); as 4 × 4 × 4 têm 320 e 768. Um campo de força de aprendizado de máquina (MLFF) distinto foi treinado durante a própria dinâmica para cada temperatura, sempre na célula 2 × 2 × 2, por 1 ns, com passos de 10 fs para CsPbBr3 e 3 fs para MAPbBr3. Os erros quadráticos médios chegam a 0,490 meV/átomo na energia e 34,780 meV/Å na força para CsPbBr3 a 400 K, e a 0,366 meV/átomo e 36,637 meV/Å para MAPbBr3.",
+     "As trajetórias de produção, com passo de 1 fs, duram 100 ps (CsPbBr3) e 250 ps (MAPbBr3). Para que as configurações sejam estatisticamente independentes, os autores calculam a autocorrelação dos comprimentos Pb-Br e dos ângulos Pb-Br-Pb, tomam o maior tempo de descorrelação e espaçam as estruturas por pelo menos três vezes esse valor. Os ângulos são sempre os mais lentos. O caso crítico é MAPbBr3 a 200 K na célula pequena, em que esse espaçamento mínimo chega a 20,3 ps, o que limita o número de amostras. Na célula grande usam-se 10 estruturas por temperatura, só com DFT.",
+     "Em cada estrutura da célula pequena, a DFT com PBE foi feita no Quantum ESPRESSO, com pseudopotenciais relativísticos de norma conservada do PseudoDojo, corte de 70 Ry e malha 2 × 2 × 2 deslocada. O acoplamento spin-órbita entra de forma autoconsistente na DFT e é incluído em GW e BSE, algo essencial em compostos de chumbo. O G0W0, no BerkeleyGW, usa blindagem RPA com o modelo de polo de plasma de Godby-Needs, corte dielétrico de 8 Ry e 600 bandas na matriz dielétrica; a autoenergia soma 600 bandas em CsPbBr3 e 800 em MAPbBr3. A convergência declarada é de 0,05 em ε∞ e 0,1 eV no gap.",
+     "Éxcitons desse tipo são extensos no espaço real e, portanto, muito localizados perto de Γ no espaço recíproco, o que exige malhas k densas. A solução é a <b>amostragem por <i>patch</i></b>: a malha nominal é 14 × 14 × 14, mas só 125 pontos em torno de Γ são mantidos. Segundo o suplemento, E_b fica convergida em até 5 meV. Convém guardar esse número, porque ele é da ordem das variações térmicas finais.",
+     "A correção de tamanho é o passo decisivo. Como GW na célula 4 × 4 × 4 é proibitivo, os autores definem na célula pequena duas razões entre inclinações térmicas: α, a do gap G0W0 sobre a do gap DFT, e β, a de E_b sobre a do gap DFT. Multiplicando a inclinação DFT da célula grande por α ou β, estimam o que GW e BSE dariam ali. Os fatores valem α = 1,44 e β = 0,193 para CsPbBr3 (10–250 K); 1,47 e 0,168 para MAPbBr3 de baixa temperatura (10–150 K); e 1,54 e 0,105 para a fase de alta temperatura (200–400 K). As faixas de incerteza, de 16 a 84%, vêm de amostragem de Monte Carlo.",
+     "Os valores absolutos da célula grande são <b>ancorados</b>: na primeira temperatura de cada fase, o gap e E_b são tomados iguais aos da célula pequena. A exceção é a fase de alta temperatura de MAPbBr3, em que E_b a 200 K é igualada à estimativa de 150 K, pois E_b é contínua através da transição na célula pequena. Logo, a correção atua sobre inclinações, não sobre o valor absoluto a baixa temperatura.",
+     "Para identificar a origem da variação de E_b, os autores extraem as massas de ajustes quadráticos do tensor de massa em torno de Γ, em todas as estruturas, e aplicam o modelo hidrogenoide como lei de escala: partem do valor BSE na temperatura de referência e o multiplicam pela razão das massas reduzidas e pela razão inversa dos quadrados de ε∞. Fixar µ e variar só ε∞ isola a blindagem eletrônica.",
+     "O primeiro nível de blindagem polar usa a <b>constante dielétrica efetiva</b> de Umari e colaboradores. O inverso de ε_eff é obtido integrando a função de perda, −Im ε⁻¹(ω), com peso 1/(ω + E_b): modos de baixa energia pesam mais, e a blindagem depende da própria E_b. A função ε(ω), com todos os modos ativos no infravermelho, vem de teoria de perturbação do funcional da densidade (DFPT) sobre a estrutura ortorrômbica de baixa temperatura. A energia blindada é a interseção entre ε_eff(E_b) e a curva E_b(ε) da BSE, construída para três configurações por temperatura, escolhidas no centro e nas caudas da distribuição de ângulos; elas concordam na correção dentro de 1–2 meV. Esse nível descreve uma rede sem fônons termicamente ocupados.",
+     "O segundo nível acrescenta a <b>ocupação térmica</b>. Partindo do kernel de fônons a temperatura finita de Alvertis e colaboradores, os autores estendem o modelo de Fröhlich hidrogenoide de Filip e colaboradores e chegam a uma expressão fechada: ΔE_b = −2 ω_LO (1 − ε∞/ε0) [(N + 1) f(s₊) + N f(s₋)], com f(s) = (s + 3)/(1 + s)³, s± igual à raiz quadrada de 1 ± ω_LO/E_b e N a ocupação de Bose. O termo com N + 1 descreve emissão de fônons, espontânea e estimulada; o termo com N, a absorção de fônons já presentes. Ambos reduzem E_b. As entradas são ε0 = 23,4 e 25,5 e ω_LO efetivo de 15,0 e 18,3 meV para CsPbBr3 e MAPbBr3.",
+     "A expressão supõe um único modo LO sem dispersão, bandas parabólicas isotrópicas, éxciton 1s hidrogenoide, primeira ordem no kernel, momento do fônon desprezado nos denominadores e E_b maior que ω_LO. Os dois níveis não são somados: são alternativas que compartilham o limite de temperatura zero em aproximações diferentes. O primeiro tem todos os modos e autoconsistência em E_b, mas não tem ocupação; o segundo tem ocupação, mas um só modo e primeira ordem.",
+     "Há dois testes de apoio. No primeiro, a ε(ω) harmônica é trocada pela resposta anarmônica de <b>Green-Kubo</b>, extraída das flutuações de polarização na MD, a 10 e 400 K. No segundo, todo o fluxo é aplicado a GaN wurtzita, para o qual existe um cálculo completo de blindagem por fônons de primeiros princípios, embora em regime diferente: ali ω_LO, de cerca de 90 meV, é maior que E_b."
+    ],
+    "itens": [
+     {
+      "nome": "Dinâmica molecular",
+      "detalhe": "VASP, SCAN, NPT, oito temperaturas entre 10 e 400 K; MLFF treinado por 1 ns em cada temperatura na célula 2 × 2 × 2; produção de 100 ps (CsPbBr3) e 250 ps (MAPbBr3)."
+     },
+     {
+      "nome": "BSE",
+      "detalhe": "Malha 14 × 14 × 14 com patch de 125 pontos k em torno de Γ; E_b convergida em até 5 meV."
+     },
+     {
+      "nome": "Blindagem de rede estática",
+      "detalhe": "ε_eff de Umari e colaboradores com ε(ω) de DFPT, todos os modos ativos no infravermelho, alargamento de fônon η = 0,25 meV."
+     },
+     {
+      "nome": "Ocupação de fônons",
+      "detalhe": "Modelo de Fröhlich hidrogenoide a temperatura finita, um modo LO, primeira ordem; ω_LO = 15,0 meV (CsPbBr3) e 18,3 meV (MAPbBr3)."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O trabalho se situa no cruzamento de duas linhas. A primeira usa MD, ou o método de deslocamentos especiais, para obter gaps a temperatura finita, com anarmonicidade e desordem local. A segunda trata a blindagem de éxcitons por fônons. Nesta, Bokdam e colaboradores concluíram, para MAPbI3, que os fônons ativos no infravermelho têm energia baixa demais para blindar o éxciton, e atribuíram a redução de E_b à formação de pólarons; já a constante dielétrica efetiva construída com DFPT reduziu E_b à metade. O desacordo mostra o quanto a conclusão depende do tratamento dinâmico.",
+     "Filip e colaboradores mostraram que a blindagem puramente eletrônica superestima bastante E_b em materiais polares; Alvertis e colaboradores levaram o kernel de fônons a temperatura finita; e Rana e colaboradores resolveram de forma não perturbativa um hamiltoniano éxciton-fônon parametrizado por GW e DFPT, obtendo 40 meV para CsPbBr3 a 0 K e queda para menos de 20% desse valor a 300 K. Todos partem de uma única estrutura estática. O novo artigo, que os autores apresentam como o primeiro cálculo desse tipo em perovskitas de haleto até onde sabem, troca a estrutura única por conjuntos anarmônicos, ao preço de tratar os fônons de modo mais simples que esses antecessores."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>Gap: a tendência só fica quantitativa após a correção de tamanho.</b> Na célula 2 × 2 × 2, o gap G0W0 cresce com a temperatura, como no experimento, mas rápido demais: 70,8 meV por 100 K em CsPbBr3 e 102,7 e 83,8 nas fases de baixa e alta temperatura de MAPbBr3. Com a correção, os valores caem para 24,3 ± 6,8, 31,9 ± 9,5 e 49,5 ± 27,0. O experimento dá 23,6–24,9, 21–45 e 21–36, respectivamente. O acordo é muito bom em CsPbBr3, compatível na fase de baixa temperatura de MAPbBr3 e menos conclusivo na de alta temperatura, em que a estimativa central fica acima e a incerteza é grande.",
+     "A origem do erro é geométrica. Na célula pequena, as condições periódicas obrigam cada inclinação octaédrica a se repetir com período de dois octaedros, impondo distorções correlacionadas que exageram a abertura térmica do gap. Entre 10 e 400 K, o gap DFT de CsPbBr3 sobe 0,25 eV na célula pequena e só 0,06 eV na grande. As temperaturas de transição também mudam: em CsPbBr3, de cerca de 150 e 250 K para cerca de 250 e 300 K, ainda abaixo dos 361 e 403 K experimentais.",
+     "<b>E_b eletrônica: um aumento aparente que encolhe.</b> Com blindagem só eletrônica, a célula pequena dá E_b crescendo cerca de 36 meV em CsPbBr3 e 29 meV em MAPbBr3 entre 10 e 400 K, partindo de 86,0 e 85,8 meV. Após a correção com β, o aumento é de apenas 8, 5 e 7 meV nas três faixas analisadas. Em CsPbBr3, por exemplo, a 250 K a estimativa passa de 109,1 para 93,8 meV. Grande parte do aumento bruto era, portanto, artefato de tamanho.",
+     "<b>O motor são as massas, não a blindagem eletrônica.</b> Seria natural pensar que o gap maior enfraquece a blindagem e por isso aumenta E_b. O cálculo mostra outra coisa. Entre 10 e 400 K, ε∞ cai só 2,4% em CsPbBr3 (de 3,83 para 3,74) e 0,5% em MAPbBr3 (de 3,89 para 3,87), o que responde por no máximo cerca de 4 meV. Já µ cresce 22% em CsPbBr3 entre 10 e 250 K (de 0,095 para 0,115 da massa do elétron livre) e 20% em MAPbBr3 entre 10 e 150 K (de 0,100 para 0,119).",
+     "A lei hidrogenoide fecha a conta com precisão notável nessas faixas: prevê 23,1 meV, igual aos 23,1 meV da BSE em CsPbBr3, e 16,6 contra 16,9 meV em MAPbBr3. A blindagem eletrônica contribui com cerca de 16% em CsPbBr3 e é desprezível em MAPbBr3. Como as massas DFT e G0W0 concordam dentro de 2%, o achatamento térmico das bandas já está presente na DFT. A temperaturas maiores o modelo falha: a 400 K prevê 48,2 meV contra 35,7 da BSE em CsPbBr3, e entre 200 e 400 K prevê 19,2 contra 11,3 em MAPbBr3, porque as bordas de banda ficam anisotrópicas e não parabólicas.",
+     "<b>Rede estática: compensação.</b> A blindagem por todos os modos infravermelhos reduz E_b em 20–24 meV na célula pequena, levando os valores a 10 K para 66 meV (CsPbBr3) e 62 meV (MAPbBr3). O primeiro é próximo dos 58 meV obtidos por Filip e colaboradores. Nas estimativas da célula grande, a correção cresce com a temperatura: de 20 para 28 meV em CsPbBr3, de 24 para 26 e de 25 para 28 meV nas fases de MAPbBr3. O resultado líquido é uma E_b quase constante, com mudanças de −1, +3 e +4 meV.",
+     "<b>Fônons ocupados: a tendência vira queda.</b> Como ω_LO é da ordem da energia térmica, a ocupação não é desprezível: N chega a 1,0 a 250 K em CsPbBr3 e 1,4 a 400 K em MAPbBr3. A correção de Fröhlich vai de −11 meV a 10 K para −37 meV a 250 K em CsPbBr3; em MAPbBr3, de −14 meV a 10 K para −24 meV a 150 K e −59 meV a 400 K. Assim, E_b diminui 18 meV em CsPbBr3, 5 meV na fase fria de MAPbBr3 e 22 meV na fase quente. Em valores absolutos, CsPbBr3 passa de 74,7 para 57,0 meV entre 10 e 250 K. Variar ω_LO em ±3 meV muda essas variações em no máximo 2 meV.",
+     "<b>Comparação com o experimento.</b> Os valores blindados a baixa temperatura, 62–75 meV, ficam no extremo superior dos dados. Em CsPbBr3 são cerca do dobro dos 20–35 meV de absorção, refletância e magneto-óptica, mas próximos dos 60 meV de Wolf e Lee, e maiores que os 40 meV do tratamento não perturbativo de Rana e colaboradores. Em MAPbBr3 a literatura vai de cerca de 30 a 60 e 85 meV. Quanto à tendência, há experimentos que veem aumento, constância e queda; as duas aproximações do artigo cobrem os dois últimos comportamentos, e os autores as tratam como casos-limite.",
+     "<b>Testes de robustez.</b> Trocar a função dielétrica DFPT pela de Green-Kubo muda pouco a energia blindada: em CsPbBr3, 61,52 contra 59,05 meV a 10 K e 102,15 contra 103,37 meV a 400 K, para as configurações mostradas; em MAPbBr3, 56,69 contra 56,40 e 88,87 contra 91,26 meV. O espectro muda bastante com a temperatura, mas a integral que define ε_eff é pouco sensível aos detalhes.",
+     "Em GaN, a E_b eletrônica é de cerca de 53 meV, praticamente constante, contra 65 meV na referência de primeiros princípios. As duas correções concordam entre si em até 1 meV e levam a cerca de 34 meV, ainda acima dos 20–28 meV experimentais. A redução de cerca de 20 meV supera em cerca de 5 meV os 15 meV da referência a 0 K, e o modelo não captura o crescimento dessa redução para 19 meV a 300 K, atribuído a fônons acústicos e à absorção ressonante. O teste valida a ordem de grandeza da correção, não a sua dependência térmica."
+    ],
+    "itens": [
+     {
+      "nome": "Massas reduzidas crescem cerca de 20%",
+      "detalhe": "22% em CsPbBr3 (10–250 K) e 20% em MAPbBr3 (10–150 K), enquanto ε∞ quase não muda (Fig. 2)."
+     },
+     {
+      "nome": "Rede estática quase cancela o aumento",
+      "detalhe": "−1 ± 3, +3 ± 2 e +4 ± 6 meV (Tabela I, Fig. 3)."
+     },
+     {
+      "nome": "Ocupação de fônons produz queda",
+      "detalhe": "−18 ± 2, −5 ± 2 e −22 ± 4 meV; o último valor está fora da validade do modelo hidrogenoide."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "A mensagem é que a dependência térmica de E_b em CsPbBr3 e MAPbBr3 nasce de um <b>quase cancelamento</b>. As flutuações anarmônicas achatam as bordas de banda, aumentam a massa reduzida e elevam E_b em 5–8 meV por faixa; a blindagem de uma rede polar estática compensa esse aumento; e a ocupação térmica dos fônons LO converte o resultado em uma queda de 5–22 meV por faixa. A blindagem eletrônica, candidata intuitiva a explicar o aumento, tem papel secundário.",
+     "A segunda conclusão é prática: sem tratar o tamanho finito, tanto o gap quanto E_b teriam tendências exageradas. A terceira diz respeito aos experimentos. Para os autores, a dispersão de tendências reflete mais provavelmente a forma de aplicar o modelo de Elliott do que física diferente. O cálculo não decide entre as análises, mas restringe suas entradas: a inclinação do gap pode ser fixada, e a massa reduzida não deve ser suposta constante e parabólica, sob pena de se atribuir a E_b o que é efeito de massa."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>Transferibilidade de α e β.</b> Nenhum cálculo GW ou BSE foi feito na célula 4 × 4 × 4. O resultado central depende de supor que as razões entre inclinações obtidas em uma célula com distorções artificialmente correlacionadas valem em outra sem elas. Os próprios autores dizem que são escalas empíricas, com transferibilidade suposta. Também não há célula intermediária ou maior que demonstre convergência; o suplemento lembra que transições de fase convergidas em CsPbBr3 pedem pelo menos várias dezenas de milhares de átomos.",
+     "<b>As faixas não são fases puras.</b> O ajuste de CsPbBr3 vai de 10 a 250 K, mas na célula 2 × 2 × 2, de onde saem α e β, o suplemento localiza uma transição perto de 150 K e outra perto de 250 K. Em MAPbBr3, a faixa de 200–400 K reúne, na célula grande, a região tetragonal e a cúbica, com transição perto de 250 K. A expressão \"dentro de cada fase\" deve, pois, ser lida com cautela.",
+     "<b>Variações pequenas diante dos erros.</b> A BSE está convergida em até 5 meV, e o gap em até 0,1 eV. Os aumentos de 5–8 meV são da mesma ordem que o primeiro número. Erros sistemáticos podem se cancelar em diferenças entre temperaturas, mas a convergência foi testada em uma estrutura de 50 K, e as faixas de incerteza do artigo só incluem as inclinações, não esses erros. As mudanças de −1, +3 e +4 meV são, na prática, compatíveis com zero ou quase.",
+     "<b>A queda depende da aproximação mais frágil.</b> O termo de ocupação é de primeira ordem, com um só modo, e cresce linearmente com N; os autores reconhecem que ele provavelmente superestima a redução. A 400 K a correção passa de metade da E_b eletrônica, e o valor é apenas indicativo. Ainda assim, a conclusão cita a faixa \"5–22 meV\", cujo limite superior é justamente o ponto marcado na Tabela I como fora da validade. Além disso, a queda não aparece em toda a célula pequena: na Tabela S12, a mesma correção leva MAPbBr3 de 72,1 para 78,6 meV entre 10 e 150 K. O sinal final depende, portanto, também da correção de tamanho. Há ainda uma tensão não resolvida: a primeira ordem deveria superestimar a redução, mas o tratamento não perturbativo de Rana e colaboradores prevê queda mais forte, sobre uma referência harmônica.",
+     "<b>Física ausente.</b> A MD é clássica, sem movimento de ponto zero, o que pesa sobretudo a baixa temperatura. Os portadores não são vestidos por fônons: falta a autoenergia elétron-fônon, que renormaliza bandas e massas, e sua compensação parcial por interferência polarônica. A resposta iônica usa fônons harmônicos da estrutura de baixa temperatura e cargas efetivas de Born constantes, mesmo no teste de Green-Kubo. O gap G0W0 depende do ponto de partida, e por isso só variações são comparadas.",
+     "<b>Diferenças internas do texto.</b> (1) O resumo diz que o aumento do gap \"concorda bem\" com o experimento, mas o corpo do artigo ressalva que a fase quente de MAPbBr3 fica acima dos dados. (2) O resumo situa as energias de ligação dentro da faixa experimental, enquanto o texto as coloca no extremo superior e, em CsPbBr3, em cerca do dobro de boa parte das medidas. (3) O texto principal informa 13–28 configurações por temperatura na célula pequena, mas a Tabela S2 lista 12 para MAPbBr3 a 200 K. (4) A introdução atribui 39 meV à medida em microfitas de MAPbBr3, e a discussão agrupa essa mesma referência em \"cerca de 30 meV\". Nenhuma delas altera a mensagem central, mas a primeira e a segunda mudam o tom com que o resultado deve ser citado."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para quem calcula, a implicação imediata é não confiar em tendências térmicas de supercélulas 2 × 2 × 2 em perovskitas, por mais sofisticado que seja o método eletrônico. O erro estrutural entra antes de GW ou BSE e não é removido por eles. A estratégia de razões entre inclinações é barata e pode servir a outros materiais macios, desde que sua transferibilidade seja testada, por exemplo com um tamanho intermediário ou com modelos transferíveis da dependência com o tamanho, como sugerem os autores.",
+     "Para a teoria, o caminho está indicado: avaliar um kernel de fônons dependente da frequência, com ocupação e além da primeira ordem, sobre os mesmos conjuntos anarmônicos que determinam a estrutura eletrônica, junto com a renormalização polarônica dos portadores e efeitos quânticos nucleares. Só então será possível dizer se a E_b desses materiais cai pouco, como na aproximação de primeira ordem deste artigo, ou muito, como no tratamento não perturbativo sobre uma rede harmônica. Até lá, o trabalho vale mais como mapa das contribuições e de seus sinais do que como tabela de valores definitivos."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Éxciton",
+    "def": "Par elétron-buraco ligado pela atração coulombiana."
+   },
+   {
+    "termo": "G0W0",
+    "def": "Correção GW em uma única iteração sobre os estados da DFT, usada para o gap de quasipartícula."
+   },
+   {
+    "termo": "BSE",
+    "def": "Equação de Bethe-Salpeter, que descreve o par elétron-buraco interagente e dá E_b."
+   },
+   {
+    "termo": "Massa reduzida (µ)",
+    "def": "Combinação das massas do elétron e do buraco, µ = m_e m_h/(m_e + m_h); quanto maior, mais ligado o éxciton."
+   },
+   {
+    "termo": "Fônon LO",
+    "def": "Vibração óptica longitudinal que, em cristais polares, gera campo elétrico macroscópico e blinda cargas."
+   },
+   {
+    "termo": "Constante dielétrica efetiva (ε_eff)",
+    "def": "Blindagem eletrônica e iônica combinada, avaliada na escala de energia do próprio éxciton."
+   },
+   {
+    "termo": "Green-Kubo",
+    "def": "Formalismo que obtém a resposta dielétrica a partir das flutuações de equilíbrio da polarização."
+   },
+   {
+    "termo": "Modelo de Elliott",
+    "def": "Expressão para a absorção perto da borda, com éxcitons e contínuo, usada para ajustar E_g e E_b."
+   }
+  ],
+  "perguntas": [
+   "Que cálculo mínimo testaria a transferibilidade de α e β: uma célula intermediária, poucas estruturas 4 × 4 × 4 com GW de custo reduzido ou outra estratégia?",
+   "Se a massa reduzida cresce cerca de 20%, quanto mudaria a E_b extraída de um ajuste de Elliott que a supõe constante?",
+   "Por que o cálculo dá, a baixa temperatura, valores cerca de duas vezes maiores que várias medidas em CsPbBr3: falta de pólarons, ponto de partida do G0W0 ou análise experimental?",
+   "O teste em GaN, com ω_LO maior que E_b, é informativo para perovskitas, onde a ordem se inverte? Que material seria um teste melhor?"
+  ]
+ },
+ "en": {
+  "subtitulo": "GW and BSE on molecular-dynamics structures show that larger masses and phonon screening nearly cancel in the exciton binding energy of CsPbBr3 and MAPbBr3.",
+  "em_uma_frase": "Once the size error is corrected, heating raises the binding energy slightly through larger masses, screening by the static polar lattice compensates this increase, and thermally occupied phonons turn it into a decrease.",
+  "numeros": [
+   {
+    "valor": "24.3 ± 6.8 meV/100 K",
+    "rotulo": "slope of the CsPbBr3 G0W0 gap after size correction (experiment: 23.6–24.9)"
+   },
+   {
+    "valor": "22% and 20%",
+    "rotulo": "thermal increase of the reduced mass in CsPbBr3 (10–250 K) and MAPbBr3 (10–150 K)"
+   },
+   {
+    "valor": "+5 to +8 meV",
+    "rotulo": "increase of E_b per temperature range with electronic screening only, after size correction"
+   },
+   {
+    "valor": "−1, +3 and +4 meV",
+    "rotulo": "change of E_b in the three ranges with static-lattice screening"
+   },
+   {
+    "valor": "−18, −5 and −22 meV",
+    "rotulo": "change of E_b with occupied LO phonons (the last value is only indicative)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "Lead-halide perovskites combine strong optical absorption, simple fabrication and an extraordinarily soft crystal lattice. When a photon is absorbed near the absorption edge, the electron and hole it creates attract each other and may form an <b>exciton</b>, a bound state whose binding energy, E_b, is the energy needed to separate it into free carriers. If E_b is much smaller than the thermal energy, the pairs dissociate spontaneously and the material works well as a photovoltaic absorber; if it is large, excitons survive and dominate the optics and recombination. In lead-halide perovskites E_b is comparable to the thermal energy at room temperature, precisely the regime in which its exact value and its variation with temperature make a difference.",
+     "The simplest exciton model is the hydrogenic (Wannier-Mott) one: E_b = µ Ry/ε∞², where µ is the reduced mass of the pair in units of the free-electron mass, Ry = 13.6 eV and ε∞ is the electronic dielectric constant. The formula shows two levers. Flatter bands (larger µ) increase E_b; stronger screening (larger ε∞) reduces it, and with an exponent of two.",
+     "In polar materials there is a third lever: the lattice itself. Infrared-active phonons, particularly the <b>longitudinal optical (LO)</b> ones, create macroscopic polarization and screen the electron-hole interaction, reducing E_b. This screening is not instantaneous: it depends on the relation between the phonon energy, ω_LO, and the binding energy. If the exciton is bound much more strongly than ω_LO, the ions cannot follow the internal motion of the pair and ionic screening is only partial; this is why one cannot simply replace ε∞ by the static constant ε0 in the hydrogenic model.",
+     "The first-principles standard for this problem is many-body perturbation theory. The <b>GW</b> approximation corrects the DFT levels and provides the quasiparticle gap; the <b>Bethe-Salpeter equation (BSE)</b> then solves the interacting electron-hole pair problem. In its usual form, however, the interaction is screened by electrons only and the atoms are frozen. Temperature, vibrations and ionic polarization must be added, and how to do so is at the centre of the recent debate.",
+     "The additional difficulty is <b>anharmonicity</b>. In halide perovskites the lead-halide octahedra rotate and tilt with large amplitude, so the average structure may not represent any instantaneous configuration. In hybrid ones, such as MAPbBr3, there is also the motion of the organic methylammonium cation. Moreover, unlike most conventional semiconductors, whose gap shrinks on heating, the gap of these perovskites widens. Harmonic expansions around a single reference structure are therefore a questionable starting point."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The concrete problem is that there is no consensus on the value of E_b in CsPbBr3 and MAPbBr3, nor on the sign of its variation with temperature. For CsPbBr3, the authors collect low-temperature reflection, exciton-exciton scattering emission and transmittance measurements that give 18–24 meV, and magneto-reflectivity combined with two-photon spectroscopy that gives 33 meV. Elliott fits of the absorption indicate an increase of about 15 meV between 100 and 300 K, whereas a band-fluctuation model, with disorder and coupling to LO phonons, leads to an E_b that hardly depends on temperature.",
+     "For MAPbBr3 the picture is similar. Elliott fits give 36–41 meV, increasing with temperature; another Elliott analysis, between 170 and 290 K, finds an approximately linear increase of both the gap and E_b, steeper in the tetragonal than in the cubic phase; and fits of photocurrent spectra in single-crystal microribbons give 39 meV at low temperature, with a decrease on heating. Same family of model, same compound, opposite trends.",
+     "The root of the problem is that E_b is not measured directly in these experiments: it is a fitting parameter, determined together with the gap E_g from the shape of the absorption edge. As temperature rises, the excitonic resonance broadens and merges into the continuum, and small changes in the model shift weight between E_b and E_g. An independent calculation that provides the trend of each ingredient can constrain that analysis.",
+     "On the theory side, a piece was missing. First-principles calculations that include phonon screening at finite temperature start from a single static, harmonic structure; calculations that include anharmonic fluctuations through molecular dynamics generally addressed the gap, not the exciton. The paper's question is direct: if the electronic structure is computed on realistic anharmonic configurations and polar screening is included, does E_b go up, go down or stay put, and why?"
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "First, for the interpretation of experiments. The value of E_b decides whether one should think in terms of excitons or free carriers, and it enters estimates of dissociation, recombination and device performance. If the published thermal trend depends more on the fitting model than on the physics, comparisons between laboratories are compromised. The paper offers two useful constraints: the slope of the gap with temperature and the growth of the reduced mass.",
+     "Second, for the physical decomposition. Instead of delivering only a final number, the work separates three contributions: effective masses that grow with temperature, screening by a polar lattice without thermally occupied phonons, and additional screening by occupied phonons. They have different signs and nearly cancel. A near-cancellation explains why small differences in method, theoretical or experimental, can reverse the apparent trend.",
+     "Third, for a methodological lesson that goes beyond perovskites: small supercells can give a qualitatively misleading thermal dependence. The 2 × 2 × 2 cell, an attractive size because it is accessible to GW and BSE with spin-orbit coupling, overestimates the slope of the gap by a factor of 2 to 5 relative to experiment. Anyone combining molecular dynamics with many-body spectroscopy must treat this error explicitly."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The workflow has four stages: generate finite-temperature atomic configurations with machine-learning-accelerated molecular dynamics (MD); compute the gap, dielectric constant and E_b with G0W0 and BSE for each configuration of a small cell; correct the size error with DFT in a larger cell; and add screening by the polar lattice <i>a posteriori</i>, at two levels of approximation.",
+     "The MD simulations were run in VASP, in the NPT ensemble, at 10, 50, 100, 150, 200, 250, 300 and 400 K, with the SCAN functional. The 2 × 2 × 2 supercells contain 40 atoms (CsPbBr3) and 96 atoms (MAPbBr3); the 4 × 4 × 4 ones contain 320 and 768. A separate machine-learned force field (MLFF) was trained on the fly for each temperature, always in the 2 × 2 × 2 cell, for 1 ns, with time steps of 10 fs for CsPbBr3 and 3 fs for MAPbBr3. Root-mean-square errors reach 0.490 meV/atom in energy and 34.780 meV/Å in force for CsPbBr3 at 400 K, and 0.366 meV/atom and 36.637 meV/Å for MAPbBr3.",
+     "Production trajectories, with a 1 fs time step, last 100 ps (CsPbBr3) and 250 ps (MAPbBr3). To make the configurations statistically independent, the authors compute the autocorrelation of the Pb-Br lengths and Pb-Br-Pb angles, take the longest decorrelation time and space the structures by at least three times that value. The angles are always the slowest. The critical case is MAPbBr3 at 200 K in the small cell, where this minimum spacing reaches 20.3 ps, which limits the number of samples. In the large cell 10 structures per temperature are used, with DFT only.",
+     "For each small-cell structure, PBE-level DFT was performed in Quantum ESPRESSO, with relativistic norm-conserving PseudoDojo pseudopotentials, a 70 Ry cutoff and a shifted 2 × 2 × 2 grid. Spin-orbit coupling enters self-consistently in DFT and is included in GW and BSE, which is essential in lead compounds. The G0W0 step, in BerkeleyGW, uses RPA screening with the Godby-Needs plasmon-pole model, an 8 Ry dielectric cutoff and 600 bands in the dielectric matrix; the self-energy sums over 600 bands in CsPbBr3 and 800 in MAPbBr3. The stated convergence is 0.05 in ε∞ and 0.1 eV in the gap.",
+     "Excitons of this kind are extended in real space and hence strongly localized near Γ in reciprocal space, which demands dense k-point grids. The solution is <b>patched sampling</b>: the nominal grid is 14 × 14 × 14, but only 125 points around Γ are kept. According to the supplement, E_b is converged to within 5 meV. This number is worth remembering, because it is of the order of the final thermal variations.",
+     "The size correction is the decisive step. Since GW in the 4 × 4 × 4 cell is prohibitive, the authors define two ratios of thermal slopes in the small cell: α, that of the G0W0 gap over that of the DFT gap, and β, that of E_b over that of the DFT gap. Multiplying the large-cell DFT slope by α or β, they estimate what GW and BSE would give there. The factors are α = 1.44 and β = 0.193 for CsPbBr3 (10–250 K); 1.47 and 0.168 for low-temperature MAPbBr3 (10–150 K); and 1.54 and 0.105 for the high-temperature phase (200–400 K). The uncertainty ranges, from 16 to 84%, come from Monte Carlo sampling.",
+     "The absolute values for the large cell are <b>anchored</b>: at the first temperature of each phase, the gap and E_b are set equal to those of the small cell. The exception is the high-temperature phase of MAPbBr3, where E_b at 200 K is set equal to the 150 K estimate, because E_b is continuous across the transition in the small cell. The correction therefore acts on slopes, not on the absolute low-temperature value.",
+     "To identify the origin of the variation of E_b, the authors extract the masses from quadratic fits of the mass tensor around Γ, for all structures, and apply the hydrogenic model as a scaling law: they start from the BSE value at the reference temperature and multiply it by the ratio of reduced masses and by the inverse ratio of the squares of ε∞. Fixing µ and varying only ε∞ isolates electronic screening.",
+     "The first level of polar screening uses the <b>effective dielectric constant</b> of Umari and co-workers. The inverse of ε_eff is obtained by integrating the loss function, −Im ε⁻¹(ω), with weight 1/(ω + E_b): low-energy modes weigh more, and the screening depends on E_b itself. The function ε(ω), with all infrared-active modes, comes from density functional perturbation theory (DFPT) on the low-temperature orthorhombic structure. The screened energy is the intersection between ε_eff(E_b) and the BSE curve E_b(ε), built for three configurations per temperature, chosen at the centre and in the wings of the angle distribution; they agree on the correction to within 1–2 meV. This level describes a lattice without thermally occupied phonons.",
+     "The second level adds <b>thermal occupation</b>. Starting from the finite-temperature phonon kernel of Alvertis and co-workers, the authors extend the Fröhlich-hydrogenic model of Filip and co-workers and arrive at a closed expression: ΔE_b = −2 ω_LO (1 − ε∞/ε0) [(N + 1) f(s₊) + N f(s₋)], with f(s) = (s + 3)/(1 + s)³, s± equal to the square root of 1 ± ω_LO/E_b and N the Bose occupation. The term with N + 1 describes phonon emission, spontaneous and stimulated; the term with N, the absorption of phonons already present. Both reduce E_b. The inputs are ε0 = 23.4 and 25.5 and an effective ω_LO of 15.0 and 18.3 meV for CsPbBr3 and MAPbBr3.",
+     "The expression assumes a single dispersionless LO mode, isotropic parabolic bands, a hydrogenic 1s exciton, first order in the kernel, phonon momentum neglected in the denominators, and E_b larger than ω_LO. The two levels are not added together: they are alternatives that share the zero-temperature limit at different approximations. The first has all modes and self-consistency in E_b, but no occupation; the second has occupation, but a single mode and first order.",
+     "There are two supporting tests. In the first, the harmonic ε(ω) is replaced by the anharmonic <b>Green-Kubo</b> response, extracted from polarization fluctuations in MD, at 10 and 400 K. In the second, the whole workflow is applied to wurtzite GaN, for which a full first-principles phonon-screening calculation exists, although in a different regime: there ω_LO, about 90 meV, is larger than E_b."
+    ],
+    "itens": [
+     {
+      "nome": "Molecular dynamics",
+      "detalhe": "VASP, SCAN, NPT, eight temperatures between 10 and 400 K; MLFF trained for 1 ns at each temperature in the 2 × 2 × 2 cell; production runs of 100 ps (CsPbBr3) and 250 ps (MAPbBr3)."
+     },
+     {
+      "nome": "BSE",
+      "detalhe": "14 × 14 × 14 grid with a patch of 125 k-points around Γ; E_b converged to within 5 meV."
+     },
+     {
+      "nome": "Static-lattice screening",
+      "detalhe": "ε_eff of Umari and co-workers with DFPT ε(ω), all infrared-active modes, phonon broadening η = 0.25 meV."
+     },
+     {
+      "nome": "Phonon occupation",
+      "detalhe": "Finite-temperature Fröhlich-hydrogenic model, one LO mode, first order; ω_LO = 15.0 meV (CsPbBr3) and 18.3 meV (MAPbBr3)."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The work sits at the intersection of two lines. The first uses MD, or the special displacement method, to obtain finite-temperature gaps, with anharmonicity and local disorder. The second deals with phonon screening of excitons. In the latter, Bokdam and co-workers concluded for MAPbI3 that infrared-active phonons are too low in energy to screen the exciton, and attributed the reduction of E_b to polaron formation; in contrast, the effective dielectric constant built from DFPT halved E_b. The disagreement shows how much the conclusion depends on the dynamical treatment.",
+     "Filip and co-workers showed that purely electronic screening substantially overestimates E_b in polar materials; Alvertis and co-workers took the phonon kernel to finite temperature; and Rana and co-workers solved non-perturbatively an exciton-phonon Hamiltonian parameterized by GW and DFPT, obtaining 40 meV for CsPbBr3 at 0 K and a drop to below 20% of this value at 300 K. All start from a single static structure. The new paper, which the authors present as the first calculation of this kind in halide perovskites to their knowledge, replaces the single structure by anharmonic ensembles, at the price of treating phonons more simply than these predecessors."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>Gap: the trend only becomes quantitative after size correction.</b> In the 2 × 2 × 2 cell, the G0W0 gap grows with temperature, as in experiment, but too fast: 70.8 meV per 100 K in CsPbBr3 and 102.7 and 83.8 in the low- and high-temperature phases of MAPbBr3. With the correction, the values fall to 24.3 ± 6.8, 31.9 ± 9.5 and 49.5 ± 27.0. Experiment gives 23.6–24.9, 21–45 and 21–36, respectively. Agreement is very good in CsPbBr3, compatible in the low-temperature phase of MAPbBr3 and less conclusive in the high-temperature one, where the central estimate lies above and the uncertainty is large.",
+     "The origin of the error is geometric. In the small cell, periodic conditions force each octahedral tilt to repeat with a period of two octahedra, imposing correlated distortions that exaggerate the thermal opening of the gap. Between 10 and 400 K, the DFT gap of CsPbBr3 rises by 0.25 eV in the small cell and by only 0.06 eV in the large one. Transition temperatures also change: in CsPbBr3, from about 150 and 250 K to about 250 and 300 K, still below the experimental 361 and 403 K.",
+     "<b>Electronic E_b: an apparent increase that shrinks.</b> With electronic screening only, the small cell gives E_b growing by about 36 meV in CsPbBr3 and 29 meV in MAPbBr3 between 10 and 400 K, starting from 86.0 and 85.8 meV. After the correction with β, the increase is only 8, 5 and 7 meV in the three ranges analysed. In CsPbBr3, for example, the estimate at 250 K goes from 109.1 to 93.8 meV. A large part of the raw increase was therefore a size artefact.",
+     "<b>The driver is the masses, not electronic screening.</b> It would be natural to think that the larger gap weakens screening and thereby increases E_b. The calculation shows otherwise. Between 10 and 400 K, ε∞ drops by only 2.4% in CsPbBr3 (from 3.83 to 3.74) and 0.5% in MAPbBr3 (from 3.89 to 3.87), which accounts for at most about 4 meV. In contrast, µ grows by 22% in CsPbBr3 between 10 and 250 K (from 0.095 to 0.115 of the free-electron mass) and by 20% in MAPbBr3 between 10 and 150 K (from 0.100 to 0.119).",
+     "The hydrogenic law closes the account with remarkable accuracy in these ranges: it predicts 23.1 meV, equal to the 23.1 meV from the BSE in CsPbBr3, and 16.6 versus 16.9 meV in MAPbBr3. Electronic screening contributes about 16% in CsPbBr3 and is negligible in MAPbBr3. As DFT and G0W0 masses agree within 2%, the thermal flattening of the bands is already present in DFT. At higher temperatures the model fails: at 400 K it predicts 48.2 meV versus 35.7 from the BSE in CsPbBr3, and between 200 and 400 K it predicts 19.2 versus 11.3 in MAPbBr3, because the band edges become anisotropic and non-parabolic.",
+     "<b>Static lattice: compensation.</b> Screening by all infrared modes reduces E_b by 20–24 meV in the small cell, taking the 10 K values to 66 meV (CsPbBr3) and 62 meV (MAPbBr3). The former is close to the 58 meV obtained by Filip and co-workers. In the large-cell estimates the correction grows with temperature: from 20 to 28 meV in CsPbBr3, and from 24 to 26 and from 25 to 28 meV in the MAPbBr3 phases. The net result is a nearly constant E_b, with changes of −1, +3 and +4 meV.",
+     "<b>Occupied phonons: the trend turns into a decrease.</b> Since ω_LO is of the order of the thermal energy, the occupation is not negligible: N reaches 1.0 at 250 K in CsPbBr3 and 1.4 at 400 K in MAPbBr3. The Fröhlich correction goes from −11 meV at 10 K to −37 meV at 250 K in CsPbBr3; in MAPbBr3, from −14 meV at 10 K to −24 meV at 150 K and −59 meV at 400 K. E_b thus decreases by 18 meV in CsPbBr3, 5 meV in the cold phase of MAPbBr3 and 22 meV in the hot phase. In absolute values, CsPbBr3 goes from 74.7 to 57.0 meV between 10 and 250 K. Varying ω_LO by ±3 meV alters these changes by at most 2 meV.",
+     "<b>Comparison with experiment.</b> The screened low-temperature values, 62–75 meV, lie at the upper end of the data. In CsPbBr3 they are about twice the 20–35 meV from absorption, reflectance and magneto-optics, but close to the 60 meV of Wolf and Lee, and larger than the 40 meV of the non-perturbative treatment of Rana and co-workers. In MAPbBr3 the literature ranges from about 30 to 60 and 85 meV. As for the trend, there are experiments that see an increase, constancy and a decrease; the paper's two approximations cover the last two behaviours, and the authors treat them as limiting cases.",
+     "<b>Robustness tests.</b> Replacing the DFPT dielectric function by the Green-Kubo one changes the screened energy little: in CsPbBr3, 61.52 versus 59.05 meV at 10 K and 102.15 versus 103.37 meV at 400 K, for the configurations shown; in MAPbBr3, 56.69 versus 56.40 and 88.87 versus 91.26 meV. The spectrum changes considerably with temperature, but the integral that defines ε_eff is not very sensitive to the details.",
+     "In GaN, the electronic E_b is about 53 meV, practically constant, versus 65 meV in the first-principles reference. The two corrections agree with each other to within 1 meV and lead to about 34 meV, still above the experimental 20–28 meV. The reduction of about 20 meV exceeds by about 5 meV the reference value of 15 meV at 0 K, and the model does not capture the growth of this reduction to 19 meV at 300 K, attributed to acoustic phonons and resonant absorption. The test validates the order of magnitude of the correction, not its thermal dependence."
+    ],
+    "itens": [
+     {
+      "nome": "Reduced masses grow by about 20%",
+      "detalhe": "22% in CsPbBr3 (10–250 K) and 20% in MAPbBr3 (10–150 K), while ε∞ hardly changes (Fig. 2)."
+     },
+     {
+      "nome": "Static lattice nearly cancels the increase",
+      "detalhe": "−1 ± 3, +3 ± 2 and +4 ± 6 meV (Table I, Fig. 3)."
+     },
+     {
+      "nome": "Phonon occupation produces a decrease",
+      "detalhe": "−18 ± 2, −5 ± 2 and −22 ± 4 meV; the last value is beyond the validity of the hydrogenic model."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The message is that the thermal dependence of E_b in CsPbBr3 and MAPbBr3 arises from a <b>near-cancellation</b>. Anharmonic fluctuations flatten the band edges, increase the reduced mass and raise E_b by 5–8 meV per range; screening by a static polar lattice compensates this increase; and thermal occupation of LO phonons converts the result into a decrease of 5–22 meV per range. Electronic screening, the intuitive candidate to explain the increase, plays a secondary role.",
+     "The second conclusion is practical: without treating finite size, both the gap and E_b would have exaggerated trends. The third concerns experiments. For the authors, the spread of trends more likely reflects how the Elliott model is applied than different physics. The calculation does not decide between the analyses, but it constrains their inputs: the slope of the gap can be fixed, and the reduced mass should not be assumed constant and parabolic, or else a mass effect will be attributed to E_b."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>Transferability of α and β.</b> No GW or BSE calculation was performed in the 4 × 4 × 4 cell. The central result depends on assuming that the ratios of slopes obtained in a cell with artificially correlated distortions hold in another without them. The authors themselves say these are empirical scalings with assumed transferability. There is also no intermediate or larger cell to demonstrate convergence; the supplement recalls that converged phase transitions in CsPbBr3 require at least several tens of thousands of atoms.",
+     "<b>The ranges are not pure phases.</b> The CsPbBr3 fit runs from 10 to 250 K, but in the 2 × 2 × 2 cell, from which α and β are obtained, the supplement locates one transition near 150 K and another near 250 K. In MAPbBr3, the 200–400 K range combines, in the large cell, the tetragonal and cubic regions, with a transition near 250 K. The expression \"within each phase\" should therefore be read with caution.",
+     "<b>Small variations compared with the errors.</b> The BSE is converged to within 5 meV, and the gap to within 0.1 eV. The increases of 5–8 meV are of the same order as the first number. Systematic errors may cancel in differences between temperatures, but convergence was tested on a 50 K structure, and the paper's uncertainty ranges only include the slopes, not these errors. The changes of −1, +3 and +4 meV are, in practice, compatible with zero or nearly so.",
+     "<b>The decrease depends on the most fragile approximation.</b> The occupation term is first order, with a single mode, and grows linearly with N; the authors acknowledge that it likely overestimates the reduction. At 400 K the correction exceeds half of the electronic E_b, and the value is only indicative. Even so, the conclusion quotes the range \"5–22 meV\", whose upper limit is precisely the point flagged in Table I as beyond validity. Moreover, the decrease does not appear throughout the small cell: in Table S12, the same correction takes MAPbBr3 from 72.1 to 78.6 meV between 10 and 150 K. The final sign therefore also depends on the size correction. There is also an unresolved tension: first order should overestimate the reduction, yet the non-perturbative treatment of Rana and co-workers predicts a stronger decrease, on a harmonic reference.",
+     "<b>Missing physics.</b> The MD is classical, without zero-point motion, which matters above all at low temperature. The carriers are not dressed by phonons: the electron-phonon self-energy, which renormalizes bands and masses, is missing, as is its partial compensation by polaronic interference. The ionic response uses harmonic phonons of the low-temperature structure and constant Born effective charges, even in the Green-Kubo test. The G0W0 gap depends on the starting point, and this is why only variations are compared.",
+     "<b>Internal differences in the text.</b> (1) The abstract says that the increase of the gap \"agrees well\" with experiment, but the body of the paper notes that the hot phase of MAPbBr3 lies above the data. (2) The abstract places the binding energies within the experimental range, while the text puts them at the upper end and, in CsPbBr3, at about twice a good part of the measurements. (3) The main text reports 13–28 configurations per temperature in the small cell, but Table S2 lists 12 for MAPbBr3 at 200 K. (4) The introduction attributes 39 meV to the MAPbBr3 microribbon measurement, and the discussion groups this same reference under \"about 30 meV\". None of them alters the central message, but the first and second change the tone in which the result should be quoted."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For those who compute, the immediate implication is not to trust thermal trends from 2 × 2 × 2 supercells in perovskites, however sophisticated the electronic method. The structural error enters before GW or BSE and is not removed by them. The strategy of slope ratios is cheap and may serve other soft materials, provided its transferability is tested, for example with an intermediate size or with transferable models of the size dependence, as the authors suggest.",
+     "For theory, the path is indicated: evaluate a frequency-dependent phonon kernel, with occupation and beyond first order, on the same anharmonic ensembles that determine the electronic structure, together with the polaronic renormalization of the carriers and nuclear quantum effects. Only then will it be possible to say whether E_b in these materials falls a little, as in this paper's first-order approximation, or a lot, as in the non-perturbative treatment on a harmonic lattice. Until then, the work is worth more as a map of the contributions and their signs than as a table of definitive values."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Exciton",
+    "def": "Electron-hole pair bound by Coulomb attraction."
+   },
+   {
+    "termo": "G0W0",
+    "def": "One-shot GW correction on top of DFT states, used for the quasiparticle gap."
+   },
+   {
+    "termo": "BSE",
+    "def": "Bethe-Salpeter equation, which describes the interacting electron-hole pair and gives E_b."
+   },
+   {
+    "termo": "Reduced mass (µ)",
+    "def": "Combination of electron and hole masses, µ = m_e m_h/(m_e + m_h); the larger it is, the more bound the exciton."
+   },
+   {
+    "termo": "LO phonon",
+    "def": "Longitudinal optical vibration that, in polar crystals, generates a macroscopic electric field and screens charges."
+   },
+   {
+    "termo": "Effective dielectric constant (ε_eff)",
+    "def": "Combined electronic and ionic screening, evaluated at the energy scale of the exciton itself."
+   },
+   {
+    "termo": "Green-Kubo",
+    "def": "Formalism that obtains the dielectric response from equilibrium polarization fluctuations."
+   },
+   {
+    "termo": "Elliott model",
+    "def": "Expression for near-edge absorption, with excitons and continuum, used to fit E_g and E_b."
+   }
+  ],
+  "perguntas": [
+   "What minimal calculation would test the transferability of α and β: an intermediate cell, a few 4 × 4 × 4 structures with reduced-cost GW, or another strategy?",
+   "If the reduced mass grows by about 20%, how much would the E_b extracted from an Elliott fit that assumes it constant change?",
+   "Why does the calculation give, at low temperature, values about twice as large as several measurements in CsPbBr3: missing polarons, the G0W0 starting point or the experimental analysis?",
+   "Is the GaN test, with ω_LO larger than E_b, informative for perovskites, where the order is reversed? Which material would be a better test?"
+  ]
+ }
+}

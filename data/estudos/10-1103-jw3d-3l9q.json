@@ -1,0 +1,480 @@
+{
+ "id": "10.1103/jw3d-3l9q",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2607.22316",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Um potencial universal de aprendizado de máquina, sem treinamento específico, reproduz qualitativamente a perda e a formação da ordem de carga em 1T-TaS2 monocamada, com histerese e domínios quirais.",
+  "em_uma_frase": "Validado contra DFT, o potencial universal UMA s-1p1 permite simular 2028 átomos de 1T-TaS2 e ver a ordem de Estrelas de Davi sumir perto de 290 K no aquecimento e voltar perto de 260 K, fragmentada em domínios de quiralidades opostas.",
+  "numeros": [
+   {
+    "valor": "≈ 290 K",
+    "rotulo": "transição no aquecimento, com perda abrupta da ordem de Estrelas de Davi"
+   },
+   {
+    "valor": "≈ 260 K",
+    "rotulo": "transição no resfriamento, cerca de 30 K abaixo (histerese térmica)"
+   },
+   {
+    "valor": "2028 átomos",
+    "rotulo": "supercélula usada na dinâmica molecular, compatível com as duas quiralidades"
+   },
+   {
+    "valor": "0,048 eV/f.u.",
+    "rotulo": "erro absoluto médio do UMA s-1p1 frente à DFT (PBE, U = 0)"
+   },
+   {
+    "valor": "0,0272 eV/f.u.",
+    "rotulo": "entalpia de transição entre NM e CCDW no UMA s-1p1 (DFT no texto: 0,028)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Uma <b>onda de densidade de carga</b> (CDW, na sigla em inglês) é um estado em que a densidade eletrônica e as posições atômicas de um cristal se modulam juntas, com um período diferente do da rede original. A energia eletrônica ganha com a modulação compensa o custo elástico de deslocar os átomos. Em dicalcogenetos de metais de transição na fase 1T, o artigo atribui essas fases ao acoplamento elétron-fônon forte e às instabilidades de rede que o acompanham. O sinal típico em cálculos de estrutura eletrônica é um fônon com frequência imaginária na estrutura não distorcida: a rede de alta simetria não é um mínimo de energia, e o vetor de onda do modo instável sugere qual superestrutura tende a se formar.",
+     "O 1T-TaS2 é um dos exemplos mais ricos dessa física. Acima de 550 K ele é um metal normal (NM) com célula hexagonal primitiva. Ao esfriar, passa por uma CDW incomensurável (ICDW, entre 350 e 550 K), por uma CDW quase comensurável (NCCDW, entre 180 e 350 K) e, abaixo de 180 K, por uma CDW comensurável (CCDW). Na fase comensurável, treze átomos de Ta se agrupam em um aglomerado chamado <b>Estrela de Davi</b> (SoD): doze átomos se contraem em direção a um átomo central, e o padrão cobre todo o cristal. A fase NCCDW é descrita como domínios comensuráveis de SoD embebidos em uma rede primitiva incomensurável.",
+     "Essas transições mudam muito as propriedades eletrônicas, e a que ocorre perto da temperatura ambiente pode ser disparada por estímulo térmico, elétrico ou óptico. Por isso o material aparece em propostas de osciladores, dispositivos memristivos e elementos de computação neuromórfica. Entender como a rede evolui com a temperatura, e não só qual é a estrutura mais estável a 0 K, é parte do problema de projetar esses dispositivos.",
+     "Do lado computacional, a ferramenta usual é a teoria do funcional da densidade (DFT). Ela descreve bem a estrutura comensurável e as instabilidades da fase primitiva, mas a dinâmica molecular (MD) ab initio só alcança células e tempos pequenos. Os <b>potenciais interatômicos de aprendizado de máquina</b> (MLIPs) aprendem a relação entre posições atômicas, energias e forças a partir de cálculos DFT e reproduzem a dinâmica a uma fração do custo. Uma geração mais recente, a dos <b>potenciais universais</b> (uMLIPs), é treinada em grandes bases de dados que cobrem muitos elementos e estruturas, e pode ser aplicada a um material sem novo treinamento.",
+     "Um último ingrediente é a teoria de fônons em temperatura finita. Fônons harmônicos calculados a 0 K não informam se a agitação térmica estabiliza uma fase. O método do <b>potencial efetivo dependente da temperatura</b> (TDEP) ajusta constantes de força efetivas às forças amostradas em uma trajetória de MD. As frequências resultantes incorporam, em média, a anarmonicidade, e permitem ver modos imaginários a baixa temperatura se tornarem reais quando o sistema é aquecido."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "O problema que o artigo ataca é a falta de uma descrição microscópica de como a estrutura e a dinâmica de rede do 1T-TaS2 evoluem com a temperatura. Os autores apontam a fase intermediária NCCDW como o ponto mais difícil. Nela coexistem domínios comensuráveis e regiões incomensuráveis em escalas de comprimento inacessíveis às simulações convencionais de primeiros princípios.",
+     "Como consequência, segundo os autores, os estudos anteriores de DFT ficaram em geral restritos a dois tipos de cálculo: a fase comensurável estática, no estado fundamental a 0 K, ou a análise das instabilidades da estrutura primitiva. O que acontece entre esses extremos, em temperatura finita, permaneceu pouco explorado, embora seja a faixa relevante para a transição próxima da temperatura ambiente.",
+     "Os MLIPs treinados para um sistema específico são uma saída, e trabalhos recentes sobre o composto relacionado NbSe2 mostraram que eles capturam temperaturas de transição e a renormalização de fônons. O preço é a preparação de conjuntos de dados cuidadosos e o ajuste de muitos hiperparâmetros, o que limita a transferência para outros materiais ou fases. Um potencial universal evitaria essa etapa, mas traz uma dúvida própria: ele é preciso o bastante para uma transição governada por diferenças de energia de poucas dezenas de meV por fórmula unitária?",
+     "Há ainda uma dúvida mais sutil. As bases usadas para treinar potenciais universais são muitas vezes geradas sem correção de Hubbard e sem momentos magnéticos, e a fase CCDW do 1T-TaS2 tem um estado eletrônico localizado, candidato natural a efeitos de correlação e magnetismo. Antes de confiar no potencial, é preciso saber quanto a energética estrutural depende dessas escolhas. O artigo organiza o trabalho nessa ordem: primeiro a sensibilidade da DFT, depois a comparação dos potenciais com a DFT e só então a dinâmica em larga escala."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "O interesse imediato é metodológico. Se um potencial universal, sem nenhum treinamento específico, consegue reproduzir a formação e o desaparecimento de uma CDW, abre-se um caminho para estudar famílias inteiras de dicalcogenetos com o mesmo protocolo. Isso trocaria meses de construção de conjuntos de dados por uma etapa bem mais curta de validação contra DFT.",
+     "O teste também é exigente. CDWs dependem de detalhes finos da superfície de energia: a distorção é pequena, a diferença de energia entre as fases é de algumas dezenas de meV por fórmula unitária, e a fase de alta temperatura é um ponto de sela, não um mínimo, na descrição a 0 K. Bases de treinamento dominadas por estruturas próximas do equilíbrio poderiam falhar justamente aí, e a comparação mostra que um dos dois modelos testados de fato falha.",
+     "Do ponto de vista físico, células grandes permitem observar algo que uma célula comensurável mínima não pode mostrar: a nucleação de domínios. A CCDW tem duas variantes espelhadas de mesma energia, chamadas α e β, e a forma como elas nucleiam e se encontram ao esfriar define a textura final do material. Paredes de domínio e estados multidomínio são centrais para entender a histerese e a comutação em dispositivos.",
+     "Por fim, o trabalho reúne três observáveis complementares na mesma trajetória: funções de correlação de pares, uma contagem de aglomerados SoD átomo por átomo e fônons efetivos por temperatura. Os roteiros de análise, os arquivos de entrada e os vídeos das trajetórias foram depositados no Figshare, segundo os autores, o que facilita aplicar o procedimento a outros sistemas."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "<b>Cálculos DFT de referência.</b> Os autores usam o VASP com o método PAW e o funcional PBE. A monocamada é isolada por um vácuo de 12 Å, o corte de ondas planas é de 500 eV e a zona de Brillouin é amostrada com malha 4×4×1. As relaxações param quando as forças ficam abaixo de 0,01 eV/Å, com os parâmetros a e b livres e c fixo. O funcional descreve a energia da rede, e não há no texto menção a correções de dispersão, o que é menos crítico em uma monocamada isolada.",
+     "<b>Correlação e magnetismo.</b> Para medir a influência dos elétrons localizados, parte dos cálculos é repetida com a correção de Hubbard na formulação de Dudarev, com U = 2,5 eV nos estados 5d do Ta, e com polarização de spin em arranjo ferromagnético. A escolha do ferromagnetismo é justificada pela energia: na CCDW ele é mais favorável que o estado não magnético e que duas configurações antiferromagnéticas testadas, e na fase NM ele também vence o não magnético. O material suplementar estende a varredura de U até 4 eV para a entalpia de transição.",
+     "<b>Escolha do potencial.</b> Dois potenciais universais entram na comparação: o MACE-MP-0 e o UMA s-1p1, este na versão treinada com o conjunto OMat24. O teste consiste em aplicar deslocamentos atômicos aleatórios de 0,01 a 0,15 Å às estruturas NM e CCDW, em supercélulas 2√13×2√13, e comparar as energias relativas com a DFT, tanto com U = 0 quanto com U = 2,5 eV. A faixa de deslocamentos foi escolhida para representar as flutuações térmicas perto da transição, estimadas pelo desvio quadrático médio dos átomos de Ta em uma simulação de MD. É um teste de energias: o texto não relata erros de força, a grandeza que de fato move a dinâmica e alimenta o TDEP.",
+     "<b>Dinâmica molecular.</b> As simulações usam o UMA s-1p1 no ambiente ASE, com ensemble NVT, termostato de Langevin e passo de 1 fs, em uma supercélula de 2028 átomos. A célula foi desenhada para acomodar as duas quiralidades da CDW ao mesmo tempo, de modo que domínios α e β possam nuclear sem que a periodicidade imposta favoreça um deles. O texto informa equilíbrio de 50 a 100 ps na temperatura-alvo.",
+     "<b>Ciclo de aquecimento e resfriamento.</b> A histerese é estudada com uma sequência de simulações encadeadas. O aquecimento começa em 60 K, a partir da CCDW completa, e o resfriamento começa em 500 K. Cada temperatura herda posições e velocidades do último quadro da anterior e roda por 50 ps. Esse encadeamento é essencial, pois é ele que dá memória ao sistema e permite que as duas curvas sejam diferentes. Pelos pontos da Figura 4a, os degraus são de 20 K na região da transição, o que corresponde a uma taxa de variação térmica muitas ordens de grandeza maior que a de um experimento.",
+     "<b>Contagem de Estrelas de Davi.</b> A função de correlação de pares g(r) mostra a transição, mas não diz que fração dos átomos ainda está ordenada nem onde. Os autores criam então um critério geométrico. As posições dos Ta são promediadas nos últimos 15 ps, e cada Ta é avaliado como possível centro de uma estrela. O candidato é mantido se as distâncias aos seis primeiros vizinhos estiverem abaixo de 3,23 Å, com uma tolerância que cresce com a temperatura.",
+     "O candidato só é aceito se cumprir duas condições adicionais. A segunda camada de coordenação, definida em um raio de 5,8 Å, deve conter ao menos três átomos de Ta. Além disso, ao menos três dos primeiros vizinhos devem exibir o motivo da estrela, com três ligações curtas (abaixo de 3,23 Å) e uma longa (de 3,7 Å ou mais). Exigir três vizinhos em vez de seis permite reconhecer estrelas incompletas nas fronteiras entre domínios. A métrica final é a fração de átomos de Ta atribuídos a estrelas: 1 na CCDW e 0 na fase NM. A tolerância é o desvio quadrático médio dos Ta na janela analisada, de modo que o critério se adapta à agitação térmica. A mesma análise em janelas de 2 ps gera os vídeos da evolução temporal.",
+     "<b>Fônons em temperatura finita.</b> As constantes de força efetivas são extraídas com o TDEP dos últimos 15 ps de cada trajetória de 2028 átomos, usando um quadro a cada dez, com raio de corte de 8 Å. As invariâncias rotacionais e de Huang não foram impostas, e a expansão térmica não foi incluída nem na MD nem nos fônons. As dispersões são sempre apresentadas na célula primitiva NM, inclusive nas temperaturas em que a trajetória está na fase distorcida. Como referência harmônica, há cálculos DFT de diferenças finitas com o Phonopy, em supercélulas de 27 a 156 átomos."
+    ],
+    "itens": [
+     {
+      "nome": "Código e funcional",
+      "detalhe": "VASP, PAW, PBE; corte de 500 eV; malha 4×4×1; vácuo de 12 Å; forças abaixo de 0,01 eV/Å; a e b relaxados, c fixo."
+     },
+     {
+      "nome": "Correlação e spin",
+      "detalhe": "DFT+U (Dudarev) com U = 2,5 eV em Ta 5d e ordem ferromagnética, comparada com PBE não magnético e U = 0."
+     },
+     {
+      "nome": "Potenciais universais",
+      "detalhe": "MACE-MP-0 e UMA s-1p1 (OMat24), sem ajuste fino; o segundo foi o escolhido para toda a dinâmica."
+     },
+     {
+      "nome": "Teste de precisão",
+      "detalhe": "Deslocamentos aleatórios de 0,01 a 0,15 Å em NM e CCDW, supercélulas 2√13×2√13, comparação de energias relativas."
+     },
+     {
+      "nome": "Dinâmica molecular",
+      "detalhe": "ASE, NVT com termostato de Langevin, passo de 1 fs, 2028 átomos, 50 ps por temperatura no ciclo térmico."
+     },
+     {
+      "nome": "Parâmetro de ordem",
+      "detalhe": "Fração de átomos de Ta em Estrelas de Davi, por critério geométrico sobre posições promediadas em 15 ps."
+     },
+     {
+      "nome": "Fônons efetivos",
+      "detalhe": "TDEP com raio de corte de 8 Å, últimos 15 ps, um quadro a cada dez, sem expansão térmica."
+     },
+     {
+      "nome": "Fônons harmônicos",
+      "detalhe": "Phonopy, diferenças finitas, supercélulas de 3×3×1 (27 átomos) a 2√13×2√13×1 (156 átomos)."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "O artigo se coloca entre duas linhas de trabalho. A primeira é a de DFT estática sobre TaS2 e compostos parecidos, que estabeleceu a estrutura comensurável, a banda plana e as instabilidades da rede primitiva. A segunda é a dos MLIPs treinados para um material, com exemplos recentes em NbSe2 bidimensional (Rivano e colaboradores; Benić e colaboradores), citados como prova de que a abordagem captura temperaturas de transição e renormalização de fônons.",
+     "A diferença aqui é dispensar o treinamento. O ganho está na generalidade; a perda, no controle do erro. Um potencial específico pode ser refinado até que a precisão seja suficiente para a transição de interesse. Um potencial universal usado como está precisa ser aceito ou rejeitado, e o teste com dois modelos mostra que a escolha importa: o MACE-MP-0 subestima de forma sistemática as energias de deslocamento, enquanto o UMA s-1p1 acompanha a DFT.",
+     "Em relação aos experimentos, os autores usam como referência a sequência CCDW, NCCDW, ICDW e NM. Vale notar que as faixas de temperatura citadas na introdução são apresentadas para o 1T-TaS2 em geral, e as simulações tratam uma monocamada isolada. O próprio texto lembra que há relatos de supressão da CCDW na monocamada e que o acoplamento entre camadas e o ancoramento por defeitos podem alterar bastante a nucleação e a estabilidade. A comparação é, portanto, qualitativa.",
+     "Quanto à eletrônica, o trabalho não tenta resolver o debate sobre a natureza isolante da CCDW, se de banda ou de Mott. Ele argumenta algo mais modesto: que a energética estrutural muda pouco com U e com o spin, e que por isso um potencial treinado com PBE sem essas correções é um ponto de partida aceitável para a dinâmica da rede."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>A eletrônica qualitativa resiste às escolhas de DFT.</b> A fase NM é metálica, com bandas de Ta cruzando o nível de Fermi. Na CCDW, o estado ocupado mais alto fica localizado no aglomerado de 13 átomos de Ta e aparece uma banda plana perto do nível de Fermi, originada sobretudo no orbital do Ta central. Esse quadro se mantém com ou sem polarização de spin e com U = 0 ou 2,5 eV.",
+     "<b>A energética também muda pouco, segundo os autores.</b> A entalpia de transição relatada no texto é ΔH = 0,028 eV por fórmula unitária para U = 0 e 0,019 eV para U = 2,5 eV. Os autores leem o valor maior em U = 0 como possível superestimação modesta da estabilidade da CCDW. Em termos relativos, porém, a queda é de cerca de um terço, o que pode pesar na temperatura de transição. Há também uma discrepância interna: a Figura S3 mostra, para U = 0, um módulo próximo de 0,023 eV, e não 0,028 eV, enquanto o ponto de U = 2,5 eV concorda com o texto.",
+     "<b>O UMA s-1p1 passa no teste e o MACE-MP-0 não.</b> Contra PBE com U = 0, o UMA tem erro absoluto médio de 0,048 eV por fórmula unitária e R² de 0,938; o MACE-MP-0 tem 0,139 eV e 0,670, com desvio sistemático para baixo. O UMA dá ainda ΔH = 0,0272 eV por fórmula unitária, muito perto dos 0,028 eV da DFT relatados no texto. Contra a referência com U = 2,5 eV e spin, o desempenho é parecido: 0,0491 eV para o UMA e 0,1460 eV para o MACE. O erro cresce com a amplitude do deslocamento nos dois casos.",
+     "<b>A assinatura estrutural aparece nas distâncias Ta–Ta.</b> A baixa temperatura, o pico de primeiros vizinhos se divide em quatro componentes, perto de 3,2, 3,3, 3,6 e 3,9 Å, que correspondem às quatro ligações inequivalentes da estrela. Com o aquecimento, elas se alargam e se fundem, e a fase de alta temperatura mostra um único pico em 3,4 Å, a distância uniforme da rede não distorcida. A g(r) localiza a mudança entre 200 e 300 K, sem mais detalhe.",
+     "<b>No aquecimento, a ordem se perde de forma abrupta perto de 290 K.</b> A fração de átomos em estrelas permanece em 1 até 280 K, cai para pouco menos de 0,4 em 300 K e chega a zero em 320 K, conforme a leitura da Figura 4a. Em torno de 300 K, a imagem promediada mostra regiões com estrelas bem definidas ao lado de regiões hexagonais, estado que os autores chamam de tipo NCCDW. Acima disso vem um regime tipo ICDW, em que estrelas surgem e somem em posições aleatórias, sem ordem de longo alcance. Perto de 500 K a rede é totalmente hexagonal.",
+     "<b>No resfriamento, a transição ocorre perto de 260 K e o sistema não volta ao estado inicial.</b> A diferença de cerca de 30 K entre os dois ramos é a histerese térmica. Em vez de uma CCDW única, formam-se vários domínios separados por fronteiras onde as estrelas são incompletas ou ausentes. A fração de átomos em estrelas fica em torno de 0,8 na menor temperatura mostrada na figura, 160 K. Os domínios têm quiralidades opostas, α e β, que nuclearam de forma independente, e essa estrutura persiste até as temperaturas mais baixas simuladas.",
+     "<b>As paredes de domínio têm estrutura própria.</b> Perto da transição, as regiões entre domínios têm ligações Ta–Ta em torno de 3,4 Å, como na rede não distorcida. A temperaturas mais baixas, a distribuição se desloca para cerca de 3,2 Å. A interpretação dos autores é de confinamento: paredes mais estreitas, presas entre domínios comensuráveis, não têm espaço para relaxar até a geometria hexagonal.",
+     "<b>Os fônons contam a mesma história pelo lado vibracional.</b> A baixa temperatura, a dispersão efetiva da fase NM tem ramos imaginários nos trechos Γ–M e K–Γ, associados a vibrações dos átomos de Ta. Esses modos endurecem entre 100 e 300 K e, acima da transição, não resta instabilidade na zona primitiva. Os autores interpretam isso como estabilização dinâmica da fase NM por flutuações anarmônicas e relatam boa concordância com os fônons harmônicos de DFT nas supercélulas grandes, que também exibem as instabilidades."
+    ],
+    "itens": [
+     {
+      "nome": "Potencial validado",
+      "detalhe": "UMA s-1p1: erro médio de 0,048 eV por fórmula unitária e R² de 0,938; MACE-MP-0: 0,139 eV e 0,670 (Figura 2)."
+     },
+     {
+      "nome": "Entalpia de transição",
+      "detalhe": "0,0272 eV por fórmula unitária no UMA; 0,028 eV (U = 0) e 0,019 eV (U = 2,5 eV) na DFT, segundo o texto."
+     },
+     {
+      "nome": "Transição no aquecimento",
+      "detalhe": "Perda abrupta da ordem de estrelas perto de 290 K; a legenda da Figura 4 dá a faixa de 290 a 300 K."
+     },
+     {
+      "nome": "Transição no resfriamento",
+      "detalhe": "Perto de 260 K, com histerese de cerca de 30 K (Figura 4a)."
+     },
+     {
+      "nome": "Estado multidomínio",
+      "detalhe": "Domínios α e β coexistem após o resfriamento e não se convertem em CCDW única (Figuras 4d e S7)."
+     },
+     {
+      "nome": "Estabilização anarmônica",
+      "detalhe": "Modos imaginários da fase NM desaparecem entre 100 e 300 K (Figura 5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "Os autores concluem que um potencial universal pré-treinado, comparado com DFT mas sem treinamento específico, consegue resolver as principais assinaturas de rede da ordem CDW em temperatura finita na monocamada de TaS2. A validação por energias de deslocamento, com testes de sensibilidade a U e ao spin, sustenta a escolha do UMA s-1p1.",
+     "A dinâmica com 2028 átomos mostra perda abrupta da ordem de estrelas perto da temperatura ambiente, um estado intermediário misto, um regime de aglomerados transitórios e, por fim, a rede metálica não distorcida. O ciclo térmico produz histerese, e o resfriamento prende o sistema em uma configuração de domínios α e β, que os autores associam às estruturas multidomínio vistas em experimentos. Os fônons TDEP acompanham a estabilização progressiva dos modos moles.",
+     "A proposta final é de uso mais amplo: com validação cuidadosa, potenciais universais serviriam para estudar dinâmica de domínios, efeitos de tamanho finito e de deformação, ancoramento por defeitos e sistemas de várias camadas. Os resultados sustentam bem a parte qualitativa dessa mensagem. A parte quantitativa, em especial as temperaturas de transição, é tratada com cautela pelos próprios autores."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>A sequência é reproduzida, mas as temperaturas não.</b> A introdução situa a passagem entre CCDW e NCCDW em 180 K e a NCCDW entre 180 e 350 K. Na simulação, a CCDW sobrevive até perto de 290 K no aquecimento, mais de 100 K acima, e o estado misto aparece em essencialmente um ponto da varredura, 300 K. O artigo não discute essa diferença de forma direta. Parte dela pode vir do superaquecimento em simulações curtas, da comparação entre monocamada e material espesso ou do próprio funcional; os dados não permitem separar as causas.",
+     "<b>O estado chamado de tipo NCCDW pode ser simples coexistência.</b> Na Figura 4c, a 300 K, a célula aparece dividida em uma região ordenada e outra hexagonal, e não como uma rede de domínios comensuráveis. Isso também é o que se espera de uma transição de primeira ordem capturada no meio do caminho. Para distinguir as duas leituras, seria preciso mostrar que o estado é estacionário em tempos longos e que sua forma não depende do tamanho da célula. Os autores reconhecem que a resolução de estruturas de grande comprimento de onda pode ser afetada pelo raio de corte finito dos potenciais.",
+     "<b>O erro do potencial é maior que a energia em jogo.</b> O erro médio de 0,048 eV por fórmula unitária supera a entalpia de transição, de 0,028 eV. Os dois números não medem a mesma coisa, já que o erro é dominado por deslocamentos grandes e pode se cancelar entre as fases, e a entalpia do UMA de fato sai correta. Ainda assim, a comparação recomenda prudência com temperaturas absolutas. Além disso, o teste vai só até 0,15 Å, valor que o deslocamento médio dos Ta atinge perto de 300 K na Figura S4; o regime mais quente fica fora da faixa validada.",
+     "<b>Tempo, ensemble e estatística.</b> São 50 ps por temperatura, e o texto não relata réplicas independentes, testes de taxa de resfriamento ou de tamanho de célula. Tanto a largura da histerese quanto a persistência dos domínios podem depender disso, e o estado multidomínio pode ser um efeito cinético do resfriamento rápido. O volume fixo e a ausência de expansão térmica também podem deslocar a transição. Sobre os fônons, constantes de força ajustadas à célula NM a partir de trajetórias distorcidas devem ser lidas como descrição efetiva, não como espectro da fase CCDW.",
+     "<b>Inconsistências de detalhe.</b> Além do ΔH em U = 0 (0,028 eV no texto, cerca de 0,023 eV na Figura S3), o eixo dessa figura diz ICDW–CCDW e a legenda diz NM/CCDW. A matriz de transformação impressa na Figura S6, com linhas (26, 26) e (0, 13), tem determinante 338, o que daria 1014 átomos, metade dos 2028 declarados; parece erro de digitação. As cores de α e β estão trocadas entre as Figuras S6 e S7. A legenda da Figura 4b pede o motivo da estrela em ao menos um primeiro vizinho, e os Métodos pedem três. Nada disso muda a mensagem, mas dificulta a reprodução.",
+     "<b>Física deixada de fora.</b> Acoplamento spin-órbita e magnetismo não entram explicitamente na dinâmica, como os autores admitem, e o acoplamento entre camadas e os defeitos ficam fora do escopo. As fases da simulação são identificadas só pela estrutura: não há cálculo eletrônico sobre os estados misto ou multidomínio."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "A implicação mais prática é um protocolo. Antes de usar um potencial universal em um material com CDW, convém medir a sensibilidade da DFT às escolhas de correlação e spin, comparar mais de um modelo com deslocamentos aleatórios nas duas fases e checar a diferença de energia entre elas. O contraste entre MACE-MP-0 e UMA s-1p1 mostra que o rótulo de universal não garante nada para uma transição específica.",
+     "Um complemento natural seria incluir erros de força, curvas de energia ao longo da distorção que liga as duas fases e deslocamentos maiores. Também seria útil um ajuste fino com poucas configurações do próprio material, para verificar quanto as temperaturas de 290 e 260 K se movem. Se mudarem pouco, a confiança no uso direto aumenta; se mudarem muito, o ajuste fino passa a ser etapa obrigatória.",
+     "Para quem estuda dispositivos, a observação de domínios quirais que nucleiam de modo independente oferece um modelo atomístico de paredes de domínio, com distâncias de ligação próprias. O passo seguinte seria introduzir defeitos, deformação e outras camadas e observar como o ancoramento muda a histerese, direção que os autores apontam explicitamente.",
+     "A contagem de aglomerados por átomo é outra peça reaproveitável. Ela transforma uma imagem de MD em um parâmetro de ordem local e pode ser adaptada a outras superestruturas, desde que se tome cuidado com a tolerância térmica. A 300 K, somar um desvio da ordem de 0,15 Å ao limite de 3,23 Å leva o critério para perto dos 3,4 Å da rede não distorcida; é a exigência conjunta de ligações curtas e longas que ajuda a evitar falsos positivos.",
+     "Em termos mais amplos, o trabalho sugere uma divisão de tarefas: potenciais universais para explorar cenários e gerar hipóteses em células grandes, e potenciais ajustados ou DFT com tratamento de correlação para fixar números. Para CDWs com forte componente eletrônica, a pergunta sobre o que um modelo sem elétrons explícitos pode ou não capturar continua aberta."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Onda de densidade de carga (CDW)",
+    "def": "Modulação conjunta da densidade eletrônica e das posições atômicas, com período diferente do da rede original."
+   },
+   {
+    "termo": "Estrela de Davi (SoD)",
+    "def": "Aglomerado de treze átomos de Ta em que doze se contraem em direção ao central; unidade da fase comensurável do 1T-TaS2."
+   },
+   {
+    "termo": "CCDW, NCCDW e ICDW",
+    "def": "Fases com modulação comensurável, quase comensurável e incomensurável com a rede, em ordem crescente de temperatura."
+   },
+   {
+    "termo": "Potencial universal (uMLIP)",
+    "def": "Potencial interatômico de aprendizado de máquina treinado em grandes bases de materiais e usado sem treinamento específico."
+   },
+   {
+    "termo": "TDEP",
+    "def": "Método que ajusta constantes de força efetivas às forças de uma trajetória de MD e fornece fônons dependentes da temperatura."
+   },
+   {
+    "termo": "Modo mole",
+    "def": "Fônon cuja frequência diminui até ficar imaginária, sinal de que a estrutura tende a se distorcer."
+   },
+   {
+    "termo": "DFT+U",
+    "def": "Correção de Hubbard à DFT que penaliza a ocupação parcial de orbitais localizados, aqui os 5d do Ta."
+   },
+   {
+    "termo": "Quiralidade α e β",
+    "def": "As duas orientações espelhadas, de mesma energia, da superestrutura comensurável em relação à rede."
+   },
+   {
+    "termo": "Histerese térmica",
+    "def": "Diferença entre as temperaturas de transição no aquecimento e no resfriamento."
+   }
+  ],
+  "perguntas": [
+   "A simulação mantém a CCDW até perto de 290 K, enquanto a introdução cita 180 K para essa transição. Que testes separariam o efeito de superaquecimento, o de monocamada e o do funcional?",
+   "O estado misto a 300 K é uma fase NCCDW ou a coexistência típica de uma transição de primeira ordem? Que observável decidiria?",
+   "Um erro médio de 0,048 eV por fórmula unitária é aceitável quando a entalpia de transição é de 0,028 eV? Que métrica de validação seria mais informativa?",
+   "O estado multidomínio no resfriamento é intrínseco à monocamada ou resultado de 50 ps por temperatura? Como a taxa de resfriamento e o tamanho da célula entrariam no teste?",
+   "O que significa um fônon TDEP da célula NM ajustado a uma trajetória que está na fase CCDW?",
+   "Em quais outros materiais com CDW a insensibilidade a U e ao spin provavelmente falharia, tornando arriscado o uso direto de um potencial universal?"
+  ]
+ },
+ "en": {
+  "subtitulo": "A universal machine-learning potential, without material-specific training, qualitatively reproduces the loss and formation of charge order in monolayer 1T-TaS2, with hysteresis and chiral domains.",
+  "em_uma_frase": "Validated against DFT, the universal potential UMA s-1p1 makes it possible to simulate 2028 atoms of 1T-TaS2 and watch Star-of-David order vanish near 290 K on heating and return near 260 K, fragmented into domains of opposite chirality.",
+  "numeros": [
+   {
+    "valor": "≈ 290 K",
+    "rotulo": "transition on heating, with abrupt loss of Star-of-David order"
+   },
+   {
+    "valor": "≈ 260 K",
+    "rotulo": "transition on cooling, about 30 K lower (thermal hysteresis)"
+   },
+   {
+    "valor": "2028 atoms",
+    "rotulo": "supercell used in the molecular dynamics, compatible with both chiralities"
+   },
+   {
+    "valor": "0.048 eV/f.u.",
+    "rotulo": "mean absolute error of UMA s-1p1 with respect to DFT (PBE, U = 0)"
+   },
+   {
+    "valor": "0.0272 eV/f.u.",
+    "rotulo": "transition enthalpy between NM and CCDW in UMA s-1p1 (DFT in the text: 0.028)"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "A <b>charge density wave</b> (CDW) is a state in which the electronic density and the atomic positions of a crystal are modulated together, with a period different from that of the original lattice. The electronic energy gained through the modulation pays for the elastic cost of displacing the atoms. In 1T-phase transition-metal dichalcogenides, the paper attributes these phases to strong electron-phonon coupling and the accompanying lattice instabilities. The typical signature in electronic-structure calculations is a phonon with imaginary frequency in the undistorted structure: the high-symmetry lattice is not an energy minimum, and the wave vector of the unstable mode hints at which superstructure tends to form.",
+     "1T-TaS2 is one of the richest examples of this physics. Above 550 K it is a normal metal (NM) with a primitive hexagonal cell. On cooling, it goes through an incommensurate CDW (ICDW, between 350 and 550 K), a nearly commensurate CDW (NCCDW, between 180 and 350 K) and, below 180 K, a commensurate CDW (CCDW). In the commensurate phase, thirteen Ta atoms gather into a cluster known as the <b>Star of David</b> (SoD): twelve atoms contract toward a central one, and the pattern covers the whole crystal. The NCCDW phase is described as commensurate SoD domains embedded in an incommensurate primitive lattice.",
+     "These transitions change the electronic properties substantially, and the one close to room temperature can be triggered by thermal, electrical or optical stimuli. This is why the material appears in proposals for oscillators, memristive devices and neuromorphic computing elements. Understanding how the lattice evolves with temperature, and not only which structure is most stable at 0 K, is part of the problem of designing such devices.",
+     "On the computational side, the usual tool is density functional theory (DFT). It describes the commensurate structure and the instabilities of the primitive phase well, but ab initio molecular dynamics (MD) reaches only small cells and short times. <b>Machine-learning interatomic potentials</b> (MLIPs) learn the relation between atomic positions, energies and forces from DFT calculations and reproduce the dynamics at a fraction of the cost. A more recent generation, that of <b>universal potentials</b> (uMLIPs), is trained on large databases covering many elements and structures, and can be applied to a material without further training.",
+     "A final ingredient is the theory of phonons at finite temperature. Harmonic phonons computed at 0 K do not tell us whether thermal motion stabilizes a phase. The <b>temperature-dependent effective potential</b> (TDEP) method fits effective force constants to the forces sampled along an MD trajectory. The resulting frequencies include anharmonicity in an averaged way, and make it possible to see modes that are imaginary at low temperature become real as the system is heated."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "The problem addressed by the paper is the lack of a microscopic description of how the structure and lattice dynamics of 1T-TaS2 evolve with temperature. The authors single out the intermediate NCCDW phase as the hardest point. In it, commensurate domains and incommensurate regions coexist over length scales that are out of reach for conventional first-principles simulations.",
+     "As a consequence, according to the authors, previous DFT studies were mostly restricted to two types of calculation: the static commensurate phase, in its ground state at 0 K, or the analysis of the instabilities of the primitive structure. What happens between these extremes, at finite temperature, has remained largely unexplored, even though it is the relevant range for the transition near room temperature.",
+     "MLIPs trained for a specific system are one way out, and recent work on the related compound NbSe2 showed that they capture transition temperatures and phonon renormalization. The price is the preparation of careful datasets and the tuning of many hyperparameters, which limits transfer to other materials or phases. A universal potential would avoid this step, but it raises a question of its own: is it accurate enough for a transition governed by energy differences of a few tens of meV per formula unit?",
+     "There is also a subtler question. The databases used to train universal potentials are often generated without Hubbard corrections and without magnetic moments, while the CCDW phase of 1T-TaS2 hosts a localized electronic state, a natural candidate for correlation and magnetism effects. Before trusting the potential, one must know how much the structural energetics depend on these choices. The paper organizes the work in that order: first the sensitivity of DFT, then the comparison of the potentials with DFT, and only then the large-scale dynamics."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "The immediate interest is methodological. If a universal potential, with no material-specific training at all, can reproduce the formation and disappearance of a CDW, a path opens to study whole families of dichalcogenides with the same protocol. This would replace months of dataset construction with a much shorter step of validation against DFT.",
+     "The test is also a demanding one. CDWs depend on fine details of the energy surface: the distortion is small, the energy difference between the phases is a few tens of meV per formula unit, and the high-temperature phase is a saddle point, not a minimum, in the 0 K description. Training sets dominated by near-equilibrium structures could fail precisely there, and the comparison shows that one of the two models tested does fail.",
+     "From the physical standpoint, large cells make it possible to observe something that a minimal commensurate cell cannot show: domain nucleation. The CCDW has two mirror-related variants of equal energy, called α and β, and the way they nucleate and meet on cooling defines the final texture of the material. Domain walls and multidomain states are central to understanding hysteresis and switching in devices.",
+     "Finally, the work brings together three complementary observables from the same trajectory: pair correlation functions, an atom-by-atom count of SoD clusters, and effective phonons at each temperature. The analysis scripts, input files and trajectory videos were deposited on Figshare, according to the authors, which makes it easier to apply the procedure to other systems."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "<b>Reference DFT calculations.</b> The authors use VASP with the PAW method and the PBE functional. The monolayer is isolated by a 12 Å vacuum, the plane-wave cutoff is 500 eV and the Brillouin zone is sampled with a 4×4×1 mesh. Relaxations stop when forces fall below 0.01 eV/Å, with the a and b parameters free and c fixed. The functional describes the lattice energy, and the text does not mention dispersion corrections, which is less critical in an isolated monolayer.",
+     "<b>Correlation and magnetism.</b> To measure the influence of localized electrons, some calculations are repeated with the Hubbard correction in the Dudarev formulation, with U = 2.5 eV on the Ta 5d states, and with spin polarization in a ferromagnetic arrangement. The choice of ferromagnetism is justified by energy: in the CCDW it is more favorable than the nonmagnetic state and than two antiferromagnetic configurations that were tested, and in the NM phase it also beats the nonmagnetic state. The supplementary material extends the U scan up to 4 eV for the transition enthalpy.",
+     "<b>Choosing the potential.</b> Two universal potentials enter the comparison: MACE-MP-0 and UMA s-1p1, the latter in the version trained on the OMat24 dataset. The test consists of applying random atomic displacements of 0.01 to 0.15 Å to the NM and CCDW structures, in 2√13×2√13 supercells, and comparing the relative energies with DFT, both with U = 0 and with U = 2.5 eV. The displacement range was chosen to represent thermal fluctuations near the transition, estimated from the root-mean-square displacement of the Ta atoms in an MD simulation. It is a test of energies: the text does not report force errors, the quantity that actually drives the dynamics and feeds TDEP.",
+     "<b>Molecular dynamics.</b> The simulations use UMA s-1p1 in the ASE environment, with the NVT ensemble, a Langevin thermostat and a 1 fs time step, in a supercell of 2028 atoms. The cell was designed to accommodate both CDW chiralities at once, so that α and β domains can nucleate without the imposed periodicity favoring one of them. The text reports equilibration for 50 to 100 ps at the target temperature.",
+     "<b>Heating and cooling cycle.</b> Hysteresis is studied with a sequence of chained simulations. Heating starts at 60 K, from the full CCDW, and cooling starts at 500 K. Each temperature inherits positions and velocities from the last frame of the previous one and runs for 50 ps. This chaining is essential, since it gives the system memory and allows the two curves to differ. Judging by the points in Figure 4a, the steps are 20 K wide in the transition region, which corresponds to a rate of temperature change many orders of magnitude larger than that of an experiment.",
+     "<b>Counting Stars of David.</b> The pair correlation function g(r) shows the transition, but it does not say what fraction of the atoms is still ordered, or where. The authors therefore build a geometric criterion. The Ta positions are averaged over the last 15 ps, and each Ta is evaluated as a possible star center. The candidate is kept if the distances to its six nearest neighbors are below 3.23 Å, with a tolerance that grows with temperature.",
+     "The candidate is accepted only if it meets two further conditions. The second coordination shell, defined within a radius of 5.8 Å, must contain at least three Ta atoms. In addition, at least three of the nearest neighbors must display the star motif, with three short bonds (below 3.23 Å) and one long bond (3.7 Å or more). Requiring three neighbors instead of six makes it possible to recognize incomplete stars at the boundaries between domains. The final metric is the fraction of Ta atoms assigned to stars: 1 in the CCDW and 0 in the NM phase. The tolerance is the root-mean-square displacement of Ta in the window analyzed, so the criterion adapts to thermal motion. The same analysis in 2 ps windows generates the videos of the time evolution.",
+     "<b>Phonons at finite temperature.</b> The effective force constants are extracted with TDEP from the last 15 ps of each 2028-atom trajectory, using one frame in every ten, with a cutoff radius of 8 Å. Rotational and Huang invariances were not enforced, and thermal expansion was included neither in the MD nor in the phonons. The dispersions are always presented in the primitive NM cell, including at temperatures where the trajectory is in the distorted phase. As a harmonic reference, there are finite-difference DFT calculations with Phonopy, in supercells of 27 to 156 atoms."
+    ],
+    "itens": [
+     {
+      "nome": "Code and functional",
+      "detalhe": "VASP, PAW, PBE; 500 eV cutoff; 4×4×1 mesh; 12 Å vacuum; forces below 0.01 eV/Å; a and b relaxed, c fixed."
+     },
+     {
+      "nome": "Correlation and spin",
+      "detalhe": "DFT+U (Dudarev) with U = 2.5 eV on Ta 5d and ferromagnetic order, compared with nonmagnetic PBE and U = 0."
+     },
+     {
+      "nome": "Universal potentials",
+      "detalhe": "MACE-MP-0 and UMA s-1p1 (OMat24), without fine-tuning; the latter was chosen for all the dynamics."
+     },
+     {
+      "nome": "Accuracy test",
+      "detalhe": "Random displacements of 0.01 to 0.15 Å in NM and CCDW, 2√13×2√13 supercells, comparison of relative energies."
+     },
+     {
+      "nome": "Molecular dynamics",
+      "detalhe": "ASE, NVT with a Langevin thermostat, 1 fs time step, 2028 atoms, 50 ps per temperature in the thermal cycle."
+     },
+     {
+      "nome": "Order parameter",
+      "detalhe": "Fraction of Ta atoms in Stars of David, from a geometric criterion on positions averaged over 15 ps."
+     },
+     {
+      "nome": "Effective phonons",
+      "detalhe": "TDEP with an 8 Å cutoff radius, last 15 ps, one frame in every ten, no thermal expansion."
+     },
+     {
+      "nome": "Harmonic phonons",
+      "detalhe": "Phonopy, finite differences, supercells from 3×3×1 (27 atoms) to 2√13×2√13×1 (156 atoms)."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "The paper sits between two lines of work. The first is static DFT on TaS2 and similar compounds, which established the commensurate structure, the flat band and the instabilities of the primitive lattice. The second is that of MLIPs trained for one material, with recent examples in two-dimensional NbSe2 (Rivano and coworkers; Benić and coworkers), cited as evidence that the approach captures transition temperatures and phonon renormalization.",
+     "The difference here is doing without training. The gain is generality; the loss is control over the error. A specific potential can be refined until its accuracy is sufficient for the transition of interest. A universal potential used as is has to be accepted or rejected, and the test with two models shows that the choice matters: MACE-MP-0 systematically underestimates the displacement energies, while UMA s-1p1 follows DFT.",
+     "With respect to experiments, the authors take the sequence CCDW, NCCDW, ICDW and NM as their reference. It is worth noting that the temperature ranges quoted in the introduction are given for 1T-TaS2 in general, while the simulations treat an isolated monolayer. The text itself recalls that a suppressed CCDW has been reported in the monolayer and that interlayer coupling and defect pinning may substantially alter nucleation and stability. The comparison is therefore qualitative.",
+     "As for the electronic side, the work does not try to settle the debate on the insulating nature of the CCDW, whether band-like or Mott-like. It argues something more modest: that the structural energetics change little with U and with spin, and that a potential trained on PBE without these corrections is therefore an acceptable starting point for the lattice dynamics."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>The qualitative electronic picture survives the DFT choices.</b> The NM phase is metallic, with Ta bands crossing the Fermi level. In the CCDW, the highest occupied state is localized on the cluster of 13 Ta atoms and a flat band appears near the Fermi level, originating mainly from the orbital of the central Ta. This picture holds with or without spin polarization and with U = 0 or 2.5 eV.",
+     "<b>The energetics also change little, according to the authors.</b> The transition enthalpy reported in the text is ΔH = 0.028 eV per formula unit for U = 0 and 0.019 eV for U = 2.5 eV. The authors read the larger value at U = 0 as a possible modest overestimation of the CCDW stability. In relative terms, however, the drop is about one third, which may weigh on the transition temperature. There is also an internal discrepancy: Figure S3 shows, for U = 0, a magnitude close to 0.023 eV, not 0.028 eV, while the point at U = 2.5 eV agrees with the text.",
+     "<b>UMA s-1p1 passes the test and MACE-MP-0 does not.</b> Against PBE with U = 0, UMA has a mean absolute error of 0.048 eV per formula unit and an R² of 0.938; MACE-MP-0 has 0.139 eV and 0.670, with a systematic downward deviation. UMA also gives ΔH = 0.0272 eV per formula unit, very close to the DFT value of 0.028 eV reported in the text. Against the reference with U = 2.5 eV and spin, performance is similar: 0.0491 eV for UMA and 0.1460 eV for MACE. The error grows with displacement amplitude in both cases.",
+     "<b>The structural signature appears in the Ta–Ta distances.</b> At low temperature, the nearest-neighbor peak splits into four components, near 3.2, 3.3, 3.6 and 3.9 Å, corresponding to the four inequivalent bonds of the star. On heating they broaden and merge, and the high-temperature phase shows a single peak at 3.4 Å, the uniform distance of the undistorted lattice. The g(r) places the change between 200 and 300 K, without further detail.",
+     "<b>On heating, order is lost abruptly near 290 K.</b> The fraction of atoms in stars stays at 1 up to 280 K, falls to slightly below 0.4 at 300 K and reaches zero at 320 K, as read from Figure 4a. Around 300 K, the averaged image shows regions with well-defined stars next to hexagonal regions, a state the authors call NCCDW-like. Above that comes an ICDW-like regime, in which stars appear and vanish at random positions, without long-range order. Near 500 K the lattice is fully hexagonal.",
+     "<b>On cooling, the transition occurs near 260 K and the system does not return to its initial state.</b> The difference of about 30 K between the two branches is the thermal hysteresis. Instead of a single CCDW, several domains form, separated by boundaries where stars are incomplete or absent. The fraction of atoms in stars is around 0.8 at the lowest temperature shown in the figure, 160 K. The domains have opposite chiralities, α and β, which nucleated independently, and this structure persists down to the lowest temperatures simulated.",
+     "<b>The domain walls have a structure of their own.</b> Near the transition, the regions between domains have Ta–Ta bonds of around 3.4 Å, as in the undistorted lattice. At lower temperatures, the distribution shifts to about 3.2 Å. The authors' interpretation is confinement: narrower walls, trapped between commensurate domains, have no room to relax to the hexagonal geometry.",
+     "<b>The phonons tell the same story from the vibrational side.</b> At low temperature, the effective dispersion of the NM phase has imaginary branches along the Γ–M and K–Γ segments, associated with vibrations of the Ta atoms. These modes harden between 100 and 300 K and, above the transition, no instability remains in the primitive zone. The authors interpret this as dynamical stabilization of the NM phase by anharmonic fluctuations and report good agreement with the harmonic DFT phonons in the large supercells, which also display the instabilities."
+    ],
+    "itens": [
+     {
+      "nome": "Validated potential",
+      "detalhe": "UMA s-1p1: mean error of 0.048 eV per formula unit and R² of 0.938; MACE-MP-0: 0.139 eV and 0.670 (Figure 2)."
+     },
+     {
+      "nome": "Transition enthalpy",
+      "detalhe": "0.0272 eV per formula unit in UMA; 0.028 eV (U = 0) and 0.019 eV (U = 2.5 eV) in DFT, according to the text."
+     },
+     {
+      "nome": "Transition on heating",
+      "detalhe": "Abrupt loss of star order near 290 K; the caption of Figure 4 gives the range 290 to 300 K."
+     },
+     {
+      "nome": "Transition on cooling",
+      "detalhe": "Near 260 K, with a hysteresis of about 30 K (Figure 4a)."
+     },
+     {
+      "nome": "Multidomain state",
+      "detalhe": "α and β domains coexist after cooling and do not convert into a single CCDW (Figures 4d and S7)."
+     },
+     {
+      "nome": "Anharmonic stabilization",
+      "detalhe": "Imaginary modes of the NM phase disappear between 100 and 300 K (Figure 5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The authors conclude that a pretrained universal potential, benchmarked against DFT but without specific training, can resolve the main lattice signatures of CDW order at finite temperature in monolayer TaS2. Validation through displacement energies, with tests of sensitivity to U and to spin, supports the choice of UMA s-1p1.",
+     "The dynamics with 2028 atoms show an abrupt loss of star order near room temperature, a mixed intermediate state, a regime of transient clusters and, finally, the undistorted metallic lattice. The thermal cycle produces hysteresis, and cooling traps the system in a configuration of α and β domains, which the authors associate with the multidomain structures seen in experiments. The TDEP phonons track the progressive stabilization of the soft modes.",
+     "The final proposal is one of broader use: with careful validation, universal potentials would serve to study domain dynamics, finite-size and strain effects, defect pinning and multilayer systems. The results support the qualitative part of this message well. The quantitative part, especially the transition temperatures, is treated with caution by the authors themselves."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>The sequence is reproduced, but the temperatures are not.</b> The introduction places the passage between CCDW and NCCDW at 180 K and the NCCDW between 180 and 350 K. In the simulation, the CCDW survives up to about 290 K on heating, more than 100 K higher, and the mixed state appears at essentially one point of the scan, 300 K. The paper does not discuss this difference directly. Part of it may come from superheating in short simulations, from comparing a monolayer with thick material, or from the functional itself; the data do not allow the causes to be separated.",
+     "<b>The state called NCCDW-like may be simple coexistence.</b> In Figure 4c, at 300 K, the cell appears divided into one ordered and one hexagonal region, not as a network of commensurate domains. This is also what one expects from a first-order transition caught midway. To distinguish the two readings, one would need to show that the state is stationary over long times and that its shape does not depend on cell size. The authors acknowledge that the resolution of long-wavelength structures may be affected by the finite cutoff radius of the potentials.",
+     "<b>The error of the potential is larger than the energy at stake.</b> The mean error of 0.048 eV per formula unit exceeds the transition enthalpy of 0.028 eV. The two numbers do not measure the same thing, since the error is dominated by large displacements and may cancel between the phases, and the UMA enthalpy does come out right. Even so, the comparison calls for prudence with absolute temperatures. In addition, the test goes only up to 0.15 Å, a value that the average Ta displacement reaches near 300 K in Figure S4; the hotter regime lies outside the validated range.",
+     "<b>Time, ensemble and statistics.</b> There are 50 ps per temperature, and the text does not report independent replicas or tests of cooling rate or cell size. Both the width of the hysteresis and the persistence of the domains may depend on these, and the multidomain state may be a kinetic effect of fast cooling. The fixed volume and the absence of thermal expansion may also shift the transition. As for the phonons, force constants fitted to the NM cell from distorted trajectories should be read as an effective description, not as the spectrum of the CCDW phase.",
+     "<b>Inconsistencies of detail.</b> Besides ΔH at U = 0 (0.028 eV in the text, about 0.023 eV in Figure S3), the axis of that figure says ICDW–CCDW and the caption says NM/CCDW. The transformation matrix printed in Figure S6, with rows (26, 26) and (0, 13), has determinant 338, which would give 1014 atoms, half of the 2028 stated; it looks like a typo. The colors of α and β are swapped between Figures S6 and S7. The legend of Figure 4b asks for the star motif in at least one nearest neighbor, and the Methods ask for three. None of this changes the message, but it makes reproduction harder.",
+     "<b>Physics left out.</b> Spin-orbit coupling and magnetism do not enter the dynamics explicitly, as the authors admit, and interlayer coupling and defects are outside the scope. The phases in the simulation are identified by structure alone: there is no electronic calculation on the mixed or multidomain states."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "The most practical implication is a protocol. Before using a universal potential on a CDW material, it is advisable to measure the sensitivity of DFT to correlation and spin choices, to compare more than one model using random displacements in both phases, and to check the energy difference between them. The contrast between MACE-MP-0 and UMA s-1p1 shows that the universal label guarantees nothing for a specific transition.",
+     "A natural complement would be to include force errors, energy curves along the distortion connecting the two phases, and larger displacements. Fine-tuning with a few configurations of the material itself would also be useful, to check how far the temperatures of 290 and 260 K move. If they change little, confidence in direct use increases; if they change a lot, fine-tuning becomes a mandatory step.",
+     "For those who study devices, the observation of chiral domains that nucleate independently offers an atomistic model of domain walls, with bond distances of their own. The next step would be to introduce defects, strain and additional layers and observe how pinning changes the hysteresis, a direction the authors point to explicitly.",
+     "The per-atom cluster count is another reusable piece. It turns an MD image into a local order parameter and can be adapted to other superstructures, provided care is taken with the thermal tolerance. At 300 K, adding a displacement of the order of 0.15 Å to the 3.23 Å limit brings the criterion close to the 3.4 Å of the undistorted lattice; it is the joint requirement of short and long bonds that helps avoid false positives.",
+     "In broader terms, the work suggests a division of labor: universal potentials to explore scenarios and generate hypotheses in large cells, and fine-tuned potentials or DFT with a treatment of correlation to pin down numbers. For CDWs with a strong electronic component, the question of what a model without explicit electrons can or cannot capture remains open."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Charge density wave (CDW)",
+    "def": "Joint modulation of the electronic density and the atomic positions, with a period different from that of the original lattice."
+   },
+   {
+    "termo": "Star of David (SoD)",
+    "def": "Cluster of thirteen Ta atoms in which twelve contract toward the central one; the unit of the commensurate phase of 1T-TaS2."
+   },
+   {
+    "termo": "CCDW, NCCDW and ICDW",
+    "def": "Phases whose modulation is commensurate, nearly commensurate and incommensurate with the lattice, in order of increasing temperature."
+   },
+   {
+    "termo": "Universal potential (uMLIP)",
+    "def": "Machine-learning interatomic potential trained on large materials databases and used without specific training."
+   },
+   {
+    "termo": "TDEP",
+    "def": "Method that fits effective force constants to the forces of an MD trajectory and provides temperature-dependent phonons."
+   },
+   {
+    "termo": "Soft mode",
+    "def": "Phonon whose frequency decreases until it becomes imaginary, a sign that the structure tends to distort."
+   },
+   {
+    "termo": "DFT+U",
+    "def": "Hubbard correction to DFT that penalizes partial occupation of localized orbitals, here the Ta 5d states."
+   },
+   {
+    "termo": "α and β chirality",
+    "def": "The two mirror-related orientations, equal in energy, of the commensurate superstructure relative to the lattice."
+   },
+   {
+    "termo": "Thermal hysteresis",
+    "def": "Difference between the transition temperatures on heating and on cooling."
+   }
+  ],
+  "perguntas": [
+   "The simulation keeps the CCDW up to about 290 K, while the introduction quotes 180 K for this transition. Which tests would separate the effects of superheating, of the monolayer and of the functional?",
+   "Is the mixed state at 300 K an NCCDW phase or the coexistence typical of a first-order transition? Which observable would decide?",
+   "Is a mean error of 0.048 eV per formula unit acceptable when the transition enthalpy is 0.028 eV? Which validation metric would be more informative?",
+   "Is the multidomain state on cooling intrinsic to the monolayer or a result of 50 ps per temperature? How would cooling rate and cell size enter the test?",
+   "What is the meaning of a TDEP phonon of the NM cell fitted to a trajectory that is in the CCDW phase?",
+   "In which other CDW materials would the insensitivity to U and spin probably fail, making direct use of a universal potential risky?"
+  ]
+ }
+}

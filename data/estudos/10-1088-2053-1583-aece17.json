@@ -1,0 +1,486 @@
+{
+ "id": "10.1088/2053-1583/aece17",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
+ "fonte": {
+  "tipo": "arXiv",
+  "url": "https://arxiv.org/abs/2608.00526",
+  "versao": "pré-print"
+ },
+ "pt": {
+  "subtitulo": "Medidas de fotoemissão com resolução de spin revelam bandas separadas por efeito Rashba no bismuteno e em sua fase precursora, e uma componente fora do plano ainda sem explicação confirmada.",
+  "em_uma_frase": "As duas fases do bismuto entre grafeno e SiC têm bandas de valência com spins opostos e textura no plano compatível com a DFT, mas o bismuteno mostra também uma polarização fora do plano que os autores atribuem, como hipótese, ao processo de fotoemissão.",
+  "numeros": [
+   {
+    "valor": "≤ 0,21 eV",
+    "rotulo": "separação de spin entre as bandas E1 e E2 da fase precursora, calculada por DFT"
+   },
+   {
+    "valor": "≈ 0,2 eV",
+    "rotulo": "separação medida no precursor entre as componentes de spin opostas"
+   },
+   {
+    "valor": "1/3 ML",
+    "rotulo": "cobertura de Bi no modelo revisto do precursor (antes se supunha 2/3 ML, a do bismuteno)"
+   },
+   {
+    "valor": "0,34 e 0,74 eV",
+    "rotulo": "energias de ligação dos máximos das componentes de spin das bandas B1 e B2 do bismuteno"
+   },
+   {
+    "valor": "≈ 0,8 eV",
+    "rotulo": "gap do bismuteno sobre SiC em experimentos anteriores, citado como motivação"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background da área",
+    "paragrafos": [
+     "Um isolante de spin Hall quântico (QSH) é um material bidimensional com gap de energia no interior e estados condutores nas bordas, protegidos por simetria de reversão temporal. Nessas bordas, elétrons com spins opostos caminham em sentidos opostos, sem necessidade de campo magnético externo. A proposta teórica de Kane e Mele, de 2005, e a observação em poços quânticos de HgTe, em 2007, ambas citadas pelo artigo, abriram a busca por materiais em que o gap seja grande o bastante para que o efeito sobreviva a temperaturas práticas. É aí que elementos pesados ganham destaque: quanto mais forte o <b>acoplamento spin-órbita</b> (SOC), maior pode ser o gap topológico.",
+     "O <b>bismuteno</b> sobre SiC(0001) é um dos candidatos mais fortes. Trata-se de uma monocamada de bismuto em rede de favo de mel, análoga ao grafeno, em que cada átomo de Bi fica diretamente acima de um átomo de Si do substrato (sítio T1). O artigo lembra que experimentos anteriores (Reis e colaboradores, 2017) observaram nele um gap de cerca de 0,8 eV, valor que sugere a possibilidade de efeito QSH à temperatura ambiente. O substrato não é um suporte passivo: a ligação Bi-Si afasta os orbitais p_z do nível de Fermi e deixa ali os orbitais p do plano, combinação que produz as bandas do tipo Dirac e o gap grande.",
+     "Uma segunda ideia necessária é o <b>efeito Rashba</b>. Em um cristal com simetria de inversão espacial e de reversão temporal, toda banda é duplamente degenerada em spin. Quando a inversão é quebrada, como em uma camada presa entre dois meios diferentes, o SOC pode separar as duas bandas em energia para um mesmo momento k. No modelo mais simples, linear em k, o spin fica no plano e perpendicular ao momento, de modo que as setas de spin tangenciam o contorno de energia constante e giram em sentidos opostos nas duas bandas. Essa relação fixa entre direção de movimento e direção de spin é o travamento spin-momento (<i>spin-momentum locking</i>). A simetria do cristal pode ainda permitir termos de ordem mais alta, em especial cúbicos, que inclinam as setas para fora da tangente.",
+     "A técnica natural para ver isso é a fotoemissão resolvida em ângulo (<b>ARPES</b>): luz arranca elétrons do material, e a energia e o ângulo de saída reconstroem as bandas. A versão resolvida em spin acrescenta um detector que mede também a polarização de spin do feixe emitido. Ela tem uma vantagem adicional: duas bandas próximas, que se fundem em um único pico largo na medida comum, podem ser distinguidas se tiverem spins opostos. O cuidado essencial é que se mede o spin do fotoelétron, e não diretamente o spin do elétron dentro do sólido. As duas grandezas podem diferir quando há interferência entre canais de fotoemissão, os chamados efeitos de estado final."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "O problema e sua relevância",
+    "paragrafos": [
+     "Trabalhos recentes, incluindo o do próprio grupo de autores (Tilgner e colaboradores, 2025) e o de Gehrig e colaboradores (2025), mostraram um caminho novo para obter bismuteno: intercalar bismuto sob grafeno epitaxial crescido em SiC. O resultado inicial não é o bismuteno, mas uma <b>fase precursora</b> topologicamente trivial. A hidrogenação da interface converte essa fase em bismuteno, e o processo é reversível. O grafeno fica por cima e protege a camada ativa. Tem-se, portanto, um sistema em que a mesma interface pode ser alternada entre uma fase trivial e um isolante QSH.",
+     "O que faltava era o spin. No bismuteno, medidas de ARPES sem resolução de spin já indicavam que a banda de valência se separa em duas. Na fase precursora, nem isso: as medidas anteriores não permitiam observar separação alguma. Em nenhum dos dois casos uma medida integrada em spin basta para afirmar que as duas componentes têm spins opostos, nem para dizer como esses spins se orientam ao longo do contorno de energia constante. Essa orientação, a <b>textura de spin</b>, é justamente a previsão que a teoria faz e que o experimento pode contestar.",
+     "Há também uma questão estrutural embutida. Em trabalho anterior, os autores haviam suposto que a fase precursora tinha cobertura de bismuto de 2/3 de monocamada (ML), a mesma do bismuteno. Nesse cenário, a hidrogenação apenas deslocaria os átomos de Bi lateralmente. O novo estudo adota 1/3 ML, metade da densidade. A mudança não é cosmética: se o precursor tem metade dos átomos, a conversão para bismuteno exige que a camada se contraia e deixe áreas sem bismuto.",
+     "O artigo ataca, assim, três perguntas ligadas: as bandas de valência das duas fases são de fato separadas por SOC, com spins opostos? A textura medida coincide com a calculada por teoria do funcional da densidade (DFT)? E o que se mede é uma propriedade do estado inicial ou carrega a marca do processo de fotoemissão? A resposta é afirmativa para as duas primeiras, com ressalvas, e deixa a terceira parcialmente em aberto no caso do bismuteno."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Por que importa para a área",
+    "paragrafos": [
+     "Para quem calcula estrutura eletrônica, a textura de spin é um teste mais exigente do que a dispersão das bandas. Dois modelos estruturais diferentes podem gerar bandas parecidas, sobretudo se for permitido deslocar a energia de referência. É mais difícil que acertem também a direção do spin, o sentido de rotação e os desvios em relação à tangente. A comparação feita aqui, ponto a ponto no espaço recíproco, dá ao modelo atômico das duas fases um apoio que a dispersão sozinha não daria.",
+     "Para a spintrônica, o interesse está em ter, na mesma plataforma, duas fases com bandas polarizadas em spin mas topologias distintas. A separação de spin não é exclusividade da fase topológica: ela também aparece na fase trivial. Isso ajuda a desfazer uma confusão comum. <b>Travamento spin-momento nas bandas do interior</b> decorre de SOC e quebra de inversão; <b>estados de borda helicoidais</b> decorrem da topologia. O artigo mede o primeiro fenômeno, não o segundo.",
+     "Há ainda uma lição metodológica. A componente de spin para fora do plano medida no bismuteno não aparece na teoria do estado inicial. Tratá-la sem cuidado como propriedade do material levaria a uma conclusão errada sobre o Hamiltoniano. O caso serve de alerta para qualquer comparação direta entre polarização medida por ARPES e valor esperado de spin obtido por DFT em materiais com SOC forte, como dicalcogenetos, isolantes topológicos e ligas de superfície."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Metodologia em detalhe",
+    "paragrafos": [
+     "O trabalho combina crescimento de amostras, ARPES com e sem resolução de spin e DFT. As amostras partem de pedaços de 4H-SiC, sobre os quais se cresce grafeno epitaxial por sublimação assistida por polímero. O bismuto é depositado por uma célula de Knudsen operada a 550 °C durante 120 min e depois intercalado sob o grafeno por recozimento a 450 °C por 30 min em ultra-alto vácuo. Um recozimento adicional a 950 °C por 10 min produz a fase precursora. As temperaturas foram medidas por pirômetro, supondo emissividade de 0,9, de modo que seus valores absolutos dependem dessa hipótese.",
+     "A conversão em bismuteno é feita por intercalação de hidrogênio: 550 °C por 90 min em atmosfera de hidrogênio ultrapuro a 850 mbar, com fluxo de 0,9 slm. As amostras seguiram para o síncrotron em um sistema de transporte em ultra-alto vácuo e, antes das medidas, foram desgaseificadas no local, a 200 °C no caso do bismuteno e a 400 °C no do precursor. Todas as medidas foram feitas a 20 K na linha de luz Bloch do MAX IV, na Suécia.",
+     "Os <b>modelos estruturais</b> são distintos. No precursor, átomos de Bi ocupam os sítios ocos T4 do SiC com cobertura de 1/3 ML. No bismuteno, ocupam os sítios T1, sobre os átomos de Si, em rede de favo de mel com 2/3 ML; o átomo de Si que sobra no centro de cada hexágono é saturado por hidrogênio. As duas fases compartilham a mesma célula de superfície, (√3 × √3)R30° em relação ao substrato, o que permite descrevê-las com a mesma zona de Brillouin. O artigo reserva o índice “Gr” aos pontos de alta simetria do grafeno; os pontos sem índice são da rede de Bi.",
+     "Os <b>cálculos DFT</b> usaram o código ABINIT com o funcional PBE, pseudopotenciais de norma conservada totalmente relativísticos e SOC em todos os cálculos. A energia de corte das ondas planas foi de 1088 eV. As relaxações usaram malha k de 8 × 8 × 1 até forças residuais menores que 5 × 10⁻⁶ eV/Å, e o estado fundamental foi obtido depois com malha de 12 × 12 × 1. A face inferior do SiC, terminada em carbono, foi passivada com hidrogênio, e uma região de vácuo de 15 Å separa as imagens periódicas. As texturas de spin foram extraídas com o PyProcar.",
+     "Uma simplificação merece destaque: <b>o grafeno não entra no cálculo</b>, por custo computacional. Isso tem consequência direta na comparação. O material suplementar informa que as bandas calculadas do precursor foram deslocadas em 0,3 eV para coincidir com a dispersão medida na Fig. 1(a). Os autores supõem que o deslocamento venha do grafeno ausente, que mudaria o potencial químico na superfície. É uma hipótese razoável, mas não testada no artigo. O texto principal diz que as bandas reproduzem bem a dispersão sem mencionar esse ajuste, que só aparece no suplemento.",
+     "As medidas integradas em spin foram feitas em uma estação com analisador DA30-L. A energia dos fótons foi varrida de 20 a 200 eV para escolher condições que realçam os estados do bismuto. Os mapas usaram 152 eV para o precursor e 114 eV para o bismuteno. Já as medidas resolvidas em spin usaram 152 eV no precursor e 39 eV no bismuteno, sempre com luz de polarização p. O fato de haver uma única energia e uma única polarização da luz por fase nas medidas de spin será decisivo na discussão dos efeitos de estado final.",
+     "O <b>detector de spin</b> é do tipo VLEED: os elétrons são refletidos por um filme fino de ferro oxidado e magnetizado, e a refletividade depende da orientação do spin em relação à magnetização. Inverte-se a magnetização, medem-se as intensidades I₊ e I₋ e calcula-se a assimetria A = (I₊ − I₋)/(I₊ + I₋). Dividir por S = 0,29, a função de Sherman, converte assimetria em polarização: S é a assimetria que se mediria em um feixe totalmente polarizado. Uma incerteza em S mudaria a escala de todas as polarizações, mas não os sinais.",
+     "Para obter as três componentes do spin, combinam-se dois pares de bobinas, que magnetizam o alvo em direções ortogonais (C1 e C2), e um rotador magnético que gira o spin em um sentido ou no outro (R+ e R−). A soma e a diferença das assimetrias medidas com C2 dão as componentes do plano; as medidas com C1 dão a componente fora do plano, com uma correção geométrica para o ângulo de 15° entre o feixe e a normal do alvo. Por fim, uma rotação leva o vetor do referencial do detector ao da amostra quando esta é girada. O defletor eletrostático, que seleciona o momento sem mover a amostra, dispensa essa correção.",
+     "Com a polarização P_i e a intensidade total I_tot, a separação em componentes é C±i = (I_tot/2)(1 ± P_i). Essas curvas são a base das figuras: se os máximos de C₊ e C₋ aparecem em energias diferentes, há dois estados de spins opostos. As curvas de distribuição em energia (EDCs) foram extraídas com largura angular de 1°. No bismuteno mediu-se também uma curva de distribuição em momento (MDC), em janela de 30 meV, ao longo de KMK'.",
+     "O <b>tratamento do fundo</b> é descrito no suplemento, e esse é um ponto forte de transparência. Cada curva resulta de oito configurações (dois pares de bobinas, dois estados do rotador, duas magnetizações), com várias varreduras cada. Subtrai-se um fundo linear no precursor e no grafeno, um fundo linear multiplicado por uma distribuição de Fermi-Dirac nas EDCs do bismuteno e um fundo constante na MDC. A média das varreduras alimenta então o cálculo da polarização. Como a polarização é uma razão entre diferença e soma, a escolha do fundo afeta seu módulo: retirar mais fundo não polarizado aumenta P. As curvas brutas são mostradas, mas não há barras de erro nas polarizações finais."
+    ],
+    "itens": [
+     {
+      "nome": "Amostras",
+      "detalhe": "Grafeno epitaxial sobre 4H-SiC; Bi depositado e intercalado a 450 °C por 30 min; precursor obtido a 950 °C por 10 min."
+     },
+     {
+      "nome": "Conversão em bismuteno",
+      "detalhe": "Intercalação de H a 550 °C por 90 min, em 850 mbar de hidrogênio."
+     },
+     {
+      "nome": "Modelos atômicos",
+      "detalhe": "Precursor: Bi em T4, 1/3 ML. Bismuteno: Bi em T1, favo de mel, 2/3 ML, com um H por centro de hexágono."
+     },
+     {
+      "nome": "DFT",
+      "detalhe": "ABINIT, PBE, pseudopotenciais totalmente relativísticos, SOC, corte de 1088 eV, malhas 8 × 8 × 1 (relaxação) e 12 × 12 × 1 (estado fundamental), sem grafeno."
+     },
+     {
+      "nome": "ARPES integrado em spin",
+      "detalhe": "Analisador DA30-L; mapas a 152 eV (precursor) e 114 eV (bismuteno), polarização p, 20 K."
+     },
+     {
+      "nome": "ARPES resolvido em spin",
+      "detalhe": "Analisador Phoibos 150 com detector VLEED Ferrum; 152 eV (precursor), 39 eV (bismuteno) e 40 eV (grafeno)."
+     },
+     {
+      "nome": "Reconstrução do spin",
+      "detalhe": "Quatro combinações de bobina e rotador, cada uma com duas magnetizações; função de Sherman S = 0,29."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Contextualização",
+    "paragrafos": [
+     "No bismuteno, o ponto de partida experimental é o trabalho de Reis e colaboradores (2017), que o propôs como candidato a isolante QSH de alta temperatura e já mostrava bandas de valência separadas. A teoria anterior, com Hsu e colaboradores (2015), Zhou e colaboradores (2014) e Li e colaboradores (2018), explicou o papel do substrato na seleção dos orbitais e na abertura do gap. O que o artigo acrescenta é a orientação do spin dessas bandas, medida em vários pontos em torno de K e K'.",
+     "Na fase precursora, a comparação principal é com Sohn e colaboradores (2021), que haviam sugerido interpretação parecida para a banda pouco dispersiva: um estado ligado a um orbital híbrido ocupado do Bi. Eles, porém, colocavam o átomo no sítio H3. Os autores afirmam que seus experimentos anteriores, entre eles o de ondas estacionárias de raios X, demonstram sem ambiguidade a ocupação do sítio T4. A novidade é a combinação desse sítio com cobertura de 1/3 ML.",
+     "Essa cobertura <b>corrige uma suposição do próprio grupo</b>, que usava 2/3 ML. Com metade dos átomos, o precursor não pode cobrir toda a superfície de bismuteno ao ser hidrogenado. A camada precisa se contrair, deixando regiões só com grafeno quase livre intercalado por hidrogênio (H/QFG). Os autores apontam concordância com um estudo recente de microscopia de tunelamento de Ngo e colaboradores, que relatou ilhas de bismuteno em uma matriz de H/QFG. O suplemento traz outro indício compatível: no grafeno sobre bismuteno, o cone de Dirac tipo n aparece sobreposto a um sinal mais fraco, tipo p, atribuído ao grafeno apenas com hidrogênio.",
+     "Na discussão do spin, o artigo dialoga com dois conjuntos de trabalhos. O primeiro trata de termos de ordem superior no efeito Rashba (Vajna e colaboradores, sobre Bi/Ag(111); Zhao e colaboradores, sobre separações puramente cúbicas), usados para explicar os desvios da tangente. O segundo trata de efeitos de estado final em materiais com SOC forte (Heinzmann e Dil; Yaji e colaboradores; Kuroda e colaboradores, sobre Bi₂Se₃), usado para interpretar a polarização fora do plano. O artigo não apresenta um modelo próprio em nenhum dos casos: recorre a essa literatura por analogia."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Principais achados",
+    "paragrafos": [
+     "<b>O precursor tem bandas separadas por spin.</b> A DFT com Bi em T4 e 1/3 ML prevê duas bandas, E1 e E2, com separação de no máximo 0,21 eV. A medida comum não as resolve, porque o espectro é largo demais. A medida com spin sim: em um ponto do corte KΓK', a componente P_y é positiva em energias de ligação menores e troca de sinal em energias maiores. As componentes C₊y e C₋y ficam afastadas em cerca de 0,2 eV, em acordo com a teoria. Os mapas de energia constante associados aos máximos de E1 e E2 foram tirados em 1,26 e 1,46 eV.",
+     "<b>A textura do precursor é do tipo Rashba, quase tangencial.</b> No ponto sobre KΓK', o spin aponta na direção perpendicular ao momento e não há P_x mensurável. Em outro ponto, sobre MΓM, surge P_x com inversão de sinal entre E1 e E2, como se espera ao caminhar pelo contorno. O sentido de rotação coincide com o da DFT. Nenhuma polarização fora do plano foi detectada nos dois pontos, o que é coerente com um efeito Rashba simples. A projeção orbital reforça a origem do estado: ele é de caráter p_z do Bi, associado ao orbital híbrido sp³ cheio que aponta para fora da superfície.",
+     "<b>Há uma anomalia não explicada no precursor.</b> No ponto sobre MΓM, a componente P_y é negativa e quase constante, sem distinguir E1 de E2. Para um par de bandas com spins opostos, ela deveria trocar de sinal ou ser nula. Os autores dizem que a origem é desconhecida. Vale notar o efeito disso na figura: a componente entra na construção das setas, que por isso ficam inclinadas em relação à tangente nesse ponto. O acordo “quase tangencial” do precursor, portanto, repousa em dois pontos de momento, um deles com um fundo polarizado sem explicação.",
+     "<b>No bismuteno, a separação e os sinais opostos são nítidos.</b> Após a hidrogenação, as bandas pouco dispersivas somem e surgem duas bandas do tipo Dirac em torno de K, B1 e B2. No corte perpendicular a ΓK, os máximos das componentes de spin correspondem a 0,34 eV (B1) e 0,74 eV (B2), e as polarizações P_x e P_y trocam de sinal entre as duas bandas. Sobre a direção ΓK, só P_y sobrevive, como exige o plano de espelho que contém essa direção e a normal. A escala das polarizações nos gráficos é bem maior que a do precursor, cujo sinal fica dentro de ±0,2.",
+     "<b>A textura do bismuteno não é puramente tangencial.</b> Acima e abaixo de K, as setas ganham uma componente que aponta para K de um lado e para longe de K do outro. A DFT mostra o mesmo padrão. A explicação oferecida são termos cúbicos em k, permitidos pela simetria C3v e mais importantes à medida que se afasta de K. O argumento é de simetria e de semelhança visual: não há ajuste de um Hamiltoniano k·p nem coeficientes. Na nossa leitura da Fig. 4, a inclinação medida parece maior que a das setas calculadas no detalhe da figura. O acordo é bom no padrão e no sentido de rotação, mas não foi quantificado.",
+     "<b>K e K' têm o mesmo sentido de rotação.</b> A MDC ao longo de KMK', em torno de 0,35 eV, atravessa bandas dos dois vales e mostra o mesmo giro. O artigo tem o cuidado de explicar que isso é afetado pela amostra: o bismuteno cresce em terraços S2 e S2* do 4H-SiC, girados em 60° um em relação ao outro, e o feixe ilumina ambos. O sinal medido em K mistura, portanto, K de um domínio e K' do outro, supostamente em partes iguais. Mesmo assim há informação: se K e K' tivessem texturas opostas, a soma se cancelaria. Como há polarização finita, essa possibilidade fica excluída.",
+     "<b>Surge uma polarização fora do plano que a teoria não prevê.</b> Na MDC, P_z tem módulo em torno de 0,5 (leitura nossa do gráfico) e troca de sinal ao longo de KMK'. Nas EDCs do suplemento, P_z também aparece fora da direção ΓK, com o mesmo sinal nas duas bandas e inversão de um lado para o outro de K; sobre ΓK, some. Como a teoria do estado inicial prevê spin apenas no plano, e como o padrão contraria, segundo os autores, a relação S(−k) = −S(k) imposta pela reversão temporal, eles atribuem P_z, como hipótese, à interferência entre canais de fotoemissão.",
+     "<b>O grafeno não adquire spin mensurável.</b> EDCs perto do cone de Dirac do grafeno, nas duas fases e nas três direções de spin, não mostram separação significativa das bandas π. Dentro da sensibilidade do experimento, a camada protetora não herda o SOC do bismuto de forma detectável. O resultado também funciona como controle: o mesmo aparato, em situação sem spin esperado, não produz uma polarização espúria grande."
+    ],
+    "itens": [
+     {
+      "nome": "Separação no precursor",
+      "detalhe": "DFT: até 0,21 eV; experimento: cerca de 0,2 eV entre C₊y e C₋y (Fig. 2)."
+     },
+     {
+      "nome": "Textura no precursor",
+      "detalhe": "Quase tangencial, sem P_z mensurável; P_y constante sem explicação no corte MΓM (Figs. 2 e S2)."
+     },
+     {
+      "nome": "Cobertura do precursor",
+      "detalhe": "1/3 ML em T4, no lugar dos 2/3 ML supostos antes; implica contração da camada ao virar bismuteno."
+     },
+     {
+      "nome": "Bandas do bismuteno",
+      "detalhe": "B1 e B2 com spins opostos no plano; mapas em 0,34 e 0,74 eV (Fig. 4)."
+     },
+     {
+      "nome": "Termos além do linear",
+      "detalhe": "Desvio da tangente fora de ΓK, atribuído por simetria a termos cúbicos (Fig. 4)."
+     },
+     {
+      "nome": "P_z no bismuteno",
+      "detalhe": "Finita e ausente da teoria do estado inicial; atribuída, como hipótese, ao estado final (Figs. 5 e S4)."
+     },
+     {
+      "nome": "Grafeno",
+      "detalhe": "Sem polarização de spin significativa nas bandas π em nenhuma das fases (Fig. S5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusões",
+    "paragrafos": [
+     "O estudo mostra que as bandas de valência das duas fases de bismuto confinadas entre grafeno e SiC são separadas em spin. Na fase precursora, os autores apresentam o resultado como a primeira demonstração, experimental e teórica, dessa separação, com textura do tipo Rashba tangencial. O modelo de 1/3 ML com Bi em T4 reproduz a forma da dispersão, o tamanho da separação e o sentido de giro do spin.",
+     "No bismuteno, a textura no plano prevista pela teoria é confirmada em seu padrão, inclusive nos desvios da tangente, que os autores leem como forte indicação de uma contribuição cúbica. A componente fora do plano é real como sinal medido, mas não é tratada como propriedade do estado inicial.",
+     "A mensagem mais segura é, portanto, sobre SOC e quebra de inversão nas bandas do interior. O trabalho não mede estados de borda nem transporte, e a natureza QSH do bismuteno é tomada da literatura anterior, não demonstrada aqui."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitações e pontos de atenção",
+    "paragrafos": [
+     "<b>A explicação da polarização fora do plano é uma hipótese.</b> Não há cálculo de fotoemissão, nem variação da energia dos fótons ou da polarização da luz nas medidas de spin. Os próprios autores indicam esses testes como trabalho futuro. Eles também supõem que o efeito de estado final atinge só P_z, porque o acordo no plano é bom. Mas um mecanismo capaz de gerar uma componente tão grande poderia, em princípio, alterar também P_x e P_y, e o acordo qualitativo das setas não exclui isso.",
+     "<b>O argumento de reversão temporal merece discussão.</b> O texto afirma que a parte no plano obedece a S(−k) = −S(k) e que P_z não obedece, sem detalhar quais pares de pontos compara. Ocorre que M é um ponto invariante por reversão temporal: pontos simétricos em relação a M são parceiros, a menos de um vetor da rede recíproca. Lida assim, a Fig. 5 mostra o contrário em duas componentes: P_z troca de sinal através de M, enquanto P_y de B1 mantém o sinal. A equivalência por vetor da rede recíproca vale para o estado inicial, não necessariamente para a intensidade de fotoemissão, e há ainda a média entre domínios. É uma observação nossa, não do artigo, e não contradiz a ideia de estado final; sugere que ela talvez alcance também P_y nesse corte.",
+     "<b>A média entre domínios pesa mais do que parece.</b> Para dois domínios relacionados por rotação de 60° e em partes iguais, uma P_z de estado inicial compatível com reversão temporal tenderia a se cancelar na soma, enquanto a parte no plano sobreviveria. Isso reforça a leitura de estado final, mas depende da divisão igual, que os autores supõem com base na largura dos terraços, duas ordens de grandeza menor que o feixe. Também significa que o experimento não acessa a textura de um único domínio, nem distingue K de K' de fato.",
+     "<b>Há pequenas diferenças internas a registrar.</b> O resumo fala em demonstrar o travamento spin-momento esperado e dubletos de Kramers nas duas fases, sem citar a P_z anômala, que o próprio texto diz parecer em conflito com a reversão temporal. Além disso, a MDC mostra P_z sobretudo em B1, com B2 quase não polarizada, enquanto o suplemento afirma que as duas bandas têm a mesma polarização fora do plano; o artigo chama os conjuntos de consistentes, o que vale para a inversão de sinal, mas não para o peso relativo das bandas. As medidas são em direções e energias diferentes, e isso pode explicar a diferença, mas o ponto não é discutido. Na seção IV do suplemento, as letras de alguns painéis da Fig. S4 citadas no texto não coincidem com as da legenda.",
+     "<b>Faltam números de incerteza.</b> As polarizações aparecem sem barras de erro, não se informa a resolução em energia e ângulo das medidas de spin, e “sem polarização mensurável” não vem com limite superior. Isso importa sobretudo no precursor, em que os sinais são pequenos, e no grafeno, em que o resultado é nulo. A textura foi amostrada em poucos pontos: dois no precursor e, no bismuteno, três posições de EDC mais uma MDC.",
+     "<b>A DFT tem limites próprios.</b> O grafeno foi omitido, embora seja parte da assimetria que gera o efeito Rashba, e as bandas do precursor foram deslocadas em 0,3 eV. O PBE costuma subestimar gaps, e o artigo não testa outro funcional nem correções de quasipartícula. A cobertura de 1/3 ML é apoiada pelo acordo com bandas e spin, mas o artigo não mostra, para comparação, a textura calculada com 2/3 ML ou com o sítio H3, nem uma medida direta de cobertura."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "O que isso implica para a área",
+    "paragrafos": [
+     "Para teoria e simulação, o passo seguinte mais útil seria calcular a fotoemissão, e não apenas o estado inicial. Um cálculo de um passo, com elementos de matriz, geometria da luz e energia dos fótons, diria se a interferência produz P_z com o módulo e a simetria vistos, e se deixa P_x e P_y intactos. Comparar apenas o valor esperado do spin de Kohn-Sham com a polarização medida é uma primeira aproximação que este sistema mostra ser insuficiente.",
+     "Outro cálculo ao alcance é incluir o grafeno na célula do precursor. Ele testaria de uma vez a hipótese sobre o deslocamento de 0,3 eV, a contribuição da camada superior para o campo que gera a separação Rashba e a ausência de SOC induzido no próprio grafeno. A célula necessária é maior, mas o problema é bem definido. Um ajuste k·p às bandas DFT do bismuteno também daria coeficientes lineares e cúbicos, transformando em número o que hoje é argumento de simetria.",
+     "Do lado experimental, variar a energia dos fótons e a polarização da luz é o teste direto da hipótese de estado final: uma propriedade do estado inicial não deveria mudar com elas, e uma interferência, sim. Amostras com um único tipo de terraço, ou um feixe menor que os terraços, eliminariam a média entre domínios e permitiriam comparar K e K' de verdade.",
+     "Para quem pensa em dispositivos, fica a imagem de uma interface protegida por grafeno em que hidrogênio alterna entre duas fases, ambas com bandas polarizadas em spin e só uma topológica. O modelo de 1/3 ML acrescenta uma restrição prática: se a conversão produz ilhas de bismuteno separadas por H/QFG, a continuidade da camada e o comprimento das bordas passam a ser variáveis de projeto, e aumentar a densidade inicial de Bi torna-se uma questão relevante de crescimento."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Isolante de spin Hall quântico (QSH)",
+    "def": "Material 2D com gap no interior e canais de borda com spins opostos em sentidos opostos, protegidos por reversão temporal."
+   },
+   {
+    "termo": "Bismuteno",
+    "def": "Monocamada de bismuto em favo de mel; aqui, ligada ao SiC e coberta por grafeno."
+   },
+   {
+    "termo": "Efeito Rashba",
+    "def": "Separação das bandas por spin causada por SOC em um sistema sem simetria de inversão."
+   },
+   {
+    "termo": "Textura de spin",
+    "def": "Mapa da direção do spin ao longo de um contorno de energia constante no espaço recíproco."
+   },
+   {
+    "termo": "ARPES resolvido em spin",
+    "def": "Fotoemissão que mede energia, momento e polarização de spin dos elétrons emitidos."
+   },
+   {
+    "termo": "EDC e MDC",
+    "def": "Curvas de intensidade em função da energia, com momento fixo, e em função do momento, com energia fixa."
+   },
+   {
+    "termo": "Função de Sherman",
+    "def": "Fator que mede a eficiência do detector de spin; converte assimetria medida em polarização."
+   },
+   {
+    "termo": "Efeito de estado final",
+    "def": "Alteração do spin do fotoelétron pelo próprio processo de fotoemissão, por exemplo por interferência entre canais."
+   },
+   {
+    "termo": "Dubleto de Kramers",
+    "def": "Par de estados de mesma energia, em k e −k, com spins opostos, garantido pela reversão temporal."
+   },
+   {
+    "termo": "Intercalação",
+    "def": "Inserção de átomos entre uma camada, como o grafeno, e o substrato."
+   }
+  ],
+  "perguntas": [
+   "O acordo da textura no plano basta para afirmar que o efeito de estado final só atinge P_z? Que medida mostraria o contrário?",
+   "Na Fig. 5, P_z troca de sinal através de M e P_y de B1 não. Quais pares de pontos devem ser comparados para testar a reversão temporal, levando em conta os dois domínios?",
+   "O que o modelo de 1/3 ML explica que o de 2/3 ML não explicaria? Que experimento mediria a cobertura diretamente?",
+   "Que origem poderia ter a P_y negativa e constante do precursor: fundo, desalinhamento, assimetria instrumental ou estado final?",
+   "Omitir o grafeno é aceitável para calcular a separação Rashba, já que ele faz parte da assimetria da interface?",
+   "O que a textura de spin das bandas de valência diz, e o que não diz, sobre a topologia do bismuteno?"
+  ]
+ },
+ "en": {
+  "subtitulo": "Spin-resolved photoemission reveals Rashba-split bands in bismuthene and in its precursor phase, plus an out-of-plane component that still lacks a confirmed explanation.",
+  "em_uma_frase": "Both bismuth phases between graphene and SiC have valence bands with opposite spins and an in-plane texture compatible with DFT, but bismuthene also shows an out-of-plane polarization that the authors attribute, as a hypothesis, to the photoemission process.",
+  "numeros": [
+   {
+    "valor": "≤ 0.21 eV",
+    "rotulo": "spin splitting between the E1 and E2 bands of the precursor phase, calculated with DFT"
+   },
+   {
+    "valor": "≈ 0.2 eV",
+    "rotulo": "splitting measured in the precursor between the opposite spin components"
+   },
+   {
+    "valor": "1/3 ML",
+    "rotulo": "Bi coverage in the revised precursor model (previously assumed to be 2/3 ML, that of bismuthene)"
+   },
+   {
+    "valor": "0.34 and 0.74 eV",
+    "rotulo": "binding energies of the spin component maxima of the B1 and B2 bands of bismuthene"
+   },
+   {
+    "valor": "≈ 0.8 eV",
+    "rotulo": "gap of bismuthene on SiC in earlier experiments, cited as motivation"
+   }
+  ],
+  "secoes": [
+   {
+    "id": "background",
+    "titulo": "Background",
+    "paragrafos": [
+     "A quantum spin Hall (QSH) insulator is a two-dimensional material with an energy gap in its interior and conducting states at its edges, protected by time-reversal symmetry. At those edges, electrons with opposite spins travel in opposite directions, with no need for an external magnetic field. The theoretical proposal by Kane and Mele in 2005 and the observation in HgTe quantum wells in 2007, both cited by the article, started the search for materials whose gap is large enough for the effect to survive at practical temperatures. This is where heavy elements stand out: the stronger the <b>spin-orbit coupling</b> (SOC), the larger the topological gap can be.",
+     "<b>Bismuthene</b> on SiC(0001) is one of the strongest candidates. It is a bismuth monolayer in a honeycomb lattice, analogous to graphene, in which each Bi atom sits directly above a Si atom of the substrate (the T1 site). The article recalls that earlier experiments (Reis and co-workers, 2017) observed a gap of about 0.8 eV in it, a value that suggests the QSH effect might be reached at room temperature. The substrate is not a passive support: the Bi-Si bond moves the p_z orbitals away from the Fermi level and leaves the in-plane p orbitals there, a combination that produces the Dirac-like bands and the large gap.",
+     "A second necessary idea is the <b>Rashba effect</b>. In a crystal with both spatial inversion and time-reversal symmetry, every band is doubly spin degenerate. When inversion is broken, as in a layer trapped between two different media, SOC can separate the two bands in energy at the same momentum k. In the simplest model, linear in k, the spin lies in the plane and perpendicular to the momentum, so that the spin arrows run tangentially to the constant-energy contour and wind in opposite directions in the two bands. This fixed relation between direction of motion and spin direction is <i>spin-momentum locking</i>. Crystal symmetry may also allow higher-order terms, cubic ones in particular, which tilt the arrows away from the tangent.",
+     "The natural technique to see this is angle-resolved photoemission spectroscopy (<b>ARPES</b>): light ejects electrons from the material, and their energy and exit angle reconstruct the bands. The spin-resolved version adds a detector that also measures the spin polarization of the emitted beam. It has an additional advantage: two nearby bands that merge into a single broad peak in the ordinary measurement can be told apart if they carry opposite spins. The essential caution is that one measures the spin of the photoelectron, not directly the spin of the electron inside the solid. The two quantities can differ when photoemission channels interfere, the so-called final state effects."
+    ]
+   },
+   {
+    "id": "problema",
+    "titulo": "The problem and why it matters",
+    "paragrafos": [
+     "Recent work, including the authors' own (Tilgner and co-workers, 2025) and that of Gehrig and co-workers (2025), showed a new route to bismuthene: intercalating bismuth beneath epitaxial graphene grown on SiC. The initial product is not bismuthene but a topologically trivial <b>precursor phase</b>. Hydrogenating the interface converts this phase into bismuthene, and the process is reversible. Graphene stays on top and protects the active layer. The outcome is a system in which one and the same interface can be switched between a trivial phase and a QSH insulator.",
+     "What was missing was the spin. In bismuthene, ARPES measurements without spin resolution already indicated that the valence band splits in two. In the precursor phase not even that was available: previous measurements did not allow any splitting to be observed. In neither case is a spin-integrated measurement enough to claim that the two components carry opposite spins, nor to say how those spins are oriented along the constant-energy contour. That orientation, the <b>spin texture</b>, is precisely the prediction that theory makes and that experiment can challenge.",
+     "There is also an embedded structural question. In earlier work, the authors had assumed that the precursor phase had a bismuth coverage of 2/3 of a monolayer (ML), the same as bismuthene. In that scenario, hydrogenation would merely displace the Bi atoms laterally. The new study adopts 1/3 ML, half the density. The change is not cosmetic: if the precursor contains half the atoms, conversion into bismuthene requires the layer to contract and leave areas without bismuth.",
+     "The article thus tackles three linked questions: are the valence bands of the two phases really split by SOC, with opposite spins? Does the measured texture match the one calculated with density functional theory (DFT)? And is what is measured a property of the initial state, or does it carry the imprint of the photoemission process? The answer is affirmative for the first two, with caveats, and leaves the third partly open in the case of bismuthene."
+    ]
+   },
+   {
+    "id": "importancia",
+    "titulo": "Why it matters for the field",
+    "paragrafos": [
+     "For those who compute electronic structure, spin texture is a more demanding test than band dispersion. Two different structural models may generate similar bands, especially if the energy reference is allowed to shift. It is harder for both to also get the spin direction, the winding sense and the deviations from the tangent right. The comparison made here, point by point in reciprocal space, gives the atomic model of the two phases a support that dispersion alone would not provide.",
+     "For spintronics, the interest lies in having, on the same platform, two phases with spin-polarized bands but distinct topologies. Spin splitting is not exclusive to the topological phase: it also appears in the trivial one. This helps to dispel a common confusion. <b>Spin-momentum locking in the bulk bands</b> follows from SOC and broken inversion; <b>helical edge states</b> follow from topology. The article measures the first phenomenon, not the second.",
+     "There is also a methodological lesson. The out-of-plane spin component measured in bismuthene does not appear in initial state theory. Carelessly treating it as a material property would lead to a wrong conclusion about the Hamiltonian. The case is a warning for any direct comparison between ARPES-measured polarization and DFT spin expectation values in materials with strong SOC, such as dichalcogenides, topological insulators and surface alloys."
+    ]
+   },
+   {
+    "id": "metodologia",
+    "titulo": "Methodology in detail",
+    "paragrafos": [
+     "The work combines sample growth, ARPES with and without spin resolution, and DFT. The samples start from pieces of 4H-SiC, on which epitaxial graphene is grown by polymer-assisted sublimation. Bismuth is deposited from a Knudsen cell operated at 550 °C for 120 min and then intercalated beneath the graphene by annealing at 450 °C for 30 min in ultra-high vacuum. An additional anneal at 950 °C for 10 min produces the precursor phase. Temperatures were measured with a pyrometer assuming an emissivity of 0.9, so their absolute values depend on that assumption.",
+     "Conversion into bismuthene is achieved by hydrogen intercalation: 550 °C for 90 min in an ultra-pure hydrogen atmosphere at 850 mbar, with a gas flow of 0.9 slm. The samples travelled to the synchrotron in an ultra-high-vacuum transport system and, before the measurements, were degassed on site, at 200 °C for bismuthene and 400 °C for the precursor. All measurements were made at 20 K at the Bloch beamline of MAX IV, in Sweden.",
+     "The <b>structural models</b> are distinct. In the precursor, Bi atoms occupy the T4 hollow sites of SiC with a coverage of 1/3 ML. In bismuthene, they occupy the T1 sites, above the Si atoms, in a honeycomb lattice with 2/3 ML; the Si atom left at the center of each hexagon is saturated by hydrogen. Both phases share the same surface cell, (√3 × √3)R30° relative to the substrate, which allows them to be described with the same Brillouin zone. The article reserves the index “Gr” for the high-symmetry points of graphene; points without an index belong to the Bi lattice.",
+     "The <b>DFT calculations</b> used the ABINIT code with the PBE functional, fully relativistic norm-conserving pseudopotentials, and SOC in all calculations. The plane-wave cutoff energy was 1088 eV. Relaxations used an 8 × 8 × 1 k-mesh until residual forces were below 5 × 10⁻⁶ eV/Å, and the ground state was then obtained with a 12 × 12 × 1 mesh. The bottom, carbon-terminated face of the SiC was passivated with hydrogen, and a 15 Å vacuum region separates periodic images. Spin textures were extracted with PyProcar.",
+     "One simplification deserves emphasis: <b>graphene is not included in the calculation</b>, because of computational cost. This has a direct consequence for the comparison. The supplementary material states that the calculated precursor bands were offset by 0.3 eV to match the measured dispersion in Fig. 1(a). The authors hypothesize that the offset comes from the missing graphene, which would change the chemical potential at the surface. This is a reasonable hypothesis, but it is not tested in the article. The main text says the bands reproduce the dispersion well without mentioning this adjustment, which appears only in the supplement.",
+     "The spin-integrated measurements were made at an endstation with a DA30-L analyzer. The photon energy was scanned from 20 to 200 eV to choose conditions that enhance the bismuth states. The maps used 152 eV for the precursor and 114 eV for bismuthene. The spin-resolved measurements, in turn, used 152 eV for the precursor and 39 eV for bismuthene, always with p-polarized light. The fact that a single photon energy and a single light polarization per phase were used in the spin measurements will be decisive in the discussion of final state effects.",
+     "The <b>spin detector</b> is of the VLEED type: electrons are reflected from a thin, oxidized and magnetized iron film, and the reflectivity depends on the spin orientation relative to the magnetization. The magnetization is reversed, the intensities I₊ and I₋ are measured, and the asymmetry A = (I₊ − I₋)/(I₊ + I₋) is calculated. Dividing by S = 0.29, the Sherman function, converts asymmetry into polarization: S is the asymmetry one would measure for a fully polarized beam. An uncertainty in S would change the scale of all polarizations, but not their signs.",
+     "To obtain the three spin components, two coil pairs that magnetize the target along orthogonal directions (C1 and C2) are combined with a magnetic rotator that turns the spin one way or the other (R+ and R−). The sum and difference of the asymmetries measured with C2 give the in-plane components; measurements with C1 give the out-of-plane component, with a geometrical correction for the 15° angle between the beam and the target normal. Finally, a rotation takes the vector from the detector frame to the sample frame when the sample is rotated. The electrostatic deflector, which selects momentum without moving the sample, does not require this correction.",
+     "With the polarization P_i and the total intensity I_tot, the separation into components is C±i = (I_tot/2)(1 ± P_i). These curves underlie the figures: if the maxima of C₊ and C₋ appear at different energies, there are two states with opposite spins. The energy distribution curves (EDCs) were extracted with an angular width of 1°. For bismuthene a momentum distribution curve (MDC) was also measured, in a 30 meV window, along KMK'.",
+     "The <b>background treatment</b> is described in the supplement, and this is a strong point in terms of transparency. Each curve results from eight configurations (two coil pairs, two rotator states, two magnetizations), with several scans each. A linear background is subtracted for the precursor and for graphene, a linear background multiplied by a Fermi-Dirac distribution for the bismuthene EDCs, and a constant background for the MDC. The averaged scans then feed the polarization calculation. Since polarization is a ratio of a difference to a sum, the choice of background affects its magnitude: removing more unpolarized background increases P. The raw curves are shown, but there are no error bars on the final polarizations."
+    ],
+    "itens": [
+     {
+      "nome": "Samples",
+      "detalhe": "Epitaxial graphene on 4H-SiC; Bi deposited and intercalated at 450 °C for 30 min; precursor obtained at 950 °C for 10 min."
+     },
+     {
+      "nome": "Conversion into bismuthene",
+      "detalhe": "H intercalation at 550 °C for 90 min, in 850 mbar of hydrogen."
+     },
+     {
+      "nome": "Atomic models",
+      "detalhe": "Precursor: Bi at T4, 1/3 ML. Bismuthene: Bi at T1, honeycomb, 2/3 ML, with one H per hexagon center."
+     },
+     {
+      "nome": "DFT",
+      "detalhe": "ABINIT, PBE, fully relativistic pseudopotentials, SOC, 1088 eV cutoff, 8 × 8 × 1 (relaxation) and 12 × 12 × 1 (ground state) meshes, no graphene."
+     },
+     {
+      "nome": "Spin-integrated ARPES",
+      "detalhe": "DA30-L analyzer; maps at 152 eV (precursor) and 114 eV (bismuthene), p-polarization, 20 K."
+     },
+     {
+      "nome": "Spin-resolved ARPES",
+      "detalhe": "Phoibos 150 analyzer with a Ferrum VLEED detector; 152 eV (precursor), 39 eV (bismuthene) and 40 eV (graphene)."
+     },
+     {
+      "nome": "Spin reconstruction",
+      "detalhe": "Four coil and rotator combinations, each with two magnetizations; Sherman function S = 0.29."
+     }
+    ]
+   },
+   {
+    "id": "contexto",
+    "titulo": "Context",
+    "paragrafos": [
+     "For bismuthene, the experimental starting point is the work of Reis and co-workers (2017), who proposed it as a candidate high-temperature QSH insulator and already showed split valence bands. Earlier theory, by Hsu and co-workers (2015), Zhou and co-workers (2014) and Li and co-workers (2018), explained the role of the substrate in selecting the orbitals and opening the gap. What the article adds is the spin orientation of these bands, measured at several points around K and K'.",
+     "For the precursor phase, the main comparison is with Sohn and co-workers (2021), who had suggested a similar interpretation for the weakly dispersive band: a state linked to an occupied Bi hybrid orbital. They, however, placed the atom at the H3 site. The authors state that their earlier experiments, including x-ray standing wave work, unambiguously demonstrate occupation of the T4 site. The novelty is the combination of this site with a coverage of 1/3 ML.",
+     "This coverage <b>corrects an assumption made by the group itself</b>, which had used 2/3 ML. With half the atoms, the precursor cannot cover the entire surface with bismuthene upon hydrogenation. The layer has to contract, leaving regions with only hydrogen-intercalated quasi-freestanding graphene (H/QFG). The authors point to agreement with a recent scanning tunneling microscopy study by Ngo and co-workers, which reported bismuthene islands in an H/QFG matrix. The supplement contains another compatible hint: in graphene on bismuthene, the n-type Dirac cone appears superimposed on a weaker p-type signal, attributed to graphene with hydrogen only.",
+     "In discussing the spin, the article converses with two bodies of work. The first deals with higher-order terms in the Rashba effect (Vajna and co-workers, on Bi/Ag(111); Zhao and co-workers, on purely cubic splittings), used to explain the deviations from the tangent. The second deals with final state effects in materials with strong SOC (Heinzmann and Dil; Yaji and co-workers; Kuroda and co-workers, on Bi₂Se₃), used to interpret the out-of-plane polarization. The article does not present a model of its own in either case: it draws on this literature by analogy."
+    ]
+   },
+   {
+    "id": "achados",
+    "titulo": "Main findings",
+    "paragrafos": [
+     "<b>The precursor has spin-split bands.</b> DFT with Bi at T4 and 1/3 ML predicts two bands, E1 and E2, with a splitting of at most 0.21 eV. The ordinary measurement does not resolve them, because the spectrum is too broad. The spin measurement does: at a point on the KΓK' cut, the P_y component is positive at lower binding energies and changes sign at higher ones. The C₊y and C₋y components are separated by about 0.2 eV, in agreement with theory. The constant-energy maps associated with the E1 and E2 maxima were taken at 1.26 and 1.46 eV.",
+     "<b>The precursor texture is Rashba-like, almost tangential.</b> At the point on KΓK', the spin points perpendicular to the momentum and there is no measurable P_x. At another point, on MΓM, a P_x component emerges with a sign reversal between E1 and E2, as expected when moving along the contour. The winding sense matches DFT. No out-of-plane polarization was detected at either point, which is consistent with a simple Rashba effect. The orbital projection reinforces the origin of the state: it has Bi p_z character, associated with the filled sp³ hybrid orbital pointing out of the surface.",
+     "<b>There is an unexplained anomaly in the precursor.</b> At the point on MΓM, the P_y component is negative and nearly constant, without distinguishing E1 from E2. For a pair of bands with opposite spins, it should change sign or vanish. The authors say its origin is unclear. Its effect on the figure is worth noting: the component enters the construction of the arrows, which are therefore tilted relative to the tangent at that point. The “almost tangential” agreement for the precursor thus rests on two momentum points, one of them with an unexplained polarized background.",
+     "<b>In bismuthene, the splitting and the opposite signs are clear.</b> After hydrogenation, the weakly dispersive bands vanish and two Dirac-like bands, B1 and B2, emerge around K. In the cut perpendicular to ΓK, the maxima of the spin components correspond to 0.34 eV (B1) and 0.74 eV (B2), and the polarizations P_x and P_y change sign between the two bands. Along the ΓK direction only P_y survives, as required by the mirror plane that contains this direction and the normal. The polarization scale in the plots is much larger than for the precursor, whose signal stays within ±0.2.",
+     "<b>The bismuthene texture is not purely tangential.</b> Above and below K, the arrows acquire a component that points toward K on one side and away from K on the other. DFT shows the same pattern. The explanation offered is cubic terms in k, allowed by C3v symmetry and more important farther from K. The argument is one of symmetry and visual resemblance: there is no fit of a k·p Hamiltonian and there are no coefficients. In our reading of Fig. 4, the measured tilt looks larger than that of the calculated arrows in the figure inset. The agreement is good in pattern and winding sense, but it was not quantified.",
+     "<b>K and K' have the same winding sense.</b> The MDC along KMK', around 0.35 eV, crosses bands of the two valleys and shows the same winding. The article carefully explains that this is affected by the sample: bismuthene grows on S2 and S2* terraces of 4H-SiC, rotated by 60° with respect to each other, and the beam illuminates both. The signal measured at K therefore mixes K from one domain with K' from the other, supposedly in equal parts. There is still information in it: if K and K' had opposite textures, the sum would cancel. Since there is finite polarization, that possibility is excluded.",
+     "<b>An out-of-plane polarization that theory does not predict appears.</b> In the MDC, P_z has a magnitude of about 0.5 (our reading of the plot) and changes sign along KMK'. In the EDCs of the supplement, P_z also appears away from the ΓK direction, with the same sign in both bands and a reversal from one side of K to the other; along ΓK, it vanishes. Since initial state theory predicts in-plane spin only, and since the pattern contradicts, according to the authors, the relation S(−k) = −S(k) imposed by time reversal, they attribute P_z, as a hypothesis, to interference between photoemission channels.",
+     "<b>Graphene does not acquire a measurable spin polarization.</b> EDCs near the graphene Dirac cone, in both phases and for all three spin directions, show no significant splitting of the π bands. Within the sensitivity of the experiment, the protective layer does not detectably inherit bismuth's SOC. The result also works as a control: the same apparatus, in a situation where no spin is expected, does not produce a large spurious polarization."
+    ],
+    "itens": [
+     {
+      "nome": "Splitting in the precursor",
+      "detalhe": "DFT: up to 0.21 eV; experiment: about 0.2 eV between C₊y and C₋y (Fig. 2)."
+     },
+     {
+      "nome": "Texture in the precursor",
+      "detalhe": "Almost tangential, with no measurable P_z; unexplained constant P_y in the MΓM cut (Figs. 2 and S2)."
+     },
+     {
+      "nome": "Precursor coverage",
+      "detalhe": "1/3 ML at T4, instead of the 2/3 ML assumed before; implies contraction of the layer on becoming bismuthene."
+     },
+     {
+      "nome": "Bismuthene bands",
+      "detalhe": "B1 and B2 with opposite in-plane spins; maps at 0.34 and 0.74 eV (Fig. 4)."
+     },
+     {
+      "nome": "Terms beyond linear",
+      "detalhe": "Deviation from the tangent away from ΓK, attributed by symmetry to cubic terms (Fig. 4)."
+     },
+     {
+      "nome": "P_z in bismuthene",
+      "detalhe": "Finite and absent from initial state theory; attributed, as a hypothesis, to the final state (Figs. 5 and S4)."
+     },
+     {
+      "nome": "Graphene",
+      "detalhe": "No significant spin polarization of the π bands in either phase (Fig. S5)."
+     }
+    ]
+   },
+   {
+    "id": "conclusoes",
+    "titulo": "Conclusions",
+    "paragrafos": [
+     "The study shows that the valence bands of the two bismuth phases confined between graphene and SiC are spin split. For the precursor phase, the authors present the result as the first demonstration, experimental and theoretical, of this splitting, with a tangential Rashba-type texture. The model of 1/3 ML with Bi at T4 reproduces the shape of the dispersion, the size of the splitting and the spin winding sense.",
+     "In bismuthene, the in-plane texture predicted by theory is confirmed in its pattern, including the deviations from the tangent, which the authors read as a strong indication of a cubic contribution. The out-of-plane component is real as a measured signal, but it is not treated as an initial state property.",
+     "The safest message is therefore about SOC and broken inversion in the bulk bands. The work measures neither edge states nor transport, and the QSH nature of bismuthene is taken from earlier literature, not demonstrated here."
+    ]
+   },
+   {
+    "id": "limites",
+    "titulo": "Limitations and caveats",
+    "paragrafos": [
+     "<b>The explanation of the out-of-plane polarization is a hypothesis.</b> There is no photoemission calculation, nor any variation of photon energy or light polarization in the spin measurements. The authors themselves indicate these tests as future work. They also assume that the final state effect touches only P_z, because the in-plane agreement is good. But a mechanism able to generate such a large component could, in principle, also change P_x and P_y, and the qualitative agreement of the arrows does not rule this out.",
+     "<b>The time-reversal argument deserves discussion.</b> The text states that the in-plane part obeys S(−k) = −S(k) and that P_z does not, without detailing which pairs of points are compared. Now, M is a time-reversal-invariant point: points symmetric about M are partners, up to a reciprocal lattice vector. Read this way, Fig. 5 shows the opposite in two components: P_z changes sign across M, while P_y of B1 keeps its sign. Equivalence by a reciprocal lattice vector holds for the initial state, not necessarily for the photoemission intensity, and there is also the domain averaging. This is our observation, not the article's, and it does not contradict the final state idea; it suggests that the idea may also reach P_y in this cut.",
+     "<b>Domain averaging matters more than it seems.</b> For two domains related by a 60° rotation and in equal parts, an initial state P_z compatible with time reversal would tend to cancel in the sum, whereas the in-plane part would survive. This strengthens the final state reading, but it depends on the equal split, which the authors assume on the basis of the terrace width, two orders of magnitude smaller than the beam spot. It also means that the experiment does not access the texture of a single domain, nor does it truly distinguish K from K'.",
+     "<b>There are small internal differences to record.</b> The abstract speaks of demonstrating the expected spin-momentum locking and Kramers doublets in both phases, without mentioning the anomalous P_z, which the text itself says appears at odds with time reversal. In addition, the MDC shows P_z mostly in B1, with B2 nearly unpolarized, whereas the supplement states that both bands have the same out-of-plane polarization; the article calls the data sets consistent, which holds for the sign reversal but not for the relative weight of the bands. The measurements are along different directions and at different energies, which may explain the difference, but the point is not discussed. In section IV of the supplement, the letters of some Fig. S4 panels cited in the text do not match those in the caption.",
+     "<b>Uncertainty figures are missing.</b> Polarizations appear without error bars, the energy and angular resolution of the spin measurements is not reported, and “no measurable polarization” comes without an upper bound. This matters most for the precursor, where signals are small, and for graphene, where the result is null. The texture was sampled at few points: two in the precursor and, in bismuthene, three EDC positions plus one MDC.",
+     "<b>DFT has limits of its own.</b> Graphene was omitted, although it is part of the asymmetry that generates the Rashba effect, and the precursor bands were offset by 0.3 eV. PBE usually underestimates gaps, and the article tests neither another functional nor quasiparticle corrections. The 1/3 ML coverage is supported by the agreement with bands and spin, but the article does not show, for comparison, the texture calculated with 2/3 ML or with the H3 site, nor a direct coverage measurement."
+    ]
+   },
+   {
+    "id": "implicacoes",
+    "titulo": "Implications for the field",
+    "paragrafos": [
+     "For theory and simulation, the most useful next step would be to calculate the photoemission, not just the initial state. A one-step calculation, with matrix elements, light geometry and photon energy, would tell whether interference produces a P_z with the observed magnitude and symmetry, and whether it leaves P_x and P_y intact. Comparing only the Kohn-Sham spin expectation value with the measured polarization is a first approximation that this system shows to be insufficient.",
+     "Another calculation within reach is to include graphene in the precursor cell. It would test at once the hypothesis about the 0.3 eV offset, the contribution of the top layer to the field that generates the Rashba splitting, and the absence of induced SOC in graphene itself. The required cell is larger, but the problem is well defined. A k·p fit to the bismuthene DFT bands would also give linear and cubic coefficients, turning into a number what is now a symmetry argument.",
+     "On the experimental side, varying the photon energy and the light polarization is the direct test of the final state hypothesis: an initial state property should not change with them, whereas an interference should. Samples with a single type of terrace, or a beam smaller than the terraces, would remove the domain averaging and allow a genuine comparison between K and K'.",
+     "For those thinking about devices, the picture that remains is that of a graphene-protected interface in which hydrogen switches between two phases, both with spin-polarized bands and only one topological. The 1/3 ML model adds a practical constraint: if conversion produces bismuthene islands separated by H/QFG, the continuity of the layer and the length of the edges become design variables, and increasing the initial Bi density becomes a relevant growth question."
+    ]
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Quantum spin Hall (QSH) insulator",
+    "def": "2D material with a bulk gap and edge channels carrying opposite spins in opposite directions, protected by time reversal."
+   },
+   {
+    "termo": "Bismuthene",
+    "def": "Honeycomb bismuth monolayer; here, bonded to SiC and covered by graphene."
+   },
+   {
+    "termo": "Rashba effect",
+    "def": "Spin splitting of the bands caused by SOC in a system lacking inversion symmetry."
+   },
+   {
+    "termo": "Spin texture",
+    "def": "Map of the spin direction along a constant-energy contour in reciprocal space."
+   },
+   {
+    "termo": "Spin-resolved ARPES",
+    "def": "Photoemission that measures the energy, momentum and spin polarization of the emitted electrons."
+   },
+   {
+    "termo": "EDC and MDC",
+    "def": "Intensity curves as a function of energy at fixed momentum, and as a function of momentum at fixed energy."
+   },
+   {
+    "termo": "Sherman function",
+    "def": "Factor that measures the efficiency of the spin detector; converts measured asymmetry into polarization."
+   },
+   {
+    "termo": "Final state effect",
+    "def": "Change of the photoelectron spin by the photoemission process itself, for example through interference between channels."
+   },
+   {
+    "termo": "Kramers doublet",
+    "def": "Pair of states with the same energy, at k and −k, with opposite spins, guaranteed by time reversal."
+   },
+   {
+    "termo": "Intercalation",
+    "def": "Insertion of atoms between a layer, such as graphene, and the substrate."
+   }
+  ],
+  "perguntas": [
+   "Is the agreement of the in-plane texture enough to claim that the final state effect touches only P_z? What measurement would show otherwise?",
+   "In Fig. 5, P_z changes sign across M and P_y of B1 does not. Which pairs of points should be compared to test time reversal, taking the two domains into account?",
+   "What does the 1/3 ML model explain that the 2/3 ML model would not? What experiment would measure the coverage directly?",
+   "What could be the origin of the constant negative P_y in the precursor: background, misalignment, instrumental asymmetry or final state?",
+   "Is omitting graphene acceptable for calculating the Rashba splitting, given that it is part of the interface asymmetry?",
+   "What does the spin texture of the valence bands say, and not say, about the topology of bismuthene?"
+  ]
+ }
+}

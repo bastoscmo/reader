@@ -1,78 +1,81 @@
 {
- "semana": "2026-12-21",
- "gerado": "2026-12-21",
+ "semana": "2026-12-28",
+ "gerado": "2026-12-28",
  "titulo": {
-  "pt": "Catálise no feed, éxcitons na seleção",
-  "en": "Catalysis in the feed, excitons in the picks"
+  "pt": "O 2D ganha espaço, junto com a catálise",
+  "en": "2D gains ground, together with catalysis"
  },
  "resumo": {
-  "pt": "Catálise e energia chegou a quase metade do feed da semana, ainda puxada por perovskitas e células solares. A seleção foi para outro lado: 13 dos 20 escolhidos tocam óptica e éxcitons, e métodos DFT ganharam espaço no feed.",
-  "en": "Catalysis and energy reached almost half of this week's feed, still driven by perovskites and solar cells. The picks went another way: 13 of the 20 touch optics and excitons, and DFT methods gained ground in the feed."
+  "pt": "Materiais 2D subiram de 33% para 37% do feed, e o par 2D com catálise foi o que mais cresceu. Na seleção, éxcitons seguem na frente, com temperatura, desordem e defeitos no centro das perguntas.",
+  "en": "2D materials rose from 33% to 37% of the feed, and the pairing of 2D with catalysis grew the most. In the picks, excitons still lead, with temperature, disorder and defects at the centre of the questions."
  },
  "leituras": [
   {
    "titulo": {
-    "pt": "Quase metade é catálise e energia",
-    "en": "Almost half is catalysis and energy"
+    "pt": "2D e catálise andam juntos",
+    "en": "2D and catalysis move together"
    },
    "texto": {
-    "pt": "Catálise e energia aparece em 47% dos 570 artigos da semana, contra 40% na anterior. “Perovskite”, “solar” e “cells” seguem no topo das palavras dos títulos, e “oxygen” e “photocatalytic” entraram na lista.",
-    "en": "Catalysis and energy appears in 47% of the week's 570 papers, versus 40% the week before. “Perovskite”, “solar” and “cells” remain the top title words, and “oxygen” and “photocatalytic” joined the list."
+    "pt": "O par 2D com catálise e energia passou de 38 para 60 artigos na semana e virou o segundo mais comum, atrás só de catálise com óptica (65). Heteroestruturas e MXenes para fotocatálise, eletrocatálise e baterias explicam boa parte.",
+    "en": "The pairing of 2D with catalysis and energy went from 38 to 60 papers this week and became the second most common, behind only catalysis with optics (65). Heterostructures and MXenes for photocatalysis, electrocatalysis and batteries explain much of it."
    }
   },
   {
    "titulo": {
-    "pt": "Éxcitons dominam a seleção",
-    "en": "Excitons dominate the picks"
+    "pt": "Superfícies e sensores em queda",
+    "en": "Surfaces and sensing decline"
    },
    "texto": {
-    "pt": "No feed, óptica e éxcitons caiu de 42% para 35%. Na seleção foi o contrário: 13 dos 20 escolhidos, contra 7 na semana passada. Blindagem em 2D, éxcitons intercamada, condensados e polaritons formaram um bloco coerente.",
-    "en": "In the feed, optics and excitons fell from 42% to 35%. Among the picks it went the other way: 13 of 20, versus 7 last week. 2D screening, interlayer excitons, condensates and polaritons formed a coherent block."
+    "pt": "O tema caiu de 19% para 16% e agora 13% do feed em três semanas. Na seleção, só um artigo leva essa etiqueta, o sensor de NO2, embora a adsorção apareça também nos trabalhos de catálise.",
+    "en": "The theme fell from 19% to 16% and now 13% of the feed over three weeks. In the picks only one paper carries this tag, the NO2 sensor, although adsorption also appears in the catalysis papers."
    }
   },
   {
    "titulo": {
-    "pt": "Métodos DFT em alta",
-    "en": "DFT methods on the rise"
+    "pt": "Aprendizado de máquina pesa mais na seleção",
+    "en": "Machine learning weighs more in the picks"
    },
    "texto": {
-    "pt": "Métodos DFT passaram de 17% para 23% do feed, e o par 2D + métodos DFT é o terceiro mais comum. O par mais frequente continua sendo catálise com óptica, sinal de fotocatálise e células solares.",
-    "en": "DFT methods went from 17% to 23% of the feed, and 2D + DFT methods is the third most common pair. The most frequent pair is still catalysis with optics, a sign of photocatalysis and solar cells."
+    "pt": "No feed, ML e IA ficou estável em 20%. Na seleção são 7 de 20 artigos, porque o ML aparece como ferramenta dentro de trabalhos de éxcitons, ondas de carga e catálise. “Learning” foi a segunda palavra mais comum nos títulos, atrás de “perovskite”.",
+    "en": "In the feed, ML and AI held steady at 20%. In the picks it is 7 of 20 papers, because ML appears as a tool inside work on excitons, charge density waves and catalysis. “Learning” was the second most common title word, behind “perovskite”."
    }
   }
  ],
  "rumo": [
   {
    "sinal": "forte",
+   "arte": "rede",
    "titulo": {
-    "pt": "Geometria quântica no cálculo de éxcitons",
-    "en": "Quantum geometry in exciton calculations"
+    "pt": "Adaptar em vez de treinar",
+    "en": "Adapt instead of train"
    },
    "texto": {
-    "pt": "A métrica quântica entrou na blindagem de Keldysh, e o empilhamento já é variável de projeto em bicamadas. A tendência é que modelos de éxcitons em 2D passem a carregar a geometria das bandas, não só energias e massas.",
-    "en": "The quantum metric entered Keldysh screening, and stacking is already a design variable in bilayers. 2D exciton models are likely to start carrying band geometry, not just energies and masses."
+    "pt": "Potencial universal usado direto no TaS2, ajuste com 23 estruturas em óxidos e adaptador para campo e carga: três artigos da seleção partem de um modelo pronto. Tudo indica que a habilidade valiosa passa a ser validar e adaptar, não construir do zero.",
+    "en": "A universal potential used directly in TaS2, tuning with 23 structures for oxides, and an adapter for field and charge: three of the picks start from a ready-made model. The valuable skill seems to be shifting to validating and adapting rather than building from scratch."
    }
   },
   {
    "sinal": "medio",
+   "arte": "espectro",
    "titulo": {
-    "pt": "Validação de potenciais universais",
-    "en": "Validating universal potentials"
+    "pt": "Éxcitons com temperatura e desordem",
+    "en": "Excitons with temperature and disorder"
    },
    "texto": {
-    "pt": "Pela segunda semana, o tema do ML é confiança: potenciais universais acertam energias de superfície mas erram fases, e modelos de perovskita perdem precisão quando o teste é honesto. Deve crescer a oferta de benchmarks fora do volume.",
-    "en": "For a second week, the ML theme is trust: universal potentials get surface energies right but phases wrong, and perovskite models lose accuracy under honest testing. Expect more benchmarks beyond bulk."
+    "pt": "Perovskitas, isolantes polares e CrSBr mostram, por caminhos diferentes, que o éxciton ideal a zero kelvin não explica a medida. Espera-se mais GW-BSE sobre estruturas de dinâmica molecular, com a comparação entre gap óptico e fundamental revista.",
+    "en": "Perovskites, polar insulators and CrSBr show in different ways that the ideal zero-kelvin exciton does not explain the measurement. More GW-BSE on molecular dynamics structures is likely, with a fresh look at how optical and fundamental gaps compare."
    }
   },
   {
    "sinal": "fraco",
+   "arte": "ions",
    "titulo": {
-    "pt": "Catalisadores medidos em operação",
-    "en": "Catalysts measured in operation"
+    "pt": "Tempo como variável da catálise",
+    "en": "Time as a catalysis variable"
    },
    "texto": {
-    "pt": "LaNiO3 operando, átomos isolados que migram com o gás e perovskitas sob luz no STM sugerem uma mudança do retrato estático para o material funcionando. Ainda são poucos artigos, mas é um caminho natural para o cálculo acompanhar.",
-    "en": "Operando LaNiO3, single atoms that migrate with gas, and perovskites under light in the STM suggest a shift from the static snapshot to the working material. Still few papers, but a natural path for calculations to follow."
+    "pt": "Pulsos que sincronizam intermediários na ureia e elétrons presos em 17 fs no TiO2 põem o relógio no centro da reação. São só dois artigos em escalas muito distantes, mas apontam para modelos que incluam cinética e transporte, não só energias.",
+    "en": "Pulses that synchronize intermediates in urea synthesis and electrons trapped within 17 fs in TiO2 put the clock at the centre of the reaction. These are only two papers at very different scales, but they point to models that include kinetics and transport, not just energies."
    }
   }
  ]
