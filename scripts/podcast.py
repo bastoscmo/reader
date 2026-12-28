@@ -31,12 +31,6 @@ def roteiros():
     return sorted((f for f in PD.glob("*.json") if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f.name)), reverse=True)
 
 
-def assinatura(d):
-    txt = json.dumps([[b.get("titulo"), [[f["q"], f["t"]] for f in b["falas"]]] for b in d["blocos"]], ensure_ascii=False)
-    txt += (ROOT / "scripts" / "pronuncia.yml").read_text(encoding="utf-8") + str(d.get("velocidade", 1.0))
-    return hashlib.sha1(txt.encode()).hexdigest()[:12]
-
-
 def pronuncia():
     import yaml
     regras = yaml.safe_load((ROOT / "scripts" / "pronuncia.yml").read_text(encoding="utf-8")) or {}
@@ -48,6 +42,14 @@ def para_fala(t, regras):
     for rx, v in regras:
         t = rx.sub(v, t)
     return t
+
+
+def assinatura(d):
+    """Muda só quando muda o que este episódio fala (texto já com a pronúncia aplicada), a voz ou a velocidade."""
+    regras = pronuncia()
+    txt = json.dumps([[[f["q"], para_fala(f["t"], regras)] for f in b["falas"]] for b in d["blocos"]], ensure_ascii=False)
+    txt += json.dumps({k: v["voz"] for k, v in d["apresentadores"].items()}, sort_keys=True) + str(d.get("velocidade", 1.0))
+    return hashlib.sha1(txt.encode()).hexdigest()[:12]
 
 
 def sintetiza(d, mp3):
