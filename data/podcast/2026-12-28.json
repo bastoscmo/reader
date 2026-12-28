@@ -22,61 +22,76 @@
    "falas": [
     {
      "q": "A",
-     "t": "Olá, bem-vindos ao podcast do Journal club. Eu sou o Alex."
+     "t": "Olá, bem-vindos ao podcast do Journal club. Eu sou o Alex.",
+     "ini": 0.0
     },
     {
      "q": "D",
-     "t": "E eu sou a Dora. Este é o episódio três, da semana que vai de vinte e oito de dezembro a primeiro de janeiro."
+     "t": "E eu sou a Dora. Este é o episódio três, da semana que vai de vinte e oito de dezembro a primeiro de janeiro.",
+     "ini": 4.12
     },
     {
      "q": "A",
-     "t": "Semana de virada de ano, bom momento para ficar parado. E, pelo que eu vi do roteiro, os elétrons concordam."
+     "t": "Semana de virada de ano, bom momento para ficar parado. E, pelo que eu vi do roteiro, os elétrons concordam.",
+     "ini": 10.75
     },
     {
      "q": "D",
-     "t": "Concordam mesmo. O fio desta semana é a localização. Quem fica preso, onde, por quanto tempo e por quê."
+     "t": "Concordam mesmo. O fio desta semana é a localização. Quem fica preso, onde, por quanto tempo e por quê.",
+     "ini": 17.53
     },
     {
      "q": "A",
-     "t": "Me dá um exemplo antes de começar."
+     "t": "Me dá um exemplo antes de começar.",
+     "ini": 24.08
     },
     {
      "q": "D",
-     "t": "Um elétron que a luz liberta num cristal e que, em dezessete femtossegundos, já está preso de novo, embaixo da superfície, longe de onde a gente queria que ele estivesse."
+     "t": "Um elétron que a luz liberta num cristal e que, em dezessete femtossegundos, já está preso de novo, embaixo da superfície, longe de onde a gente queria que ele estivesse.",
+     "ini": 26.8
     },
     {
      "q": "A",
-     "t": "Dezessete femtossegundos de liberdade. Já é quase um título de filme."
+     "t": "Dezessete femtossegundos de liberdade. Já é quase um título de filme.",
+     "ini": 36.85
     },
     {
      "q": "D",
-     "t": "Virou título de matéria na nossa revista. O roteiro de hoje tem cinco paradas. Primeiro, um atalho para descobrir quais materiais bidimensionais brilham mais."
+     "t": "Virou título de matéria na nossa revista. O roteiro de hoje tem cinco paradas. Primeiro, um atalho para descobrir quais materiais bidimensionais brilham mais.",
+     "ini": 41.8
     },
     {
      "q": "A",
-     "t": "Depois, esse elétron que se prende no dióxido de titânio, o fotocatalisador mais famoso que existe."
+     "t": "Depois, esse elétron que se prende no dióxido de titânio, o fotocatalisador mais famoso que existe.",
+     "ini": 51.53
     },
     {
      "q": "D",
-     "t": "Em terceiro, uma camada de bismuto que muda de identidade e vira um isolante topológico."
+     "t": "Em terceiro, uma camada de bismuto que muda de identidade e vira um isolante topológico.",
+     "ini": 58.08
     },
     {
      "q": "A",
-     "t": "Em quarto, estrelas de Davi que se formam num material bidimensional, mas que não conseguem se alinhar."
+     "t": "Em quarto, estrelas de Davi que se formam num material bidimensional, mas que não conseguem se alinhar.",
+     "ini": 63.83
     },
     {
      "q": "D",
-     "t": "E, para fechar, um reator eletroquímico que faz ureia marcando hora para as moléculas se encontrarem."
+     "t": "E, para fechar, um reator eletroquímico que faz ureia marcando hora para as moléculas se encontrarem.",
+     "ini": 70.12
     },
     {
      "q": "A",
-     "t": "Aviso de sempre: o roteiro e as vozes são gerados com inteligência artificial, a partir dos resumos e, quando estava aberto, do texto completo dos artigos. Hoje quatro dos cinco têm texto completo. O da ureia a gente comenta só pelo resumo."
+     "t": "Aviso de sempre: o roteiro e as vozes são gerados com inteligência artificial, a partir dos resumos e, quando estava aberto, do texto completo dos artigos. Hoje quatro dos cinco têm texto completo. O da ureia a gente comenta só pelo resumo.",
+     "ini": 76.2
     },
     {
      "q": "D",
-     "t": "Vamos lá."
+     "t": "Vamos lá.",
+     "ini": 90.75
     }
-   ]
+   ],
+   "ini": 0.0
   },
   {
    "titulo": "Um atalho para achar quem brilha",
@@ -84,197 +99,246 @@
    "falas": [
     {
      "q": "A",
-     "t": "Dora, vamos começar do começo. O que quer dizer um material brilhar?"
+     "t": "Dora, vamos começar do começo. O que quer dizer um material brilhar?",
+     "ini": 93.37
     },
     {
      "q": "D",
-     "t": "Imagina um semicondutor. Ele tem uma banda cheia de elétrons, a de valência, e uma vazia, a de condução. Entre as duas, um gap. A luz chega, empurra um elétron para cima e deixa um buraco embaixo."
+     "t": "Imagina um semicondutor. Ele tem uma banda cheia de elétrons, a de valência, e uma vazia, a de condução. Entre as duas, um gap. A luz chega, empurra um elétron para cima e deixa um buraco embaixo.",
+     "ini": 97.92
     },
     {
      "q": "A",
-     "t": "E o buraco se comporta como uma carga positiva."
+     "t": "E o buraco se comporta como uma carga positiva.",
+     "ini": 109.52
     },
     {
      "q": "D",
-     "t": "Isso. Elétron e buraco se atraem e podem formar um par ligado, parecido com um átomo de hidrogênio. Esse par é o éxciton."
+     "t": "Isso. Elétron e buraco se atraem e podem formar um par ligado, parecido com um átomo de hidrogênio. Esse par é o éxciton.",
+     "ini": 113.07
     },
     {
      "q": "A",
-     "t": "E em materiais de uma camada só essa ligação é forte."
+     "t": "E em materiais de uma camada só essa ligação é forte.",
+     "ini": 120.5
     },
     {
      "q": "D",
-     "t": "Muito mais forte do que num cristal comum, porque quase não há matéria em volta para blindar a atração. Por isso, em monocamadas, o éxciton domina a resposta à luz. O exemplo clássico é o dissulfeto de molibdênio."
+     "t": "Muito mais forte do que num cristal comum, porque quase não há matéria em volta para blindar a atração. Por isso, em monocamadas, o éxciton domina a resposta à luz. O exemplo clássico é o dissulfeto de molibdênio.",
+     "ini": 124.37
     },
     {
      "q": "A",
-     "t": "Então brilhar é ter um éxciton que conversa bem com a luz."
+     "t": "Então brilhar é ter um éxciton que conversa bem com a luz.",
+     "ini": 136.92
     },
     {
      "q": "D",
-     "t": "Exato. Alguns éxcitons absorvem e emitem com facilidade. São os brilhantes. Outros existem, têm energia bem definida, mas a luz quase não os enxerga. São os escuros."
+     "t": "Exato. Alguns éxcitons absorvem e emitem com facilidade. São os brilhantes. Outros existem, têm energia bem definida, mas a luz quase não os enxerga. São os escuros.",
+     "ini": 140.9
     },
     {
      "q": "A",
-     "t": "E de onde vem essa diferença?"
+     "t": "E de onde vem essa diferença?",
+     "ini": 151.5
     },
     {
      "q": "D",
-     "t": "Pensa num coral. O éxciton é uma mistura de muitas transições de um elétron só, cada uma com a sua voz. Se todas cantam forte e no mesmo tempo, o som é alto. Se cantam baixinho, ou fora de fase, o som se cancela."
+     "t": "Pensa num coral. O éxciton é uma mistura de muitas transições de um elétron só, cada uma com a sua voz. Se todas cantam forte e no mesmo tempo, o som é alto. Se cantam baixinho, ou fora de fase, o som se cancela.",
+     "ini": 154.15
     },
     {
      "q": "A",
-     "t": "Gostei. E a força dessa voz é o quê, na física?"
+     "t": "Gostei. E a força dessa voz é o quê, na física?",
+     "ini": 166.52
     },
     {
      "q": "D",
-     "t": "É o dipolo da transição. Mede quanto a nuvem de carga balança quando o elétron passa de uma banda para outra. E aqui entra a geometria quântica."
+     "t": "É o dipolo da transição. Mede quanto a nuvem de carga balança quando o elétron passa de uma banda para outra. E aqui entra a geometria quântica.",
+     "ini": 169.85
     },
     {
      "q": "A",
-     "t": "Que já apareceu no episódio passado, com a blindagem de Keldysh."
+     "t": "Que já apareceu no episódio passado, com a blindagem de Keldysh.",
+     "ini": 178.42
     },
     {
      "q": "D",
-     "t": "Apareceu, e voltou. Vamos relembrar. Cada elétron num cristal tem um momento, um lugar no espaço recíproco. Se eu ando um pouquinho nesse espaço, a função de onda muda. A métrica quântica mede o tamanho dessa mudança."
+     "t": "Apareceu, e voltou. Vamos relembrar. Cada elétron num cristal tem um momento, um lugar no espaço recíproco. Se eu ando um pouquinho nesse espaço, a função de onda muda. A métrica quântica mede o tamanho dessa mudança.",
+     "ini": 182.6
     },
     {
      "q": "A",
-     "t": "Como uma distância entre estados quânticos vizinhos."
+     "t": "Como uma distância entre estados quânticos vizinhos.",
+     "ini": 195.0
     },
     {
      "q": "D",
-     "t": "Isso. Se a função de onda muda muito num passo pequeno, a métrica é grande. E a conta mostra que essa mudança, entre a banda de baixo e a de cima, é a mesma quantidade que aparece no dipolo ao quadrado."
+     "t": "Isso. Se a função de onda muda muito num passo pequeno, a métrica é grande. E a conta mostra que essa mudança, entre a banda de baixo e a de cima, é a mesma quantidade que aparece no dipolo ao quadrado.",
+     "ini": 198.62
     },
     {
      "q": "A",
-     "t": "Ah, então métrica grande quer dizer vozes fortes no coral."
+     "t": "Ah, então métrica grande quer dizer vozes fortes no coral.",
+     "ini": 210.15
     },
     {
      "q": "D",
-     "t": "Perfeito. E o artigo transforma isso num limite. O peso do éxciton na luz não pode passar de um valor que depende da métrica média das transições que o formam e de quanto ele se espalha no espaço recíproco."
+     "t": "Perfeito. E o artigo transforma isso num limite. O peso do éxciton na luz não pode passar de um valor que depende da métrica média das transições que o formam e de quanto ele se espalha no espaço recíproco.",
+     "ini": 214.32
     },
     {
      "q": "A",
-     "t": "E isso é aproximação?"
+     "t": "E isso é aproximação?",
+     "ini": 226.65
     },
     {
      "q": "D",
-     "t": "Não, é uma desigualdade matemática. Vale para qualquer éxciton escrito daquele jeito. Eles conferiram em mais de cinco mil níveis calculados, e todos respeitam."
+     "t": "Não, é uma desigualdade matemática. Vale para qualquer éxciton escrito daquele jeito. Eles conferiram em mais de cinco mil níveis calculados, e todos respeitam.",
+     "ini": 228.85
     },
     {
      "q": "A",
-     "t": "Mas por que isso é útil? Eu poderia calcular o éxciton direto."
+     "t": "Mas por que isso é útil? Eu poderia calcular o éxciton direto.",
+     "ini": 238.45
     },
     {
      "q": "D",
-     "t": "Poderia, e pagaria caro. O método de referência é o GW, que corrige as energias, seguido da equação de Bethe-Salpeter, que junta elétron e buraco. Para um material, tudo bem. Para milhares, não dá."
+     "t": "Poderia, e pagaria caro. O método de referência é o GW, que corrige as energias, seguido da equação de Bethe-Salpeter, que junta elétron e buraco. Para um material, tudo bem. Para milhares, não dá.",
+     "ini": 242.72
     },
     {
      "q": "A",
-     "t": "E a métrica sai de um cálculo mais barato."
+     "t": "E a métrica sai de um cálculo mais barato.",
+     "ini": 254.65
     },
     {
      "q": "D",
-     "t": "Sai de um cálculo de um elétron por vez, sem a atração com o buraco. Essa é a graça. Usar uma conta simples para adivinhar o resultado da conta difícil."
+     "t": "Sai de um cálculo de um elétron por vez, sem a atração com o buraco. Essa é a graça. Usar uma conta simples para adivinhar o resultado da conta difícil.",
+     "ini": 257.77
     },
     {
      "q": "A",
-     "t": "E como eles fizeram a busca?"
+     "t": "E como eles fizeram a busca?",
+     "ini": 267.02
     },
     {
      "q": "D",
-     "t": "Partiram de duas mil setecentas e duas monocamadas de um banco público. Foram filtrando: célula pequena, sem magnetismo, fácil de esfoliar, estável, gap direto ou quase direto. Sobraram cinquenta e cinco."
+     "t": "Partiram de duas mil setecentas e duas monocamadas de um banco público. Foram filtrando: célula pequena, sem magnetismo, fácil de esfoliar, estável, gap direto ou quase direto. Sobraram cinquenta e cinco.",
+     "ini": 269.52
     },
     {
      "q": "A",
-     "t": "E nessas cinquenta e cinco eles calcularam a métrica."
+     "t": "E nessas cinquenta e cinco eles calcularam a métrica.",
+     "ini": 282.3
     },
     {
      "q": "D",
-     "t": "Isso. E em vinte e três materiais, contando o dissulfeto de molibdênio, fizeram a conta completa, para ver se o atalho funciona."
+     "t": "Isso. E em vinte e três materiais, contando o dissulfeto de molibdênio, fizeram a conta completa, para ver se o atalho funciona.",
+     "ini": 285.97
     },
     {
      "q": "A",
-     "t": "E funciona?"
+     "t": "E funciona?",
+     "ini": 293.65
     },
     {
      "q": "D",
-     "t": "Funciona bem para ordenar. A correlação de postos ficou em zero vírgula nove, numa escala em que um seria a ordem perfeita. A condutância óptica de folha, que seria a alternativa natural, ficou em zero vírgula quarenta e quatro."
+     "t": "Funciona bem para ordenar. A correlação de postos ficou em zero vírgula nove, numa escala em que um seria a ordem perfeita. A condutância óptica de folha, que seria a alternativa natural, ficou em zero vírgula quarenta e quatro.",
+     "ini": 295.22
     },
     {
      "q": "A",
-     "t": "Uma dúvida. Por que a condutância falha, se ela também mede absorção?"
+     "t": "Uma dúvida. Por que a condutância falha, se ela também mede absorção?",
+     "ini": 308.7
     },
     {
      "q": "D",
-     "t": "Porque ela mistura duas coisas. Ela conta quantas transições existem perto do gap e quão forte cada uma é. Um material pode ter muitas transições fracas e parecer ótimo."
+     "t": "Porque ela mistura duas coisas. Ela conta quantas transições existem perto do gap e quão forte cada uma é. Um material pode ter muitas transições fracas e parecer ótimo.",
+     "ini": 313.23
     },
     {
      "q": "A",
-     "t": "Muita gente no coral, todo mundo sussurrando."
+     "t": "Muita gente no coral, todo mundo sussurrando.",
+     "ini": 323.68
     },
     {
      "q": "D",
-     "t": "Exatamente. E tem um caso que mostra isso. Um iodeto com tântalo e selênio tem condutância alta e métrica pequena. Um nitreto com titânio e cloro tem o contrário. Quando se faz a conta completa, o segundo tem um peso de luz novecentas vezes maior."
+     "t": "Exatamente. E tem um caso que mostra isso. Um iodeto com tântalo e selênio tem condutância alta e métrica pequena. Um nitreto com titânio e cloro tem o contrário. Quando se faz a conta completa, o segundo tem um peso de luz novecentas vezes maior.",
+     "ini": 326.93
     },
     {
      "q": "A",
-     "t": "Novecentas! Então não é detalhe."
+     "t": "Novecentas! Então não é detalhe.",
+     "ini": 341.68
     },
     {
      "q": "D",
-     "t": "Não é. E tem outra lição, sobre bandas planas. Quando a borda da banda é plana, o éxciton mistura centenas ou milhares de transições, e as fases se atrapalham. Ele fica longe do limite. Com bandas curvas, poucas transições participam, e elas cantam juntas."
+     "t": "Não é. E tem outra lição, sobre bandas planas. Quando a borda da banda é plana, o éxciton mistura centenas ou milhares de transições, e as fases se atrapalham. Ele fica longe do limite. Com bandas curvas, poucas transições participam, e elas cantam juntas.",
+     "ini": 344.35
     },
     {
      "q": "A",
-     "t": "E a janela de energia? Eu vi que eles insistem em zero vírgula um elétron-volt acima do gap."
+     "t": "E a janela de energia? Eu vi que eles insistem em zero vírgula um elétron-volt acima do gap.",
+     "ini": 359.18
     },
     {
      "q": "D",
-     "t": "Porque o éxciton mais baixo é feito de estados bem perto da borda. Se eu olho uma janela larga demais, incluo transições que não participam dele, e o atalho perde qualidade."
+     "t": "Porque o éxciton mais baixo é feito de estados bem perto da borda. Se eu olho uma janela larga demais, incluo transições que não participam dele, e o atalho perde qualidade.",
+     "ini": 365.25
     },
     {
      "q": "A",
-     "t": "Quais são os candidatos?"
+     "t": "Quais são os candidatos?",
+     "ini": 375.78
     },
     {
      "q": "D",
-     "t": "No visível, aparecem o nitreto de zircônio com cloro, o nitreto de háfnio com bromo e o telureto de chumbo, com peso acessível de uma vírgula quatro a duas vírgula uma vezes o do dissulfeto de molibdênio."
+     "t": "No visível, aparecem o nitreto de zircônio com cloro, o nitreto de háfnio com bromo e o telureto de chumbo, com peso acessível de uma vírgula quatro a duas vírgula uma vezes o do dissulfeto de molibdênio.",
+     "ini": 377.98
     },
     {
      "q": "A",
-     "t": "Agora a parte de advogado do diabo. Quais são as ressalvas?"
+     "t": "Agora a parte de advogado do diabo. Quais são as ressalvas?",
+     "ini": 390.13
     },
     {
      "q": "D",
-     "t": "A amostra é pequena: vinte e três materiais, e o texto não explica como foram escolhidos entre os cinquenta e cinco. A janela ideal foi examinada nos mesmos dados que sustentam a conclusão."
+     "t": "A amostra é pequena: vinte e três materiais, e o texto não explica como foram escolhidos entre os cinquenta e cinco. A janela ideal foi examinada nos mesmos dados que sustentam a conclusão.",
+     "ini": 394.18
     },
     {
      "q": "A",
-     "t": "Falta um teste às cegas."
+     "t": "Falta um teste às cegas.",
+     "ini": 405.7
     },
     {
      "q": "D",
-     "t": "Falta. E dois desses candidatos do visível só respondem à luz polarizada numa direção. Se a luz não for polarizada, a vantagem sobre o dissulfeto de molibdênio encolhe."
+     "t": "Falta. E dois desses candidatos do visível só respondem à luz polarizada numa direção. Se a luz não for polarizada, a vantagem sobre o dissulfeto de molibdênio encolhe.",
+     "ini": 407.88
     },
     {
      "q": "A",
-     "t": "E material brilhante no cálculo não é lâmpada pronta."
+     "t": "E material brilhante no cálculo não é lâmpada pronta.",
+     "ini": 418.25
     },
     {
      "q": "D",
-     "t": "Não. As monocamadas estão suspensas no vácuo, sem substrato, sem defeitos e sem os caminhos que perdem energia sem emitir luz. É um filtro. Um ótimo filtro para decidir onde gastar a conta cara."
+     "t": "Não. As monocamadas estão suspensas no vácuo, sem substrato, sem defeitos e sem os caminhos que perdem energia sem emitir luz. É um filtro. Um ótimo filtro para decidir onde gastar a conta cara.",
+     "ini": 422.0
     },
     {
      "q": "A",
-     "t": "E o que fica como ideia?"
+     "t": "E o que fica como ideia?",
+     "ini": 434.15
     },
     {
      "q": "D",
-     "t": "Que o brilho, uma propriedade de um par que interage, deixa uma marca na geometria das bandas de um elétron sozinho. Dá para ler essa marca antes de calcular o par."
+     "t": "Que o brilho, uma propriedade de um par que interage, deixa uma marca na geometria das bandas de um elétron sozinho. Dá para ler essa marca antes de calcular o par.",
+     "ini": 436.4
     }
-   ]
+   ],
+   "ini": 93.37
   },
   {
    "titulo": "Dezessete femtossegundos de liberdade",
@@ -282,189 +346,236 @@
    "falas": [
     {
      "q": "A",
-     "t": "Segundo artigo. Saímos do éxciton livre e vamos para o elétron preso. Dióxido de titânio."
+     "t": "Segundo artigo. Saímos do éxciton livre e vamos para o elétron preso. Dióxido de titânio.",
+     "ini": 447.5
     },
     {
      "q": "D",
-     "t": "O material que está na tinta branca, no protetor solar e em milhares de artigos de fotocatálise."
+     "t": "O material que está na tinta branca, no protetor solar e em milhares de artigos de fotocatálise.",
+     "ini": 453.4
     },
     {
      "q": "A",
-     "t": "Qual é a ideia básica da fotocatálise?"
+     "t": "Qual é a ideia básica da fotocatálise?",
+     "ini": 459.55
     },
     {
      "q": "D",
-     "t": "Usar luz para fazer química. A luz cria um elétron e um buraco. O elétron vai até a superfície e reduz uma molécula. O buraco vai e oxida outra. Dá para pensar em produzir hidrogênio a partir de água, por exemplo."
+     "t": "Usar luz para fazer química. A luz cria um elétron e um buraco. O elétron vai até a superfície e reduz uma molécula. O buraco vai e oxida outra. Dá para pensar em produzir hidrogênio a partir de água, por exemplo.",
+     "ini": 462.68
     },
     {
      "q": "A",
-     "t": "E o desenho que sempre aparece é aquele das bandas alinhadas com os níveis da molécula."
+     "t": "E o desenho que sempre aparece é aquele das bandas alinhadas com os níveis da molécula.",
+     "ini": 475.43
     },
     {
      "q": "D",
-     "t": "Esse mesmo. Se a banda de condução está acima do nível da molécula, o elétron pode descer para ela. É um critério simples. Só que ele supõe uma coisa: que o elétron está na banda de condução, quase livre, na hora de reagir."
+     "t": "Esse mesmo. Se a banda de condução está acima do nível da molécula, o elétron pode descer para ela. É um critério simples. Só que ele supõe uma coisa: que o elétron está na banda de condução, quase livre, na hora de reagir.",
+     "ini": 481.0
     },
     {
      "q": "A",
-     "t": "E o artigo diz que não está."
+     "t": "E o artigo diz que não está.",
+     "ini": 493.95
     },
     {
      "q": "D",
-     "t": "Diz que a maioria não está. E o culpado é o polaron."
+     "t": "Diz que a maioria não está. E o culpado é o polaron.",
+     "ini": 496.43
     },
     {
      "q": "A",
-     "t": "Então explica o polaron para quem nunca ouviu falar."
+     "t": "Então explica o polaron para quem nunca ouviu falar.",
+     "ini": 499.95
     },
     {
      "q": "D",
-     "t": "Imagina uma bola de boliche em cima de um colchão. A bola afunda o colchão, e o buraco que ela faz segura a bola. Num cristal iônico, o elétron é a bola. Ele atrai os íons positivos, afasta os negativos, e a rede se deforma em volta."
+     "t": "Imagina uma bola de boliche em cima de um colchão. A bola afunda o colchão, e o buraco que ela faz segura a bola. Num cristal iônico, o elétron é a bola. Ele atrai os íons positivos, afasta os negativos, e a rede se deforma em volta.",
+     "ini": 503.6
     },
     {
      "q": "A",
-     "t": "E ele fica preso no buraco que ele mesmo cavou."
+     "t": "E ele fica preso no buraco que ele mesmo cavou.",
+     "ini": 517.5
     },
     {
      "q": "D",
-     "t": "Isso. Esse conjunto, elétron mais deformação, é o polaron. Ele anda, mas anda mal, porque precisa carregar o colchão afundado junto."
+     "t": "Isso. Esse conjunto, elétron mais deformação, é o polaron. Ele anda, mas anda mal, porque precisa carregar o colchão afundado junto.",
+     "ini": 520.95
     },
     {
      "q": "A",
-     "t": "E tem energia menor que a do elétron livre, senão não ficaria preso."
+     "t": "E tem energia menor que a do elétron livre, senão não ficaria preso.",
+     "ini": 529.23
     },
     {
      "q": "D",
-     "t": "Exatamente. E essa diferença de energia já não está disponível para a reação."
+     "t": "Exatamente. E essa diferença de energia já não está disponível para a reação.",
+     "ini": 533.8
     },
     {
      "q": "A",
-     "t": "Tá, e como se vê uma coisa dessas acontecer?"
+     "t": "Tá, e como se vê uma coisa dessas acontecer?",
+     "ini": 539.08
     },
     {
      "q": "D",
-     "t": "Com dois pulsos de laser muito curtos. É como filmar com flash. O primeiro pulso, de bombeio, excita os elétrons. O segundo, de sonda, chega um pouquinho depois e arranca elétrons do material. A gente mede a energia com que eles saem."
+     "t": "Com dois pulsos de laser muito curtos. É como filmar com flash. O primeiro pulso, de bombeio, excita os elétrons. O segundo, de sonda, chega um pouquinho depois e arranca elétrons do material. A gente mede a energia com que eles saem.",
+     "ini": 542.4
     },
     {
      "q": "A",
-     "t": "E, mudando o atraso entre os dois, monta o filme."
+     "t": "E, mudando o atraso entre os dois, monta o filme.",
+     "ini": 555.9
     },
     {
      "q": "D",
-     "t": "Quadro a quadro. Eles fizeram isso na face um um zero do rutilo, que é a superfície mais estudada desse óxido, a cem kelvin e em ultra-alto vácuo."
+     "t": "Quadro a quadro. Eles fizeram isso na face um um zero do rutilo, que é a superfície mais estudada desse óxido, a cem kelvin e em ultra-alto vácuo.",
+     "ini": 559.13
     },
     {
      "q": "A",
-     "t": "E o que o filme mostra?"
+     "t": "E o que o filme mostra?",
+     "ini": 568.2
     },
     {
      "q": "D",
-     "t": "Uns poucos elétrons acima do nível de Fermi, que são os quentes, quase livres. E, abaixo dele, um pico muito mais forte, centrado a zero vírgula três elétron-volt do nível de Fermi. Ali não deveria aparecer sinal novo."
+     "t": "Uns poucos elétrons acima do nível de Fermi, que são os quentes, quase livres. E, abaixo dele, um pico muito mais forte, centrado a zero vírgula três elétron-volt do nível de Fermi. Ali não deveria aparecer sinal novo.",
+     "ini": 570.35
     },
     {
      "q": "A",
-     "t": "Por que não deveria?"
+     "t": "Por que não deveria?",
+     "ini": 583.38
     },
     {
      "q": "D",
-     "t": "Porque abaixo do nível de Fermi os estados já estavam ocupados. Se surgiu intensidade ali, é porque a excitação criou estados que não existiam antes."
+     "t": "Porque abaixo do nível de Fermi os estados já estavam ocupados. Se surgiu intensidade ali, é porque a excitação criou estados que não existiam antes.",
+     "ini": 585.35
     },
     {
      "q": "A",
-     "t": "Os buracos no colchão."
+     "t": "Os buracos no colchão.",
+     "ini": 594.7
     },
     {
      "q": "D",
-     "t": "Essa é a leitura. E o tempo de formação é de dezessete femtossegundos, com incerteza de sete."
+     "t": "Essa é a leitura. E o tempo de formação é de dezessete femtossegundos, com incerteza de sete.",
+     "ini": 596.9
     },
     {
      "q": "A",
-     "t": "Femtossegundo é dez elevado a menos quinze segundos. Dá para dar uma noção?"
+     "t": "Femtossegundo é dez elevado a menos quinze segundos. Dá para dar uma noção?",
+     "ini": 603.1
     },
     {
      "q": "D",
-     "t": "Em dezessete femtossegundos a luz anda uns cinco micrômetros. Bem menos que a espessura de um fio de cabelo."
+     "t": "Em dezessete femtossegundos a luz anda uns cinco micrômetros. Bem menos que a espessura de um fio de cabelo.",
+     "ini": 608.18
     },
     {
      "q": "A",
-     "t": "E o pulso deles é tão curto assim?"
+     "t": "E o pulso deles é tão curto assim?",
+     "ini": 614.78
     },
     {
      "q": "D",
-     "t": "Não é, e isso é importante. A resposta do instrumento tem uns sessenta e cinco femtossegundos. Os dezessete saem de um ajuste cuidadoso, em que os próprios elétrons quentes servem de relógio. É legítimo, mas depende do modelo."
+     "t": "Não é, e isso é importante. A resposta do instrumento tem uns sessenta e cinco femtossegundos. Os dezessete saem de um ajuste cuidadoso, em que os próprios elétrons quentes servem de relógio. É legítimo, mas depende do modelo.",
+     "ini": 617.65
     },
     {
      "q": "A",
-     "t": "E como eles sabem que é um polaron, e não outra coisa? Um éxciton, por exemplo?"
+     "t": "E como eles sabem que é um polaron, e não outra coisa? Um éxciton, por exemplo?",
+     "ini": 630.93
     },
     {
      "q": "D",
-     "t": "Por eliminação. O éxciton do óxido de titânio tem energia de ligação de poucos mili-elétron-volts, segundo o valor que eles citam. Não chega nem perto de trezentos. Um estado de superfície mudaria quando eles mudam a superfície, e o pico não se mexe."
+     "t": "Por eliminação. O éxciton do óxido de titânio tem energia de ligação de poucos mili-elétron-volts, segundo o valor que eles citam. Não chega nem perto de trezentos. Um estado de superfície mudaria quando eles mudam a superfície, e o pico não se mexe.",
+     "ini": 635.88
     },
     {
      "q": "A",
-     "t": "Eles prepararam superfícies diferentes?"
+     "t": "Eles prepararam superfícies diferentes?",
+     "ini": 650.7
     },
     {
      "q": "D",
-     "t": "Sim, com mais e com menos vacâncias de oxigênio. O pico fica no mesmo lugar. Por isso eles concluem que o elétron está preso embaixo da superfície, ou no volume."
+     "t": "Sim, com mais e com menos vacâncias de oxigênio. O pico fica no mesmo lugar. Por isso eles concluem que o elétron está preso embaixo da superfície, ou no volume.",
+     "ini": 653.8
     },
     {
      "q": "A",
-     "t": "O que é o pior lugar possível para quem quer reagir com uma molécula lá fora."
+     "t": "O que é o pior lugar possível para quem quer reagir com uma molécula lá fora.",
+     "ini": 663.43
     },
     {
      "q": "D",
-     "t": "Pois é. Três coisas ruins ao mesmo tempo: a captura é rápida, a ligação é forte e o lugar é longe da superfície."
+     "t": "Pois é. Três coisas ruins ao mesmo tempo: a captura é rápida, a ligação é forte e o lugar é longe da superfície.",
+     "ini": 668.18
     },
     {
      "q": "A",
-     "t": "Quantos elétrons acabam assim?"
+     "t": "Quantos elétrons acabam assim?",
+     "ini": 675.35
     },
     {
      "q": "D",
-     "t": "A estimativa é de oitenta e oito por cento. Mas eu coloco um asterisco grande nesse número. Ele supõe que o experimento enxerga elétron livre e elétron preso com a mesma eficiência. E a medida cobre só uma região pequena do espaço de momentos."
+     "t": "A estimativa é de oitenta e oito por cento. Mas eu coloco um asterisco grande nesse número. Ele supõe que o experimento enxerga elétron livre e elétron preso com a mesma eficiência. E a medida cobre só uma região pequena do espaço de momentos.",
+     "ini": 678.0
     },
     {
      "q": "A",
-     "t": "E depois de preso, ele fica quanto tempo?"
+     "t": "E depois de preso, ele fica quanto tempo?",
+     "ini": 692.3
     },
     {
      "q": "D",
-     "t": "O polaron ainda se acomoda um pouco, em cerca de cento e trinta femtossegundos, e depois vive mais de trinta picossegundos, que é até onde eles mediram."
+     "t": "O polaron ainda se acomoda um pouco, em cerca de cento e trinta femtossegundos, e depois vive mais de trinta picossegundos, que é até onde eles mediram.",
+     "ini": 695.55
     },
     {
      "q": "A",
-     "t": "Alguma outra ressalva?"
+     "t": "Alguma outra ressalva?",
+     "ini": 704.75
     },
     {
      "q": "D",
-     "t": "Duas. Eles não viram a rede se deformar, que seria a prova direta do polaron. E mediram no vácuo, a cem kelvin, sem nenhuma molécula reagindo. A consequência para a fotocatálise em água é uma inferência razoável, não um resultado."
+     "t": "Duas. Eles não viram a rede se deformar, que seria a prova direta do polaron. E mediram no vácuo, a cem kelvin, sem nenhuma molécula reagindo. A consequência para a fotocatálise em água é uma inferência razoável, não um resultado.",
+     "ini": 706.98
     },
     {
      "q": "A",
-     "t": "E o que muda para quem faz cálculo?"
+     "t": "E o que muda para quem faz cálculo?",
+     "ini": 720.43
     },
     {
      "q": "D",
-     "t": "Muda o ponto de partida. Se a gente alinha a banda de condução com o nível da molécula, está usando a energia do elétron livre. Talvez a conta certa seja com o elétron já preso, com a rede relaxada em volta."
+     "t": "Muda o ponto de partida. Se a gente alinha a banda de condução com o nível da molécula, está usando a energia do elétron livre. Talvez a conta certa seja com o elétron já preso, com a rede relaxada em volta.",
+     "ini": 723.15
     },
     {
      "q": "A",
-     "t": "E aí o funcional importa."
+     "t": "E aí o funcional importa.",
+     "ini": 735.73
     },
     {
      "q": "D",
-     "t": "Importa muito. Funcionais simples tendem a espalhar demais a carga e podem nem encontrar o polaron. É um lugar clássico onde se usa funcional híbrido, ou uma correção de Hubbard."
+     "t": "Importa muito. Funcionais simples tendem a espalhar demais a carga e podem nem encontrar o polaron. É um lugar clássico onde se usa funcional híbrido, ou uma correção de Hubbard.",
+     "ini": 738.1
     },
     {
      "q": "A",
-     "t": "Ou seja, dá para errar a física inteira antes de começar a reação."
+     "t": "Ou seja, dá para errar a física inteira antes de começar a reação.",
+     "ini": 748.95
     },
     {
      "q": "D",
-     "t": "Dá. E eu achei bonito, porque o artigo não diz que o óxido de titânio não funciona. Ele funciona. O artigo diz que a história que a gente contava sobre por que ele funciona estava simples demais."
+     "t": "Dá. E eu achei bonito, porque o artigo não diz que o óxido de titânio não funciona. Ele funciona. O artigo diz que a história que a gente contava sobre por que ele funciona estava simples demais.",
+     "ini": 753.43
     }
-   ]
+   ],
+   "ini": 447.5
   },
   {
    "titulo": "O bismuto que troca de identidade",
@@ -472,189 +583,236 @@
    "falas": [
     {
      "q": "A",
-     "t": "Terceira parada, e agora entra a relatividade. Bismuteno."
+     "t": "Terceira parada, e agora entra a relatividade. Bismuteno.",
+     "ini": 766.03
     },
     {
      "q": "D",
-     "t": "Uma camada de bismuto, com os átomos num favo de mel, igual ao grafeno. Só que o bismuto é pesado, e isso muda tudo."
+     "t": "Uma camada de bismuto, com os átomos num favo de mel, igual ao grafeno. Só que o bismuto é pesado, e isso muda tudo.",
+     "ini": 770.05
     },
     {
      "q": "A",
-     "t": "Por que o peso importa para o elétron?"
+     "t": "Por que o peso importa para o elétron?",
+     "ini": 777.38
     },
     {
      "q": "D",
-     "t": "Porque perto de um núcleo muito carregado o elétron anda tão rápido que a relatividade aparece. E um dos efeitos é ligar o spin do elétron ao movimento dele. É o acoplamento spin-órbita."
+     "t": "Porque perto de um núcleo muito carregado o elétron anda tão rápido que a relatividade aparece. E um dos efeitos é ligar o spin do elétron ao movimento dele. É o acoplamento spin-órbita.",
+     "ini": 780.23
     },
     {
      "q": "A",
-     "t": "Dá uma imagem para o spin?"
+     "t": "Dá uma imagem para o spin?",
+     "ini": 791.1
     },
     {
      "q": "D",
-     "t": "Pensa numa bússola minúscula que cada elétron carrega. Normalmente ela pode apontar para onde quiser, sem relação com a direção em que o elétron anda. Com o acoplamento spin-órbita, a direção do movimento passa a influenciar a bússola."
+     "t": "Pensa numa bússola minúscula que cada elétron carrega. Normalmente ela pode apontar para onde quiser, sem relação com a direção em que o elétron anda. Com o acoplamento spin-órbita, a direção do movimento passa a influenciar a bússola.",
+     "ini": 793.33
     },
     {
      "q": "A",
-     "t": "E no grafeno isso não acontece?"
+     "t": "E no grafeno isso não acontece?",
+     "ini": 807.05
     },
     {
      "q": "D",
-     "t": "Acontece, mas é minúsculo, porque o carbono é leve. No bismuteno é enorme. E é isso que permite que ele seja um isolante de Hall quântico de spin."
+     "t": "Acontece, mas é minúsculo, porque o carbono é leve. No bismuteno é enorme. E é isso que permite que ele seja um isolante de Hall quântico de spin.",
+     "ini": 809.88
     },
     {
      "q": "A",
-     "t": "Nome comprido. Vamos por partes."
+     "t": "Nome comprido. Vamos por partes.",
+     "ini": 818.73
     },
     {
      "q": "D",
-     "t": "Vamos. É um material isolante por dentro e condutor nas bordas. E nas bordas o trânsito é organizado: elétrons com a bússola para um lado vão numa direção, e com a bússola para o outro lado vão na direção contrária."
+     "t": "Vamos. É um material isolante por dentro e condutor nas bordas. E nas bordas o trânsito é organizado: elétrons com a bússola para um lado vão numa direção, e com a bússola para o outro lado vão na direção contrária.",
+     "ini": 821.48
     },
     {
      "q": "A",
-     "t": "Uma estrada de mão dupla em que o spin escolhe a pista."
+     "t": "Uma estrada de mão dupla em que o spin escolhe a pista.",
+     "ini": 834.03
     },
     {
      "q": "D",
-     "t": "Boa. E, enquanto nada quebrar uma certa simetria, um elétron não consegue dar meia-volta, porque teria que virar a bússola. Por isso há tanto interesse em usar essas bordas para transporte com pouca perda."
+     "t": "Boa. E, enquanto nada quebrar uma certa simetria, um elétron não consegue dar meia-volta, porque teria que virar a bússola. Por isso há tanto interesse em usar essas bordas para transporte com pouca perda.",
+     "ini": 837.7
     },
     {
      "q": "A",
-     "t": "E onde entra o segundo material, a tal fase precursora?"
+     "t": "E onde entra o segundo material, a tal fase precursora?",
+     "ini": 849.58
     },
     {
      "q": "D",
-     "t": "O bismuto fica preso entre uma folha de grafeno, em cima, e um cristal de carbeto de silício, embaixo. É um sanduíche. Nessa posição ele tem duas fases. Uma é a precursora, sem topologia especial. A outra é o bismuteno."
+     "t": "O bismuto fica preso entre uma folha de grafeno, em cima, e um cristal de carbeto de silício, embaixo. É um sanduíche. Nessa posição ele tem duas fases. Uma é a precursora, sem topologia especial. A outra é o bismuteno.",
+     "ini": 853.4
     },
     {
      "q": "A",
-     "t": "E dá para passar de uma para a outra?"
+     "t": "E dá para passar de uma para a outra?",
+     "ini": 866.28
     },
     {
      "q": "D",
-     "t": "Dá, ida e volta. A conversão para bismuteno é feita com hidrogênio, que entra por baixo do grafeno e ocupa ligações soltas do substrato."
+     "t": "Dá, ida e volta. A conversão para bismuteno é feita com hidrogênio, que entra por baixo do grafeno e ocupa ligações soltas do substrato.",
+     "ini": 869.05
     },
     {
      "q": "A",
-     "t": "Um interruptor químico de topologia."
+     "t": "Um interruptor químico de topologia.",
+     "ini": 877.7
     },
     {
      "q": "D",
-     "t": "É uma boa forma de dizer. E a pergunta do artigo é: como são os spins nas duas fases?"
+     "t": "É uma boa forma de dizer. E a pergunta do artigo é: como são os spins nas duas fases?",
+     "ini": 880.68
     },
     {
      "q": "A",
-     "t": "Como se mede o spin de um elétron dentro de um cristal?"
+     "t": "Como se mede o spin de um elétron dentro de um cristal?",
+     "ini": 886.08
     },
     {
      "q": "D",
-     "t": "A técnica se chama fotoemissão com resolução de spin e ângulo. A luz arranca o elétron. Pela energia e pelo ângulo de saída, a gente reconstrói a energia e o momento que ele tinha dentro do material."
+     "t": "A técnica se chama fotoemissão com resolução de spin e ângulo. A luz arranca o elétron. Pela energia e pelo ângulo de saída, a gente reconstrói a energia e o momento que ele tinha dentro do material.",
+     "ini": 889.65
     },
     {
      "q": "A",
-     "t": "Isso é o ARPES comum."
+     "t": "Isso é o ARPES comum.",
+     "ini": 901.6
     },
     {
      "q": "D",
-     "t": "É. A novidade é medir também o spin. O elétron é refletido num filme magnetizado, e a reflexão depende de a bússola estar a favor ou contra a magnetização."
+     "t": "É. A novidade é medir também o spin. O elétron é refletido num filme magnetizado, e a reflexão depende de a bússola estar a favor ou contra a magnetização.",
+     "ini": 903.75
     },
     {
      "q": "A",
-     "t": "Deve ser um sinal fraco."
+     "t": "Deve ser um sinal fraco.",
+     "ini": 913.7
     },
     {
      "q": "D",
-     "t": "É uma medida lenta e difícil. Foi feita num síncrotron na Suécia, a vinte kelvin."
+     "t": "É uma medida lenta e difícil. Foi feita num síncrotron na Suécia, a vinte kelvin.",
+     "ini": 915.98
     },
     {
      "q": "A",
-     "t": "E o que apareceu?"
+     "t": "E o que apareceu?",
+     "ini": 921.45
     },
     {
      "q": "D",
-     "t": "Nas duas fases, bandas que pareciam uma só se separam em duas, com spins opostos. É o efeito Rashba."
+     "t": "Nas duas fases, bandas que pareciam uma só se separam em duas, com spins opostos. É o efeito Rashba.",
+     "ini": 923.25
     },
     {
      "q": "A",
-     "t": "Mais um nome. Rashba."
+     "t": "Mais um nome. Rashba.",
+     "ini": 929.75
     },
     {
      "q": "D",
-     "t": "Imagina que a camada está num ambiente assimétrico, com grafeno de um lado e carbeto do outro. Essa assimetria cria um campo elétrico para fora do plano. O elétron que anda nesse campo sente como se houvesse um campo magnético, perpendicular ao movimento dele."
+     "t": "Imagina que a camada está num ambiente assimétrico, com grafeno de um lado e carbeto do outro. Essa assimetria cria um campo elétrico para fora do plano. O elétron que anda nesse campo sente como se houvesse um campo magnético, perpendicular ao movimento dele.",
+     "ini": 931.8
     },
     {
      "q": "A",
-     "t": "E a bússola se alinha com esse campo."
+     "t": "E a bússola se alinha com esse campo.",
+     "ini": 946.43
     },
     {
      "q": "D",
-     "t": "Isso. Então, se a gente dá uma volta no espaço de momentos, o spin vai girando junto, como ponteiros em volta de um relógio. Eles viram essa textura, e ela concorda com o cálculo por DFT, no plano."
+     "t": "Isso. Então, se a gente dá uma volta no espaço de momentos, o spin vai girando junto, como ponteiros em volta de um relógio. Eles viram essa textura, e ela concorda com o cálculo por DFT, no plano.",
+     "ini": 949.23
     },
     {
      "q": "A",
-     "t": "No plano. Você enfatizou."
+     "t": "No plano. Você enfatizou.",
+     "ini": 961.03
     },
     {
      "q": "D",
-     "t": "Porque tem uma surpresa. No bismuteno apareceu também uma componente de spin para fora do plano, e grande. O cálculo não prevê isso."
+     "t": "Porque tem uma surpresa. No bismuteno apareceu também uma componente de spin para fora do plano, e grande. O cálculo não prevê isso.",
+     "ini": 963.33
     },
     {
      "q": "A",
-     "t": "Então a teoria está errada?"
+     "t": "Então a teoria está errada?",
+     "ini": 971.53
     },
     {
      "q": "D",
-     "t": "Não necessariamente. A fotoemissão não é uma fotografia neutra. O elétron precisa sair, e o caminho de saída pode mexer no spin. É o que se chama efeito de estado final. Os autores propõem que é isso, mas apresentam como hipótese."
+     "t": "Não necessariamente. A fotoemissão não é uma fotografia neutra. O elétron precisa sair, e o caminho de saída pode mexer no spin. É o que se chama efeito de estado final. Os autores propõem que é isso, mas apresentam como hipótese.",
+     "ini": 974.08
     },
     {
      "q": "A",
-     "t": "Como dava para testar?"
+     "t": "Como dava para testar?",
+     "ini": 987.65
     },
     {
      "q": "D",
-     "t": "Mudando a energia ou a polarização da luz. Se o sinal vem do caminho de saída, ele deve mudar. Eles mesmos sugerem essas medidas para o futuro."
+     "t": "Mudando a energia ou a polarização da luz. Se o sinal vem do caminho de saída, ele deve mudar. Eles mesmos sugerem essas medidas para o futuro.",
+     "ini": 989.8
     },
     {
      "q": "A",
-     "t": "E a parte estrutural? Eu li que a fase precursora tem menos bismuto."
+     "t": "E a parte estrutural? Eu li que a fase precursora tem menos bismuto.",
+     "ini": 998.53
     },
     {
      "q": "D",
-     "t": "Metade. Antes se supunha a mesma quantidade nas duas fases. Eles propõem um terço de camada na precursora, contra dois terços no bismuteno."
+     "t": "Metade. Antes se supunha a mesma quantidade nas duas fases. Eles propõem um terço de camada na precursora, contra dois terços no bismuteno.",
+     "ini": 1003.05
     },
     {
      "q": "A",
-     "t": "Espera. Se tem metade dos átomos, de onde vem o resto na hora de virar bismuteno?"
+     "t": "Espera. Se tem metade dos átomos, de onde vem o resto na hora de virar bismuteno?",
+     "ini": 1011.65
     },
     {
      "q": "D",
-     "t": "Ótima pergunta, e é a grande consequência. Não basta a rede escorregar para o lado. Os átomos precisam se juntar em certas regiões e deixar outras vazias."
+     "t": "Ótima pergunta, e é a grande consequência. Não basta a rede escorregar para o lado. Os átomos precisam se juntar em certas regiões e deixar outras vazias.",
+     "ini": 1016.8
     },
     {
      "q": "A",
-     "t": "Como montar uma sala cheia juntando o público de duas salas meio vazias."
+     "t": "Como montar uma sala cheia juntando o público de duas salas meio vazias.",
+     "ini": 1026.7
     },
     {
      "q": "D",
-     "t": "Exatamente isso. Qualquer modelo do mecanismo precisa incluir esse transporte de matéria debaixo do grafeno."
+     "t": "Exatamente isso. Qualquer modelo do mecanismo precisa incluir esse transporte de matéria debaixo do grafeno.",
+     "ini": 1031.68
     },
     {
      "q": "A",
-     "t": "E a ressalva?"
+     "t": "E a ressalva?",
+     "ini": 1038.58
     },
     {
      "q": "D",
-     "t": "A cobertura de um terço vem do acordo das bandas e do spin com o cálculo. Não é uma contagem direta de átomos. E o cálculo deixou o grafeno de fora, por custo. As bandas da precursora tiveram que ser deslocadas em zero vírgula três elétron-volt para coincidir com a medida."
+     "t": "A cobertura de um terço vem do acordo das bandas e do spin com o cálculo. Não é uma contagem direta de átomos. E o cálculo deixou o grafeno de fora, por custo. As bandas da precursora tiveram que ser deslocadas em zero vírgula três elétron-volt para coincidir com a medida.",
+     "ini": 1040.3
     },
     {
      "q": "A",
-     "t": "O que a gente leva daqui?"
+     "t": "O que a gente leva daqui?",
+     "ini": 1056.23
     },
     {
      "q": "D",
-     "t": "Que saber a energia das bandas não basta. O spin revelou uma estrutura escondida, que a medida comum não separava, e ainda ajudou a corrigir a contagem de átomos."
+     "t": "Que saber a energia das bandas não basta. O spin revelou uma estrutura escondida, que a medida comum não separava, e ainda ajudou a corrigir a contagem de átomos.",
+     "ini": 1058.55
     }
-   ]
+   ],
+   "ini": 766.03
   },
   {
    "titulo": "Estrelas que não se alinham",
@@ -662,173 +820,216 @@
    "falas": [
     {
      "q": "A",
-     "t": "Quarto artigo. E esse já ganha no quesito poesia. Estrelas de Davi."
+     "t": "Quarto artigo. E esse já ganha no quesito poesia. Estrelas de Davi.",
+     "ini": 1069.8
     },
     {
      "q": "D",
-     "t": "E são estrelas de verdade, no desenho. O material é o dissulfeto de tântalo, uma camada só. Quando esfria, treze átomos de tântalo se juntam, doze em volta de um, formando uma estrela de seis pontas."
+     "t": "E são estrelas de verdade, no desenho. O material é o dissulfeto de tântalo, uma camada só. Quando esfria, treze átomos de tântalo se juntam, doze em volta de um, formando uma estrela de seis pontas.",
+     "ini": 1074.28
     },
     {
      "q": "A",
-     "t": "E por que átomos num cristal perfeito resolveriam se mexer?"
+     "t": "E por que átomos num cristal perfeito resolveriam se mexer?",
+     "ini": 1086.1
     },
     {
      "q": "D",
-     "t": "Porque compensa para os elétrons. Isso é uma onda de densidade de carga. Vamos construir a ideia em uma dimensão. Imagina uma fila de átomos igualmente espaçados, com elétrons metálicos."
+     "t": "Porque compensa para os elétrons. Isso é uma onda de densidade de carga. Vamos construir a ideia em uma dimensão. Imagina uma fila de átomos igualmente espaçados, com elétrons metálicos.",
+     "ini": 1090.25
     },
     {
      "q": "A",
-     "t": "Tudo uniforme."
+     "t": "Tudo uniforme.",
+     "ini": 1101.68
     },
     {
      "q": "D",
-     "t": "Se os átomos se aproximam em grupos, a carga também se concentra em grupos. Isso pode abaixar a energia de alguns elétrons. Por outro lado, deformar a rede custa energia elástica."
+     "t": "Se os átomos se aproximam em grupos, a carga também se concentra em grupos. Isso pode abaixar a energia de alguns elétrons. Por outro lado, deformar a rede custa energia elástica.",
+     "ini": 1103.48
     },
     {
      "q": "A",
-     "t": "Então é um cabo de guerra."
+     "t": "Então é um cabo de guerra.",
+     "ini": 1114.5
     },
     {
      "q": "D",
-     "t": "É. Se o ganho dos elétrons vence o custo da rede, o cristal se distorce sozinho, e a carga forma um padrão periódico, com altos e baixos. Uma onda congelada."
+     "t": "É. Se o ganho dos elétrons vence o custo da rede, o cristal se distorce sozinho, e a carga forma um padrão periódico, com altos e baixos. Uma onda congelada.",
+     "ini": 1116.85
     },
     {
      "q": "A",
-     "t": "E a temperatura entra nessa briga?"
+     "t": "E a temperatura entra nessa briga?",
+     "ini": 1126.75
     },
     {
      "q": "D",
-     "t": "Entra do lado da desordem. Em temperatura alta, a agitação apaga o padrão. Ao esfriar, ele aparece. No dissulfeto de tântalo isso acontece em etapas. A frio, as estrelas cobrem tudo, encaixadas perfeitamente na rede. Mais quente, elas ficam em ilhas. Mais quente ainda, somem."
+     "t": "Entra do lado da desordem. Em temperatura alta, a agitação apaga o padrão. Ao esfriar, ele aparece. No dissulfeto de tântalo isso acontece em etapas. A frio, as estrelas cobrem tudo, encaixadas perfeitamente na rede. Mais quente, elas ficam em ilhas. Mais quente ainda, somem.",
+     "ini": 1129.55
     },
     {
      "q": "A",
-     "t": "Encaixada na rede é o que chamam de comensurável, certo?"
+     "t": "Encaixada na rede é o que chamam de comensurável, certo?",
+     "ini": 1145.85
     },
     {
      "q": "D",
-     "t": "Certo. O padrão da carga cabe exatamente um número inteiro de vezes no padrão dos átomos."
+     "t": "Certo. O padrão da carga cabe exatamente um número inteiro de vezes no padrão dos átomos.",
+     "ini": 1149.8
     },
     {
      "q": "A",
-     "t": "E qual é a dificuldade de simular isso?"
+     "t": "E qual é a dificuldade de simular isso?",
+     "ini": 1155.5
     },
     {
      "q": "D",
-     "t": "Tamanho e tempo. Cada estrela já tem treze átomos de tântalo, fora o enxofre. Para ver ilhas, você precisa de muitas estrelas. E precisa deixar tudo vibrar por muitos passos. Com DFT a cada passo, fica proibitivo."
+     "t": "Tamanho e tempo. Cada estrela já tem treze átomos de tântalo, fora o enxofre. Para ver ilhas, você precisa de muitas estrelas. E precisa deixar tudo vibrar por muitos passos. Com DFT a cada passo, fica proibitivo.",
+     "ini": 1158.73
     },
     {
      "q": "A",
-     "t": "E aí entram os potenciais de aprendizado de máquina."
+     "t": "E aí entram os potenciais de aprendizado de máquina.",
+     "ini": 1171.95
     },
     {
      "q": "D",
-     "t": "Sim. A ideia é treinar um modelo com muitos cálculos de DFT, para ele aprender a relação entre a posição dos átomos e a energia. Depois, ele responde quase com a qualidade da DFT, mas muito mais rápido."
+     "t": "Sim. A ideia é treinar um modelo com muitos cálculos de DFT, para ele aprender a relação entre a posição dos átomos e a energia. Depois, ele responde quase com a qualidade da DFT, mas muito mais rápido.",
+     "ini": 1175.65
     },
     {
      "q": "A",
-     "t": "E o deste artigo é universal."
+     "t": "E o deste artigo é universal.",
+     "ini": 1188.25
     },
     {
      "q": "D",
-     "t": "Isso quer dizer que já veio treinado para quase toda a tabela periódica. Eles não treinaram nada para o dissulfeto de tântalo. Pegaram pronto."
+     "t": "Isso quer dizer que já veio treinado para quase toda a tabela periódica. Eles não treinaram nada para o dissulfeto de tântalo. Pegaram pronto.",
+     "ini": 1190.82
     },
     {
      "q": "A",
-     "t": "Isso me dá um pouco de medo."
+     "t": "Isso me dá um pouco de medo.",
+     "ini": 1199.32
     },
     {
      "q": "D",
-     "t": "Deveria. E eles fizeram a coisa certa, que é testar antes. Compararam dois potenciais universais com a DFT, deslocando os átomos ao acaso. Um deles teve um erro quase três vezes menor e ainda acertou a diferença de energia entre as fases. Foi o escolhido."
+     "t": "Deveria. E eles fizeram a coisa certa, que é testar antes. Compararam dois potenciais universais com a DFT, deslocando os átomos ao acaso. Um deles teve um erro quase três vezes menor e ainda acertou a diferença de energia entre as fases. Foi o escolhido.",
+     "ini": 1201.8
     },
     {
      "q": "A",
-     "t": "E o outro?"
+     "t": "E o outro?",
+     "ini": 1217.02
     },
     {
      "q": "D",
-     "t": "Errava de forma sistemática. É uma lição prática: dois modelos universais podem dar respostas bem diferentes para o mesmo material."
+     "t": "Errava de forma sistemática. É uma lição prática: dois modelos universais podem dar respostas bem diferentes para o mesmo material.",
+     "ini": 1218.52
     },
     {
      "q": "A",
-     "t": "Com o escolhido, o que simularam?"
+     "t": "Com o escolhido, o que simularam?",
+     "ini": 1227.05
     },
     {
      "q": "D",
-     "t": "Uma folha com dois mil e vinte e oito átomos, aquecendo passo a passo e depois esfriando."
+     "t": "Uma folha com dois mil e vinte e oito átomos, aquecendo passo a passo e depois esfriando.",
+     "ini": 1229.65
     },
     {
      "q": "A",
-     "t": "E o resultado?"
+     "t": "E o resultado?",
+     "ini": 1235.3
     },
     {
      "q": "D",
-     "t": "Aquecendo, as estrelas cobrem tudo até perto de duzentos e noventa kelvin, e aí a ordem se perde de repente. Esfriando, elas voltam só perto de duzentos e sessenta."
+     "t": "Aquecendo, as estrelas cobrem tudo até perto de duzentos e noventa kelvin, e aí a ordem se perde de repente. Esfriando, elas voltam só perto de duzentos e sessenta.",
+     "ini": 1237.17
     },
     {
      "q": "A",
-     "t": "Não volta pelo mesmo caminho. É a histerese."
+     "t": "Não volta pelo mesmo caminho. É a histerese.",
+     "ini": 1247.6
     },
     {
      "q": "D",
-     "t": "Isso, como a água que pode ficar líquida abaixo de zero se ninguém der o empurrão inicial. A transição tem uma barreira."
+     "t": "Isso, como a água que pode ficar líquida abaixo de zero se ninguém der o empurrão inicial. A transição tem uma barreira.",
+     "ini": 1250.92
     },
     {
      "q": "A",
-     "t": "Mas o melhor vem depois, na volta."
+     "t": "Mas o melhor vem depois, na volta.",
+     "ini": 1258.17
     },
     {
      "q": "D",
-     "t": "Vem. A folha não volta a ser um tapete perfeito. As estrelas podem se arrumar de duas maneiras, giradas uma para a esquerda, outra para a direita em relação à rede. É a quiralidade, como mão esquerda e mão direita."
+     "t": "Vem. A folha não volta a ser um tapete perfeito. As estrelas podem se arrumar de duas maneiras, giradas uma para a esquerda, outra para a direita em relação à rede. É a quiralidade, como mão esquerda e mão direita.",
+     "ini": 1260.97
     },
     {
      "q": "A",
-     "t": "E cada região escolhe uma."
+     "t": "E cada região escolhe uma.",
+     "ini": 1273.55
     },
     {
      "q": "D",
-     "t": "Cada região nasce por conta própria e escolhe uma. Quando duas regiões de mãos diferentes se encontram, elas não encaixam. Fica uma fronteira, com estrelas quebradas ou ausentes."
+     "t": "Cada região nasce por conta própria e escolhe uma. Quando duas regiões de mãos diferentes se encontram, elas não encaixam. Fica uma fronteira, com estrelas quebradas ou ausentes.",
+     "ini": 1275.95
     },
     {
      "q": "A",
-     "t": "É como ladrilhar uma sala começando por dois cantos, com o desenho espelhado. No meio, não fecha."
+     "t": "É como ladrilhar uma sala começando por dois cantos, com o desenho espelhado. No meio, não fecha.",
+     "ini": 1286.75
     },
     {
      "q": "D",
-     "t": "Imagem perfeita. E os domínios continuam ali mesmo em temperaturas bem mais baixas. Formar estrelas é fácil. Concordar sobre a orientação é difícil."
+     "t": "Imagem perfeita. E os domínios continuam ali mesmo em temperaturas bem mais baixas. Formar estrelas é fácil. Concordar sobre a orientação é difícil.",
+     "ini": 1292.85
     },
     {
      "q": "A",
-     "t": "Isso é física do material ou é culpa da simulação?"
+     "t": "Isso é física do material ou é culpa da simulação?",
+     "ini": 1302.37
     },
     {
      "q": "D",
-     "t": "É a pergunta certa. Cada temperatura teve cinquenta picossegundos de simulação. É um resfriamento brutalmente rápido comparado com o laboratório. Com mais tempo, talvez um domínio vencesse o outro."
+     "t": "É a pergunta certa. Cada temperatura teve cinquenta picossegundos de simulação. É um resfriamento brutalmente rápido comparado com o laboratório. Com mais tempo, talvez um domínio vencesse o outro.",
+     "ini": 1306.05
     },
     {
      "q": "A",
-     "t": "E as temperaturas batem com o experimento?"
+     "t": "E as temperaturas batem com o experimento?",
+     "ini": 1318.07
     },
     {
      "q": "D",
-     "t": "Não muito. A introdução do artigo cita cento e oitenta kelvin para a perda da ordem completa, e a simulação dá perto de duzentos e noventa. Os autores pedem cautela com temperaturas quantitativas, mas não comentam essa diferença de forma direta."
+     "t": "Não muito. A introdução do artigo cita cento e oitenta kelvin para a perda da ordem completa, e a simulação dá perto de duzentos e noventa. Os autores pedem cautela com temperaturas quantitativas, mas não comentam essa diferença de forma direta.",
+     "ini": 1321.32
     },
     {
      "q": "A",
-     "t": "Então a sequência está certa, os números não."
+     "t": "Então a sequência está certa, os números não.",
+     "ini": 1336.22
     },
     {
      "q": "D",
-     "t": "É assim que eu leria. E faz sentido: o erro médio do potencial naquele teste, por fórmula, é maior que a própria diferença de energia entre as fases. Parte desse erro pode se cancelar, mas convém cautela com temperaturas absolutas."
+     "t": "É assim que eu leria. E faz sentido: o erro médio do potencial naquele teste, por fórmula, é maior que a própria diferença de energia entre as fases. Parte desse erro pode se cancelar, mas convém cautela com temperaturas absolutas.",
+     "ini": 1339.67
     },
     {
      "q": "A",
-     "t": "E o que fica?"
+     "t": "E o que fica?",
+     "ini": 1353.65
     },
     {
      "q": "D",
-     "t": "Que ordem local e ordem de longo alcance são coisas diferentes. O material pode estar cheio de estrelas e, ainda assim, desorganizado."
+     "t": "Que ordem local e ordem de longo alcance são coisas diferentes. O material pode estar cheio de estrelas e, ainda assim, desorganizado.",
+     "ini": 1355.25
     }
-   ]
+   ],
+   "ini": 1069.8
   },
   {
    "titulo": "Um reator com hora marcada",
@@ -836,141 +1037,176 @@
    "falas": [
     {
      "q": "A",
-     "t": "Última parada, e a gente muda de escala. Química, eletricidade e fertilizante."
+     "t": "Última parada, e a gente muda de escala. Química, eletricidade e fertilizante.",
+     "ini": 1364.87
     },
     {
      "q": "D",
-     "t": "Ureia. É um dos fertilizantes mais usados do mundo. Uma molécula pequena, com um carbono no meio e dois nitrogênios."
+     "t": "Ureia. É um dos fertilizantes mais usados do mundo. Uma molécula pequena, com um carbono no meio e dois nitrogênios.",
+     "ini": 1370.25
     },
     {
      "q": "A",
-     "t": "E hoje como se faz?"
+     "t": "E hoje como se faz?",
+     "ini": 1377.32
     },
     {
      "q": "D",
-     "t": "Pelo caminho industrial, que parte da amônia e do dióxido de carbono, em pressão e temperatura altas. E a amônia, por sua vez, já consome muita energia."
+     "t": "Pelo caminho industrial, que parte da amônia e do dióxido de carbono, em pressão e temperatura altas. E a amônia, por sua vez, já consome muita energia.",
+     "ini": 1379.5
     },
     {
      "q": "A",
-     "t": "E a proposta é fazer com eletricidade."
+     "t": "E a proposta é fazer com eletricidade.",
+     "ini": 1388.65
     },
     {
      "q": "D",
-     "t": "Usando dióxido de carbono e nitrato. O nitrato é um poluente comum da água. Então seria aproveitar dois problemas para fazer um produto."
+     "t": "Usando dióxido de carbono e nitrato. O nitrato é um poluente comum da água. Então seria aproveitar dois problemas para fazer um produto.",
+     "ini": 1391.82
     },
     {
      "q": "A",
-     "t": "Parece bom demais. Onde está a dificuldade?"
+     "t": "Parece bom demais. Onde está a dificuldade?",
+     "ini": 1400.37
     },
     {
      "q": "D",
-     "t": "Na ligação entre carbono e nitrogênio. Vamos pensar no que acontece na superfície do catalisador. O nitrato vai perdendo oxigênio, passo a passo, e vira espécies como o óxido nítrico adsorvido. O dióxido de carbono ganha um hidrogênio e um elétron e vira outra espécie, a carboxila."
+     "t": "Na ligação entre carbono e nitrogênio. Vamos pensar no que acontece na superfície do catalisador. O nitrato vai perdendo oxigênio, passo a passo, e vira espécies como o óxido nítrico adsorvido. O dióxido de carbono ganha um hidrogênio e um elétron e vira outra espécie, a carboxila.",
+     "ini": 1403.77
     },
     {
      "q": "A",
-     "t": "E os dois precisam se encontrar."
+     "t": "E os dois precisam se encontrar.",
+     "ini": 1420.37
     },
     {
      "q": "D",
-     "t": "No mesmo lugar e na mesma hora. Se um chega cedo demais, ele segue o próprio caminho. O nitrogênio vira amônia. O carbono vira monóxido de carbono ou outra coisa. E, para piorar, o hidrogênio da água também quer participar e virar gás."
+     "t": "No mesmo lugar e na mesma hora. Se um chega cedo demais, ele segue o próprio caminho. O nitrogênio vira amônia. O carbono vira monóxido de carbono ou outra coisa. E, para piorar, o hidrogênio da água também quer participar e virar gás.",
+     "ini": 1423.15
     },
     {
      "q": "A",
-     "t": "É marcar um encontro em que os dois são impacientes."
+     "t": "É marcar um encontro em que os dois são impacientes.",
+     "ini": 1437.17
     },
     {
      "q": "D",
-     "t": "Isso mesmo. E tem mais um problema: o dióxido de carbono se dissolve pouco na água. Perto do catalisador, ele acaba rápido."
+     "t": "Isso mesmo. E tem mais um problema: o dióxido de carbono se dissolve pouco na água. Perto do catalisador, ele acaba rápido.",
+     "ini": 1440.72
     },
     {
      "q": "A",
-     "t": "Então um dos convidados mal chega à festa."
+     "t": "Então um dos convidados mal chega à festa.",
+     "ini": 1448.67
     },
     {
      "q": "D",
-     "t": "E o artigo ataca os dois lados. O primeiro é o espaço. O reator faz captura eletroquímica de dióxido de carbono. Ele puxa o gás e concentra numa camada rica em nitrogênio, perto de onde a reação acontece."
+     "t": "E o artigo ataca os dois lados. O primeiro é o espaço. O reator faz captura eletroquímica de dióxido de carbono. Ele puxa o gás e concentra numa camada rica em nitrogênio, perto de onde a reação acontece.",
+     "ini": 1451.85
     },
     {
      "q": "A",
-     "t": "E o segundo é o tempo."
+     "t": "E o segundo é o tempo.",
+     "ini": 1464.47
     },
     {
      "q": "D",
-     "t": "O tempo. Em vez de manter a tensão constante, eles aplicam pulsos. A tensão alterna, e cada valor favorece uma etapa."
+     "t": "O tempo. Em vez de manter a tensão constante, eles aplicam pulsos. A tensão alterna, e cada valor favorece uma etapa.",
+     "ini": 1466.62
     },
     {
      "q": "A",
-     "t": "Como um semáforo."
+     "t": "Como um semáforo.",
+     "ini": 1474.12
     },
     {
      "q": "D",
-     "t": "Boa. Um sinal abre para uma etapa, o outro abre para a seguinte. Segundo o resumo, o intermediário com nitrogênio já está pronto quando a carboxila é gerada, e aí os dois se acoplam."
+     "t": "Boa. Um sinal abre para uma etapa, o outro abre para a seguinte. Segundo o resumo, o intermediário com nitrogênio já está pronto quando a carboxila é gerada, e aí os dois se acoplam.",
+     "ini": 1476.02
     },
     {
      "q": "A",
-     "t": "E como eles souberam a hora certa de abrir cada sinal?"
+     "t": "E como eles souberam a hora certa de abrir cada sinal?",
+     "ini": 1486.82
     },
     {
      "q": "D",
-     "t": "Com uma técnica chamada espectrometria de massa eletroquímica diferencial, in situ. É um farejador ligado ao reator. Enquanto a reação corre, ele identifica pela massa as espécies que saem do eletrodo."
+     "t": "Com uma técnica chamada espectrometria de massa eletroquímica diferencial, in situ. É um farejador ligado ao reator. Enquanto a reação corre, ele identifica pela massa as espécies que saem do eletrodo.",
+     "ini": 1490.72
     },
     {
      "q": "A",
-     "t": "Em vez de abrir a panela no final para ver o que cozinhou."
+     "t": "Em vez de abrir a panela no final para ver o que cozinhou.",
+     "ini": 1502.72
     },
     {
      "q": "D",
-     "t": "Você sente o cheiro o tempo todo. E usa essa informação para projetar o reator. Eu gosto muito dessa ordem: medir primeiro, desenhar depois."
+     "t": "Você sente o cheiro o tempo todo. E usa essa informação para projetar o reator. Eu gosto muito dessa ordem: medir primeiro, desenhar depois.",
+     "ini": 1506.55
     },
     {
      "q": "A",
-     "t": "E os números?"
+     "t": "E os números?",
+     "ini": 1515.47
     },
     {
      "q": "D",
-     "t": "O rendimento chega a uns quarenta e dois miligramas de ureia por hora para cada miligrama de catalisador. O consumo de energia cai trinta e um por cento em relação à eletrólise com tensão constante."
+     "t": "O rendimento chega a uns quarenta e dois miligramas de ureia por hora para cada miligrama de catalisador. O consumo de energia cai trinta e um por cento em relação à eletrólise com tensão constante.",
+     "ini": 1517.22
     },
     {
      "q": "A",
-     "t": "E tem uma estimativa ambiental."
+     "t": "E tem uma estimativa ambiental.",
+     "ini": 1529.17
     },
     {
      "q": "D",
-     "t": "Tem. Eles estimam uma redução de cinquenta e três por cento nas emissões de carbono. Mas isso vale dentro das fronteiras que eles escolheram para a análise, e o próprio resumo faz essa ressalva."
+     "t": "Tem. Eles estimam uma redução de cinquenta e três por cento nas emissões de carbono. Mas isso vale dentro das fronteiras que eles escolheram para a análise, e o próprio resumo faz essa ressalva.",
+     "ini": 1531.97
     },
     {
      "q": "A",
-     "t": "Aqui vale lembrar que a gente só leu o resumo."
+     "t": "Aqui vale lembrar que a gente só leu o resumo.",
+     "ini": 1543.2
     },
     {
      "q": "D",
-     "t": "Sim, e isso limita o que dá para dizer. Eu não sei, por exemplo, por quanto tempo o reator funciona, nem qual fração da corrente vira ureia. São as primeiras coisas que eu procuraria no texto completo."
+     "t": "Sim, e isso limita o que dá para dizer. Eu não sei, por exemplo, por quanto tempo o reator funciona, nem qual fração da corrente vira ureia. São as primeiras coisas que eu procuraria no texto completo.",
+     "ini": 1546.47
     },
     {
      "q": "A",
-     "t": "E para quem faz cálculo de catálise, qual é o recado?"
+     "t": "E para quem faz cálculo de catálise, qual é o recado?",
+     "ini": 1557.97
     },
     {
      "q": "D",
-     "t": "Que o diagrama de energia livre é só o começo. A gente costuma calcular um sítio, uma molécula, um potencial fixo. Aqui o ganho veio do transporte e do ritmo."
+     "t": "Que o diagrama de energia livre é só o começo. A gente costuma calcular um sítio, uma molécula, um potencial fixo. Aqui o ganho veio do transporte e do ritmo.",
+     "ini": 1561.67
     },
     {
      "q": "A",
-     "t": "Coisas que não aparecem no diagrama."
+     "t": "Coisas que não aparecem no diagrama.",
+     "ini": 1571.25
     },
     {
      "q": "D",
-     "t": "Não aparecem. Para capturar isso, é preciso juntar as energias com um modelo cinético, em que a concentração perto da superfície e o potencial mudam com o tempo."
+     "t": "Não aparecem. Para capturar isso, é preciso juntar as energias com um modelo cinético, em que a concentração perto da superfície e o potencial mudam com o tempo.",
+     "ini": 1574.1
     },
     {
      "q": "A",
-     "t": "Um catalisador medíocre num bom reator pode ganhar de um ótimo catalisador num reator ruim."
+     "t": "Um catalisador medíocre num bom reator pode ganhar de um ótimo catalisador num reator ruim.",
+     "ini": 1584.12
     },
     {
      "q": "D",
-     "t": "Pode. É uma boa frase para levar a quem só olha a energia de adsorção."
+     "t": "Pode. É uma boa frase para levar a quem só olha a energia de adsorção.",
+     "ini": 1590.32
     }
-   ]
+   ],
+   "ini": 1364.87
   },
   {
    "titulo": "Fechamento",
@@ -978,69 +1214,92 @@
    "falas": [
     {
      "q": "A",
-     "t": "Vamos amarrar. Localização era o fio. Ele aguentou os cinco?"
+     "t": "Vamos amarrar. Localização era o fio. Ele aguentou os cinco?",
+     "ini": 1596.02
     },
     {
      "q": "D",
-     "t": "Acho que sim. No primeiro, a borda plana deixa o éxciton localizado e escuro. No segundo, o elétron se prende sozinho e some da superfície."
+     "t": "Acho que sim. No primeiro, a borda plana deixa o éxciton localizado e escuro. No segundo, o elétron se prende sozinho e some da superfície.",
+     "ini": 1600.12
     },
     {
      "q": "A",
-     "t": "No terceiro, o bismuto precisa se juntar em ilhas para virar outra coisa."
+     "t": "No terceiro, o bismuto precisa se juntar em ilhas para virar outra coisa.",
+     "ini": 1608.6
     },
     {
      "q": "D",
-     "t": "No quarto, cada domínio de estrelas fica preso na sua própria orientação. E, no quinto, a graça foi prender o dióxido de carbono perto do catalisador na hora certa."
+     "t": "No quarto, cada domínio de estrelas fica preso na sua própria orientação. E, no quinto, a graça foi prender o dióxido de carbono perto do catalisador na hora certa.",
+     "ini": 1613.47
     },
     {
      "q": "A",
-     "t": "Aí ficar preso foi bom."
+     "t": "Aí ficar preso foi bom.",
+     "ini": 1623.62
     },
     {
      "q": "D",
-     "t": "Foi. Localizar não é bom nem ruim. Depende de onde e de quando."
+     "t": "Foi. Localizar não é bom nem ruim. Depende de onde e de quando.",
+     "ini": 1625.92
     },
     {
      "q": "A",
-     "t": "E a tendência da semana?"
+     "t": "E a tendência da semana?",
+     "ini": 1630.05
     },
     {
      "q": "D",
-     "t": "No nosso feed, materiais bidimensionais subiram de trinta e três para trinta e sete por cento dos artigos. E a combinação que mais cresceu foi justamente a de bidimensionais com catálise."
+     "t": "No nosso feed, materiais bidimensionais subiram de trinta e três para trinta e sete por cento dos artigos. E a combinação que mais cresceu foi justamente a de bidimensionais com catálise.",
+     "ini": 1632.32
     },
     {
      "q": "A",
-     "t": "E nos vinte escolhidos?"
+     "t": "E nos vinte escolhidos?",
+     "ini": 1643.57
     },
     {
      "q": "D",
-     "t": "Os éxcitons continuam na frente, agora com temperatura e desordem na conta. E três trabalhos partem de um modelo de aprendizado de máquina pronto e adaptam, em vez de treinar do zero."
+     "t": "Os éxcitons continuam na frente, agora com temperatura e desordem na conta. E três trabalhos partem de um modelo de aprendizado de máquina pronto e adaptam, em vez de treinar do zero.",
+     "ini": 1645.85
     },
     {
      "q": "A",
-     "t": "Para quem quer ir além, dez artigos da semana ganharam estudo completo na página do Journal club. Quatro deles são dos que a gente conversou hoje: os éxcitons brilhantes, o dióxido de titânio, o bismuteno e as estrelas do dissulfeto de tântalo."
+     "t": "Para quem quer ir além, dez artigos da semana ganharam estudo completo na página do Journal club. Quatro deles são dos que a gente conversou hoje: os éxcitons brilhantes, o dióxido de titânio, o bismuteno e as estrelas do dissulfeto de tântalo.",
+     "ini": 1657.05
     },
     {
      "q": "D",
-     "t": "Tem também a revista, com o giro pelos outros quinze artigos e um quiz para ver se vocês prestaram atenção."
+     "t": "Tem também a revista, com o giro pelos outros quinze artigos e um quiz para ver se vocês prestaram atenção.",
+     "ini": 1671.22
     },
     {
      "q": "A",
-     "t": "Eu errei uma."
+     "t": "Eu errei uma.",
+     "ini": 1677.82
     },
     {
      "q": "D",
-     "t": "Eu não vou dizer qual. Lembrando que este podcast é gerado com inteligência artificial. A gente pode errar, então vale sempre conferir o artigo original."
+     "t": "Eu não vou dizer qual. Lembrando que este podcast é gerado com inteligência artificial. A gente pode errar, então vale sempre conferir o artigo original.",
+     "ini": 1679.5
     },
     {
      "q": "A",
-     "t": "Obrigado por ouvir, e um ótimo ano novo."
+     "t": "Obrigado por ouvir, e um ótimo ano novo.",
+     "ini": 1689.02
     },
     {
      "q": "D",
-     "t": "Feliz ano novo, e até a próxima semana."
+     "t": "Feliz ano novo, e até a próxima semana.",
+     "ini": 1692.2
     }
-   ]
+   ],
+   "ini": 1596.02
   }
- ]
+ ],
+ "audio": {
+  "arquivo": "podcast/2026-12-28.mp3",
+  "duracao": 1695.3,
+  "bytes": 13563192,
+  "hash": "f246c5ee253f"
+ }
 }

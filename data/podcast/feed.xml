@@ -8,6 +8,15 @@
   <itunes:category text="Science"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+   <title>Ep. 3 · Onde os elétrons decidem parar</title>
+   <description>Dora e Alex conversam sobre os cinco artigos de destaque da semana de 28 de dezembro a 1 de janeiro: um atalho geométrico para achar monocamadas brilhantes, elétrons que viram polarons em 17 femtossegundos no dióxido de titânio, o bismuteno e sua fase precursora, as estrelas de Davi do dissulfeto de tântalo e um reator pulsado que faz ureia. Com a física de base explicada em cada bloco.</description>
+   <enclosure url="https://bastoscmo.github.io/reader/podcast/2026-12-28.mp3" length="13563192" type="audio/mpeg"/>
+   <guid isPermaLink="false">journal-club-podcast-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 08:00:00 -0300</pubDate>
+   <link>https://bastoscmo.github.io/journal-club/podcast/#2026-12-28</link>
+   <itunes:duration>1695</itunes:duration>
+  </item>
+  <item>
    <title>Ep. 2 · Geometria, saltos e o diabo nos detalhes</title>
    <description>Dora e Alex conversam sobre os cinco artigos de destaque da semana de 21 a 25 de dezembro: a geometria quântica por trás da blindagem de Keldysh em 2D, o benzeno saltando sobre grafeno e nitreto de boro, potenciais de fundação em superfícies de óxidos, éxcitons intercamada numa bicamada de liga e o niquelato de lantânio que é ativo sem se reconstruir. Com a física de base explicada em cada bloco.</description>
    <enclosure url="https://bastoscmo.github.io/reader/podcast/2026-12-21.mp3" length="13273089" type="audio/mpeg"/>

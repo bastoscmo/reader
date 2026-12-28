@@ -1,5 +1,14 @@
 [
  {
+  "semana": "2026-12-28",
+  "titulo": "Ep. 3 · Onde os elétrons decidem parar",
+  "episodio": 3,
+  "descricao": "Dora e Alex conversam sobre os cinco artigos de destaque da semana de 28 de dezembro a 1 de janeiro: um atalho geométrico para achar monocamadas brilhantes, elétrons que viram polarons em 17 femtossegundos no dióxido de titânio, o bismuteno e sua fase precursora, as estrelas de Davi do dissulfeto de tântalo e um reator pulsado que faz ureia. Com a física de base explicada em cada bloco.",
+  "duracao": 1695.3,
+  "arquivo": "data/podcast/2026-12-28.json",
+  "audio": "podcast/2026-12-28.mp3"
+ },
+ {
   "semana": "2026-12-21",
   "titulo": "Ep. 2 · Geometria, saltos e o diabo nos detalhes",
   "episodio": 2,
