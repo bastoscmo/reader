@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:02Z",
+ "updated": "2026-12-28T14:29Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -130,7 +130,7 @@
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 24,
+   "itens": 26,
    "via": "crossref"
   },
   {
@@ -154,7 +154,7 @@
   {
    "nome": "Digital Discovery",
    "ok": true,
-   "itens": 11,
+   "itens": 13,
    "via": "crossref"
   },
   {
@@ -297,7 +297,7 @@
   {
    "nome": "J. Chem. Phys.",
    "ok": true,
-   "itens": 37,
+   "itens": 44,
    "via": "crossref"
   },
   {
@@ -309,7 +309,7 @@
   {
    "nome": "J. Appl. Phys.",
    "ok": true,
-   "itens": 34,
+   "itens": 37,
    "via": "crossref"
   },
   {
@@ -1196,6 +1196,40 @@
    ]
   },
   {
+   "id": "10.1039/d6dd00296j",
+   "doi": "10.1039/d6dd00296j",
+   "title": "Vision-Language Models (VLMs) as Closed-Loop Sensors: A Low-Cost Automated Liquid Handler for Self-Driving Laboratories",
+   "authors": "Sayan Doloi, Amrita Joshi, Maloy Das, Zen Han Cho, Matthew Osvaldo, RAIHAN KENJI RIZQILLAH, Xingchi Xiao, Sarmad Feroze and Leonard Wei Tat Ng",
+   "abstract": "Self-driving laboratories (SDLs) depend on precise automated liquid handling for high-throughput experimentation and closed-loop optimization. However, low-cost liquid handling platforms often lack reliable feedback mechanisms for autonomous verification and correction...",
+   "journal": "Digital Discovery",
+   "editora": "RSC",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1039/d6dd00296j",
+   "seen": "2026-12-28T14:29Z",
+   "score": 5,
+   "tags": [
+    "ML e IA",
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "10.1063/5.0358958",
+   "doi": "10.1063/5.0358958",
+   "title": "Effect of temperature and oxygen partial pressure on the La–B–O (B = Li, Na, Ru, and Ir) phase diagrams",
+   "authors": "Yan Yan, Xuemei Zhang, Shuping Guo and Yongqing Li",
+   "abstract": "Phase diagrams are an effective means for screening high-performance magnetic perovskites, and the accuracy of their construction serves as a critical prerequisite for the reliability of computational screening. However, traditional zero-temperature phase diagrams derived from density functional theory calculations suffer from intrinsic errors in the oxygen chemical potential, which can readily propagate into misinterpretations of decomposition pathways and ultimately hinder the rapid screening of candidates. To this end, taking a series of typical ternary La–B–O (B = Li, Na, Ru, and Ir) phase diagrams as a case study, we reconstruct reliable phase diagrams by incorporating the effect of temperature (0, 300, 900 K) and oxygen partial pressure (1, 0.1, 10−6 atm) into the oxygen chemical potential, thereby correcting the deviations in decomposition boundaries. First, in the La–Li–O and La–",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1063/5.0358958",
+   "seen": "2026-12-28T14:29Z",
+   "score": 5,
+   "tags": [
+    "Óptica e éxcitons",
+    "Métodos DFT"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
    "doi": "",
    "title": "Unveiling CaLiX (X = P, as, Sb, bi) monolayers as promising Zintl-phase photocatalysts for solar water splitting",
@@ -1819,6 +1853,57 @@
    "score": 4,
    "tags": [
     "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226035749?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Porous SiC with carbon vacancies: a high-performance metal-free photocatalyst for aerobic oxidation of benzylamine to imine",
+   "authors": "Zhi-Feng Jiao, Ming-Hui Fan, Ji-Xiao Zhao, Xin-Chao Liu, Zhong-Hua Sun, Jun-Feng Qian, Xiang-Yun Guo",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-28",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226035749?dgcid=rss_sd_all",
+   "seen": "2026-12-28T14:29Z",
+   "score": 4,
+   "tags": [
+    "Superfícies e sensores",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008761?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Computational insights into enhanced hydrogen evolution reaction (HER) activity of Nb 2 TiN 2 MXenes",
+   "authors": "Md Oliur Rahman, Rafiuzzaman Pritom, Md Mahbubul Islam",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-28",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008761?dgcid=rss_sd_all",
+   "seen": "2026-12-28T14:29Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1063/5.0360266",
+   "doi": "10.1063/5.0360266",
+   "title": "van der Waals interactions in supercritical water under Earth’s upper mantle conditions",
+   "authors": "Jiajia Huang, Rui Hou and Ding Pan",
+   "abstract": "The properties of water under high pressure and high temperature (HP-HT) are critical in multiple geochemical processes in deep Earth. Ab initio molecular dynamics (AIMD) is a promising approach to study water under extreme conditions without any empirical parameters. However, the accuracy of AIMD simulations is determined by the exchange-correlation (XC) functional, including the dispersion correction used in density functional theory calculations. While van der Waals (vdW) interactions are well known to be critically important for water under ambient conditions, the influence of the dispersion correction on the properties of HP-HT water as found in Earth’s upper mantle remains largely unexplored. To address this, we carried out AIMD simulations for supercritical water at 1, 5, and 10 GPa and 1000 K. We compared Perdew–Burke-Ernzerhof (PBE), PBE-D3, RPBE-D3, and Strongly Constrained and",
+   "journal": "J. Chem. Phys.",
+   "editora": "AIP",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1063/5.0360266",
+   "seen": "2026-12-28T14:29Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Métodos DFT"
    ]
   },
   {
@@ -2683,6 +2768,38 @@
    "score": 3,
    "tags": [
     "2D"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603566X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial adhesion and ideal tensile strength of Al 3 Ni 2 in Ni-coated carbon fiber/Zn composites: An experimental and first-principles study",
+   "authors": "Qiang Shen, Weilun Deng, Hongxing Zheng",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-28",
+   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603566X?dgcid=rss_sd_all",
+   "seen": "2026-12-24T15:44Z",
+   "score": 3,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226036020?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Photocatalytic degradation of rhodamine B dye under visible light using sonochemically synthesized ZnMgFe 2 O 4 nanopowders",
+   "authors": "Ikram Boulahya, Abdelkabir Elouahlouly, Ismail Akdim, Mohammed Benaissa",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2026-12-28",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226036020?dgcid=rss_sd_all",
+   "seen": "2026-12-28T14:29Z",
+   "score": 3,
+   "tags": [
+    "Catálise e energia"
    ]
   },
   {
@@ -4675,22 +4792,6 @@
    "score": 3,
    "tags": [
     "2D"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603566X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial adhesion and ideal tensile strength of Al 3 Ni 2 in Ni-coated carbon fiber/Zn composites: An experimental and first-principles study",
-   "authors": "Qiang Shen, Weilun Deng, Hongxing Zheng",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-24",
-   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603566X?dgcid=rss_sd_all",
-   "seen": "2026-12-24T15:44Z",
-   "score": 3,
-   "tags": [
-    "Métodos DFT"
    ]
   },
   {
