@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:29Z",
+ "updated": "2026-12-28T19:01Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -130,7 +130,7 @@
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 26,
+   "itens": 27,
    "via": "crossref"
   },
   {
@@ -154,7 +154,7 @@
   {
    "nome": "Digital Discovery",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "via": "crossref"
   },
   {
@@ -1230,6 +1230,40 @@
    ]
   },
   {
+   "id": "10.1103/5pgk-jxxb",
+   "doi": "10.1103/5pgk-jxxb",
+   "title": "Analytical forces from the Bethe-Salpeter equation for large-scale excited-state relaxation in solids",
+   "authors": "Yu Jin, Victor Wen-zhe Yu, Marco Govoni, and Giulia Galli",
+   "abstract": "How do atoms rearrange when a material absorbs light? Here, the authors develop an efficient approach to computing excited-state forces from the Bethe-Salpeter equation, enabling simulations of materials containing hundreds of atoms. Applying their method to point defects in diamond and two-dimensional hexagonal boron nitride, they reveal how screened electron-hole interactions can qualitatively change the predicted atomic relaxation following optical excitation.",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/5pgk-jxxb",
+   "seen": "2026-12-28T19:01Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/k31j-bwfr",
+   "doi": "10.1103/k31j-bwfr",
+   "title": "Impact of exciton-phonon and exciton-magnon interactions on transport in anisotropic two-dimensional magnetic semiconductors",
+   "authors": "Daniel Erkensten, Katarzyna Sadecka, Marie-Christin Heißenbüttel, Thorsten Deilmann, and Ermin Malic",
+   "abstract": "Two-dimensional magnetic semiconductors provide a unique platform for exploring the interplay between charge, lattice, spin, and light. The strong Coulomb interaction combined with long-range magnetic order enables efficient coupling between excitons and both lattice vibrations and spin excitations,…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/k31j-bwfr",
+   "seen": "2026-12-28T19:01Z",
+   "score": 5,
+   "tags": [
+    "2D",
+    "Óptica e éxcitons"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S2452262726001625?dgcid=rss_sd_all",
    "doi": "",
    "title": "Unveiling CaLiX (X = P, as, Sb, bi) monolayers as promising Zintl-phase photocatalysts for solar water splitting",
@@ -1904,6 +1938,39 @@
    "tags": [
     "2D",
     "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1039/d6nr03292c",
+   "doi": "10.1039/d6nr03292c",
+   "title": "Atomically-connected Interface-engineered SnS2/textured-Si Heterojunction for Robust Self-powered Photodetection Via Synergistic Optical and Photocarrier Management",
+   "authors": "Sagar Pradhan, Subhamay Pramanik, SURANJAN GIRI Giri, Deepak Kumar Sahu, Puspendu Guha, Francis Leonard Deepak, Sumita Santra, Dipak Kumar Goswami, Samit K. Ray and Arnab Ghosh",
+   "abstract": "The performance of Si-based photonic/optoelectronic devices is fundamentally limited by high optical reflectance, weak light–matter interaction, and the presence of a defect-rich native SiOx layer on Si, preventing the realization...",
+   "journal": "Nanoscale",
+   "editora": "RSC",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1039/d6nr03292c",
+   "seen": "2026-12-28T19:01Z",
+   "score": 4,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032840?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "The favorable transition-metal supported blue phosphorus catalyst for CO 2 electrochemical reduction reaction: A first-principles investigation",
+   "authors": "Nurnisa Ablimit, Yueheng Niu, Xu Ji, Qun Jing, Zhaohui Chen, Xiuhua Cui",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2026-12-28",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032840?dgcid=rss_sd_all",
+   "seen": "2026-12-28T19:01Z",
+   "score": 4,
+   "tags": [
+    "Métodos DFT",
+    "Catálise e energia"
    ]
   },
   {
@@ -2800,6 +2867,70 @@
    "score": 3,
    "tags": [
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1103/kh22-fdxd",
+   "doi": "10.1103/kh22-fdxd",
+   "title": "Origin of intrinsic hyperferroelectricity with electrically switchable polarization and multiple topological phases in LiZnAs",
+   "authors": "Saurav Patel, Shaohui Qiu, Jay Panchal, Paras Patel, and Prafulla K. Jha",
+   "abstract": "The intertwined hyperferroelectricity (HyFE), topological phononic and electronic phases, and Rashba spin splitting with reversible spin textures within a single material provide a promising route toward multifunctional quantum systems. Hyperferroelectric systems eliminate the need for screening the…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/kh22-fdxd",
+   "seen": "2026-12-28T19:01Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/f9v6-9229",
+   "doi": "10.1103/f9v6-9229",
+   "title": "Origin and photoluminescence of a shallow hydrogen-related donor in silicon",
+   "authors": "Miaomiao Han, Peter Deák, Bing Huang, and Adam Gali",
+   "abstract": "Paramagnetic color centers in silicon have been investigated recently for use in quantum technologies. While the origin of most of the prominent photoluminescence (PL) lines is well understood, that is not the case for those connected to hydrogen, even though, being a versatile tool in silicon techn…",
+   "journal": "Phys. Rev. B",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/f9v6-9229",
+   "seen": "2026-12-28T19:01Z",
+   "score": 3,
+   "tags": [
+    "Óptica e éxcitons"
+   ]
+  },
+  {
+   "id": "10.1103/z8yb-rcbs",
+   "doi": "10.1103/z8yb-rcbs",
+   "title": "First-principles study of magnetism, electronic structure, and bonding in Nb-Mn-Ge kagome compounds",
+   "authors": "Wei-Shen Tee, Shiya Chen, Weiyi Xia, Peter Minch, Cai-Zhuang Wang, and Vladimir Antropov",
+   "abstract": "Using first-principles calculations, the authors investigate three predicted Nb–Mn–Ge compounds: NbMn 6 Ge 6 , NbMn 6 Ge 5 , and NbMn 6 Ge 4 . Their results reveal antiferromagnetic ordering in NbMn 6 Ge 6 , whereas the NbMn 6 Ge 5 and NbMn 6 Ge 4 compounds favor ferromagnetism. Charge density difference analysis reveals significant electron accumulation within the Mn–Ge Kagome network, while electron localization analysis indicates largely delocalized electrons. Electronic structure calculations further identify nearly flat Mn-derived bands around the Fermi level. Together with phonon calculations supporting dynamical stability, these findings highlight relationships among composition, crystal structure, chemical bonding, and magnetism, encouraging further experimental synthesis and detailed magnetic characterization of these Kagome materials.",
+   "journal": "Phys. Rev. Materials",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/z8yb-rcbs",
+   "seen": "2026-12-28T19:01Z",
+   "score": 3,
+   "tags": [
+    "Métodos DFT"
+   ]
+  },
+  {
+   "id": "10.1103/rbjj-f622",
+   "doi": "10.1103/rbjj-f622",
+   "title": "Nonlinear quantum transport in I-shaped graphene-based devices",
+   "authors": "Tianxiao Liang, Fanhan Kong, Jijun Zhao, and Xue Jiang",
+   "abstract": "We report a two-dimensional graphene-based architecture with an I-shaped configuration, termed bridged graphene (brG), that exhibits a pronounced nonlinear current-voltage response. The brG device is patterned from a graphene sheet, where regions containing periodic vacuum grids serve as electrode…",
+   "journal": "Phys. Rev. Materials",
+   "editora": "APS",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1103/rbjj-f622",
+   "seen": "2026-12-28T19:01Z",
+   "score": 3,
+   "tags": [
+    "2D"
    ]
   },
   {
