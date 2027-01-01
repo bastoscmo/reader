@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:23Z",
+ "updated": "2027-01-01T16:40Z",
  "feeds": [
   {
    "nome": "Phys. Rev. B",
@@ -130,7 +130,7 @@
   {
    "nome": "Nanoscale",
    "ok": true,
-   "itens": 31,
+   "itens": 32,
    "via": "crossref"
   },
   {
@@ -208,7 +208,7 @@
   {
    "nome": "FlatChem",
    "ok": true,
-   "itens": 31,
+   "itens": 32,
    "via": "rss"
   },
   {
@@ -226,7 +226,7 @@
   {
    "nome": "Physica E",
    "ok": true,
-   "itens": 19,
+   "itens": 20,
    "via": "rss"
   },
   {
@@ -742,6 +742,24 @@
    "tags": [
     "ML e IA",
     "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226036457?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Interfacial engineering of CF@Cu(OH) 2 /CuV 2 O 6 heterostructure for boosting supercapacitor performance via synergistic charge transfer and adsorption kinetics",
+   "authors": "Deqiang Qi, Yuxin Tang, Xinying Wang, Jiyuan Miao",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226036457?dgcid=rss_sd_all",
+   "seen": "2026-12-30T16:42Z",
+   "score": 6,
+   "tags": [
+    "2D",
+    "Superfícies e sensores",
+    "Catálise e energia"
    ]
   },
   {
@@ -1865,6 +1883,40 @@
    ]
   },
   {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226036573?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Strain-relaxed orbital fidelity in a weakly coupled CsPbBr 3 @ZIF-8 van der Waals heterojunction enables spatially decoupled photoredox catalysis",
+   "authors": "Tongyi Yang, Yuqi Fu, Xinjue Zou, Qian-qian Jia, Haifeng Chen, Zechong Guo, Xiujie Wang, Li-zhi Huang",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226036573?dgcid=rss_sd_all",
+   "seen": "2027-01-01T16:40Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032682?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Electronic and photocatalytic engineering of Ta 2 CT 2 MXenes through chalcogen substitution for sustainable H 2 and NH 3 production",
+   "authors": "E. Darkaoui, O. Aboutalib, F. Agoujil, Souad Taj, A. Abbassi, M. Boutahir, M. Hssikou, A. Belhboub, B. Manaut",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032682?dgcid=rss_sd_all",
+   "seen": "2027-01-01T16:40Z",
+   "score": 4,
+   "tags": [
+    "2D",
+    "Catálise e energia"
+   ]
+  },
+  {
    "id": "https://www.sciencedirect.com/science/article/pii/S000862232601153X?dgcid=rss_sd_all",
    "doi": "",
    "title": "A comprehensive review of carbon dots preparation methods: Integrating data-driven and knowledge-driven analyses",
@@ -2742,6 +2794,70 @@
    "score": 3,
    "tags": [
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603535X?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Ex-situ XPS measurement of oxygen vacancies using O 1s: further experimental evidence against this popular characterization practice",
+   "authors": "Christopher D. Easton",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603535X?dgcid=rss_sd_all",
+   "seen": "2026-12-20T14:32Z",
+   "score": 3,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226035725?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Design and synthesis of g-C 3 N 4 /ZnS binary nanohybrid for vacancy-mediated LED light-driven degradation of tetracycline",
+   "authors": "Liza Sarma, Meganathan Thirumal",
+   "abstract": "",
+   "journal": "Appl. Surf. Sci.",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226035725?dgcid=rss_sd_all",
+   "seen": "2027-01-01T16:40Z",
+   "score": 3,
+   "tags": [
+    "Superfícies e sensores"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S0927025626008803?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Tersoff-NN: Hybrid machine-learned bond-order extension of the Tersoff potential",
+   "authors": "Yusuke Nishimura, Sho Kubota, Kotaro Takematsu, Kentaro Hirai, Takanobu Watanabe",
+   "abstract": "",
+   "journal": "Comput. Mater. Sci.",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008803?dgcid=rss_sd_all",
+   "seen": "2027-01-01T16:40Z",
+   "score": 3,
+   "tags": [
+    "ML e IA"
+   ]
+  },
+  {
+   "id": "https://www.sciencedirect.com/science/article/pii/S2468023026032773?dgcid=rss_sd_all",
+   "doi": "",
+   "title": "Magnetic corn silk-derived biochar@Fe₃O₄ composite for Pb(II) removal from aqueous solutions: synthesis, adsorption, regeneration and mechanistic insights",
+   "authors": "T. Preethi Rangamani, V.V. Rama Krishna, P. Phani Prasanthi, N. Raghu Ram",
+   "abstract": "",
+   "journal": "Surf. Interfaces",
+   "editora": "Elsevier",
+   "date": "2027-01-01",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468023026032773?dgcid=rss_sd_all",
+   "seen": "2027-01-01T16:40Z",
+   "score": 3,
+   "tags": [
+    "Superfícies e sensores"
    ]
   },
   {
@@ -4099,24 +4215,6 @@
    "score": 6,
    "tags": [
     "Métodos DFT",
-    "Superfícies e sensores",
-    "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S0169433226036457?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Interfacial engineering of CF@Cu(OH) 2 /CuV 2 O 6 heterostructure for boosting supercapacitor performance via synergistic charge transfer and adsorption kinetics",
-   "authors": "Deqiang Qi, Yuxin Tang, Xinying Wang, Jiyuan Miao",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-30",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0169433226036457?dgcid=rss_sd_all",
-   "seen": "2026-12-30T16:42Z",
-   "score": 6,
-   "tags": [
-    "2D",
     "Superfícies e sensores",
     "Catálise e energia"
    ]
@@ -6985,6 +7083,22 @@
    "tags": [
     "Superfícies e sensores",
     "Catálise e energia"
+   ]
+  },
+  {
+   "id": "10.1038/s43588-026-01114-6",
+   "doi": "10.1038/s43588-026-01114-6",
+   "title": "A heterogeneous memristor system for robust neural network computation",
+   "authors": "Ze Wang, Ruihua Yu, Qi Qin, Peng Yao, Jiaming Li, Songrui Zhang, Zihan Jiang, Zhen Zhu, Tianhao Yang, Zhiping Jia, Mengyun Zhang, Yiheng Yao, Yudeng Lin, Yanlong Zhang, Qingtian Zhang, Jianshi Tang, Bin Gao, He Qian, Huaqiang Wu",
+   "abstract": "The authors report a heterogeneous memristor architecture for robust, high-precision content generation that maintains software-level accuracy across chips and over months of device drift, while achieving 16.4-fold higher energy efficiency than a neural processing unit.",
+   "journal": "Nat. Comput. Sci.",
+   "editora": "Nature",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1038/s43588-026-01114-6",
+   "seen": "2027-01-01T16:40Z",
+   "score": 4,
+   "tags": [
+    "ML e IA"
    ]
   },
   {
@@ -13616,22 +13730,6 @@
    "score": 3,
    "tags": [
     "Catálise e energia"
-   ]
-  },
-  {
-   "id": "https://www.sciencedirect.com/science/article/pii/S016943322603535X?dgcid=rss_sd_all",
-   "doi": "",
-   "title": "Ex-situ XPS measurement of oxygen vacancies using O 1s: further experimental evidence against this popular characterization practice",
-   "authors": "Christopher D. Easton",
-   "abstract": "",
-   "journal": "Appl. Surf. Sci.",
-   "editora": "Elsevier",
-   "date": "2026-12-21",
-   "url": "https://www.sciencedirect.com/science/article/pii/S016943322603535X?dgcid=rss_sd_all",
-   "seen": "2026-12-20T14:32Z",
-   "score": 3,
-   "tags": [
-    "Superfícies e sensores"
    ]
   },
   {
