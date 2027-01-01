@@ -13,7 +13,7 @@ A página fica em https://bastoscmo.github.io/journal-club/ (no site pessoal) e 
    - catálise e materiais para energia (eletrocatálise HER/OER/ORR, redução de CO2 e N2, fotocatálise, baterias, eletrólitos sólidos, células solares, termoelétricos);
    - potenciais de ML, previsão de estruturas, IA para materiais;
    - avanços de método em DFT e primeiros princípios.
-   Teoria e experimento valem igual: um trabalho experimental (síntese, caracterização, espectroscopia, dispositivo, teste eletroquímico) entra se for sobre um desses temas. Busque um equilíbrio entre os dois na semana e prefira trabalhos que tragam resultado novo, comparação entre teoria e experimento ou método reutilizável. Pré-prints do arXiv podem entrar (no máximo 4 por semana); nesse caso comece o `tema` com "Pré-print ·" e `tema_en` com "Preprint ·". Evite repetir artigos de seleções anteriores (`data/selecoes/`).
+   Teoria e experimento valem igual: um trabalho experimental (síntese, caracterização, espectroscopia, dispositivo, teste eletroquímico) entra se for sobre um desses temas. Busque um equilíbrio entre os dois na semana e prefira trabalhos que tragam resultado novo, comparação entre teoria e experimento ou método reutilizável. Pré-prints do arXiv e do ChemRxiv podem entrar (no máximo 4 por semana, somando os dois); nesse caso comece o `tema` com "Pré-print ·" e `tema_en` com "Preprint ·". Evite repetir artigos de seleções anteriores (`data/selecoes/`).
 4. Para cada artigo, copie o registro de `data/articles.json` (sem `score`) e acrescente:
    - `tema`: rótulo curto (2 a 4 palavras);
    - `quando`: dia sugerido, começando por `Seg`, `Ter`, `Qua`, `Qui` ou `Sex` (ou `Opcional`). Distribua 4 por dia, de segunda a sexta, misturando temas no mesmo dia e deixando os mais longos para a sexta. Não use `Opcional`;
@@ -51,7 +51,7 @@ Grave em `data/revista.json` e em `data/revistas/AAAA-MM-DD.json`. Confira que o
 
 ## Tendências da semana
 
-Por último, atualize `data/tendencias.json`, que alimenta a página https://bastoscmo.github.io/journal-club/tendencias/. Os gráficos (termômetro, corrida dos temas, rede de temas, palavras, editoras e o filtro do grupo) são calculados sozinhos a partir de `data/historico.json`, que o GitHub Actions atualiza todo dia com `scripts/stats.py`. O texto é seu:
+Por último, atualize `data/tendencias.json`, que alimenta a página https://bastoscmo.github.io/journal-club/tendencias/. Os gráficos (termômetro, corrida dos temas, rede de temas, palavras, editoras e o filtro do grupo) são calculados sozinhos a partir de `data/historico.json`, que o GitHub Actions atualiza todo dia com `scripts/stats.py`. O ChemRxiv entrou nas fontes em 1/1/2027: ao comparar com semanas anteriores, não trate como tendência uma alta de catálise, ML ou DFT que venha só dele. O texto é seu:
 
 1. Rode `python scripts/stats.py` e leia `data/historico.json`: compare a fatia de cada tema nos últimos 7 dias com as semanas anteriores, veja os pares de temas mais frequentes e as palavras que mais aparecem nos títulos. Semanas anteriores a `coleta_inicio` são incompletas: compare fatias, não contagens.
 2. Escreva, em português e inglês:
@@ -67,7 +67,7 @@ Não preencha `resumo` nem `bibtex`: depois do push, o GitHub Actions (`scripts/
 
 Para cada artigo da seleção cujo texto completo esteja aberto, escreva um estudo longo, que aparece no site como "Versão completa" (página `/journal-club/estudo/?a=<slug>`). Artigos sem texto completo aberto ficam como estão.
 
-1. **Descobrir o que está aberto.** Para cada DOI, consulte `https://api.openalex.org/works/doi:<DOI>` (`open_access.is_oa`, `best_oa_location`) e procure o título no arXiv (`https://export.arxiv.org/api/query?search_query=ti:...`). Pré-prints do arXiv sempre contam.
+1. **Descobrir o que está aberto.** Para cada DOI, consulte `https://api.openalex.org/works/doi:<DOI>` (`open_access.is_oa`, `best_oa_location`) e procure o título no arXiv (`https://export.arxiv.org/api/query?search_query=ti:...`). Pré-prints do arXiv sempre contam. O site do ChemRxiv bloqueia acesso automático: só faça o estudo de um pré-print dele se o texto estiver também em outra fonte aberta.
 2. **Baixar o texto** só de fontes que permitem acesso automático: arXiv (`https://arxiv.org/pdf/<id>`), PMC (`https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai:pubmedcentral.nih.gov:<PMCID>&metadataPrefix=pmc`; o PMCID vem do Europe PMC) ou o link aberto da editora, se ele responder normalmente. Se a editora bloquear (403), não tente contornar: pule o artigo. Converta PDF com `pdftotext`.
 3. **Escrever** o estudo lendo o texto completo inteiro e grave em `data/estudos/<slug>.json`, com `slug` = DOI em minúsculas com tudo que não é letra ou número trocado por `-` (ex.: `10-1103-y1ns-h3ct`). `data/estudos/index.json` é gerado pelo `scripts/enrich.py` (rode-o depois); ele só lista estudos de artigos selecionados e apaga os com mais de 2 anos.
 

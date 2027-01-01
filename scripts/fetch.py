@@ -133,10 +133,12 @@ def parse_feed(xml_bytes, nome, editora=""):
     return out
 
 
-def from_crossref(issn, nome, editora, days=10):
+def from_crossref(issn, nome, editora, days=10, prefixo=None):
+    """Busca por ISSN (revistas) ou por prefixo de DOI (servidores de pré-prints, como o ChemRxiv)."""
     since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
-    url = (f"https://api.crossref.org/journals/{issn}/works?filter=from-created-date:{since},type:journal-article"
-           f"&sort=created&order=desc&rows=400&select=DOI,title,author,abstract,created,published-online")
+    fonte, tipo, n = (f"prefixes/{prefixo}", "posted-content", 1000) if prefixo else (f"journals/{issn}", "journal-article", 400)
+    url = (f"https://api.crossref.org/{fonte}/works?filter=from-created-date:{since},type:{tipo}"
+           f"&sort=created&order=desc&rows={n}&select=DOI,title,author,abstract,created,published-online")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=90) as r:
         items = json.loads(r.read())["message"]["items"]
@@ -144,6 +146,8 @@ def from_crossref(issn, nome, editora, days=10):
     for it in items:
         title = tidy_tex(strip_html(" ".join(it.get("title") or [])))
         if not title:
+            continue
+        if prefixo and re.search(r"[/-]v([2-9]|\d\d+)$", it["DOI"]):  # pré-print: versão revisada, não é novidade
             continue
         au = [" ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name", "") for a in it.get("author", [])]
         au = [a for a in au if a]
@@ -196,9 +200,9 @@ def main():
                         print(f"vazio: {f['nome']}: {len(raw)} bytes: {raw[:600]!r}", file=sys.stderr)
                 except Exception as e:
                     err = e
-            if arts is None and f.get("issn"):
+            if arts is None and (f.get("issn") or f.get("prefixo")):
                 via = "crossref"
-                arts = from_crossref(f["issn"], f["nome"], f.get("editora", ""))
+                arts = from_crossref(f.get("issn"), f["nome"], f.get("editora", ""), prefixo=f.get("prefixo"))
             if arts is None:
                 raise err or ValueError("sem url nem issn")
             status.append({"nome": f["nome"], "ok": True, "itens": len(arts), "via": via})
